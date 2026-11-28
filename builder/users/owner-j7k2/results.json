@@ -2639,7 +2639,7 @@
 "odds": 1.29,
 "ts": 1795901400.0,
 "r": "W",
-"sc": "1-1",
+"sc": "1-2",
 "ht": "0-0"
 },
 {
@@ -5099,7 +5099,7 @@
 "when": "Sat 28 Nov 18:24",
 "kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
 "odds": 302.43,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 19:00",
@@ -5116,7 +5116,10 @@
 "game": "Guabira Montero vs FC Universitario de Vinto",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.36,
-"ts": 1795900500.0
+"ts": 1795900500.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:00",
@@ -5815,7 +5818,10 @@
 "game": "Guabira Montero vs FC Universitario de Vinto",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.36,
-"ts": 1795900500.0
+"ts": 1795900500.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sat 22:30",
@@ -7169,7 +7175,10 @@
 "game": "Guabira Montero vs FC Universitario de Vinto",
 "pick": "Over 2.5",
 "odds": 1.36,
-"ts": 1795900500.0
+"ts": 1795900500.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:00",
@@ -7763,7 +7772,10 @@
 "game": "Guabira Montero vs FC Universitario de Vinto",
 "pick": "Over 2.5",
 "odds": 1.38,
-"ts": 1795900500.0
+"ts": 1795900500.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sat 23:00",
@@ -8454,7 +8466,10 @@
 "game": "Guabira Montero vs FC Universitario de Vinto",
 "pick": "Over 2.5",
 "odds": 1.38,
-"ts": 1795900500.0
+"ts": 1795900500.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sat 23:00",
