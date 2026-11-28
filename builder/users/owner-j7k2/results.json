@@ -2176,7 +2176,7 @@
 "odds": 1.13,
 "ts": 1795901400.0,
 "r": "L",
-"sc": "1-2",
+"sc": "1-1",
 "ht": "0-1"
 },
 {
@@ -2613,14 +2613,17 @@
 "when": "Sat 28 Nov 21:42",
 "kind": "safest market per game",
 "odds": 854.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 22:00",
 "game": "CD Malacateco vs CD Marquense",
 "pick": "2nd half Over 0.5",
 "odds": 1.27,
-"ts": 1795899600.0
+"ts": 1795899600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 22:30",
@@ -3511,7 +3514,7 @@
 "odds": 1.13,
 "ts": 1795901400.0,
 "r": "L",
-"sc": "1-2",
+"sc": "1-1",
 "ht": "0-1"
 },
 {
