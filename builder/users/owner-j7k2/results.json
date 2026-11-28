@@ -3081,14 +3081,17 @@
 "when": "Sat 28 Nov 18:24",
 "kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
 "odds": 173.44,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 20:45",
 "game": "PSG vs Lorient",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.49,
-"ts": 1795895100.0
+"ts": 1795895100.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Sun 00:30",
@@ -4459,7 +4462,10 @@
 "game": "PSG vs Lorient",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.49,
-"ts": 1795895100.0
+"ts": 1795895100.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 21:00",
@@ -5565,14 +5571,17 @@
 "when": "Sat 28 Nov 18:18",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 76068.61,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 20:45",
 "game": "PSG vs Lorient",
 "pick": "Over 2.5",
 "odds": 1.49,
-"ts": 1795895100.0
+"ts": 1795895100.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Sun 02:00",
