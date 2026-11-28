@@ -887,14 +887,17 @@
 "when": "Sat 28 Nov 21:53",
 "kind": "your tracker's best markets",
 "odds": 34.54,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 22:30",
 "game": "Deportes Quindio vs Boca Juniors de Cali",
 "pick": "1st half double chance Deportes Quindio or draw",
 "odds": 1.13,
-"ts": 1795901400.0
+"ts": 1795901400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 00:00",
@@ -2216,14 +2219,17 @@
 "when": "Sat 28 Nov 21:42",
 "kind": "safest market per game",
 "odds": 107.41,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 22:30",
 "game": "Deportes Quindio vs Boca Juniors de Cali",
 "pick": "1st half double chance Deportes Quindio or draw",
 "odds": 1.13,
-"ts": 1795901400.0
+"ts": 1795901400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 00:00",
@@ -11041,7 +11047,10 @@
 "game": "Deportes Quindio vs Boca Juniors de Cali",
 "pick": "1st half double chance Deportes Quindio or draw",
 "odds": 1.13,
-"ts": 1795901400.0
+"ts": 1795901400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 }
 ]
 },
@@ -11869,7 +11878,10 @@
 "game": "Deportes Quindio vs Boca Juniors de Cali",
 "pick": "1st half double chance Deportes Quindio or draw",
 "odds": 1.13,
-"ts": 1795901400.0
+"ts": 1795901400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 }
 ]
 },
@@ -12805,7 +12817,10 @@
 "game": "Barcelona SC vs SD Aucas",
 "pick": "1st half Under 2.5",
 "odds": 1.06,
-"ts": 1795901400.0
+"ts": 1795901400.0,
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 }
 ]
 },
