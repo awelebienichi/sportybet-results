@@ -3190,14 +3190,17 @@
 "when": "Sat 28 Nov 18:24",
 "kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
 "odds": 265.21,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 20:00",
 "game": "Union Rochefortoise vs Union Saint-Gilloise B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.56,
-"ts": 1795892400.0
+"ts": 1795892400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sun 00:00",
@@ -4440,7 +4443,10 @@
 "game": "Union Rochefortoise vs Union Saint-Gilloise B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.56,
-"ts": 1795892400.0
+"ts": 1795892400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 20:45",
@@ -5104,14 +5110,17 @@
 "when": "Sat 28 Nov 18:18",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 539606.84,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 20:00",
 "game": "Union Rochefortoise vs Union Saint-Gilloise B",
 "pick": "Over 2.5",
 "odds": 1.56,
-"ts": 1795892400.0
+"ts": 1795892400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sun 00:30",
