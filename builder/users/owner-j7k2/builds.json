@@ -1,5 +1,108 @@
 [
 {
+"when": "Sun 29 Nov 16:30",
+"at": 1795966210,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-03"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1zwl43ij8b"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 5 legs win: about 21%."
+],
+"tickets": [
+{
+"code": "M502YU",
+"odds": 3.7,
+"legs": [
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"lg": "Brazil - Brasileiro Serie A",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 62% of 8 meetings; teams' last 10 70% / 70%; Vitibet tip 3-1",
+"ts": 1796257800.0,
+"eid": "sr:match:66887218",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "66887218|18|total=2.5|12"
+},
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"lg": "Qatar - Stars League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 75% of 8 meetings; teams' last 10 70% / 60%; FotMob: 4.4 goals a game, season: 4.4 goals a game",
+"ts": 1796311800.0,
+"eid": "sr:match:76805476",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76805476|18|total=2.5|12"
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 60% / 50%; Vitibet tip 3-1",
+"ts": 1796319000.0,
+"eid": "sr:match:76638878",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76638878|18|total=2.5|12"
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"lg": "Romania - Romania Cup",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 80% / 80%",
+"ts": 1796320800.0,
+"eid": "sr:match:73932830",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73932830|18|total=2.5|12"
+},
+{
+"t": "Thu 20:00",
+"game": "Lyngby BK vs Nordsjaelland",
+"lg": "Denmark - DBU Pokalen",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 50% of 8 meetings; teams' last 10 60% / 60%",
+"ts": 1796324400.0,
+"eid": "sr:match:76455602",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76455602|18|total=2.5|12"
+}
+],
+"chance": 0.212
+}
+]
+},
+{
 "when": "Sun 29 Nov 16:29",
 "at": 1795966146,
 "req": {
@@ -14618,221 +14721,6 @@
 "kind": "1st half Over 0.5",
 "note": [
 "Only 13 games passed the checks (Sun 29, 642 games on SportyBet), so this ticket has 13 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 13 legs win: about 5% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "MKP2C8",
-"odds": 10.69,
-"legs": [
-{
-"t": "Sun 10:15",
-"game": "SK Slavia Prague B vs FK Arsenal Ceska Lipa",
-"lg": "Czechia - FNL",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 90% of SK Slavia Prague B's last 10 and 80% of FK Arsenal Ceska Lipa's last 10",
-"ts": 1795943700.0,
-"eid": "sr:match:72300896",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72300896|68|total=0.5|12"
-},
-{
-"t": "Sun 13:30",
-"game": "1. FC Magdeburg vs Energie Cottbus",
-"lg": "Germany - 2. Bundesliga",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"why": "TOP TIER: goal in the 1st half in 100% of 1. FC Magdeburg's last 10 and 80% of Energie Cottbus's last 10",
-"ts": 1795955400.0,
-"eid": "sr:match:72514006",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72514006|68|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Feyenoord vs Ajax",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"why": "goal in the 1st half in 80% of Feyenoord's last 10 and 90% of Ajax's last 10",
-"ts": 1795959000.0,
-"eid": "sr:match:72041272",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041272|68|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "FC Banik Ostrava B vs SK Kladno",
-"lg": "Czechia - FNL",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "goal in the 1st half in 90% of FC Banik Ostrava B's last 10 and 78% of SK Kladno's last 9",
-"ts": 1795959000.0,
-"eid": "sr:match:72300904",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72300904|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "US Rumelange vs Un Kaerjeng 97",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.13,
-"why": "TOP TIER: goal in the 1st half in 100% of US Rumelange's last 9 and 100% of Un Kaerjeng 97's last 9",
-"ts": 1795964400.0,
-"eid": "sr:match:72963870",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963870|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Una Strassen vs Swift Hesperange",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.1,
-"why": "goal in the 1st half in 89% of FC Una Strassen's last 9 and 90% of Swift Hesperange's last 10",
-"ts": 1795964400.0,
-"eid": "sr:match:72963876",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963876|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "US Mondorf-Les-Bains vs FC Etzella Ettelbruck",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "goal in the 1st half in 78% of US Mondorf-Les-Bains's last 9 and 89% of FC Etzella Ettelbruck's last 9",
-"ts": 1795964400.0,
-"eid": "sr:match:72963872",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963872|68|total=0.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "PEC Zwolle vs Alkmaar",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "goal in the 1st half in 80% of PEC Zwolle's last 10 and 80% of Alkmaar's last 10",
-"ts": 1795967100.0,
-"eid": "sr:match:72041278",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041278|68|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Salzburg vs LASK Linz",
-"lg": "Austria - Bundesliga",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"why": "goal in the 1st half in 80% of Salzburg's last 10 and 80% of LASK Linz's last 10",
-"ts": 1795968000.0,
-"eid": "sr:match:72345594",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72345594|68|total=0.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Roma vs Monza",
-"lg": "Italy - Serie A",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 1st half in 90% of Roma's last 10 and 80% of Monza's last 10",
-"ts": 1795971600.0,
-"eid": "sr:match:71945436",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "71945436|68|total=0.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Standard Liege vs Club Brugge",
-"lg": "Belgium - Pro League",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 80% of Standard Liege's last 10 and 100% of Club Brugge's last 10",
-"ts": 1795973400.0,
-"eid": "sr:match:72366468",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72366468|68|total=0.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"lg": "Norway - Eliteserien",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"why": "goal in the 1st half in 100% of Viking FK's last 10 and 80% of Vaalerenga IF's last 10",
-"ts": 1795976100.0,
-"eid": "sr:match:67015496",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015496|68|total=0.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Sporting Hasselt vs RFC Liege",
-"lg": "Belgium - Challenger Pro League",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 90% of Sporting Hasselt's last 10 and 80% of RFC Liege's last 10",
-"ts": 1795976100.0,
-"eid": "sr:match:72302232",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72302232|68|total=0.5|12"
-}
-],
-"chance": 0.0496
-}
-]
-},
-{
-"when": "Sun 29 Nov 04:00",
-"at": 1795921240,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1944t5i1pd"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"Only 13 games passed the checks (Sun 29, 642 games on SportyBet), so this ticket has 13 legs instead of 25. Tick more days or use 'Relaxed' for more.",
 "Chance all 13 legs win: about 5% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
 ],
 "tickets": [
