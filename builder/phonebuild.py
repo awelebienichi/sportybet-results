@@ -1298,6 +1298,26 @@ def main(req):
              "o25yw": "Over 2.5 (strong teams in youth & women's leagues)", "u25": "Under 2.5 (low-scoring leagues)"}
     note = [f"{dropped} leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."] if dropped else []
     target = float(req.get("target") or 0)
+    try: per_day = max(0, min(int(req.get("per_day") or 0), 50))
+    except Exception: per_day = 0
+    if per_day and kind != "goalmix" and P:
+        # user, 29 Nov: "max legs per day" – each ticket takes at most this many games from any one day (Lagos date), strongest of
+        # each day first, so a long ticket is spread over the days ticked instead of bunching on the weekend
+        day = lambda p: dt.datetime.fromtimestamp(p["ts"], LAGOS).date()
+        rest, T = list(P), []
+        for _ in range(nt):
+            cnt, t, prod = collections.Counter(), [], 1.0
+            for p in rest:
+                if len(t) >= legs or (target > 1 and prod >= target): break
+                if cnt[day(p)] >= per_day: continue
+                t.append(p); cnt[day(p)] += 1; prod *= p["odds"]
+            if not t: break
+            T.append(t); used = {id(p) for p in t}; rest = [p for p in rest if id(p) not in used]
+        per = collections.Counter(day(p) for p in T[0])
+        note.append(f"At most {per_day} leg(s) per day: " + ", ".join(f"{d:%a} {n}" for d, n in sorted(per.items())) + ".")
+        if len(T[0]) < legs and not target > 1: note.append(f"Only {len(T[0])} legs fit {per_day} per day over the days ticked (you asked for {legs}); tick more days for more.")
+        if len(T) < nt: note.append(f"Only enough games for {len(T)} ticket(s) with {per_day} per day.")
+        return finish(T, kind, names, note, req)
     if target > 1 and kind != "goalmix":   # fill each ticket with the strongest legs until it reaches the target odds (legs = the most allowed); the goal mix keeps its 35/65 split instead
         T, i = [], 0
         for _ in range(nt):
