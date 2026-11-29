@@ -56,7 +56,7 @@ def team_rates(leg, g, LX):
     if mid == "18" and spec == "total=2.5" and oid == "12": c = lambda m: m["gf"] + m["ga"] >= 3; return f(H, c), f(A, c)
     if mid == "29": c = lambda m: m["gf"] > 0 and m["ga"] > 0; return f(H, c), f(A, c)
     if mid == "860": return f(H, lambda m: m["gf"] > m["ga"] or (m["gf"] > 0 and m["ga"] > 0)), f(A, lambda m: m["gf"] < m["ga"] or (m["gf"] > 0 and m["ga"] > 0))
-    if mid == "68": c = lambda m: m["h1f"] + m["h1a"] > 0; return f1(H1, c), f1(A1, c)
+    if mid == "68" and spec == "total=0.5" and oid == "12": c = lambda m: m["h1f"] + m["h1a"] > 0; return f1(H1, c), f1(A1, c)   # 1st half Over 0.5 only (29 Nov fix: this line used to catch 1st half Under 2.5 too and demanded early GOALS for it)
     if mid == "90": c = lambda m: m["h2f"] + m["h2a"] > 0; return f1(H1, c), f1(A1, c)
     if mid == "18" and oid == "13" and spec in ("total=3.5", "total=4.5", "total=5.5"):
         n = int(float(spec.split("=")[1])); c = lambda m: m["gf"] + m["ga"] <= n; return f(H, c), f(A, c)

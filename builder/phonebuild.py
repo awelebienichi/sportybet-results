@@ -154,6 +154,14 @@ U35_FAV = 1.60   # no Under 3.5 when either side is priced under this to win: Un
                  # vs 67-70% (1.60+) on 612 priced favourites – blowouts (Boca 5-0, Canuelas 4-0, PAOK 4-0) were most of the losses
 U35_MAX, U35_EXP = 1.25, 2.8   # Under 3.5 (17 Nov, 4,149 replayed games): came true 76% when expected goals < 2.4, 64% at 2.8-3.2,
                                 # 53% at 3.6+; tracked legs priced 1.25-1.35 won 65% vs 77% implied
+def h1_goals(H, A):
+    """the two teams' games' average first-half goals over their last 10 (99 when unknown). 29 Nov, 91,705 replayed games: 1st half
+    Under 2.5 came true 87% overall, 89% under the old rule, 90.5% when this is under 1.0, 91.8% under 0.8, 94% under 0.6"""
+    H1, A1 = [m for m in H if m["h1f"] is not None], [m for m in A if m["h1f"] is not None]
+    if len(H1) < 6 or len(A1) < 6: return 99
+    avg = lambda L: sum(m["h1f"] + m["h1a"] for m in L) / len(L)
+    return (avg(H1) + avg(A1)) / 2
+
 def exp_goals(H, A):
     """expected match goals: each team's scoring against the other's conceding, over their last 10"""
     gf = lambda L: sum(m["gf"] for m in L) / len(L); ga = lambda L: sum(m["ga"] for m in L) / len(L)
@@ -499,6 +507,7 @@ def safe_enough(k, g, LX, rate, odds):
     if k in ("dc_1x", "dc_x2", "h1dc_1x") and odds > 1.40: return False             # double chance above 1.40 lost to its odds (29 Nov review)
     # 1st half Under 2.5 with a strong favourite: 77% came true (favourite under 1.30) / 84% (1.30-1.60) vs 88-90% (1.60+), 940 priced games
     if k == "h1u25" and min(g["x"].get("1", 99), g["x"].get("3", 99)) < U35_FAV: return False
+    if k == "h1u25" and h1_goals(LX.get(g["hid"], []), LX.get(g["aid"], [])) >= .8 + ST["L"]: return False   # quiet first halves only (29 Nov)
     if k == "o15":
         mx = min(mx, O15_MAX)
         if not o15_top(LX.get(g["hid"], []), LX.get(g["aid"], [])): return False
@@ -815,7 +824,7 @@ def rebuild(req):
                 hit = lambda L: sum(m["h1f"] + m["h1a"] > 0 for m in L) / len(L)
                 top = len(H1_) >= 6 and len(A1_) >= 6 and (min(hit(H1_), hit(A1_)) >= .9 or (min(hit(H1_), hit(A1_)) >= .8 and min(hit(H1_[-5:]), hit(A1_[-5:])) >= 1))
                 pb = max(pb, .86) if top else min(pb, .78)
-            elif k == "h1dc_x2" or (k == "h1u25" and min(xh, xa) < U35_FAV): continue     # same rules as safe_enough (24 Nov)
+            elif k == "h1dc_x2" or (k == "h1u25" and (min(xh, xa) < U35_FAV or h1_goals(LX[g["hid"]], LX[g["aid"]]) >= .8 + ST["L"])): continue     # same rules as safe_enough
             elif k in ("dc_1x", "dc_x2", "h1dc_1x") and od > 1.40: continue           # double chance at most 1.40 (29 Nov); side_ok keeps it on the favourite
             elif k == "u35":
                 if od > U35_MAX or exp_goals(LX[g["hid"]], LX[g["aid"]]) >= U35_EXP or min(xh, xa) < U35_FAV: continue
