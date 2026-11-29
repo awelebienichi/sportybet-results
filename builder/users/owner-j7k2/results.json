@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "XHFNM9",
+"at": 1795965385,
+"when": "Sun 29 Nov 16:16",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 30.17,
+"status": "open",
+"legs": [
+{
+"t": "Thu 01:00",
+"game": "New England Revolution vs Philadelphia Union",
+"pick": "Over 2.5",
+"odds": 1.55,
+"ts": 1796256000.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 01:30",
+"game": "SE Palmeiras SP vs Coritiba FC PR",
+"pick": "Over 2.5",
+"odds": 1.52,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 13:45",
+"game": "Al Wahda FC (UAE) vs Al Wasl FC",
+"pick": "Over 2.5",
+"odds": 1.54,
+"ts": 1796301900.0
+},
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1796311800.0
+},
+{
+"t": "Thu 17:45",
+"game": "Ferencvarosi Budapest vs Budapest Honved FC",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796316300.0
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 20:00",
+"game": "Lyngby BK vs Nordsjaelland",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796324400.0
+},
+{
+"t": "Thu 21:00",
+"game": "Juventus vs Sassuolo",
+"pick": "Over 2.5",
+"odds": 1.53,
+"ts": 1796328000.0
+}
+]
+},
+{
 "code": "ZVM4V2",
 "at": 1795965322,
 "when": "Sun 29 Nov 16:15",
@@ -89577,146 +89657,6 @@
 "ts": 1794776400.0,
 "r": "W",
 "sc": "1-0",
-"ht": "1-0"
-}
-]
-},
-{
-"code": "NM7FFT",
-"at": 1794753721,
-"when": "Sun 15 Nov 15:42",
-"kind": "your chosen markets",
-"odds": 11.76,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 17:15",
-"game": "CD BARCO vs CD Boiro",
-"pick": "Under 3.5",
-"odds": 1.18,
-"ts": 1794759300.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 17:30",
-"game": "Juventus Next Gen vs Treviso FBC 1993",
-"pick": "Under 3.5",
-"odds": 1.3,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 18:00",
-"game": "US Yacoub Mansour vs US Musulmane Oujda",
-"pick": "Under 3.5",
-"odds": 1.17,
-"ts": 1794762000.0,
-"r": "W",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Sun 19:00",
-"game": "Deportivo Moron vs CA Colegiales",
-"pick": "Under 3.5",
-"odds": 1.11,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 19:00",
-"game": "Club Cipolletti vs Juventud Antoniana",
-"pick": "Under 3.5",
-"odds": 1.2,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 19:00",
-"game": "Ceara SC CE vs Vila Real FC CE",
-"pick": "Under 3.5",
-"odds": 1.3,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 20:30",
-"game": "Danubio FC vs Liverpool Montevideo",
-"pick": "Under 3.5",
-"odds": 1.25,
-"ts": 1794771000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 21:00",
-"game": "CD Godoy Cruz vs CSD Tristan Suarez",
-"pick": "Under 3.5",
-"odds": 1.1,
-"ts": 1794772800.0,
-"r": "L",
-"sc": "3-1",
-"ht": "2-1"
-},
-{
-"t": "Sun 21:00",
-"game": "Central SC PE vs Ypiranga PE",
-"pick": "Under 3.5",
-"odds": 1.24,
-"ts": 1794772800.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 21:00",
-"game": "Gimnasia de Chivilcoy vs Douglas Haig",
-"pick": "Under 3.5",
-"odds": 1.13,
-"ts": 1794772800.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 21:50",
-"game": "Envigado FC vs Union Magdalena",
-"pick": "Under 3.5",
-"odds": 1.18,
-"ts": 1794775800.0,
-"r": "L",
-"sc": "2-3",
-"ht": "2-2"
-},
-{
-"t": "Sun 22:00",
-"game": "San Marcos de Arica vs San Luis de Quillota",
-"pick": "Under 3.5",
-"odds": 1.3,
-"ts": 1794776400.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 22:00",
-"game": "Deportivo San Pedro vs CD Marquense",
-"pick": "Under 3.5",
-"odds": 1.28,
-"ts": 1794776400.0,
-"r": "W",
-"sc": "2-0",
 "ht": "1-0"
 }
 ]
