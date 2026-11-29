@@ -2,6 +2,65 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "P0MVD5",
+"at": 1795980760,
+"when": "Sun 29 Nov 20:32",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 3.99,
+"status": "open",
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Ukraine vs England",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796144400.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796320800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over 2.5",
+"odds": 1.19,
+"ts": 1796500800.0
+}
+]
+},
+{
 "code": "TH08PM",
 "at": 1795979755,
 "when": "Sun 29 Nov 20:15",
@@ -90041,206 +90100,6 @@
 "r": "L",
 "sc": "119-147",
 "ht": "31-36"
-},
-{
-"t": "Mon 02:00",
-"game": "Milwaukee Bucks vs Atlanta Hawks",
-"pick": "Under 246.5 total points",
-"odds": 1.26,
-"ts": 1794790800.0,
-"r": "W",
-"sc": "106-113",
-"ht": "37-18"
-},
-{
-"t": "Mon 03:00",
-"game": "Sacramento Kings vs Oklahoma City Thunder",
-"pick": "Over 209.5 total points",
-"odds": 1.24,
-"ts": 1794794400.0,
-"r": "W",
-"sc": "103-125",
-"ht": "24-32"
-},
-{
-"t": "Mon 11:00",
-"game": "Seoul SK Knights vs Mobis Phoebus",
-"pick": "Under 178.5 total points",
-"odds": 1.24,
-"ts": 1794823200.0,
-"r": "W",
-"sc": "92-76",
-"ht": "24-19"
-},
-{
-"t": "Mon 11:05",
-"game": "Yokohama B-Corsairs vs Kawasaki Brave Thunders",
-"pick": "Over 143.5 total points",
-"odds": 1.21,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "66-95",
-"ht": "22-24"
-},
-{
-"t": "Mon 11:05",
-"game": "Gunma Crane Thunders vs Shiga Lakestars",
-"pick": "Over 152.5 total points",
-"odds": 1.21,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "100-80",
-"ht": "28-18"
-},
-{
-"t": "Mon 11:05",
-"game": "Hiroshima Dragonflies vs Altiri Chiba",
-"pick": "Over 152.5 total points",
-"odds": 1.22,
-"ts": 1794823500.0,
-"r": "L",
-"sc": "85-63",
-"ht": "25-9"
-},
-{
-"t": "Mon 11:05",
-"game": "Alvark Tokyo vs Kobe Storks",
-"pick": "Under 185.5 total points",
-"odds": 1.22,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "104-79",
-"ht": "27-18"
-},
-{
-"t": "Mon 11:35",
-"game": "Ryukyu Golden Kings Okinawa vs Toyama Grouses",
-"pick": "Over 156.5 total points",
-"odds": 1.2,
-"ts": 1794825300.0,
-"r": "W",
-"sc": "102-96",
-"ht": "28-24"
-},
-{
-"t": "Mon 18:00",
-"game": "KK Borac Cacak vs BC Slovan Bratislava",
-"pick": "Over 152.5 total points",
-"odds": 1.21,
-"ts": 1794848400.0,
-"r": "W",
-"sc": "66-98",
-"ht": "15-26"
-}
-]
-},
-{
-"code": "ZPBSBH",
-"at": 1794764041,
-"when": "Sun 15 Nov 18:34",
-"kind": "basketball \u2013 total points",
-"odds": 55.66,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 19:00",
-"game": "Baskonia Vitoria-Gasteiz vs Real Madrid",
-"pick": "Under 198.5 total points",
-"odds": 1.26,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "84-98",
-"ht": "21-24"
-},
-{
-"t": "Sun 19:00",
-"game": "Le Mans Sarthe Basket vs ASVEL Lyon-Villeurbanne",
-"pick": "Under 193.5 total points",
-"odds": 1.25,
-"ts": 1794765600.0,
-"r": "L",
-"sc": "109-93",
-"ht": "30-29"
-},
-{
-"t": "Sun 19:00",
-"game": "Philadelphia 76ers vs Indiana Pacers",
-"pick": "Under 238.5 total points",
-"odds": 1.28,
-"ts": 1794765600.0,
-"r": "L",
-"sc": "131-124",
-"ht": "29-35"
-},
-{
-"t": "Sun 19:00",
-"game": "Aquila Basket Trento vs Virtus Bologna",
-"pick": "Under 191.5 total points",
-"odds": 1.27,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "75-88",
-"ht": "13-24"
-},
-{
-"t": "Sun 19:15",
-"game": "Maccabi Ironi Ramat Gan vs Ironi Ness Ziona",
-"pick": "Over 155.5 total points",
-"odds": 1.22,
-"ts": 1794766500.0,
-"r": "W",
-"sc": "74-90",
-"ht": "16-19"
-},
-{
-"t": "Sun 22:30",
-"game": "LA Clippers vs Charlotte Hornets",
-"pick": "Over 200.5 total points",
-"odds": 1.25,
-"ts": 1794778200.0,
-"r": "W",
-"sc": "113-105",
-"ht": "22-21"
-},
-{
-"t": "Sun 23:00",
-"game": "Utah Jazz vs San Antonio Spurs",
-"pick": "Under 239.5 total points",
-"odds": 1.25,
-"ts": 1794780000.0,
-"r": "W",
-"sc": "102-110",
-"ht": "33-31"
-},
-{
-"t": "Mon 00:00",
-"game": "Boston Celtics vs Dallas Mavericks",
-"pick": "Under 232.5 total points",
-"odds": 1.25,
-"ts": 1794783600.0,
-"r": "W",
-"sc": "131-94",
-"ht": "42-9"
-},
-{
-"t": "Mon 01:00",
-"game": "San Martin Corrientes vs Quimsa Santiogo Del Estero",
-"pick": "Over 146.5 total points",
-"odds": 1.21,
-"ts": 1794787200.0,
-"r": "W",
-"sc": "86-81",
-"ht": ""
-},
-{
-"t": "Mon 01:00",
-"game": "La Union Formosa vs AD Atenas Cordoba",
-"pick": "Under 174.5 total points",
-"odds": 1.23,
-"ts": 1794787200.0,
-"r": "W",
-"sc": "76-69",
-"ht": ""
 },
 {
 "t": "Mon 02:00",
