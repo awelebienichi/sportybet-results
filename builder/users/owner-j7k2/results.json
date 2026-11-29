@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "TH08PM",
+"at": 1795979755,
+"when": "Sun 29 Nov 20:15",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 7.73,
+"status": "open",
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Ukraine vs England",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 20:45",
+"game": "Bayern Munich vs Hertha",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1796154300.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796320800.0
+},
+{
+"t": "Fri 19:00",
+"game": "Molde vs Viking FK",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Vaduz vs Young Boys Bern",
+"pick": "Over 2.5",
+"odds": 1.24,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over 2.5",
+"odds": 1.19,
+"ts": 1796500800.0
+}
+]
+},
+{
 "code": "KE8Z2L",
 "at": 1795972341,
 "when": "Sun 29 Nov 18:12",
@@ -90239,116 +90319,6 @@
 "r": "W",
 "sc": "66-98",
 "ht": "15-26"
-}
-]
-},
-{
-"code": "PHLV9R",
-"at": 1794760095,
-"when": "Sun 15 Nov 17:28",
-"kind": "live football + basketball (5 \u26bd + 5 \ud83c\udfc0)",
-"odds": 1.58,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "CD Manacor vs UD Alcudia",
-"pick": "Handicap 0:2 \u2013 UD Alcudia",
-"odds": 1.04,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 16:00",
-"game": "Gil Vicente FC vs SC Braga",
-"pick": "SC Braga Under 3.5",
-"odds": 1.05,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 16:00",
-"game": "Real Murcia Imperial FC vs UCAM Murcia",
-"pick": "UCAM Murcia Under 3.5",
-"odds": 1.03,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 16:00",
-"game": "Swedru All Blacks vs Berekum Chelsea",
-"pick": "Swedru All Blacks Under 1.5",
-"odds": 1.03,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 16:00",
-"game": "Manchester Basketball vs Bristol Flyers",
-"pick": "Manchester Basketball to win (incl. OT)",
-"odds": 1.06,
-"ts": 1794754800.0,
-"r": "L",
-"sc": "84-86",
-"ht": "20-25"
-},
-{
-"t": "Sun 16:00",
-"game": "Universo Treviso Basket vs Basket Scafati 1969",
-"pick": "Universo Treviso Basket to win (incl. OT)",
-"odds": 1.08,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "91-81",
-"ht": "26-19"
-},
-{
-"t": "Sun 16:30",
-"game": "CD Toledo Sad vs CP Villarrobledo",
-"pick": "Handicap 0:3 \u2013 CP Villarrobledo",
-"odds": 1.05,
-"ts": 1794756600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:00",
-"game": "Akademik Bulteks 99 vs CSKA Sofia",
-"pick": "Akademik Bulteks 99 to win (incl. OT)",
-"odds": 1.03,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "87-73",
-"ht": "21-17"
-},
-{
-"t": "Sun 17:00",
-"game": "SSV Lok Bernau vs Bsw Sixers",
-"pick": "SSV Lok Bernau to win (incl. OT)",
-"odds": 1.03,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "94-54",
-"ht": "27-13"
-},
-{
-"t": "Sun 17:00",
-"game": "Pallacanestro Ruvo di Puglia vs Basket Torino",
-"pick": "Basket Torino to win (incl. OT)",
-"odds": 1.04,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "70-74",
-"ht": "10-26"
 }
 ]
 }
