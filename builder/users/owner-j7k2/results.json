@@ -2,6 +2,110 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "VXTL24",
+"at": 1795948115,
+"when": "Sun 29 Nov 11:28",
+"kind": "your chosen markets",
+"odds": 1332.58,
+"status": "open",
+"legs": [
+{
+"t": "Sun 12:00",
+"game": "PFC Nasaf vs AGMK FC",
+"pick": "Half-time draw",
+"odds": 2.25,
+"ts": 1795950000.0
+},
+{
+"t": "Sun 13:30",
+"game": "Saint George SC vs Wolaita Dicha SC",
+"pick": "Half-time draw",
+"odds": 1.8,
+"ts": 1795955400.0
+},
+{
+"t": "Sun 13:30",
+"game": "Kamuzu Barracks FC vs Dedza Dynamos FC",
+"pick": "Half-time draw",
+"odds": 1.91,
+"ts": 1795955400.0
+},
+{
+"t": "Sun 13:45",
+"game": "Anagennisi Karditsas 1904 vs Olympiacos Piraeus B",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1795956300.0
+},
+{
+"t": "Sun 14:00",
+"game": "Masters FC vs Ekhaya FC",
+"pick": "Half-time draw",
+"odds": 1.89,
+"ts": 1795957200.0
+},
+{
+"t": "Sun 14:30",
+"game": "S.S.D. Casarano Calcio vs Catania FC",
+"pick": "Half-time draw",
+"odds": 2.2,
+"ts": 1795959000.0
+},
+{
+"t": "Sun 15:50",
+"game": "AL Saqer FC vs Al-Orobah",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1795963800.0
+},
+{
+"t": "Sun 17:00",
+"game": "FK Decic Tuzi vs FK Sutjeska Niksic",
+"pick": "Half-time draw",
+"odds": 1.94,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:30",
+"game": "FK Borac Banja Luka vs FK Sarajevo",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1795969800.0
+},
+{
+"t": "Sun 20:00",
+"game": "Ibis PE vs America PE",
+"pick": "Half-time draw",
+"odds": 2.2,
+"ts": 1795978800.0
+}
+]
+},
+{
+"code": "H23H5Q",
+"at": 1795948064,
+"when": "Sun 29 Nov 11:27",
+"kind": "half-time draw \u2013 weak teams",
+"odds": 3.97,
+"status": "open",
+"legs": [
+{
+"t": "Sun 14:00",
+"game": "Masters FC vs Ekhaya FC",
+"pick": "Half-time draw",
+"odds": 1.89,
+"ts": 1795957200.0
+},
+{
+"t": "Sun 15:50",
+"game": "AL Saqer FC vs Al-Orobah",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1795963800.0
+}
+]
+},
+{
 "code": "P7Z5YP",
 "at": 1795943527,
 "when": "Sun 29 Nov 10:12",
@@ -88536,406 +88640,6 @@
 "pick": "Home Team or GG \u2013 Yes",
 "odds": 1.07,
 "ts": 1795290300.0
-}
-]
-},
-{
-"code": "RWZVEG",
-"at": 1794752088,
-"when": "Sun 15 Nov 15:14",
-"kind": "combined J4V4CU + HAHDEV + J6GRLZ + W2YMV1",
-"odds": 47.03,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "Calavera CF vs Marbella FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.11,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-1"
-},
-{
-"t": "Sun 16:45",
-"game": "FC Twente Enschede W vs PSV Eindhoven",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1794757500.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:30",
-"game": "Arsenal WFC vs London City Lionesses",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sun 20:45",
-"game": "Spain vs England",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1794771900.0,
-"r": "W",
-"sc": "2-3",
-"ht": "0-1"
-},
-{
-"t": "Sun 22:00",
-"game": "CD Platense Municipal Zacatecoluca vs Atletico Balboa",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.26,
-"ts": 1794776400.0,
-"r": "L",
-"sc": "1-2",
-"ht": "1-2"
-},
-{
-"t": "Mon 16:00",
-"game": "Kosovo vs Luxembourg",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.17,
-"ts": 1794841200.0
-},
-{
-"t": "Tue 20:00",
-"game": "Congo vs Comoros",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.2,
-"ts": 1794942000.0
-},
-{
-"t": "Tue 20:45",
-"game": "Poland vs Sweden",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.19,
-"ts": 1794944700.0
-},
-{
-"t": "Thu 13:45",
-"game": "Al Wasl FC vs Hatta SC",
-"pick": "1X2 - 1UP \u2013 Home",
-"odds": 1.07,
-"ts": 1795092300.0
-},
-{
-"t": "Fri 12:30",
-"game": "East Bengal FC vs Sporting Club Delhi",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.15,
-"ts": 1795174200.0
-},
-{
-"t": "Fri 19:30",
-"game": "FC Rapperswil-Jona vs FC Aarau",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.13,
-"ts": 1795199400.0
-},
-{
-"t": "Fri 20:00",
-"game": "Nancy-Lorraine vs Dijon",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.14,
-"ts": 1795201200.0
-},
-{
-"t": "Sat 03:00",
-"game": "FC Juarez vs Atlas FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.2,
-"ts": 1795226400.0
-},
-{
-"t": "Sat 07:00",
-"game": "Central Coast Mariners vs Perth Glory FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795240800.0
-},
-{
-"t": "Sat 13:00",
-"game": "Wolfsburg vs Holstein Kiel",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.21,
-"ts": 1795262400.0
-},
-{
-"t": "Sat 14:00",
-"game": "Fortuna D vs SG Sonnenhof Grossaspach",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.2,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 15:00",
-"game": "Northeast United FC vs FC Goa",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.19,
-"ts": 1795269600.0
-},
-{
-"t": "Sat 15:30",
-"game": "SV 07 Elversberg vs Freiburg",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795271400.0
-},
-{
-"t": "Sat 16:00",
-"game": "York City FC vs Walsall FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Dunfermline Athletic FC vs Greenock Morton FC",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.09,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Carrick Rangers vs Coleraine FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Accrington Stanley vs Salford City",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.22,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 17:15",
-"game": "US Catanzaro vs Palermo FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1795277700.0
-},
-{
-"t": "Sat 18:30",
-"game": "PAE PS Kalamata vs AEK Athens",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795282200.0
-},
-{
-"t": "Sat 19:30",
-"game": "Grazer AK 1902 vs SK Rapid",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1795285800.0
-}
-]
-},
-{
-"code": "K4XBYC",
-"at": 1794752088,
-"when": "Sun 15 Nov 15:14",
-"kind": "combined J4V4CU + HAHDEV + J6GRLZ + W2YMV1",
-"odds": 29.4,
-"status": "open",
-"legs": [
-{
-"t": "Sun 15:30",
-"game": "AS Monaco vs Bastia SC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.09,
-"ts": 1794753000.0,
-"r": "W",
-"sc": "3-1",
-"ht": ""
-},
-{
-"t": "Sun 16:30",
-"game": "CD Guadiana vs CD Gevora",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.26,
-"ts": 1794756600.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:30",
-"game": "AS Cittadella vs US Folgore Caratese",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.12,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 20:00",
-"game": "CA Alvarado vs CA Sarmiento de la Banda",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.12,
-"ts": 1794769200.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 22:00",
-"game": "CD Cobreloa Calama vs Puerto Montt",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.09,
-"ts": 1794776400.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Mon 16:00",
-"game": "FC Felgueiras 1932 U23 vs Leixoes SC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1794841200.0
-},
-{
-"t": "Tue 20:00",
-"game": "Luton vs Peterborough United",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.06,
-"ts": 1794942000.0
-},
-{
-"t": "Tue 20:45",
-"game": "Quorn FC vs Bury FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.14,
-"ts": 1794944700.0
-},
-{
-"t": "Thu 00:30",
-"game": "CR Flamengo RJ vs CA Paranaense PR",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.14,
-"ts": 1795044600.0
-},
-{
-"t": "Fri 11:00",
-"game": "Kashima Antlers vs Shimizu S-Pulse",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.12,
-"ts": 1795168800.0
-},
-{
-"t": "Fri 19:00",
-"game": "TSV Havelse vs FC Viktoria Cologne",
-"pick": "1X2 - 1UP \u2013 Away",
-"odds": 1.23,
-"ts": 1795197600.0
-},
-{
-"t": "Fri 20:00",
-"game": "Vitesse Arnhem vs Jong AZ Alkmaar",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.09,
-"ts": 1795201200.0
-},
-{
-"t": "Fri 21:00",
-"game": "Athletic Bilbao vs Espanyol",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.13,
-"ts": 1795204800.0
-},
-{
-"t": "Sat 07:00",
-"game": "Kawasaki Frontale vs Avispa Fukuoka",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.17,
-"ts": 1795240800.0
-},
-{
-"t": "Sat 13:00",
-"game": "1 FC Nuremberg vs Eintracht Braunschweig",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.2,
-"ts": 1795262400.0
-},
-{
-"t": "Sat 14:00",
-"game": "AL Wakrah SC vs Al-Sailiya SC",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.07,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 15:00",
-"game": "Olimpija Ljubljana vs NK Radomlje",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.13,
-"ts": 1795269600.0
-},
-{
-"t": "Sat 15:30",
-"game": "FC Liefering vs Wacker Innsbruck",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.16,
-"ts": 1795271400.0
-},
-{
-"t": "Sat 16:00",
-"game": "Huddersfield vs Leicester",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Wealdstone FC vs AFC Hornchurch",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.2,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Falkirk FC vs St. Johnstone FC",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.16,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Annan Athletic FC vs Forfar Athletic FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.2,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 17:00",
-"game": "WSG Tirol vs Austria Lustenau",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1795276800.0
-},
-{
-"t": "Sat 18:30",
-"game": "CD Castellon vs Club Deportivo Eldense",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.06,
-"ts": 1795282200.0
-},
-{
-"t": "Sat 19:30",
-"game": "Empoli vs SC Pisa",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.22,
-"ts": 1795285800.0
 }
 ]
 }
