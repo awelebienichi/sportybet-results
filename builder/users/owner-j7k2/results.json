@@ -2,6 +2,261 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "WDHRUB",
+"at": 1795966725,
+"when": "Sun 29 Nov 16:38",
+"kind": "combined K7QVM0 + RBKJUJ + Z4J4LR + R0K2AR + M502YU + MRTETA + M88YGE",
+"odds": 9024.81,
+"status": "open",
+"legs": [
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Kristiansund BK",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.36,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:30",
+"game": "Hoffenheim vs Augsburg",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.25,
+"ts": 1795969800.0
+},
+{
+"t": "Sun 18:00",
+"game": "Roma vs Monza",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.32,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 19:15",
+"game": "Viking FK vs Vaalerenga IF",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1795976100.0
+},
+{
+"t": "Sun 20:00",
+"game": "Inter Club de Escaldes vs CE Casa de Portugal",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.36,
+"ts": 1795978800.0
+},
+{
+"t": "Mon 00:15",
+"game": "Argentina vs Germany",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.33,
+"ts": 1795994100.0
+},
+{
+"t": "Mon 15:00",
+"game": "Swansea City U21 vs Millwall U21",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.29,
+"ts": 1796047200.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jeugd Royal Francs Borains  vs RFC Liege",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.26,
+"ts": 1796065200.0
+},
+{
+"t": "Mon 20:00",
+"game": "Blackburn Rovers U21 vs Arsenal U21",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.29,
+"ts": 1796065200.0
+},
+{
+"t": "Mon 20:00",
+"game": "Bournemouth U21 vs Reading U21",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.31,
+"ts": 1796065200.0
+},
+{
+"t": "Tue 18:00",
+"game": "Ukraine vs England",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 18:00",
+"game": "Stuttgart vs Dynamo Dresden",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.27,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 19:00",
+"game": "CSM Corona Brasov vs CS Gloria Bistrita",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.38,
+"ts": 1796148000.0
+},
+{
+"t": "Tue 19:00",
+"game": "Hapoel Ironi Kiryat Shmona FC vs Maccabi Tel Aviv FC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.41,
+"ts": 1796148000.0
+},
+{
+"t": "Tue 20:45",
+"game": "Bayern Munich vs Hertha",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.25,
+"ts": 1796154300.0
+},
+{
+"t": "Wed 18:00",
+"game": "Simmeringer SC vs LAC Inter",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.31,
+"ts": 1796230800.0
+},
+{
+"t": "Wed 18:00",
+"game": "Bayer Leverkusen vs RB Leipzig",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.35,
+"ts": 1796230800.0
+},
+{
+"t": "Wed 19:00",
+"game": "Real Sociedad vs Real Madrid",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.32,
+"ts": 1796234400.0
+},
+{
+"t": "Wed 20:45",
+"game": "Rangers vs Dundee United",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.29,
+"ts": 1796240700.0
+},
+{
+"t": "Wed 21:30",
+"game": "Barcelona vs Atletico Madrid",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.27,
+"ts": 1796243400.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.26,
+"ts": 1796311800.0
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.33,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 20:00",
+"game": "Lyngby BK vs Nordsjaelland",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.47,
+"ts": 1796324400.0
+},
+{
+"t": "Fri 18:00",
+"game": "Galatasaray Istanbul vs Caykur Rizespor",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.34,
+"ts": 1796403600.0
+},
+{
+"t": "Fri 18:30",
+"game": "FC Liefering vs SKU Amstetten",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.4,
+"ts": 1796405400.0
+},
+{
+"t": "Fri 20:00",
+"game": "RKC Waalwijk vs Jong AZ Alkmaar",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.33,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:15",
+"game": "FC Stade Nyonnais vs SC Kriens",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.4,
+"ts": 1796411700.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 15:30",
+"game": "Bayer Leverkusen vs Borussia M\u00b4gladbach",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.29,
+"ts": 1796481000.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 20:00",
+"game": "Alkmaar vs PSV Eindhoven",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.29,
+"ts": 1796497200.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.18,
+"ts": 1796500800.0
+}
+]
+},
+{
 "code": "M88YGE",
 "at": 1795966366,
 "when": "Sun 29 Nov 16:32",
@@ -89201,166 +89456,6 @@
 "r": "W",
 "sc": "113-105",
 "ht": "22-21"
-}
-]
-},
-{
-"code": "MKHXJM",
-"at": 1794755835,
-"when": "Sun 15 Nov 16:17",
-"kind": "football + basketball (10 \u26bd + 5 \ud83c\udfc0)",
-"odds": 9.37,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 16:45",
-"game": "FC Twente Enschede W vs PSV Eindhoven",
-"pick": "Goal bounds 2-5+",
-"odds": 1.17,
-"ts": 1794757500.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:00",
-"game": "SD Leioa vs Real Sociedad C",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "1-3",
-"ht": "0-2"
-},
-{
-"t": "Sun 17:30",
-"game": "Ravenna FC 1913 vs Forli FC",
-"pick": "1st half double chance Ravenna FC 1913 or draw",
-"odds": 1.11,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 17:30",
-"game": "CD Tenerife vs AD Huracan",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 17:30",
-"game": "Stal Ostrow Wielkopolski vs Dziki Warszawa",
-"pick": "Under 180.5 total points",
-"odds": 1.23,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "59-73",
-"ht": "15-21"
-},
-{
-"t": "Sun 17:30",
-"game": "Swans Gmunden vs Traiskirchen Lions",
-"pick": "Under 176.5 total points",
-"odds": 1.24,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "82-71",
-"ht": "16-15"
-},
-{
-"t": "Sun 18:00",
-"game": "Suriname vs Eswatini",
-"pick": "1st half double chance Suriname or draw",
-"odds": 1.1,
-"ts": 1794762000.0,
-"r": "W",
-"sc": "4-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 18:10",
-"game": "BC Rytas Vilnius vs BC Jonava",
-"pick": "Under 186.5 total points",
-"odds": 1.23,
-"ts": 1794762600.0,
-"r": "W",
-"sc": "96-79",
-"ht": "27-21"
-},
-{
-"t": "Sun 18:15",
-"game": "Malaga CF vs CD Mosquito",
-"pick": "Goal bounds 2-5+",
-"odds": 1.12,
-"ts": 1794762900.0,
-"r": "W",
-"sc": "3-1",
-"ht": "2-1"
-},
-{
-"t": "Sun 18:30",
-"game": "KK Crvena zvezda Belgrade vs KK Cedevita Olimpija Ljubljana",
-"pick": "Under 183.5 total points",
-"odds": 1.23,
-"ts": 1794763800.0,
-"r": "W",
-"sc": "94-83",
-"ht": "26-24"
-},
-{
-"t": "Sun 18:35",
-"game": "Cambrian United vs Bangor 1876 FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.07,
-"ts": 1794764100.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 19:00",
-"game": "Friburguense AC RJ vs SE Belford Roxo RJ",
-"pick": "Goal bounds 2-5+",
-"odds": 1.22,
-"ts": 1794765600.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 19:00",
-"game": "Baskonia Vitoria-Gasteiz vs Real Madrid",
-"pick": "Under 198.5 total points",
-"odds": 1.27,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "84-98",
-"ht": "21-24"
-},
-{
-"t": "Sun 21:00",
-"game": "Central SC PE vs Ypiranga PE",
-"pick": "1st half double chance Central SC PE or draw",
-"odds": 1.1,
-"ts": 1794772800.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 22:00",
-"game": "CD Cobreloa Calama vs Puerto Montt",
-"pick": "1st half double chance CD Cobreloa Calama or draw",
-"odds": 1.09,
-"ts": 1794776400.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
 }
 ]
 }
