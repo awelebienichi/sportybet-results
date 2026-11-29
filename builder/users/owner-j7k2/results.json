@@ -1067,14 +1067,17 @@
 "when": "Sat 28 Nov 23:31",
 "kind": "goal-fest teams (season data)",
 "odds": 53.44,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 02:30",
 "game": "FC Tokyo U21 vs V-Varen Nagasaki U21",
 "pick": "Over 2.5",
 "odds": 1.49,
-"ts": 1795915800.0
+"ts": 1795915800.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 06:00",
@@ -5314,7 +5317,10 @@
 "game": "FC Tokyo U21 vs V-Varen Nagasaki U21",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1795915800.0
+"ts": 1795915800.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 07:00",
@@ -7047,7 +7053,10 @@
 "game": "FC Tokyo U21 vs V-Varen Nagasaki U21",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1795915800.0
+"ts": 1795915800.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 02:30",
@@ -7869,7 +7878,10 @@
 "game": "FC Tokyo U21 vs V-Varen Nagasaki U21",
 "pick": "Over 2.5",
 "odds": 1.51,
-"ts": 1795915800.0
+"ts": 1795915800.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 04:45",
