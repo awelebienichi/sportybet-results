@@ -1,5 +1,108 @@
 [
 {
+"when": "Sun 29 Nov 16:10",
+"at": 1795965051,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-11-29"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1z7aqh0hqh"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 5 legs win: about 21%."
+],
+"tickets": [
+{
+"code": "K7QVM0",
+"odds": 3.69,
+"legs": [
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Kristiansund BK",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.35: SportyBet's own price gives 70%, 100% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 85%, footybets 99%",
+"ts": 1795968000.0,
+"eid": "sr:match:67015484",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015484|18|total=2.5|12"
+},
+{
+"t": "Sun 17:30",
+"game": "Hoffenheim vs Augsburg",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "goal-fest teams; season: 3.4 and 4.4 goals a game (10/10 games); last 10 rate 80%; Flashscore home/away form 85%, footybets 86%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
+"ts": 1795969800.0,
+"eid": "sr:match:72513332",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513332|18|total=2.5|12"
+},
+{
+"t": "Sun 18:00",
+"game": "Roma vs Monza",
+"lg": "Italy - Serie A",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.32: SportyBet's own price gives 71%, 50% of 6 meetings; teams' last 10 90% / 90%; Flashscore home/away form 75%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
+"ts": 1795971600.0,
+"eid": "sr:match:71945436",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71945436|18|total=2.5|12"
+},
+{
+"t": "Sun 19:15",
+"game": "Viking FK vs Vaalerenga IF",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, FotMob: 3.6 goals a game, Vitibet tip 3-1",
+"ts": 1795976100.0,
+"eid": "sr:match:67015496",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015496|18|total=2.5|12"
+},
+{
+"t": "Sun 20:00",
+"game": "Inter Club de Escaldes vs CE Casa de Portugal",
+"lg": "Andorra - Primera Divisio",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 50% / 80%; Flashscore home/away form 58%, Vitibet tip 3-1",
+"ts": 1795978800.0,
+"eid": "sr:match:75168776",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75168776|18|total=2.5|12"
+}
+],
+"chance": 0.2121
+}
+]
+},
+{
 "when": "Sun 29 Nov 14:53",
 "at": 1795960437,
 "req": {
@@ -27731,82 +27834,6 @@
 }
 ],
 "chance": 0.0009
-}
-]
-},
-{
-"when": "Sat 28 Nov 16:20",
-"at": 1795879214,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "pattern",
-"fh": 3,
-"htd": 0,
-"bank": 0,
-"bb": 0,
-"o15": 0,
-"days": [
-"2026-11-28"
-],
-"strict": "normal",
-"rid": "mx0k2udiq3l7"
-},
-"ok": true,
-"kind": "pattern combo (0 HT draw + 0 bankers + 3 1st-half + 0 Over 1.5 + 0 basketball)",
-"note": [
-"Pattern estimate from your own results: about 79% chance this ticket wins (about 8 in 10).",
-"Chance all 3 legs win: about 55%."
-],
-"tickets": [
-{
-"code": "H3AR9J",
-"odds": 1.56,
-"legs": [
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"lg": "Iraq - Stars League",
-"pick": "1st half double chance Newroz SC or draw",
-"odds": 1.15,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings (your 1st-half pattern)",
-"ts": 1795883400.0,
-"eid": "sr:match:75949154",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "75949154|63||9"
-},
-{
-"t": "Sat 20:45",
-"game": "Royal Charleroi SC vs KV Waasland-Beveren",
-"lg": "Belgium - Pro League",
-"pick": "1st half double chance Royal Charleroi SC or draw",
-"odds": 1.18,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings (your 1st-half pattern)",
-"ts": 1795895100.0,
-"eid": "sr:match:72366472",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72366472|63||9"
-},
-{
-"t": "Sat 22:00",
-"game": "CR Vasco da Gama RJ vs Botafogo FR RJ",
-"lg": "Brazil - U20 Carioca, Serie A",
-"pick": "1st half double chance CR Vasco da Gama RJ or draw",
-"odds": 1.15,
-"why": "stats rate 88% from both teams' last 10 and 8 meetings (your 1st-half pattern)",
-"ts": 1795899600.0,
-"eid": "sr:match:76809648",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "76809648|63||9"
-}
-],
-"chance": 0.5535
 }
 ]
 }
