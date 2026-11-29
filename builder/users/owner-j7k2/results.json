@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "ZGS7VH",
+"at": 1795965248,
+"when": "Sun 29 Nov 16:14",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 25.34,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Chanmari FC vs Mohammedan SC",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796130000.0
+},
+{
+"t": "Tue 17:35",
+"game": "Kuwait SC vs Al-Salmiya SC",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796142900.0
+},
+{
+"t": "Tue 18:00",
+"game": "Ukraine vs England",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 18:00",
+"game": "Stuttgart vs Dynamo Dresden",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 19:00",
+"game": "CSM Corona Brasov vs CS Gloria Bistrita",
+"pick": "Over 2.5",
+"odds": 1.38,
+"ts": 1796148000.0
+},
+{
+"t": "Tue 19:00",
+"game": "Hapoel Ironi Kiryat Shmona FC vs Maccabi Tel Aviv FC",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796148000.0
+},
+{
+"t": "Tue 20:45",
+"game": "Bayern Munich vs Hertha",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1796154300.0
+},
+{
+"t": "Tue 20:45",
+"game": "Borussia M\u00b4gladbach vs Darmstadt",
+"pick": "Over 2.5",
+"odds": 1.46,
+"ts": 1796154300.0
+},
+{
+"t": "Tue 20:45",
+"game": "Plymouth Argyle vs Bromley FC",
+"pick": "Over 2.5",
+"odds": 1.48,
+"ts": 1796154300.0
+},
+{
+"t": "Tue 21:00",
+"game": "CD Extremadura vs Betis",
+"pick": "Over 2.5",
+"odds": 1.48,
+"ts": 1796155200.0
+}
+]
+},
+{
 "code": "X89KZE",
 "at": 1795965196,
 "when": "Sun 29 Nov 16:13",
@@ -2905,7 +2985,10 @@
 "game": "Stabaek IF vs Odds BK",
 "pick": "Over 1.5",
 "odds": 1.09,
-"ts": 1795959000.0
+"ts": 1795959000.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -6724,7 +6807,10 @@
 "game": "Stabaek IF vs Odds BK",
 "pick": "Over 1.5",
 "odds": 1.08,
-"ts": 1795959000.0
+"ts": 1795959000.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -8036,7 +8122,10 @@
 "game": "Stabaek IF vs Odds BK",
 "pick": "Goal bounds 2-5+",
 "odds": 1.08,
-"ts": 1795959000.0
+"ts": 1795959000.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 14:30",
@@ -9815,7 +9904,10 @@
 "game": "Stabaek IF vs Odds BK",
 "pick": "Goal bounds 2-5+",
 "odds": 1.08,
-"ts": 1795959000.0
+"ts": 1795959000.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 14:30",
@@ -89634,194 +89726,6 @@
 "r": "W",
 "sc": "2-0",
 "ht": "1-0"
-}
-]
-},
-{
-"code": "W4T2G2",
-"at": 1794752969,
-"when": "Sun 15 Nov 15:29",
-"kind": "combined K00XCR + U5GH5V + VQQJMV",
-"odds": 8939.03,
-"status": "open",
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "RB Leipzig vs Eintracht Frankfurt",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.39,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "1-5",
-"ht": "0-2"
-},
-{
-"t": "Sat 15:30",
-"game": "Eintracht Frankfurt vs Hoffenheim",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.35,
-"ts": 1795271400.0
-},
-{
-"t": "Sat 16:00",
-"game": "Annan Athletic FC vs Forfar Athletic FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.65,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Grimsby Town vs Rotherham United",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.57,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Worthing FC vs Harrogate Town",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.5,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Dorking Wanderers vs Ebbsfleet United FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Billericay Town vs Slough Town",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Clyde FC vs Stirling Albion FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.4,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "KAS Eupen vs Sporting Hasselt",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.47,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Ross County FC vs Cove Rangers FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Maidstone United FC vs Farnham Town",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.46,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Huddersfield vs Leicester",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Spartans FC vs Dumbarton FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:30",
-"game": "FC Eindhoven vs RKC Waalwijk",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.5,
-"ts": 1795275000.0
-},
-{
-"t": "Sat 16:30",
-"game": "NEC Nijmegen vs PSV Eindhoven",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"ts": 1795275000.0
-},
-{
-"t": "Sat 17:00",
-"game": "WSG Tirol vs Austria Lustenau",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.56,
-"ts": 1795276800.0
-},
-{
-"t": "Sat 18:00",
-"game": "Young Boys Bern vs FC Thun",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.19,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:00",
-"game": "Lugano vs Grasshopper Club Zurich",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:00",
-"game": "Parma Calcio vs Roma",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.52,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:30",
-"game": "PAE PS Kalamata vs AEK Athens",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.52,
-"ts": 1795282200.0
-},
-{
-"t": "Sat 18:30",
-"game": "Ferencvarosi Budapest vs WKW ETO FC Gyor",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.35,
-"ts": 1795282200.0
-},
-{
-"t": "Sat 18:45",
-"game": "Feyenoord vs Excelsior Rotterdam",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"ts": 1795283100.0
-},
-{
-"t": "Sat 20:45",
-"game": "Monaco vs AJ Auxerre",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.48,
-"ts": 1795290300.0
-},
-{
-"t": "Sat 21:00",
-"game": "FC Groningen vs SC Heerenveen",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.4,
-"ts": 1795291200.0
-},
-{
-"t": "Sat 23:50",
-"game": "CF Pachuca vs Deportivo Toluca FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"ts": 1795301400.0
 }
 ]
 }
