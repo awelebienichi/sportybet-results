@@ -1,5 +1,247 @@
 [
 {
+"when": "Sun 29 Nov 11:09",
+"at": 1795946966,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "drawlow",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-11-29"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1ofhrkw0yc"
+},
+"ok": true,
+"kind": "draw & low-scoring teams (season data)",
+"note": [
+"Chance all 15 legs win: about 4% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "R4UGWC",
+"odds": 11.02,
+"legs": [
+{
+"t": "Sun 11:30",
+"game": "Shabana FC vs Ulinzi Stars FC",
+"lg": "Kenya - Premier League",
+"pick": "Under 3.5",
+"odds": 1.12,
+"why": "season: 1.9 and 1.8 goals a game; last 10 rate 85%; Flashscore home/away form 90%, Vitibet tip 0-0, season: 1.8 goals a game",
+"ts": 1795948200.0,
+"eid": "sr:match:74056974",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74056974|18|total=3.5|13"
+},
+{
+"t": "Sun 12:00",
+"game": "CD Lealtad de Villaviciosa vs Condal Club",
+"lg": "Spain Amateur - Tercera Federacion, Group 2",
+"pick": "Under 3.5",
+"odds": 1.24,
+"why": "season: 1.9 and 2.0 goals a game; last 10 rate 90%; Flashscore home/away form 75%, season: 2.0 goals a game",
+"ts": 1795950000.0,
+"eid": "sr:match:73555170",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73555170|18|total=3.5|13"
+},
+{
+"t": "Sun 12:00",
+"game": "FC Epitsentr Kamianets-Podilskyi vs LNZ Cherkasy",
+"lg": "Ukraine - Premier League",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "season: 2.2 and 2.0 goals a game; last 10 rate 85%; Flashscore home/away form 95%, FotMob: 2.1 goals a game, Vitibet tip 0-1, season: 2.1 goals a game",
+"ts": 1795950000.0,
+"eid": "sr:match:72409820",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "72409820|18|total=3.5|13"
+},
+{
+"t": "Sun 12:30",
+"game": "SD Solares Medio Cudeyo vs SD Torina",
+"lg": "Spain Amateur - Tercera Federacion, Group 3",
+"pick": "Under 3.5",
+"odds": 1.21,
+"why": "season: 2.1 and 1.8 goals a game; last 10 rate 85%; Flashscore home/away form 85%, season: 2.0 goals a game",
+"ts": 1795951800.0,
+"eid": "sr:match:73556508",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73556508|18|total=3.5|13"
+},
+{
+"t": "Sun 12:45",
+"game": "HNK Cibalia Vinkovci vs NK Opatija",
+"lg": "Croatia - Prva NL",
+"pick": "Under 3.5",
+"odds": 1.21,
+"why": "season: 2.0 and 2.4 goals a game; last 10 rate 90%; Flashscore home/away form 80%, Vitibet tip 1-0, season: 2.2 goals a game",
+"ts": 1795952700.0,
+"eid": "sr:match:73070242",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73070242|18|total=3.5|13"
+},
+{
+"t": "Sun 13:00",
+"game": "Kenya Commercial Bank vs Bandari FC",
+"lg": "Kenya - Premier League",
+"pick": "Under 3.5",
+"odds": 1.13,
+"why": "season: 2.1 and 1.3 goals a game; last 10 rate 80%; Flashscore home/away form 80%, Vitibet tip 1-0, season: 1.7 goals a game",
+"ts": 1795953600.0,
+"eid": "sr:match:74056972",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74056972|18|total=3.5|13"
+},
+{
+"t": "Sun 13:00",
+"game": "Posta Rangers FC vs Nairobi United FC",
+"lg": "Kenya - Premier League",
+"pick": "Under 3.5",
+"odds": 1.13,
+"why": "season: 2.6 and 2.4 goals a game; last 10 rate 80%; Flashscore home/away form 90%, Vitibet tip 0-1, season: 2.5 goals a game",
+"ts": 1795953600.0,
+"eid": "sr:match:74056966",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74056966|18|total=3.5|13"
+},
+{
+"t": "Sun 13:15",
+"game": "Reyady Abaseya vs Shabab AL Sahel",
+"lg": "Lebanon - Premier League",
+"pick": "Under 3.5",
+"odds": 1.21,
+"why": "season: 1.5 and 1.4 goals a game; last 10 rate 85%; Flashscore home/away form 85%, season: 1.5 goals a game",
+"ts": 1795954500.0,
+"eid": "sr:match:75019732",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "75019732|18|total=3.5|13"
+},
+{
+"t": "Sun 13:30",
+"game": "Leopards SC vs Tusker Football Club",
+"lg": "Kenya - Premier League",
+"pick": "Under 3.5",
+"odds": 1.08,
+"why": "season: 0.8 and 2.6 goals a game; last 10 rate 90%; Flashscore home/away form 90%, Vitibet tip 1-0, season: 1.7 goals a game",
+"ts": 1795955400.0,
+"eid": "sr:match:74056968",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74056968|18|total=3.5|13"
+},
+{
+"t": "Sun 13:30",
+"game": "Moyale Barracks vs Big Bullets",
+"lg": "Malawi - Super League",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "season: 2.1 and 1.9 goals a game; last 10 rate 90%; Flashscore home/away form 80%, season: 2.0 goals a game",
+"ts": 1795955400.0,
+"eid": "sr:match:70381760",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "70381760|18|total=3.5|13"
+},
+{
+"t": "Sun 14:00",
+"game": "Malawi Armed Forces College FC vs Silver Strikers",
+"lg": "Malawi - Super League",
+"pick": "Under 3.5",
+"odds": 1.16,
+"why": "season: 1.9 and 2.0 goals a game; last 10 rate 85%; Flashscore home/away form 95%, season: 2.0 goals a game",
+"ts": 1795957200.0,
+"eid": "sr:match:70381754",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "70381754|18|total=3.5|13"
+},
+{
+"t": "Sun 14:00",
+"game": "Apollon Kalamarias vs Panthrakikos FC Komotini",
+"lg": "Greece - Super League 2",
+"pick": "Under 3.5",
+"odds": 1.24,
+"why": "season: 2.0 and 2.2 goals a game; last 10 rate 85%; Flashscore home/away form 80%, FotMob: 2.1 goals a game, season: 2.1 goals a game",
+"ts": 1795957200.0,
+"eid": "sr:match:74172574",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74172574|18|total=3.5|13"
+},
+{
+"t": "Sun 16:30",
+"game": "Stella Club D'Adjame vs Club Omnisports de Korhogo",
+"lg": "Ivory Coast - Ligue 1",
+"pick": "Under 3.5",
+"odds": 1.16,
+"why": "season: 1.8 and 2.7 goals a game; last 10 rate 90%; Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.2 goals a game",
+"ts": 1795966200.0,
+"eid": "sr:match:77188082",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77188082|18|total=3.5|13"
+},
+{
+"t": "Sun 16:30",
+"game": "OFI Crete vs APO Levadiakos FC",
+"lg": "Greece - Super League",
+"pick": "Under 3.5",
+"odds": 1.25,
+"why": "season: 2.5 and 1.7 goals a game; last 10 rate 90%; Flashscore home/away form 85%, FotMob: 2.1 goals a game, Vitibet tip 1-1, season: 2.1 goals a game",
+"ts": 1795966200.0,
+"eid": "sr:match:72936158",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "72936158|18|total=3.5|13"
+},
+{
+"t": "Sun 21:00",
+"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Under 3.5",
+"odds": 1.1,
+"why": "season: 1.4 and 2.3 goals a game; last 10 rate 95%; Flashscore home/away form 100%, FotMob: 1.9 goals a game, season: 1.9 goals a game",
+"ts": 1795982400.0,
+"eid": "sr:match:77114598",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77114598|18|total=3.5|13"
+}
+],
+"chance": 0.0436
+}
+]
+},
+{
 "when": "Sat 28 Nov 21:10",
 "at": 1795896615,
 "req": {
@@ -9439,181 +9681,6 @@
 }
 ],
 "chance": 0.0634
-}
-]
-},
-{
-"when": "Fri 20 Nov 12:39",
-"at": 1795174764,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "markets",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-11-20"
-],
-"strict": "strict",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"xg1"
-],
-"rid": "mwowp5dehapp"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Chance all 10 legs win: about 28%."
-],
-"tickets": [
-{
-"code": "SAGZTR",
-"odds": 2.2,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "AGMK FC vs Qizilqum Zarafshon",
-"lg": "Uzbekistan - Superliga",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.1,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1795176000.0,
-"eid": "sr:match:68380654",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "68380654|810002||3"
-},
-{
-"t": "Fri 14:00",
-"game": "Zakho FC vs Al Shorta SC",
-"lg": "Iraq - Stars League",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.07,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings",
-"ts": 1795179600.0,
-"eid": "sr:match:75949132",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "75949132|810002||3"
-},
-{
-"t": "Fri 16:30",
-"game": "Namungo FC vs Mbeya City FC",
-"lg": "Tanzania - Premier League",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.06,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1795188600.0,
-"eid": "sr:match:73019646",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "73019646|810002||3"
-},
-{
-"t": "Fri 17:15",
-"game": "Duhok FC vs Erbil SC",
-"lg": "Iraq - Stars League",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.07,
-"why": "stats rate 100% from both teams' last 10 and 4 meetings",
-"ts": 1795191300.0,
-"eid": "sr:match:75949124",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "75949124|810002||3"
-},
-{
-"t": "Fri 19:00",
-"game": "Azam FC vs Singida Black Stars FC",
-"lg": "Tanzania - Premier League",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.11,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1795197600.0,
-"eid": "sr:match:73019648",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "73019648|810002||3"
-},
-{
-"t": "Fri 19:00",
-"game": "Aarhus Fremad vs Hobro IK",
-"lg": "Denmark - 1. Division",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.08,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1795197600.0,
-"eid": "sr:match:72044410",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "72044410|810002||3"
-},
-{
-"t": "Fri 20:30",
-"game": "CA Cerro vs Club Nacional de Football",
-"lg": "Uruguay - Primera Division",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1795203000.0,
-"eid": "sr:match:76883192",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "76883192|810002||3"
-},
-{
-"t": "Fri 20:30",
-"game": "Liverpool Montevideo vs Montevideo Wanderers",
-"lg": "Uruguay - Primera Division",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1795203000.0,
-"eid": "sr:match:76883188",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "76883188|810002||3"
-},
-{
-"t": "Fri 20:30",
-"game": "AC Trento vs AS Cittadella",
-"lg": "Italy - Serie C, Group A",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.07,
-"why": "stats rate 95% from both teams' last 10 and 6 meetings",
-"ts": 1795203000.0,
-"eid": "sr:match:73293368",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "73293368|810002||3"
-},
-{
-"t": "Fri 22:30",
-"game": "Independiente Medellin vs Independiente Santa Fe",
-"lg": "Colombia - Liga DIMAYOR",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.08,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1795210200.0,
-"eid": "sr:match:76838152",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "76838152|810002||3"
-}
-],
-"chance": 0.2794
 }
 ]
 }
