@@ -1,5 +1,154 @@
 [
 {
+"when": "Sun 29 Nov 21:18",
+"at": 1795983490,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 5,
+"tickets": 7,
+"days": [
+"2026-11-29",
+"2026-11-30",
+"2026-12-01",
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 5,
+"markets": [
+"u35"
+],
+"rid": "mx2a6kh9bm4g"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"At most 5 leg(s) per day: Mon 4, Fri 1.",
+"Only enough games for 2 ticket(s) with 5 per day.",
+"Chance all 5 legs win: about 32%."
+],
+"tickets": [
+{
+"code": "GUS6L2",
+"odds": 2.46,
+"legs": [
+{
+"t": "Mon 13:00",
+"game": "Mombasa United FC vs Aps Bomet FC",
+"lg": "Kenya - Premier League",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 95%, Vitibet tip 0-1, season: 1.9 goals a game",
+"ts": 1796040000.0,
+"eid": "sr:match:74056978",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74056978|18|total=3.5|13"
+},
+{
+"t": "Mon 13:00",
+"game": "KF Dukagjini vs Ballkani",
+"lg": "Kosovo - Superliga",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, Vitibet tip 1-1, season: 2.0 goals a game",
+"ts": 1796040000.0,
+"eid": "sr:match:77062262",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77062262|18|total=3.5|13"
+},
+{
+"t": "Mon 13:05",
+"game": "AL Anwar vs Al-Zlfe",
+"lg": "Saudi Arabia - Division 1",
+"pick": "Under 3.5",
+"odds": 1.25,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 80%, FotMob: 1.7 goals a game, season: 1.7 goals a game",
+"ts": 1796040300.0,
+"eid": "sr:match:73206610",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73206610|18|total=3.5|13"
+},
+{
+"t": "Mon 14:00",
+"game": "USM Khenchela vs ES Setif",
+"lg": "Algeria - Ligue 1",
+"pick": "Under 3.5",
+"odds": 1.16,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 2.0 goals a game, Vitibet tip 1-1, season: 2.0 goals a game",
+"ts": 1796043600.0,
+"eid": "sr:match:75049134",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "75049134|18|total=3.5|13"
+},
+{
+"t": "Fri 17:00",
+"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
+"lg": "Bulgaria - Parva Liga",
+"pick": "Under 3.5",
+"odds": 1.2,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings; FotMob: 1.9 goals a game, season: 1.9 goals a game",
+"ts": 1796400000.0,
+"eid": "sr:match:71998300",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "71998300|18|total=3.5|13"
+}
+],
+"chance": 0.318
+},
+{
+"code": "VKCURE",
+"odds": 1.49,
+"legs": [
+{
+"t": "Wed 18:00",
+"game": "Niki Volou 1924 PAE vs GS Marko",
+"lg": "Greece - Greece Cup",
+"pick": "Under 3.5",
+"odds": 1.22,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796230800.0,
+"eid": "sr:match:74069176",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74069176|18|total=3.5|13"
+},
+{
+"t": "Sat 06:00",
+"game": "Fujieda MYFC vs Blaublitz Akita",
+"lg": "Japan - J2 League",
+"pick": "Under 3.5",
+"odds": 1.22,
+"why": "stats rate 82% from both teams' last 10 and 8 meetings; FotMob: 2.2 goals a game, season: 2.2 goals a game",
+"ts": 1796446800.0,
+"eid": "sr:match:72151440",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "72151440|18|total=3.5|13"
+}
+],
+"chance": 0.6094
+}
+]
+},
+{
 "when": "Sun 29 Nov 20:50",
 "at": 1795981836,
 "req": {
@@ -12664,322 +12813,6 @@
 }
 ],
 "chance": 0.0002
-}
-]
-},
-{
-"when": "Sun 29 Nov 09:11",
-"at": 1795939894,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 30,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"o15"
-],
-"rid": "mx1k860sjrg8"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 20 games passed the checks (Sun 29, 608 games on SportyBet), so this ticket has 20 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 20 legs win: about 5% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "XQ69G4",
-"odds": 7.59,
-"legs": [
-{
-"t": "Sun 13:30",
-"game": "1. FC Magdeburg vs Energie Cottbus",
-"lg": "Germany - 2. Bundesliga",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 75%, FotMob: 3.5 goals a game, Vitibet tip 2-1, season: 3.5 goals a game",
-"ts": 1795955400.0,
-"eid": "sr:match:72514006",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72514006|18|total=1.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Peterborough United Lfc vs Rugby Borough Women",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over 1.5",
-"odds": 1.1,
-"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 80%",
-"ts": 1795957200.0,
-"eid": "sr:match:77062066",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77062066|18|total=1.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "FC Luzern vs Lugano",
-"lg": "Switzerland - Super League",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 3.8 goals a game, Vitibet tip 1-2, season: 3.8 goals a game, CompactStats 88% (bookmaker 88%)",
-"ts": 1795957200.0,
-"eid": "sr:match:74379778",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74379778|18|total=1.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Fredrikstad FK vs Aalesunds FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 1.5",
-"odds": 1.15,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 3.4 goals a game, Vitibet tip 2-1, season: 3.4 goals a game",
-"ts": 1795959000.0,
-"eid": "sr:match:67015486",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "67015486|18|total=1.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Feyenoord vs Ajax",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 4.2 goals a game, Vitibet tip 2-1, season: 4.2 goals a game",
-"ts": 1795959000.0,
-"eid": "sr:match:72041272",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72041272|18|total=1.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Stabaek IF vs Odds BK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 1.5",
-"odds": 1.09,
-"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, Vitibet tip 2-1",
-"ts": 1795959000.0,
-"eid": "sr:match:77062216",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77062216|18|total=1.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Manchester United U21 vs Crystal Palace U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "stats rate 85% from both teams' last 10 and 7 meetings; Flashscore home/away form 100%, FotMob: 3.8 goals a game, Vitibet tip 2-1, season: 3.8 goals a game",
-"ts": 1795960800.0,
-"eid": "sr:match:73603228",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "73603228|18|total=1.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "US Rumelange vs Un Kaerjeng 97",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 1.5",
-"odds": 1.06,
-"why": "stats rate 92% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 4.3 goals a game, Vitibet tip 1-2, season: 4.3 goals a game",
-"ts": 1795964400.0,
-"eid": "sr:match:72963870",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72963870|18|total=1.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Residence Walferdange vs RFC Union Luxembourg",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 1.5",
-"odds": 1.11,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 75%, FotMob: 3.7 goals a game, Vitibet tip 1-2, season: 3.7 goals a game",
-"ts": 1795964400.0,
-"eid": "sr:match:72963866",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72963866|18|total=1.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Brighton & Hove Albion U21 vs Southampton U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "stats rate 87% from both teams' last 10 and 7 meetings; Flashscore home/away form 80%, FotMob: 4.2 goals a game, Vitibet tip 1-2, season: 4.2 goals a game",
-"ts": 1795964400.0,
-"eid": "sr:match:73603160",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "73603160|18|total=1.5|12"
-},
-{
-"t": "Sun 16:15",
-"game": "RC Deportivo de A Coruna vs Barcelona",
-"lg": "Spain - LaLiga",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.8 goals a game, Vitibet tip 1-3, season: 3.8 goals a game",
-"ts": 1795965300.0,
-"eid": "sr:match:72478730",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72478730|18|total=1.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "FC Sion vs Young Boys Bern",
-"lg": "Switzerland - Super League",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 4.3 goals a game, Vitibet tip 2-1, season: 4.3 goals a game",
-"ts": 1795966200.0,
-"eid": "sr:match:74379782",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74379782|18|total=1.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "FC Thun vs FC St. Gallen 1879",
-"lg": "Switzerland - Super League",
-"pick": "Over 1.5",
-"odds": 1.11,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, FotMob: 4.2 goals a game, Vitibet tip 1-2, season: 4.2 goals a game, CompactStats 90% (bookmaker 89%)",
-"ts": 1795966200.0,
-"eid": "sr:match:74379780",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74379780|18|total=1.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "PEC Zwolle vs Alkmaar",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 1.5",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 75%, FotMob: 3.3 goals a game, Vitibet tip 1-2, season: 3.3 goals a game",
-"ts": 1795967100.0,
-"eid": "sr:match:72041278",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72041278|18|total=1.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "SK Brann vs Kristiansund BK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 1.5",
-"odds": 1.09,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 3.4 goals a game, Vitibet tip 2-1, season: 3.4 goals a game",
-"ts": 1795968000.0,
-"eid": "sr:match:67015484",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "67015484|18|total=1.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Salzburg vs LASK Linz",
-"lg": "Austria - Bundesliga",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, FotMob: 3.5 goals a game, Vitibet tip 2-1, season: 3.5 goals a game",
-"ts": 1795968000.0,
-"eid": "sr:match:72345594",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72345594|18|total=1.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Augsburg",
-"lg": "Germany - Bundesliga",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.9 goals a game, Vitibet tip 2-1, season: 3.9 goals a game",
-"ts": 1795969800.0,
-"eid": "sr:match:72513332",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72513332|18|total=1.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Roma vs Monza",
-"lg": "Italy - Serie A",
-"pick": "Over 1.5",
-"odds": 1.1,
-"why": "stats rate 91% from both teams' last 10 and 6 meetings; Flashscore home/away form 95%, FotMob: 3.8 goals a game, Vitibet tip 2-1, season: 3.8 goals a game",
-"ts": 1795971600.0,
-"eid": "sr:match:71945436",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "71945436|18|total=1.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"lg": "Norway - Eliteserien",
-"pick": "Over 1.5",
-"odds": 1.06,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, FotMob: 3.6 goals a game, Vitibet tip 3-1, season: 3.6 goals a game",
-"ts": 1795976100.0,
-"eid": "sr:match:67015496",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "67015496|18|total=1.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "NEC Nijmegen vs FC Twente Enschede",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.5 goals a game, Vitibet tip 1-2, season: 3.5 goals a game",
-"ts": 1795978800.0,
-"eid": "sr:match:72041276",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72041276|18|total=1.5|12"
-}
-],
-"chance": 0.0497
 }
 ]
 }
