@@ -2,6 +2,149 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "RYKYQ0",
+"at": 1795983584,
+"when": "Sun 29 Nov 21:19",
+"kind": "your chosen markets",
+"odds": 6.66,
+"status": "open",
+"legs": [
+{
+"t": "Sun 22:00",
+"game": "Deportes Concepcion vs Universidad de Chile",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1795986000.0
+},
+{
+"t": "Mon 19:00",
+"game": "Maccabi Netanya FC vs Hapoel Be`er Sheva FC",
+"pick": "1st half Under 2.5",
+"odds": 1.16,
+"ts": 1796061600.0
+},
+{
+"t": "Wed 18:00",
+"game": "AE Kifisia FC vs AE Larissa FC",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"ts": 1796230800.0
+},
+{
+"t": "Thu 15:45",
+"game": "Al-Taawoun FC vs Abha Club",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1796309100.0
+},
+{
+"t": "Thu 21:00",
+"game": "Tottenham vs Fulham",
+"pick": "1st half Under 2.5",
+"odds": 1.14,
+"ts": 1796328000.0
+},
+{
+"t": "Fri 17:30",
+"game": "Aluminij Kidricevo vs Mura Murska Sobota",
+"pick": "1st half Under 2.5",
+"odds": 1.08,
+"ts": 1796401800.0
+},
+{
+"t": "Fri 19:00",
+"game": "Aarhus Fremad vs AB Gladsaxe",
+"pick": "1st half Under 2.5",
+"odds": 1.11,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:00",
+"game": "US Boulogne vs Pau FC",
+"pick": "1st half Under 2.5",
+"odds": 1.08,
+"ts": 1796410800.0
+},
+{
+"t": "Sat 06:00",
+"game": "Fujieda MYFC vs Blaublitz Akita",
+"pick": "1st half Under 2.5",
+"odds": 1.06,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 06:00",
+"game": "Tokushima Vortis vs Jubilo Iwata",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 06:00",
+"game": "Yokohama FC vs Vanraure Hachinohe FC",
+"pick": "1st half Under 2.5",
+"odds": 1.12,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 06:00",
+"game": "Gimcheon Sangmu FC vs FC Pohang Steelers",
+"pick": "1st half Under 2.5",
+"odds": 1.08,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 07:00",
+"game": "V-Varen Nagasaki vs Shimizu S-Pulse",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1796450400.0
+},
+{
+"t": "Sat 07:00",
+"game": "Cerezo Osaka vs Mito Hollyhock",
+"pick": "1st half Under 2.5",
+"odds": 1.13,
+"ts": 1796450400.0
+},
+{
+"t": "Sat 12:30",
+"game": "FC Goa vs Mumbai City",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1796470200.0
+},
+{
+"t": "Sat 13:00",
+"game": "Java United FC vs Psim Yogyakarta",
+"pick": "1st half Under 2.5",
+"odds": 1.13,
+"ts": 1796472000.0
+},
+{
+"t": "Sat 15:30",
+"game": "Union Berlin vs Hamburger SV",
+"pick": "1st half Under 2.5",
+"odds": 1.14,
+"ts": 1796481000.0
+},
+{
+"t": "Sat 15:30",
+"game": "Unia Skierniewice vs LKS Lodz",
+"pick": "1st half Under 2.5",
+"odds": 1.14,
+"ts": 1796481000.0
+},
+{
+"t": "Sat 16:00",
+"game": "Exeter City vs Stevenage FC",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1796482800.0
+}
+]
+},
+{
 "code": "VKCURE",
 "at": 1795983490,
 "when": "Sun 29 Nov 21:18",
@@ -89341,206 +89484,6 @@
 "r": "W",
 "sc": "73-77",
 "ht": "25-20"
-}
-]
-},
-{
-"code": "UN0FGN",
-"at": 1794820519,
-"when": "Mon 16 Nov 10:15",
-"kind": "basketball \u2013 total points",
-"odds": 45.87,
-"status": "lost",
-"legs": [
-{
-"t": "Mon 11:00",
-"game": "Seoul SK Knights vs Mobis Phoebus",
-"pick": "Under 179.5 total points",
-"odds": 1.23,
-"ts": 1794823200.0,
-"r": "W",
-"sc": "92-76",
-"ht": "24-19"
-},
-{
-"t": "Mon 11:05",
-"game": "Yokohama B-Corsairs vs Kawasaki Brave Thunders",
-"pick": "Over 143.5 total points",
-"odds": 1.22,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "66-95",
-"ht": "22-24"
-},
-{
-"t": "Mon 11:05",
-"game": "Gunma Crane Thunders vs Shiga Lakestars",
-"pick": "Over 152.5 total points",
-"odds": 1.2,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "100-80",
-"ht": "28-18"
-},
-{
-"t": "Mon 11:05",
-"game": "Alvark Tokyo vs Kobe Storks",
-"pick": "Under 186.5 total points",
-"odds": 1.23,
-"ts": 1794823500.0,
-"r": "W",
-"sc": "104-79",
-"ht": "27-18"
-},
-{
-"t": "Mon 11:05",
-"game": "Chiba Jets Funabashi vs San-En Neophoenix",
-"pick": "Under 190.5 total points",
-"odds": 1.23,
-"ts": 1794823500.0,
-"r": "L",
-"sc": "104-110",
-"ht": "26-24"
-},
-{
-"t": "Mon 11:35",
-"game": "Ryukyu Golden Kings Okinawa vs Toyama Grouses",
-"pick": "Over 158.5 total points",
-"odds": 1.19,
-"ts": 1794825300.0,
-"r": "W",
-"sc": "102-96",
-"ht": "28-24"
-},
-{
-"t": "Mon 18:00",
-"game": "KK Borac Cacak vs BC Slovan Bratislava",
-"pick": "Under 180.5 total points",
-"odds": 1.24,
-"ts": 1794848400.0,
-"r": "W",
-"sc": "66-98",
-"ht": "15-26"
-},
-{
-"t": "Mon 18:55",
-"game": "Hapoel Galil Elyon vs Hapoel Eilat",
-"pick": "Over 158.5 total points",
-"odds": 1.21,
-"ts": 1794851700.0,
-"r": "W",
-"sc": "90-88",
-"ht": "24-22"
-},
-{
-"t": "Mon 19:00",
-"game": "Energa Czarni Slupsk vs MKS Dabrowa Gornicza",
-"pick": "Over 161.5 total points",
-"odds": 1.22,
-"ts": 1794852000.0,
-"r": "W",
-"sc": "90-100",
-"ht": "20-34"
-},
-{
-"t": "Mon 19:05",
-"game": "Hapoel Holon BC vs Hapoel Haemek",
-"pick": "Over 146.5 total points",
-"odds": 1.21,
-"ts": 1794852300.0,
-"r": "W",
-"sc": "87-69",
-"ht": "20-14"
-},
-{
-"t": "Mon 19:15",
-"game": "Maccabi Rishon LeZion vs Hapoel Beer Sheva",
-"pick": "Under 179.5 total points",
-"odds": 1.23,
-"ts": 1794852900.0,
-"r": "L",
-"sc": "98-88",
-"ht": "28-21"
-},
-{
-"t": "Mon 20:00",
-"game": "KK Studentski centar Podgorica vs BC Vienna",
-"pick": "Under 183.5 total points",
-"odds": 1.23,
-"ts": 1794855600.0,
-"r": "W",
-"sc": "79-87",
-"ht": "19-21"
-},
-{
-"t": "Mon 23:30",
-"game": "Cruzeiro Basquete vs Fortaleza Basquete Cearense",
-"pick": "Under 168.5 total points",
-"odds": 1.22,
-"ts": 1794868200.0,
-"r": "W",
-"sc": "73-77",
-"ht": "25-20"
-},
-{
-"t": "Tue 01:00",
-"game": "Cleveland Cavaliers vs Chicago Bulls",
-"pick": "Under 256.5 total points",
-"odds": 1.25,
-"ts": 1794873600.0,
-"r": "W",
-"sc": "126-115",
-"ht": "25-31"
-},
-{
-"t": "Tue 01:00",
-"game": "Boston Celtics vs Orlando Magic",
-"pick": "Over 198.5 total points",
-"odds": 1.23,
-"ts": 1794873600.0,
-"r": "W",
-"sc": "105-115",
-"ht": "17-20"
-},
-{
-"t": "Tue 02:00",
-"game": "Minnesota Timberwolves vs Portland Trail Blazers",
-"pick": "Over 215.5 total points",
-"odds": 1.24,
-"ts": 1794877200.0,
-"r": "L",
-"sc": "106-98",
-"ht": "26-26"
-},
-{
-"t": "Tue 02:05",
-"game": "IA Central Cordoba vs CA San Lorenzo de Almagro",
-"pick": "Over 139.5 total points",
-"odds": 1.21,
-"ts": 1794877500.0,
-"r": "W",
-"sc": "82-70",
-"ht": ""
-},
-{
-"t": "Tue 03:00",
-"game": "Denver Nuggets vs Phoenix Suns",
-"pick": "Over 214.5 total points",
-"odds": 1.24,
-"ts": 1794880800.0,
-"r": "W",
-"sc": "105-117",
-"ht": "24-20"
-},
-{
-"t": "Tue 03:15",
-"game": "Astros de Jalisco vs Soles de Mexicali",
-"pick": "Over 146.5 total points",
-"odds": 1.21,
-"ts": 1794881700.0,
-"r": "W",
-"sc": "75-74",
-"ht": "17-19"
 }
 ]
 }
