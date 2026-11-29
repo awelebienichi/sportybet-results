@@ -473,6 +473,10 @@ def side_ok(k, g):
     xh, xa = g["x"].get("1", 99), g["x"].get("3", 99)
     if k in ("ah_h_m15", "eh_h_01") and xh >= xa: return False                  # win by 2+: the favourite only
     if k in ("ah_a_m15", "eh_a_10") and xa >= xh: return False
+    # 29 Nov: double chance only for the favourite (the side with the shorter win price) – "away or draw" at 1.60+ backs the weaker
+    # team and won 20.7% of 29 legs vs 49% implied
+    if k in ("dc_1x", "h1dc_1x") and xh > xa: return False
+    if k in ("dc_x2", "h1dc_x2") and xa > xh: return False
     return not (k == "hgg" and xh > xa * 1.2)
 SAFE = {0.0: (1.60, .02), 0.1: (1.75, -.03), 0.2: (2.00, -.08)}   # strictness -> (max odds, shift of the market's bar)
 # what "strong" means differs by market: a side winning 80% of games is rare, Over 1.5 at 80% is ordinary.
@@ -492,6 +496,7 @@ def safe_enough(k, g, LX, rate, odds):
     # 24 Nov: 1st half double chance "away or draw" won 75% at 1.15-1.30 vs 82.5% implied (72 legs; 6 of the rollover's 9 losing
     # legs) while "home or draw" won 87.6% vs 82.4% – the away side is no longer picked
     if k == "h1dc_x2": return False
+    if k in ("dc_1x", "dc_x2", "h1dc_1x") and odds > 1.40: return False             # double chance above 1.40 lost to its odds (29 Nov review)
     # 1st half Under 2.5 with a strong favourite: 77% came true (favourite under 1.30) / 84% (1.30-1.60) vs 88-90% (1.60+), 940 priced games
     if k == "h1u25" and min(g["x"].get("1", 99), g["x"].get("3", 99)) < U35_FAV: return False
     if k == "o15":
@@ -811,6 +816,7 @@ def rebuild(req):
                 top = len(H1_) >= 6 and len(A1_) >= 6 and (min(hit(H1_), hit(A1_)) >= .9 or (min(hit(H1_), hit(A1_)) >= .8 and min(hit(H1_[-5:]), hit(A1_[-5:])) >= 1))
                 pb = max(pb, .86) if top else min(pb, .78)
             elif k == "h1dc_x2" or (k == "h1u25" and min(xh, xa) < U35_FAV): continue     # same rules as safe_enough (24 Nov)
+            elif k in ("dc_1x", "dc_x2", "h1dc_1x") and od > 1.40: continue           # double chance at most 1.40 (29 Nov); side_ok keeps it on the favourite
             elif k == "u35":
                 if od > U35_MAX or exp_goals(LX[g["hid"]], LX[g["aid"]]) >= U35_EXP or min(xh, xa) < U35_FAV: continue
             elif k == "o25":
