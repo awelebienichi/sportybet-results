@@ -1,5 +1,108 @@
 [
 {
+"when": "Sun 29 Nov 11:18",
+"at": 1795947499,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "drawweak",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-11-29"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1orkz5l0br"
+},
+"ok": true,
+"kind": "full-time draw \u2013 two weak teams",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "NXKHY9",
+"odds": 192.23,
+"legs": [
+{
+"t": "Sun 12:30",
+"game": "SD Solares Medio Cudeyo vs SD Torina",
+"lg": "Spain Amateur - Tercera Federacion, Group 3",
+"pick": "Draw",
+"odds": 3.1,
+"why": "two weak sides (won 20% / 20% of last 10), draw 30% / 60%, 1.9 goals a game; Flashscore home/away form 35%",
+"ts": 1795951800.0,
+"eid": "sr:match:73556508",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73556508|1||2"
+},
+{
+"t": "Sun 13:00",
+"game": "Adama City FC vs Hawassa Kenema SC",
+"lg": "Ethiopia - Premier League",
+"pick": "Draw",
+"odds": 2.65,
+"why": "two weak sides (won 30% / 20% of last 10), draw 40% / 40%, 2.0 goals a game; Flashscore home/away form 30%",
+"ts": 1795953600.0,
+"eid": "sr:match:77156320",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77156320|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "K-Sport Montecchio Gallo vs Termoli",
+"lg": "Italy - Serie D, Group F",
+"pick": "Draw",
+"odds": 3.0,
+"why": "two weak sides (won 20% / 30% of last 10), draw 50% / 30%, 2.2 goals a game; Flashscore home/away form 22%",
+"ts": 1795959000.0,
+"eid": "sr:match:73630728",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73630728|1||2"
+},
+{
+"t": "Sun 18:00",
+"game": "Atletico Porcuna CF vs UD Torre Del Mar",
+"lg": "Spain Amateur - Tercera Federacion, Group 9",
+"pick": "Draw",
+"odds": 3.0,
+"why": "two weak sides (won 20% / 20% of last 10), draw 40% / 30%, 2.3 goals a game; Flashscore home/away form 35%",
+"ts": 1795971600.0,
+"eid": "sr:match:73582948",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73582948|1||2"
+},
+{
+"t": "Sun 19:00",
+"game": "Mouloudia Club of Oujda vs Olympique Club de Safi",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Draw",
+"odds": 2.6,
+"why": "two weak sides (won 30% / 30% of last 10), draw 40% / 40%, 2.3 goals a game; Flashscore home/away form 50%",
+"ts": 1795975200.0,
+"eid": "sr:match:77146782",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77146782|1||2"
+}
+],
+"chance": 0.0041
+}
+]
+},
+{
 "when": "Sun 29 Nov 11:10",
 "at": 1795947039,
 "req": {
@@ -9237,244 +9340,5 @@
 },
 "ok": false,
 "msg": "Today's rollover code is already out: ZETSZT"
-},
-{
-"when": "Fri 20 Nov 18:03",
-"at": 1795194185,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "mix",
-"legs": 15,
-"strict": "normal",
-"rid": "mwp6j050tc15"
-},
-"ok": true,
-"kind": "live \u2013 best of all",
-"note": [
-"Normal safety: in testing about 88 in 100 such legs came true.",
-"Live odds move fast \u2013 load the code on SportyBet straight away.",
-"Chance all 15 legs win: about 21% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "W0JY0M",
-"odds": 2.28,
-"legs": [
-{
-"t": "Fri 16:25",
-"game": "Shabab Al Ahli Dubai vs Ajman Club",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "Ajman Club Under 2.5",
-"odds": 1.05,
-"why": "LIVE 2-1 75': Shabab Al Ahli Dubai expected 0.4 and Ajman Club 0.3 more goals (last 10 + season); 2-1 at 75' \u2013 95% chance; goals record 80% / 100% in both sides' last games, h2h 100% of 8 meetings",
-"ts": 1795188300.0,
-"eid": "sr:match:75174744",
-"mid": "20",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75174744|20|total=2.5|13"
-},
-{
-"t": "Fri 16:30",
-"game": "Al Zawraa vs AL Talaba",
-"lg": "Iraq - Stars League",
-"pick": "Al Zawraa Under 2.5",
-"odds": 1.03,
-"why": "LIVE 1-1 71': Al Zawraa expected 0.3 and AL Talaba 0.3 more goals (last 10 + season); 1-1 at 71' \u2013 95% chance; goals record 90% / 100% in both sides' last games, h2h 100% of 4 meetings",
-"ts": 1795188600.0,
-"eid": "sr:match:75949136",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75949136|19|total=2.5|13"
-},
-{
-"t": "Fri 16:30",
-"game": "FK Potkozarje Aleksandrovac vs FK Famos Vojkovici",
-"lg": "Bosnia and Herzegovina - Prva Liga, Rep of Srpska",
-"pick": "FK Potkozarje Aleksandrovac Under 2.5",
-"odds": 1.07,
-"why": "LIVE 1-0 78': FK Potkozarje Aleksandrovac expected 0.3 and FK Famos Vojkovici 0.2 more goals (last 10 + season); 1-0 at 78' \u2013 96% chance",
-"ts": 1795188600.0,
-"eid": "sr:match:74173862",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74173862|19|total=2.5|13"
-},
-{
-"t": "Fri 16:30",
-"game": "Al Gharafa SC vs Al Arabi Doha SC",
-"lg": "Qatar - Stars League",
-"pick": "Al Gharafa SC Under 2.5",
-"odds": 1.07,
-"why": "LIVE 1-2 73': Al Gharafa SC expected 0.3 and Al Arabi Doha SC 0.4 more goals (last 10 + season); 1-2 at 73' \u2013 95% chance; goals record 90% / 90% in both sides' last games",
-"ts": 1795188600.0,
-"eid": "sr:match:73374580",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73374580|19|total=2.5|13"
-},
-{
-"t": "Fri 16:30",
-"game": "FC Botosani vs SC FC Voluntari",
-"lg": "Romania - Superliga",
-"pick": "Handicap 0:4 \u2013 SC FC Voluntari",
-"odds": 1.04,
-"why": "LIVE 3-1 70': FC Botosani expected 0.4 and SC FC Voluntari 0.3 more goals (last 10 + season); 3-1 at 70' \u2013 92% chance; margin record 90% / 100% in both sides' last games, h2h 100% of 8 meetings",
-"ts": 1795188600.0,
-"eid": "sr:match:72388104",
-"mid": "14",
-"spec": "hcp=0:4",
-"oid": "1713",
-"k": "72388104|14|hcp=0:4|1713"
-},
-{
-"t": "Fri 16:30",
-"game": "Senegal vs Croatia",
-"lg": "International Youth - U17 FIFA World Cup",
-"pick": "Handicap 2:0 \u2013 Senegal",
-"odds": 1.07,
-"why": "LIVE 1-1 74': Senegal expected 0.3 and Croatia 0.4 more goals (last 10); 1-1 at 74' \u2013 94% chance",
-"ts": 1795188600.0,
-"eid": "sr:match:71762460",
-"mid": "14",
-"spec": "hcp=2:0",
-"oid": "1711",
-"k": "71762460|14|hcp=2:0|1711"
-},
-{
-"t": "Fri 17:00",
-"game": "Shakhtar D vs FC Livyi Bereh Kyiv",
-"lg": "Ukraine - Premier League",
-"pick": "Handicap 0:3 \u2013 FC Livyi Bereh Kyiv",
-"odds": 1.03,
-"why": "LIVE 0-1 45': Shakhtar D expected 0.8 and FC Livyi Bereh Kyiv 0.3 more goals (last 10 + season); 0-1 at 45' \u2013 98% chance",
-"ts": 1795190400.0,
-"eid": "sr:match:72410042",
-"mid": "14",
-"spec": "hcp=0:3",
-"oid": "1713",
-"k": "72410042|14|hcp=0:3|1713"
-},
-{
-"t": "Fri 17:00",
-"game": "Al Wehdat vs AL Arabi",
-"lg": "Jordan - Jordan Cup",
-"pick": "Al Wehdat Under 3.5",
-"odds": 1.04,
-"why": "LIVE 1-0 45': Al Wehdat expected 0.5 and AL Arabi 0.4 more goals (last 10); 1-0 at 45' \u2013 97% chance; goals record 100% / 90% in both sides' last games, h2h 100% of 7 meetings",
-"ts": 1795190400.0,
-"eid": "sr:match:76365880",
-"mid": "19",
-"spec": "total=3.5",
-"oid": "13",
-"k": "76365880|19|total=3.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "ES Setif vs US Biskra",
-"lg": "Algeria - Ligue 1",
-"pick": "ES Setif Under 2.5",
-"odds": 1.05,
-"why": "LIVE 0-1 45': ES Setif expected 0.7 and US Biskra 0.4 more goals (last 10 + season); 0-1 at 45' \u2013 94% chance; goals record 90% / 80% in both sides' last games, h2h 88% of 8 meetings",
-"ts": 1795190400.0,
-"eid": "sr:match:75049108",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75049108|19|total=2.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "FK Septemvri Sofia vs PFC Lokomotiv Plovdiv",
-"lg": "Bulgaria - Parva Liga",
-"pick": "Handicap 0:2 \u2013 PFC Lokomotiv Plovdiv",
-"odds": 1.03,
-"why": "LIVE 0-0 45': FK Septemvri Sofia expected 0.6 and PFC Lokomotiv Plovdiv 0.7 more goals (last 10 + season); 0-0 at 45' \u2013 92% chance; h2h 88% of 8 meetings",
-"ts": 1795190400.0,
-"eid": "sr:match:71998280",
-"mid": "14",
-"spec": "hcp=0:2",
-"oid": "1713",
-"k": "71998280|14|hcp=0:2|1713"
-},
-{
-"t": "Fri 17:00",
-"game": "FK Naftagas Elemir vs FK Borac Cacak",
-"lg": "Serbia - Prva Liga",
-"pick": "FK Naftagas Elemir or draw",
-"odds": 1.05,
-"why": "LIVE 1-0 45': FK Naftagas Elemir expected 0.8 and FK Borac Cacak 0.7 more goals (last 10 + season); 1-0 at 45' \u2013 90% chance",
-"ts": 1795190400.0,
-"eid": "sr:match:72121026",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "72121026|10||9"
-},
-{
-"t": "Fri 17:00",
-"game": "Al Ittihad Ahli of Aleppo vs Al-Jaish SC (Syr)",
-"lg": "Syria - Premier League",
-"pick": "Al Ittihad Ahli of Aleppo Under 3.5",
-"odds": 1.09,
-"why": "LIVE 1-0 45': Al Ittihad Ahli of Aleppo expected 0.8 and Al-Jaish SC (Syr) 0.4 more goals (last 10); 1-0 at 45' \u2013 93% chance; goals record 80% / 100% in both sides' last games, h2h 83% of 6 meetings",
-"ts": 1795190400.0,
-"eid": "sr:match:76875246",
-"mid": "19",
-"spec": "total=3.5",
-"oid": "13",
-"k": "76875246|19|total=3.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "FC Dinamo Tbilisi vs FC Torpedo Kutaisi",
-"lg": "Georgia - Erovnuli Liga",
-"pick": "Handicap 0:2 \u2013 FC Torpedo Kutaisi",
-"odds": 1.12,
-"why": "LIVE 0-1 45': FC Dinamo Tbilisi expected 0.9 and FC Torpedo Kutaisi 0.7 more goals (last 10 + season); 0-1 at 45' \u2013 95% chance; h2h 88% of 8 meetings",
-"ts": 1795190400.0,
-"eid": "sr:match:67912874",
-"mid": "14",
-"spec": "hcp=0:2",
-"oid": "1713",
-"k": "67912874|14|hcp=0:2|1713"
-},
-{
-"t": "Fri 17:00",
-"game": "FC Juarez vs Atlas FC",
-"lg": "Mexico - U21 Liga MX",
-"pick": "FC Juarez Under 3.5",
-"odds": 1.05,
-"why": "LIVE 1-1 45': FC Juarez expected 1.1 and Atlas FC 0.9 more goals (last 10 + season); 1-1 at 45' \u2013 88% chance",
-"ts": 1795190400.0,
-"eid": "sr:match:72813938",
-"mid": "19",
-"spec": "total=3.5",
-"oid": "13",
-"k": "72813938|19|total=3.5|13"
-},
-{
-"t": "Fri 17:30",
-"game": "Police FC Rwanda vs AL Hilal (SDN)",
-"lg": "Rwanda - Premier League",
-"pick": "Handicap 3:0 \u2013 Police FC Rwanda",
-"odds": 1.06,
-"why": "LIVE 0-0 32': Police FC Rwanda expected 0.4 and AL Hilal (SDN) 0.7 more goals (last 10 + season); 0-0 at 32' \u2013 96% chance; margin record 100% / 100% in both sides' last games",
-"ts": 1795192200.0,
-"eid": "sr:match:73806122",
-"mid": "14",
-"spec": "hcp=3:0",
-"oid": "1711",
-"k": "73806122|14|hcp=3:0|1711"
-}
-],
-"chance": 0.2112
-}
-]
 }
 ]
