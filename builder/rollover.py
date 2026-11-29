@@ -31,6 +31,12 @@ def handle(req, notify, uid=None):
             notify("Daily rollover updated", f"Stake {naira(stake)}, about {odds:g} odds a day, ticket every day at {hour:02d}:00.\nToday's ticket {keep.get('code')} stays; the new settings start with tomorrow's ticket."); return
         save(s); notify("Daily rollover started", f"Stake {naira(stake)}, about {odds:g} odds a day, ticket every day at {hour:02d}:00.\nToday's ticket is being built now.")
         build_today(s, notify, force=True)
+    elif t == "rollover_settings":                                               # change settings only – stake, day and today's ticket untouched (29 Nov)
+        if not s.get("active"): notify("No rollover running", "Start one on the builder page first.", "default", "warning"); return
+        ch = []
+        if req.get("hour") is not None: s["hour"] = int(req["hour"]) % 24; ch.append(f"ticket at {s['hour']:02d}:00")
+        if req.get("odds"): s["odds"] = min(20.0, max(1.3, float(req["odds"]))); ch.append(f"about {s['odds']:g} odds")
+        save(s); notify("Rollover settings changed", ", ".join(ch) + f". Stake {naira(s.get('stake', 0))}, day {s.get('day', 1)} – unchanged.")
     elif t == "rollover_stop":
         s["active"] = False; save(s); notify("Daily rollover stopped", f"Stopped on day {s.get('day', 1)} with stake {naira(s.get('stake', 0))}.")
     elif t == "rollover_now":
