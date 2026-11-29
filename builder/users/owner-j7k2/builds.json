@@ -1,5 +1,143 @@
 [
 {
+"when": "Sun 29 Nov 20:32",
+"at": 1795980760,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-11-29",
+"2026-11-30",
+"2026-12-01",
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 7,
+"rid": "mx28jvxtkndb"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"At most 7 leg(s) per day: Tue 1, Thu 2, Fri 1, Sat 3.",
+"Chance all 7 legs win: about 18%."
+],
+"tickets": [
+{
+"code": "P0MVD5",
+"odds": 3.99,
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Ukraine vs England",
+"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.22: SportyBet's own price gives 77%, 100% of 4 meetings; teams' last 10 60% / 60%",
+"ts": 1796144400.0,
+"eid": "sr:match:75811922",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75811922|18|total=2.5|12"
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"lg": "Brazil - Brasileiro Serie A",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 62% of 8 meetings; teams' last 10 70% / 70%; Vitibet tip 3-1",
+"ts": 1796257800.0,
+"eid": "sr:match:66887218",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "66887218|18|total=2.5|12"
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"lg": "Romania - Romania Cup",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 80% / 80%",
+"ts": 1796320800.0,
+"eid": "sr:match:73932830",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73932830|18|total=2.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%, 100% of 5 meetings; teams' last 10 70% / 50%; Vitibet tip 4-1",
+"ts": 1796412600.0,
+"eid": "sr:match:72513346",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513346|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 50% of 8 meetings; teams' last 10 90% / 40%; FotMob: 3.8 goals a game, Vitibet tip 1-3, season: 3.8 goals a game",
+"ts": 1796482800.0,
+"eid": "sr:match:67015512",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015512|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"lg": "Italy - Serie A",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%, 67% of 6 meetings; teams' last 10 60% / 60%; footybets 87%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
+"ts": 1796490000.0,
+"eid": "sr:match:71945450",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71945450|18|total=2.5|12"
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "Over 2.5",
+"odds": 1.19,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.19: SportyBet's own price gives 79%, 75% of 8 meetings; teams' last 10 100% / 80%; FotMob: 3.5 goals a game, Vitibet tip 3-1",
+"ts": 1796500800.0,
+"eid": "sr:match:72478752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478752|18|total=2.5|12"
+}
+],
+"chance": 0.1782
+}
+]
+},
+{
 "when": "Sun 29 Nov 20:17",
 "at": 1795979837,
 "req": {
@@ -13880,291 +14018,6 @@
 }
 ],
 "chance": 0.0002
-}
-]
-},
-{
-"when": "Sun 29 Nov 04:14",
-"at": 1795922074,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "gfbounce",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx19mkm34zcx"
-},
-"ok": true,
-"kind": "goal-fest bounce-back (Over 2.5 after a quiet game)",
-"note": [
-"Only 18 games passed the checks (Sun 29, 642 games on SportyBet), so this ticket has 18 legs instead of 25. Tick more days or use 'Relaxed' for more.",
-"Chance all 18 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "TF5E5X",
-"odds": 730.81,
-"legs": [
-{
-"t": "Sun 06:00",
-"game": "Fagiano Okayama U21 vs Jubilo Iwata U21",
-"lg": "Japan - U21 J League",
-"pick": "Over 2.5",
-"odds": 1.48,
-"why": "season: 4.2 and 3.7 goals a game; last games Fagiano Okayama U21 0-3, Jubilo Iwata U21 2-0 (bounce-back); last 10 rate 77%; season: 3.9 goals a game",
-"ts": 1795928400.0,
-"eid": "sr:match:74459154",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74459154|18|total=2.5|12"
-},
-{
-"t": "Sun 06:30",
-"game": "Yuen Long FC vs Supreme FC",
-"lg": "Hong Kong, China - 1. Division",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "season: 3.5 and 3.5 goals a game; last games Yuen Long FC 2-0, Supreme FC 1-1 (bounce-back); last 10 rate 70%",
-"ts": 1795930200.0,
-"eid": "sr:match:74058698",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74058698|18|total=2.5|12"
-},
-{
-"t": "Sun 09:30",
-"game": "Hong Kong FC vs Hong Kong Rangers",
-"lg": "Hong Kong, China - Premier League",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "season: 3.7 and 3.1 goals a game; last games Hong Kong FC 2-1, Hong Kong Rangers 1-1 (bounce-back); last 10 rate 70%; Flashscore home/away form 60%",
-"ts": 1795941000.0,
-"eid": "sr:match:73296508",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73296508|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Real Valladolid Promesas vs UB Conquense",
-"lg": "Spain - Segunda Federacion",
-"pick": "Over 2.5",
-"odds": 1.69,
-"why": "season: 3.6 and 3.2 goals a game; last games Real Valladolid Promesas 1-2, UB Conquense 0-1 (bounce-back); last 10 rate 80%; Flashscore home/away form 55%, FotMob: 3.4 goals a game",
-"ts": 1795950000.0,
-"eid": "sr:match:72509510",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72509510|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Aris vs Olympiacos Piraeus",
-"lg": "Greece - U19 Super League",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "season: 3.6 and 3.7 goals a game; last games Aris 1-1, Olympiacos Piraeus 2-1 (bounce-back); last 10 rate 75%",
-"ts": 1795953600.0,
-"eid": "sr:match:73690312",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73690312|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "SV Drochtersen/Assel vs Hamburger SV II",
-"lg": "Germany Amateur - Regionalliga North",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "season: 4.3 and 4.0 goals a game; last games SV Drochtersen/Assel 0-0, Hamburger SV II 3-1 (bounce-back); last 10 rate 85%; FotMob: 4.1 goals a game, Vitibet tip 3-1, season: 4.1 goals a game",
-"ts": 1795957200.0,
-"eid": "sr:match:72674484",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72674484|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "RBC Roosendaal vs VV Una",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "season: 4.1 and 3.1 goals a game; last games RBC Roosendaal 1-1, VV Una 1-4 (bounce-back); last 10 rate 74%; Flashscore home/away form 60%",
-"ts": 1795957200.0,
-"eid": "sr:match:72596272",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596272|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "FC Luzern vs Lugano",
-"lg": "Switzerland - Super League",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "season: 3.6 and 3.9 goals a game; last games FC Luzern 2-0, Lugano 0-2 (bounce-back); last 10 rate 80%; Flashscore home/away form 75%, FotMob: 3.8 goals a game, season: 3.8 goals a game, CompactStats 70% (bookmaker 67%)",
-"ts": 1795957200.0,
-"eid": "sr:match:74379778",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74379778|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "1. FC Phonix Lubeck vs Kickers Emden",
-"lg": "Germany Amateur - Regionalliga North",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "season: 3.4 and 4.7 goals a game; last games 1. FC Phonix Lubeck 0-2, Kickers Emden 1-2 (bounce-back); last 10 rate 75%; Flashscore home/away form 80%, FotMob: 4.1 goals a game, season: 4.1 goals a game",
-"ts": 1795957200.0,
-"eid": "sr:match:72674474",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72674474|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Amiens SC vs US Orleans",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "season: 4.0 and 3.2 goals a game; last games Amiens SC 2-1, US Orleans 1-1 (bounce-back); last 10 rate 80%",
-"ts": 1795959000.0,
-"eid": "sr:match:73111480",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111480|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Fredrikstad FK vs Aalesunds FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "season: 2.9 and 4.0 goals a game; last games Fredrikstad FK 0-0, Aalesunds FK 2-2 (bounce-back); last 10 rate 70%; Flashscore home/away form 65%, FotMob: 3.4 goals a game",
-"ts": 1795959000.0,
-"eid": "sr:match:67015486",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015486|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Brighton & Hove Albion U21 vs Southampton U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "season: 4.7 and 3.8 goals a game; last games Brighton & Hove Albion U21 2-1, Southampton U21 2-0 (bounce-back); last 10 rate 85%; Flashscore home/away form 60%, FotMob: 4.2 goals a game, season: 4.2 goals a game",
-"ts": 1795964400.0,
-"eid": "sr:match:73603160",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603160|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Tomares UD vs Real Betis Balompie",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "season: 3.5 and 4.6 goals a game; last games Tomares UD 0-2, Real Betis Balompie 2-1 (bounce-back); last 10 rate 80%; season: 4.0 goals a game",
-"ts": 1795964400.0,
-"eid": "sr:match:72884346",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884346|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "US Mondorf-Les-Bains vs FC Etzella Ettelbruck",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "season: 3.7 and 2.8 goals a game; last games US Mondorf-Les-Bains 2-2, FC Etzella Ettelbruck 0-2 (bounce-back); last 10 rate 75%; Flashscore home/away form 60%, Vitibet tip 3-1",
-"ts": 1795964400.0,
-"eid": "sr:match:72963872",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72963872|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Brito SC vs FC Vinhais",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "season: 3.5 and 3.9 goals a game; last games Brito SC 1-1, FC Vinhais 2-4 (bounce-back); last 10 rate 75%; Flashscore home/away form 80%",
-"ts": 1795964400.0,
-"eid": "sr:match:73206924",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73206924|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Salzburg vs LASK Linz",
-"lg": "Austria - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "season: 3.3 and 3.7 goals a game; last games Salzburg 2-0, LASK Linz 0-1 (bounce-back); last 10 rate 80%; Flashscore home/away form 75%, FotMob: 3.5 goals a game",
-"ts": 1795968000.0,
-"eid": "sr:match:72345594",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72345594|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "FC Ordino vs FC Santa Coloma",
-"lg": "Andorra - Primera Divisio",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "season: 3.3 and 3.6 goals a game; last games FC Ordino 1-1, FC Santa Coloma 3-0 (bounce-back); last 10 rate 75%; Flashscore home/away form 60%, Vitibet tip 1-3",
-"ts": 1795968000.0,
-"eid": "sr:match:75168774",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75168774|18|total=2.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Sporting Hasselt vs RFC Liege",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "season: 3.0 and 3.7 goals a game; last games Sporting Hasselt 1-1, RFC Liege 2-0 (bounce-back); last 10 rate 70%; Flashscore home/away form 55%",
-"ts": 1795976100.0,
-"eid": "sr:match:72302232",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302232|18|total=2.5|12"
-}
-],
-"chance": 0.0006
 }
 ]
 }
