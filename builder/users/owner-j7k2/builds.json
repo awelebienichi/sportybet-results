@@ -1,5 +1,220 @@
 [
 {
+"when": "Sun 29 Nov 04:01",
+"at": 1795921305,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-11-29"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1963mo8po2"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Only 13 games passed the checks (Sun 29, 642 games on SportyBet), so this ticket has 13 legs instead of 30. Tick more days or use 'Relaxed' for more.",
+"Chance all 13 legs win: about 5% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "MKP2C8",
+"odds": 10.69,
+"legs": [
+{
+"t": "Sun 10:15",
+"game": "SK Slavia Prague B vs FK Arsenal Ceska Lipa",
+"lg": "Czechia - FNL",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"why": "goal in the 1st half in 90% of SK Slavia Prague B's last 10 and 80% of FK Arsenal Ceska Lipa's last 10",
+"ts": 1795943700.0,
+"eid": "sr:match:72300896",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72300896|68|total=0.5|12"
+},
+{
+"t": "Sun 13:30",
+"game": "1. FC Magdeburg vs Energie Cottbus",
+"lg": "Germany - 2. Bundesliga",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 100% of 1. FC Magdeburg's last 10 and 80% of Energie Cottbus's last 10",
+"ts": 1795955400.0,
+"eid": "sr:match:72514006",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72514006|68|total=0.5|12"
+},
+{
+"t": "Sun 14:30",
+"game": "Feyenoord vs Ajax",
+"lg": "Netherlands - Eredivisie",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "goal in the 1st half in 80% of Feyenoord's last 10 and 90% of Ajax's last 10",
+"ts": 1795959000.0,
+"eid": "sr:match:72041272",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72041272|68|total=0.5|12"
+},
+{
+"t": "Sun 14:30",
+"game": "FC Banik Ostrava B vs SK Kladno",
+"lg": "Czechia - FNL",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "goal in the 1st half in 90% of FC Banik Ostrava B's last 10 and 78% of SK Kladno's last 9",
+"ts": 1795959000.0,
+"eid": "sr:match:72300904",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72300904|68|total=0.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "US Rumelange vs Un Kaerjeng 97",
+"lg": "Luxembourg - Division Nationale",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "TOP TIER: goal in the 1st half in 100% of US Rumelange's last 9 and 100% of Un Kaerjeng 97's last 9",
+"ts": 1795964400.0,
+"eid": "sr:match:72963870",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72963870|68|total=0.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "FC Una Strassen vs Swift Hesperange",
+"lg": "Luxembourg - Division Nationale",
+"pick": "1st half Over 0.5",
+"odds": 1.1,
+"why": "goal in the 1st half in 89% of FC Una Strassen's last 9 and 90% of Swift Hesperange's last 10",
+"ts": 1795964400.0,
+"eid": "sr:match:72963876",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72963876|68|total=0.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "US Mondorf-Les-Bains vs FC Etzella Ettelbruck",
+"lg": "Luxembourg - Division Nationale",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "goal in the 1st half in 78% of US Mondorf-Les-Bains's last 9 and 89% of FC Etzella Ettelbruck's last 9",
+"ts": 1795964400.0,
+"eid": "sr:match:72963872",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72963872|68|total=0.5|12"
+},
+{
+"t": "Sun 16:45",
+"game": "PEC Zwolle vs Alkmaar",
+"lg": "Netherlands - Eredivisie",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "goal in the 1st half in 80% of PEC Zwolle's last 10 and 80% of Alkmaar's last 10",
+"ts": 1795967100.0,
+"eid": "sr:match:72041278",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72041278|68|total=0.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Salzburg vs LASK Linz",
+"lg": "Austria - Bundesliga",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "goal in the 1st half in 80% of Salzburg's last 10 and 80% of LASK Linz's last 10",
+"ts": 1795968000.0,
+"eid": "sr:match:72345594",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72345594|68|total=0.5|12"
+},
+{
+"t": "Sun 18:00",
+"game": "Roma vs Monza",
+"lg": "Italy - Serie A",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "goal in the 1st half in 90% of Roma's last 10 and 80% of Monza's last 10",
+"ts": 1795971600.0,
+"eid": "sr:match:71945436",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71945436|68|total=0.5|12"
+},
+{
+"t": "Sun 18:30",
+"game": "Standard Liege vs Club Brugge",
+"lg": "Belgium - Pro League",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 80% of Standard Liege's last 10 and 100% of Club Brugge's last 10",
+"ts": 1795973400.0,
+"eid": "sr:match:72366468",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72366468|68|total=0.5|12"
+},
+{
+"t": "Sun 19:15",
+"game": "Viking FK vs Vaalerenga IF",
+"lg": "Norway - Eliteserien",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 1st half in 100% of Viking FK's last 10 and 80% of Vaalerenga IF's last 10",
+"ts": 1795976100.0,
+"eid": "sr:match:67015496",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "67015496|68|total=0.5|12"
+},
+{
+"t": "Sun 19:15",
+"game": "Sporting Hasselt vs RFC Liege",
+"lg": "Belgium - Challenger Pro League",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 90% of Sporting Hasselt's last 10 and 80% of RFC Liege's last 10",
+"ts": 1795976100.0,
+"eid": "sr:match:72302232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72302232|68|total=0.5|12"
+}
+],
+"chance": 0.0496
+}
+]
+},
+{
 "when": "Sun 29 Nov 04:00",
 "at": 1795921240,
 "req": {
@@ -26235,110 +26450,6 @@
 }
 ],
 "chance": 0.0038
-}
-]
-},
-{
-"when": "Fri 27 Nov 22:35",
-"at": 1795815309,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "lowbounce",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-11-27",
-"2026-11-28"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mwzhyy9y82xb"
-},
-"ok": true,
-"kind": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)",
-"note": [
-"Only 5 games passed the checks (Fri 27, Sat 28, 868 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 10%."
-],
-"tickets": [
-{
-"code": "KLYUBL",
-"odds": 7.78,
-"legs": [
-{
-"t": "Sat 13:30",
-"game": "Civil Service United FC vs Mitundu Baptist",
-"lg": "Malawi - Super League",
-"pick": "Under 2.5",
-"odds": 1.39,
-"why": "season: 1.4 and 1.8 goals a game; last games Civil Service United FC 0-0, Mitundu Baptist 2-1 (back to low); last 10 rate 85%; season: 1.6 goals a game",
-"ts": 1795869000.0,
-"eid": "sr:match:70381752",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "70381752|18|total=2.5|13"
-},
-{
-"t": "Sat 14:00",
-"game": "Ethnikos Asteras FC vs A.P.O. Thyella Rafina FC",
-"lg": "Greece - Gamma Ethniki",
-"pick": "Under 2.5",
-"odds": 1.51,
-"why": "season: 1.9 and 1.5 goals a game; last games Ethnikos Asteras FC 1-1, A.P.O. Thyella Rafina FC 2-1 (back to low); last 10 rate 72%; season: 1.7 goals a game",
-"ts": 1795870800.0,
-"eid": "sr:match:74041098",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74041098|18|total=2.5|13"
-},
-{
-"t": "Sat 14:00",
-"game": "Bugesera FC vs Gicumbi FC",
-"lg": "Rwanda - Premier League",
-"pick": "Under 2.5",
-"odds": 1.5,
-"why": "season: 1.9 and 1.6 goals a game; last games Bugesera FC 0-2, Gicumbi FC 2-1 (back to low); last 10 rate 70%; Flashscore home/away form 55%",
-"ts": 1795870800.0,
-"eid": "sr:match:73806142",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73806142|18|total=2.5|13"
-},
-{
-"t": "Sat 15:00",
-"game": "Police Xi vs Sua Flamingoes",
-"lg": "Botswana - Premier League",
-"pick": "Under 2.5",
-"odds": 1.48,
-"why": "season: 1.5 and 1.8 goals a game; last games Police Xi 1-1, Sua Flamingoes 1-2 (back to low); last 10 rate 80%; Flashscore home/away form 70%, season: 1.7 goals a game",
-"ts": 1795874400.0,
-"eid": "sr:match:73959846",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73959846|18|total=2.5|13"
-},
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"lg": "Iraq - Stars League",
-"pick": "Under 2.5",
-"odds": 1.67,
-"why": "season: 1.9 and 1.9 goals a game; last games Newroz SC 3-2, Al Kahrabaa SC 1-1 (back to low); last 10 rate 75%; Flashscore home/away form 60%, Vitibet tip 1-0",
-"ts": 1795883400.0,
-"eid": "sr:match:75949154",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75949154|18|total=2.5|13"
-}
-],
-"chance": 0.1007
 }
 ]
 }
