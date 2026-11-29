@@ -1047,6 +1047,7 @@ def pick_season(G, LX, kind, want):
         if not od or od < 1.06: continue
         if not (mid == "1" and oid == "2") and (r_ < floor or od > 1.70): continue    # no coin-flip prices (draws are judged on their draw rate)
         if spec == "total=3.5" and oid == "13" and od > U35_MAX: continue
+        if spec == "total=2.5" and oid == "12" and od > O25_MAX.get(round(ST["L"], 1), 1.60): continue   # 29 Nov: goal-fest Over 2.5 above 1.60 won 50% vs 61% implied
         if mid == "18" and spec == "total=2.5" and oid == "13" and r_ < .80 and kind != "lowbounce": continue     # Under 2.5: the tracker's weakest market (the lowbounce type uses the normal bar)
         if mid == "1" and oid == "2" and od < 3.0: continue                             # the draw only pays at 3.00+ (35% needs 2.86 to break even)
         v = edge(r_, od) + (1 if mid == "1" and oid == "2" else 0)                  # a draw that meets the tested rule takes the game (25 Nov)
