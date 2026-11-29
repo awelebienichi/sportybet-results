@@ -675,7 +675,7 @@
 "when": "Fri 27 Nov 17:35",
 "kind": "your chosen markets",
 "odds": 17.65,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:00",
@@ -892,7 +892,10 @@
 "game": "Pendikspor vs Igdir FK",
 "pick": "Handicap 0:2 \u2013 Igdir FK",
 "odds": 1.11,
-"ts": 1795948200.0
+"ts": 1795948200.0,
+"r": "L",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 11:30",
