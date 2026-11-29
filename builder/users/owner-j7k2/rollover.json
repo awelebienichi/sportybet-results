@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-11-29",
+"day": 1,
+"code": "TYWTF9",
+"stake": 1000.0,
+"odds": 1.73,
+"result": "won",
+"returned": 1730
+},
+{
 "date": "2026-11-28",
 "day": 1,
 "code": "RP629U",
@@ -102,17 +111,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 1000.0,
+"stake": 1730,
 "odds": 2.0,
 "hour": 10,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-11-29",
 "code": "TYWTF9",
 "odds": 1.73,
 "stake": 1000.0,
 "n": 5,
-"result": null
+"result": "won"
 },
 "started": "2026-11-29",
 "short": "lower",
