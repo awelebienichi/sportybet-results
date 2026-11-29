@@ -2,6 +2,79 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "W8MGHE",
+"at": 1795996533,
+"when": "Mon 30 Nov 00:55",
+"kind": "rebuild of UMK143",
+"odds": 3.37,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Wimborne Town vs Bradford City FC",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 13:30",
+"game": "Chelsea vs Liverpool",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796473800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Forfar Athletic FC vs Clyde FC",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 17:00",
+"game": "Istanbul BB vs Fenerbahce Istanbul",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796486400.0
+},
+{
+"t": "Sat 19:30",
+"game": "SK Rapid vs LASK Linz",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796495400.0
+},
+{
+"t": "Sat 20:30",
+"game": "FC Zurich vs Lugano",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796499000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Brentford vs Man City",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796500800.0
+},
+{
+"t": "Sun 03:00",
+"game": "Wellington Phoenix FC vs Adelaide United FC",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796522400.0
+},
+{
+"t": "Sun 15:30",
+"game": "DAC 1904 Dunajska Streda vs MFK Skalica",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796567400.0
+}
+]
+},
+{
 "code": "UMK143",
 "at": 1795996316,
 "when": "Mon 30 Nov 00:51",
@@ -85119,156 +85192,6 @@
 "pick": "Over 2.5",
 "odds": 1.33,
 "ts": 1795363200.0
-}
-]
-},
-{
-"code": "SKN1DC",
-"at": 1794856684,
-"when": "Mon 16 Nov 20:18",
-"kind": "goal-fest teams (season data)",
-"odds": 8600.65,
-"status": "open",
-"legs": [
-{
-"t": "Fri 12:30",
-"game": "OKS Swit Szczecin vs ZKS Stal Stalowa Wola",
-"pick": "Over 2.5",
-"odds": 1.59,
-"ts": 1795174200.0
-},
-{
-"t": "Fri 18:00",
-"game": "KS Lechia Zielona Gora vs MKS Chojniczanka Chojnice",
-"pick": "Over 2.5",
-"odds": 1.57,
-"ts": 1795194000.0
-},
-{
-"t": "Fri 18:30",
-"game": "Arminia Bielefeld vs 1. FC Magdeburg",
-"pick": "Over 2.5",
-"odds": 1.66,
-"ts": 1795195800.0
-},
-{
-"t": "Fri 20:45",
-"game": "Cercle Brugge vs KVC Westerlo",
-"pick": "Over 2.5",
-"odds": 1.47,
-"ts": 1795203900.0
-},
-{
-"t": "Sat 06:00",
-"game": "Tochigi City FC vs Albirex Niigata",
-"pick": "Over 2.5",
-"odds": 1.65,
-"ts": 1795237200.0
-},
-{
-"t": "Sat 13:30",
-"game": "Solihull Moors FC vs Altrincham FC",
-"pick": "Over 2.5",
-"odds": 1.55,
-"ts": 1795264200.0
-},
-{
-"t": "Sat 14:00",
-"game": "TSG Hoffenheim II vs SC Preussen 06 Munster",
-"pick": "Over 2.5",
-"odds": 1.53,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 14:00",
-"game": "Jahn Regensburg vs FC Wurzburger Kickers",
-"pick": "Over 2.5",
-"odds": 1.56,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 16:00",
-"game": "RFC Liege vs RSC Anderlecht Futures",
-"pick": "Over 2.5",
-"odds": 1.51,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "HamKam vs Fredrikstad FK",
-"pick": "Over 2.5",
-"odds": 1.61,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Burton Albion vs Luton",
-"pick": "Over 2.5",
-"odds": 1.63,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:30",
-"game": "FC Eindhoven vs RKC Waalwijk",
-"pick": "Over 2.5",
-"odds": 1.5,
-"ts": 1795275000.0
-},
-{
-"t": "Sat 18:00",
-"game": "Young Boys Bern vs FC Thun",
-"pick": "Over 3.5",
-"odds": 1.51,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:45",
-"game": "Dundee FC vs Heart of Midlothian FC",
-"pick": "Over 2.5",
-"odds": 1.56,
-"ts": 1795283100.0
-},
-{
-"t": "Sat 20:45",
-"game": "Strasbourg vs Brest",
-"pick": "Over 2.5",
-"odds": 1.61,
-"ts": 1795290300.0
-},
-{
-"t": "Sat 20:45",
-"game": "SV Zulte Waregem vs Royal Antwerp FC",
-"pick": "Over 2.5",
-"odds": 1.69,
-"ts": 1795290300.0
-},
-{
-"t": "Sun 11:30",
-"game": "Batman Petrolspor vs Muglaspor",
-"pick": "Over 2.5",
-"odds": 1.6,
-"ts": 1795343400.0
-},
-{
-"t": "Sun 12:15",
-"game": "Rakow Czestochowa vs Widzew Lodz",
-"pick": "Over 2.5",
-"odds": 1.6,
-"ts": 1795346100.0
-},
-{
-"t": "Sun 13:00",
-"game": "Persib Bandung vs Bali United FC",
-"pick": "Over 2.5",
-"odds": 1.54,
-"ts": 1795348800.0
-},
-{
-"t": "Sun 14:30",
-"game": "Wolfsberger AC vs SV Ried",
-"pick": "Over 2.5",
-"odds": 1.54,
-"ts": 1795354200.0
 }
 ]
 }
