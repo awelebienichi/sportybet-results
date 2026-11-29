@@ -2,6 +2,289 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "YSWNMY",
+"at": 1795950621,
+"when": "Sun 29 Nov 12:10",
+"kind": "rebuild of GURWB2 \u2013 safest market per game",
+"odds": 4993.13,
+"status": "open",
+"legs": [
+{
+"t": "Sun 14:30",
+"game": "SV Ried vs TSV Hartberg",
+"pick": "1st half double chance SV Ried or draw",
+"odds": 1.31,
+"ts": 1795959000.0
+},
+{
+"t": "Sun 15:00",
+"game": "Modena FC vs Calcio Padova",
+"pick": "Modena FC to win (1UP)",
+"odds": 1.24,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:00",
+"game": "FC Zbrojovka Brno vs Viktoria Plzen",
+"pick": "Viktoria Plzen to win (1UP)",
+"odds": 1.4,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Vasteraas SK vs Hammarby IF",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:05",
+"game": "Brighton vs Newcastle",
+"pick": "1st half double chance Brighton or draw",
+"odds": 1.17,
+"ts": 1795961100.0
+},
+{
+"t": "Sun 15:05",
+"game": "Crystal Palace vs Hull City",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1795961100.0
+},
+{
+"t": "Sun 15:05",
+"game": "Sunderland AFC vs Tottenham",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1795961100.0
+},
+{
+"t": "Sun 15:05",
+"game": "Fulham vs Bournemouth",
+"pick": "Bournemouth to win (1UP)",
+"odds": 1.68,
+"ts": 1795961100.0
+},
+{
+"t": "Sun 15:30",
+"game": "Freiburg vs RB Leipzig",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1795962600.0
+},
+{
+"t": "Sun 16:00",
+"game": "Copenhagen vs FC Midtjylland",
+"pick": "Copenhagen or GG",
+"odds": 1.24,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:00",
+"game": "Atromitos Athinon vs Panathinaikos",
+"pick": "Panathinaikos to win (1UP)",
+"odds": 1.27,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:00",
+"game": "Heart of Midlothian FC vs Celtic",
+"pick": "GG (both teams score)",
+"odds": 1.47,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:15",
+"game": "RC Deportivo de A Coruna vs Barcelona",
+"pick": "2nd half Over 0.5",
+"odds": 1.12,
+"ts": 1795965300.0
+},
+{
+"t": "Sun 16:30",
+"game": "FC Sion vs Young Boys Bern",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1795966200.0
+},
+{
+"t": "Sun 16:30",
+"game": "SV Wehen Wiesbaden vs SV Meppen 1912",
+"pick": "1st half Under 2.5",
+"odds": 1.17,
+"ts": 1795966200.0
+},
+{
+"t": "Sun 16:45",
+"game": "PEC Zwolle vs Alkmaar",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"ts": 1795967100.0
+},
+{
+"t": "Sun 17:00",
+"game": "Fenerbahce Istanbul vs Erzurumspor FK",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Karpaty Lviv vs FC Polissya Zhytomyr",
+"pick": "Double chance FC Polissya Zhytomyr or draw",
+"odds": 1.27,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Kristiansund BK",
+"pick": "GG (both teams score)",
+"odds": 1.38,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Salzburg vs LASK Linz",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:30",
+"game": "Hoffenheim vs Augsburg",
+"pick": "2nd half Over 0.5",
+"odds": 1.11,
+"ts": 1795969800.0
+},
+{
+"t": "Sun 17:30",
+"game": "Arsenal vs Man City",
+"pick": "GG (both teams score)",
+"odds": 1.56,
+"ts": 1795969800.0
+},
+{
+"t": "Sun 18:00",
+"game": "Roma vs Monza",
+"pick": "2nd half Over 0.5",
+"odds": 1.12,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Pafos FC vs Aris Limassol",
+"pick": "Pafos FC or GG",
+"odds": 1.23,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Silkeborg IF vs AGF Aarhus",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Aris Thessaloniki vs Olympiacos",
+"pick": "2nd half Over 0.5",
+"odds": 1.28,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:30",
+"game": "Celta vs Villarreal",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"ts": 1795973400.0
+},
+{
+"t": "Sun 18:30",
+"game": "Cadiz vs Cordoba CF",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1795973400.0
+},
+{
+"t": "Sun 18:30",
+"game": "Standard Liege vs Club Brugge",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1795973400.0
+},
+{
+"t": "Sun 19:15",
+"game": "Union Gilloise vs Gent",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"ts": 1795976100.0
+},
+{
+"t": "Sun 19:30",
+"game": "Borussia Dortmund vs Bayer Leverkusen",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1795977000.0
+},
+{
+"t": "Sun 20:00",
+"game": "NEC Nijmegen vs FC Twente Enschede",
+"pick": "GG (both teams score)",
+"odds": 1.41,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:00",
+"game": "Coritiba FC PR vs CR Flamengo RJ",
+"pick": "CR Flamengo RJ to win (1UP)",
+"odds": 1.35,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:00",
+"game": "Club Aurora vs The Strongest",
+"pick": "GG (both teams score)",
+"odds": 1.5,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:00",
+"game": "AEK Athens vs PAOK",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:45",
+"game": "Como 1907 vs Juventus",
+"pick": "2nd half Over 0.5",
+"odds": 1.24,
+"ts": 1795981500.0
+},
+{
+"t": "Sun 20:45",
+"game": "Lyon vs Monaco",
+"pick": "2nd half Over 0.5",
+"odds": 1.21,
+"ts": 1795981500.0
+},
+{
+"t": "Sun 21:00",
+"game": "Almeria vs Sporting Gijon",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"ts": 1795982400.0
+},
+{
+"t": "Sun 22:30",
+"game": "SC Internacional RS vs Red Bull Bragantino SP",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1795987800.0
+}
+]
+},
+{
 "code": "JBJJ26",
 "at": 1795950411,
 "when": "Sun 29 Nov 12:06",
@@ -2165,8 +2448,8 @@
 "odds": 1.42,
 "ts": 1795941000.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "4-1",
+"ht": "2-1"
 },
 {
 "t": "Sun 10:45",
@@ -2630,8 +2913,8 @@
 "odds": 1.42,
 "ts": 1795941000.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "4-1",
+"ht": "2-1"
 },
 {
 "t": "Sun 10:30",
@@ -3505,8 +3788,8 @@
 "odds": 1.42,
 "ts": 1795941000.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "4-1",
+"ht": "2-1"
 },
 {
 "t": "Sun 10:00",
@@ -88646,203 +88929,6 @@
 "pick": "Goal Bounds \u2013 2-5+",
 "odds": 1.13,
 "ts": 1795301400.0
-}
-]
-},
-{
-"code": "VSJYRE",
-"at": 1794752088,
-"when": "Sun 15 Nov 15:14",
-"kind": "combined J4V4CU + HAHDEV + J6GRLZ + W2YMV1",
-"odds": 42.27,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "Avenir Beggen vs The Belval Belvaux",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.21,
-"ts": 1794754800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 17:30",
-"game": "Ravenna FC 1913 vs Forli FC",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.11,
-"ts": 1794760200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 19:00",
-"game": "Defensor SC Montevideo vs Liverpool FC Montevideo",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.17,
-"ts": 1794765600.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-1"
-},
-{
-"t": "Sun 21:00",
-"game": "EC Vitoria BA vs EC Bahia BA",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.14,
-"ts": 1794772800.0,
-"r": "L",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Mon 13:00",
-"game": "GS Marko vs APS Zakynthos",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.06,
-"ts": 1794830400.0
-},
-{
-"t": "Mon 20:45",
-"game": "Germany vs Netherlands",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.11,
-"ts": 1794858300.0
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Harborough Town FC",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.1,
-"ts": 1794944700.0
-},
-{
-"t": "Wed 20:45",
-"game": "Gosport Borough vs Chertsey Town",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.13,
-"ts": 1795031100.0
-},
-{
-"t": "Fri 09:40",
-"game": "Western Sydney Wanderers vs Adelaide United FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.14,
-"ts": 1795164000.0
-},
-{
-"t": "Fri 18:30",
-"game": "Arminia Bielefeld vs 1. FC Magdeburg",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.18,
-"ts": 1795195800.0
-},
-{
-"t": "Fri 20:00",
-"game": "Koninklijke Lierse Sportkring vs KSC Lokeren Temse",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795201200.0
-},
-{
-"t": "Fri 20:45",
-"game": "Southend United vs Boreham Wood FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.11,
-"ts": 1795203900.0
-},
-{
-"t": "Sat 06:00",
-"game": "Jubilo Iwata vs RB Omiya Ardija",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.19,
-"ts": 1795237200.0
-},
-{
-"t": "Sat 13:00",
-"game": "Bhayangkara Presisi Indonesia FC vs Persijap Jepara",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.1,
-"ts": 1795262400.0
-},
-{
-"t": "Sat 14:00",
-"game": "Tromsoe IL vs Viking FK",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.13,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 14:45",
-"game": "Quevilly-Rouen Metropole vs Valenciennes FC",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.34,
-"ts": 1795268700.0
-},
-{
-"t": "Sat 15:30",
-"game": "SK Sturm Graz II vs SKU Amstetten",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.14,
-"ts": 1795271400.0
-},
-{
-"t": "Sat 16:00",
-"game": "Ross County FC vs Cove Rangers FC",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.13,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Bournemouth vs Nottingham Forest",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.18,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Hibernian FC vs Dundee United",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.16,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Tranmere Rovers FC vs Colchester United",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.26,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:30",
-"game": "CFR Cluj vs ASC Otelul Galati",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.25,
-"ts": 1795275000.0
-},
-{
-"t": "Sat 18:00",
-"game": "Young Boys Bern vs FC Thun",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.17,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:45",
-"game": "FC Utrecht vs SC Cambuur",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.13,
-"ts": 1795283100.0
-},
-{
-"t": "Sat 21:00",
-"game": "Motherwell FC vs Rangers",
-"pick": "1X2 - 1UP \u2013 Away",
-"odds": 1.28,
-"ts": 1795291200.0
 }
 ]
 }
