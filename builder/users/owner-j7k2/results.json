@@ -1308,14 +1308,17 @@
 "when": "Sat 28 Nov 21:53",
 "kind": "your tracker's best markets",
 "odds": 843.9,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 00:30",
 "game": "FC Cincinnati vs Nashville SC",
 "pick": "Goal bounds 2-5+",
 "odds": 1.17,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 04:00",
@@ -4330,7 +4333,7 @@
 "when": "Sat 28 Nov 18:24",
 "kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
 "odds": 264.53,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 21:00",
@@ -4347,7 +4350,10 @@
 "game": "FC Cincinnati vs Nashville SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.52,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 02:30",
@@ -5969,7 +5975,10 @@
 "game": "FC Cincinnati vs Nashville SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.52,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 00:30",
@@ -6828,7 +6837,10 @@
 "game": "FC Cincinnati vs Nashville SC",
 "pick": "Over 2.5",
 "odds": 1.52,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 01:00",
