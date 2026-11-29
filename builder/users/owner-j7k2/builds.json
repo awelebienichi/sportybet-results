@@ -1,5 +1,98 @@
 [
 {
+"when": "Sun 29 Nov 08:24",
+"at": 1795937057,
+"req": {
+"type": "rollover",
+"legs": 5,
+"rid": "roll236939"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a61,730 if it wins"
+],
+"tickets": [
+{
+"code": "TYWTF9",
+"odds": 1.73,
+"legs": [
+{
+"t": "Sun 14:00",
+"game": "Peterborough United Lfc vs Rugby Borough Women",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 80% (1st-half rollover)",
+"ts": 1795957200.0,
+"eid": "sr:match:77062066",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77062066|18|total=1.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "Negelle Arsi vs Sidama Bunna SC",
+"lg": "Ethiopia - Premier League",
+"pick": "1st half GG \u2013 No",
+"odds": 1.08,
+"why": "stats rate 100% from both teams' last 10 (1st-half rollover)",
+"ts": 1795964400.0,
+"eid": "sr:match:77156326",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "77156326|75||76"
+},
+{
+"t": "Sun 16:00",
+"game": "US Rumelange vs Un Kaerjeng 97",
+"lg": "Luxembourg - Division Nationale",
+"pick": "1st half Over 0.5",
+"odds": 1.14,
+"why": "stats rate 100% from both teams' last 10 and 8 meetings (1st-half rollover)",
+"ts": 1795964400.0,
+"eid": "sr:match:72963870",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72963870|68|total=0.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "FK Zeleznicar Pancevo vs OFK Beograd",
+"lg": "Serbia - Superliga",
+"pick": "1st half double chance FK Zeleznicar Pancevo or draw",
+"odds": 1.15,
+"why": "stats rate 90% from both teams' last 10 and 6 meetings (1st-half rollover)",
+"ts": 1795968000.0,
+"eid": "sr:match:72083160",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "72083160|63||9"
+},
+{
+"t": "Sun 17:35",
+"game": "Al-Nasr SC vs Al Jahra",
+"lg": "Kuwait - Premier League",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"why": "stats rate 100% from both teams' last 10 and 8 meetings (1st-half rollover)",
+"ts": 1795970100.0,
+"eid": "sr:match:75953964",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "75953964|68|total=2.5|13"
+}
+],
+"chance": 0.4532
+}
+]
+},
+{
 "when": "Sun 29 Nov 07:58",
 "at": 1795935481,
 "req": {
@@ -30867,26 +30960,5 @@
 },
 "ok": false,
 "msg": "Could not reach 10000 odds with 40 legs or fewer from the 131 games that pass the checks for safest market per game (Sat 28). Allow more legs or a lower target."
-},
-{
-"when": "Sat 28 Nov 10:26",
-"at": 1795857989,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25quiet2",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-11-28"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"target": 50000,
-"rid": "mx07gulsyuux"
-},
-"ok": false,
-"msg": "Could not reach 50000 odds with 40 legs or fewer from the 21 games that pass the checks for Over 2.5 \u2013 strong teams after 2 games without Over 2.5 (Sat 28). Allow more legs or a lower target."
 }
 ]

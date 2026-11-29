@@ -103,19 +103,19 @@
 ],
 "start_stake": 1000.0,
 "stake": 1000.0,
-"odds": 4.0,
+"odds": 2.0,
 "hour": 10,
 "day": 1,
 "current": {
-"date": "2026-11-28",
-"code": "RP629U",
-"odds": 4.16,
+"date": "2026-11-29",
+"code": "TYWTF9",
+"odds": 1.73,
 "stake": 1000.0,
-"n": 12,
-"result": "lost"
+"n": 5,
+"result": null
 },
-"started": "2026-11-24",
+"started": "2026-11-29",
 "short": "lower",
-"min_odds": 1.8,
+"min_odds": 1.5,
 "level": "h1"
 }
