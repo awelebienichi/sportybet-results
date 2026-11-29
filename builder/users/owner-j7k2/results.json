@@ -659,14 +659,17 @@
 "when": "Sat 28 Nov 23:29",
 "kind": "your tracker's best markets",
 "odds": 4.5,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 02:00",
 "game": "CD Marathon San Pedro Sula vs CD Genesis PN",
 "pick": "1st half double chance CD Marathon San Pedro Sula or draw",
 "odds": 1.16,
-"ts": 1795914000.0
+"ts": 1795914000.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 12:00",
@@ -1989,7 +1992,7 @@
 "when": "Sat 28 Nov 21:53",
 "kind": "your tracker's best markets",
 "odds": 72.56,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 02:00",
@@ -2016,7 +2019,10 @@
 "game": "CD Marathon San Pedro Sula vs CD Genesis PN",
 "pick": "1st half double chance CD Marathon San Pedro Sula or draw",
 "odds": 1.16,
-"ts": 1795914000.0
+"ts": 1795914000.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:00",
@@ -3354,7 +3360,7 @@
 "when": "Sat 28 Nov 21:42",
 "kind": "safest market per game",
 "odds": 84.87,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 22:00",
@@ -3381,7 +3387,10 @@
 "game": "CD Marathon San Pedro Sula vs CD Genesis PN",
 "pick": "1st half double chance CD Marathon San Pedro Sula or draw",
 "odds": 1.16,
-"ts": 1795914000.0
+"ts": 1795914000.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:00",
