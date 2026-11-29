@@ -464,7 +464,7 @@
 "when": "Sun 29 Nov 11:10",
 "kind": "draw & low-scoring teams (season data)",
 "odds": 1.98,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Sun 12:45",
@@ -511,7 +511,10 @@
 "game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
 "pick": "Under 3.5",
 "odds": 1.1,
-"ts": 1795982400.0
+"ts": 1795982400.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 }
 ]
 },
@@ -668,7 +671,10 @@
 "game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
 "pick": "Under 3.5",
 "odds": 1.1,
-"ts": 1795982400.0
+"ts": 1795982400.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 }
 ]
 },
