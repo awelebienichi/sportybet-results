@@ -1474,14 +1474,17 @@
 "when": "Sun 29 Nov 11:28",
 "kind": "your chosen markets",
 "odds": 1332.58,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "PFC Nasaf vs AGMK FC",
 "pick": "Half-time draw",
 "odds": 2.25,
-"ts": 1795950000.0
+"ts": 1795950000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Sun 13:30",
@@ -7126,7 +7129,7 @@
 "odds": 1.21,
 "ts": 1795946400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-0"
 },
 {
@@ -9799,7 +9802,10 @@
 "game": "FC Penafiel vs SL Benfica B",
 "pick": "1st half Under 2.5",
 "odds": 1.11,
-"ts": 1795950000.0
+"ts": 1795950000.0,
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:30",
