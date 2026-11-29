@@ -10042,14 +10042,17 @@
 "when": "Sat 28 Nov 21:22",
 "kind": "Under 2.5 (low-scoring leagues)",
 "odds": 239.6,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 11:30",
 "game": "Shabana FC vs Ulinzi Stars FC",
 "pick": "Under 2.5",
 "odds": 1.48,
-"ts": 1795948200.0
+"ts": 1795948200.0,
+"r": "L",
+"sc": "2-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:00",
@@ -10157,14 +10160,17 @@
 "when": "Sat 28 Nov 21:18",
 "kind": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)",
 "odds": 55.85,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 11:30",
 "game": "Shabana FC vs Ulinzi Stars FC",
 "pick": "Under 2.5",
 "odds": 1.48,
-"ts": 1795948200.0
+"ts": 1795948200.0,
+"r": "L",
+"sc": "2-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:00",
