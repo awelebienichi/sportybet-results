@@ -2429,7 +2429,10 @@
 "game": "Yuen Long FC vs Supreme FC",
 "pick": "Over 2.5",
 "odds": 1.29,
-"ts": 1795930200.0
+"ts": 1795930200.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 09:30",
@@ -2568,7 +2571,10 @@
 "game": "Yuen Long FC vs Supreme FC",
 "pick": "Over 2.5",
 "odds": 1.29,
-"ts": 1795930200.0
+"ts": 1795930200.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 07:00",
@@ -2742,14 +2748,17 @@
 "when": "Sun 29 Nov 04:09",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 404.01,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 06:30",
 "game": "Yuen Long FC vs Supreme FC",
 "pick": "Over 2.5",
 "odds": 1.29,
-"ts": 1795930200.0
+"ts": 1795930200.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 09:00",
