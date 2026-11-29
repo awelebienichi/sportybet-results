@@ -158,13 +158,13 @@ def exp_goals(H, A):
     """expected match goals: each team's scoring against the other's conceding, over their last 10"""
     gf = lambda L: sum(m["gf"] for m in L) / len(L); ga = lambda L: sum(m["ga"] for m in L) / len(L)
     return (gf(H) + ga(A)) / 2 + (gf(A) + ga(H)) / 2
-O15_MAX = 1.25        # Over 1.5 above this price won 70% of 87 tracked legs when the odds said 76%
+O15_MAX = 1.15        # 29 Nov review of 725 tracked Over 1.5 legs: 1.15 or less won 89% (fair); 1.15-1.25 won 76-78% vs 82-85% implied
 def o15_top(H, A):
-    """the strongest Over 1.5 games: both teams had 2+ goals in 90%+ of their last 10, or 80%+ and in every one of their last 5.
-    Replayed on 4,149 finished games: 87-89% came true (the old rule alone: 82-85%); on 107 tracked legs 90% won vs 84% implied"""
-    o = lambda L: sum(m["gf"] + m["ga"] >= 2 for m in L) / len(L)
-    lo = min(o(H), o(A))
-    return lo >= .9 or (lo >= .8 and min(o(H[-5:]), o(A[-5:])) >= 1)
+    """Over 1.5 needs a strong attack: one team scoring 2.2+ goals a game over its last 10. 29 Nov, 725 tracked legs: at 1.15 or less
+    WITH a strong attack 92.4% won (172 legs, odds said 89.9%), without one 82.6% (odds said 89.4%). Replaces the 16 Nov rule (both
+    teams 90%+ Over 1.5 in their last 10), which won only 80.6% in real play."""
+    gf = lambda L: sum(m["gf"] for m in L) / len(L) if L else 0
+    return max(gf(H), gf(A)) >= 2.2
 
 def pick_goals(G, LX, kind):
     LS = league_stats(G, LX)
@@ -180,7 +180,7 @@ def pick_goals(G, LX, kind):
         if (kind != "o25" and (g["lg"] not in LS or not ok_lg(g["lg"]))) or (spec, oid) not in g["ou"]: continue
         H, A = LX.get(g["hid"], []), LX.get(g["aid"], [])
         if len(H) < 6 or len(A) < 6: continue
-        if kind == "o15" and g["ou"][(spec, oid)] > O15_MAX: continue
+        if kind == "o15" and (g["ou"][(spec, oid)] > O15_MAX or not o15_top(H, A)): continue     # strong attack required (29 Nov)
         if kind == "o25":
             # Over 2.5 is PRICE-LED (16 Nov test, 1,002 priced candidates + 581 tracked legs): teams on hot Over 2.5 runs did WORSE
             # than their odds (both 70%+ of last 10: won 60% vs 67% implied; 80%+: 51% vs 68%) – the bookmaker already prices the
@@ -494,7 +494,9 @@ def safe_enough(k, g, LX, rate, odds):
     if k == "h1dc_x2": return False
     # 1st half Under 2.5 with a strong favourite: 77% came true (favourite under 1.30) / 84% (1.30-1.60) vs 88-90% (1.60+), 940 priced games
     if k == "h1u25" and min(g["x"].get("1", 99), g["x"].get("3", 99)) < U35_FAV: return False
-    if k == "o15": mx = min(mx, O15_MAX)
+    if k == "o15":
+        mx = min(mx, O15_MAX)
+        if not o15_top(LX.get(g["hid"], []), LX.get(g["aid"], [])): return False
     if k == "h1o05": mx = min(mx, H1O05_MAX)
     if k == "u35":
         mx = min(mx, U35_MAX)
@@ -793,8 +795,8 @@ def rebuild(req):
             # the goal-market rules of the main builder (16 Nov tests) apply here too: price caps, and each leg counted at the rate
             # its tier really came true at, so the safest-combination search prefers the top tier
             if k == "o15":
-                if od > O15_MAX: continue
-                pb = max(pb, .88) if o15_top(LX[g["hid"]], LX[g["aid"]]) else min(pb, .82)
+                if od > O15_MAX or not o15_top(LX[g["hid"]], LX[g["aid"]]): continue
+                pb = max(pb, .90)                                                 # what these legs really won (92% at 1.15 or less)
             elif k == "h1o05":
                 if od > H1O05_MAX: continue
                 H1_, A1_ = [m for m in LX[g["hid"]] if m["h1f"] is not None], [m for m in LX[g["aid"]] if m["h1f"] is not None]
@@ -1204,8 +1206,7 @@ def pattern(req):
             used.add(p["eid"]); p["why"] += " (your 1st-half pattern)"; legs.append(p); nf += 1
         if nf < n_fh: note.append(f"1st-half pattern: {nf} of {n_fh} found in the price ranges that won.")
     if n_o:
-        # Over 1.5 TOP TIER only (o15_top: both teams 2+ goals in 90%+ of their last 10, or 80%+ and all of their last 5; 87-89% on
-        # 4,149 replayed games, 90% of tracked legs vs 84% implied), 1.25 or less, strongest first
+        # Over 1.5 TOP TIER only (o15_top: a team scoring 2.2+ goals a game, price 1.15 or less – 92% of 172 tracked legs, 29 Nov)
         O = [p for p in pick_goals(G, LX, "o15") if p.get("top") and p["eid"] not in used]
         for p in O: p["chance"] = (min(p["rate"], .99) + 1 / (p["odds"] * 1.06)) / 2
         O.sort(key=lambda p: -p["chance"]); O = chk(O)

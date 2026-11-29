@@ -252,7 +252,7 @@ def pick_safe(target, lo=None, hi=None, level="strong"):  # noqa: the strictest 
 # 1.15 or less: 89.5% of 76; 1st half Under 2.5 1.15 or less: 86.6% of 97). Pricier legs of these markets lost far more.
 # 24 Nov (5 losing days in a row, 44 of 53 legs won): "away or draw" dropped (75% vs 82.5% implied), Over 1.5 top tier (~88%) and
 # 1st half Over 0.5 top tier (~86%) added; 1st half Under 2.5 no longer with a strong favourite (see phonebuild.safe_enough)
-H1_RANGES = {"h1dc_1x": (1.15, 1.30), "h1gg_n": (1.04, 1.15), "h1u25": (1.04, 1.15), "o15": (1.04, 1.25), "h1o05": (1.04, 1.25)}
+H1_RANGES = {"h1dc_1x": (1.15, 1.30), "h1gg_n": (1.04, 1.15), "h1u25": (1.04, 1.15), "o15": (1.04, 1.15), "h1o05": (1.04, 1.25)}
 def pick_h1(target, max_legs=5):    # user, 29 Nov: at most 5 legs (10-12 short legs lost by one leg almost every day)
     """today's strongest 1st-half legs in those ranges, the normal builder's checks (Flashscore, footybets, FotMob, DFP, Vitibet,
     season) on top, one per game, added strongest first until the ticket reaches the target odds"""
