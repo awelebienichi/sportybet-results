@@ -584,7 +584,9 @@ def pick_draw_weak(G, LX, half=False):
             if len(H1) < 6 or len(A1) < 6: continue
             lv = lambda L: sum(m["h1f"] == m["h1a"] for m in L) / len(L)
             if min(lv(H1), lv(A1)) < .5 - ST["L"] / 2: continue
-            C.append(dict(g=g, why=f"two weak sides (won {w(H):.0%} / {w(A):.0%} of last 10), level at half-time {lv(H1):.0%} / {lv(A1):.0%}", s=(lv(H1) + lv(A1)) / 2))
+            hg = lambda L: sum(m["h1f"] + m["h1a"] for m in L) / len(L)
+            if (hg(H1) + hg(A1)) / 2 >= .9 + ST["L"] or max(hg(H1), hg(A1)) >= 1.1 + ST["L"]: continue      # quiet first halves only (29 Nov)
+            C.append(dict(g=g, why=f"two weak sides (won {w(H):.0%} / {w(A):.0%} of last 10), {(hg(H1) + hg(A1)) / 2:.1f} goals before half-time on average, level at half-time {lv(H1):.0%} / {lv(A1):.0%}", s=-(hg(H1) + hg(A1))))
     if not half: return sorted(C, key=lambda r: -r["s"])
     C.sort(key=lambda c: -c["s"]); C = C[:60]
     def price(c):
@@ -595,7 +597,7 @@ def pick_draw_weak(G, LX, half=False):
     with ThreadPoolExecutor(8) as ex: PR = list(ex.map(price, C))
     out = []
     for c, od in zip(C, PR):
-        if not od or od < 1.8: continue
+        if not od or od < 1.8 or od > 2.50: continue
         g = c["g"]
         out.append(dict(eid=g["eid"], mid="60", spec="", oid="2", pick="Half-time draw", odds=od, ts=g["ts"], game=f"{g['h']} vs {g['a']}", lg=g["lg"], rate=.41, s=c["s"], why=c["why"]))
     return sorted(out, key=lambda r: -r["s"])
@@ -616,9 +618,14 @@ def pick_htdraw(G, LX):
         if len(H) < 6 or len(A) < 6: continue
         hr = sum(m["h1f"] == m["h1a"] for m in H) / len(H); ar = sum(m["h1f"] == m["h1a"] for m in A) / len(A)
         lr = LR.get(g["lg"])
-        if min(hr, ar) < .6 - ST["L"] / 2 or (lr is not None and lr < .42 - ST["L"] / 2): continue
-        C.append(dict(g=g, hr=hr, ar=ar, lr=lr, nh=len(H), na=len(A), h0=sum(m["h1f"] + m["h1a"] == 0 for m in H + A) / len(H + A)))
-    C.sort(key=lambda c: -(min(c["hr"], c["ar"]) * .6 + (c["lr"] or .45) * .4)); C = C[:70]
+        # 29 Nov (user: "not going deep to pick teams that hardly score in the first half"): what decides a half-time draw is how few
+        # first-half goals the teams' games have – 91,705 replayed games: level at the break 50% (avg under 0.6), 46.5% (0.6-0.8),
+        # 44% (0.8-1.0) ... 36.6% (1.5+); on 464 tracked legs 0.8 or less won 54.7% vs 49.8% implied, 1.2+ only 42.6%. The old rule
+        # (level at half-time 60%+) predicted nothing (36% at 60%+), so it is replaced
+        gh = sum(m["h1f"] + m["h1a"] for m in H) / len(H); ga = sum(m["h1f"] + m["h1a"] for m in A) / len(A); g2 = (gh + ga) / 2
+        if g2 >= .9 + ST["L"] or max(gh, ga) >= 1.1 + ST["L"]: continue
+        C.append(dict(g=g, hr=hr, ar=ar, lr=lr, nh=len(H), na=len(A), g2=g2, h0=sum(m["h1f"] + m["h1a"] == 0 for m in H + A) / len(H + A)))
+    C.sort(key=lambda c: c["g2"]); C = C[:70]                                         # quietest first halves first
     def detail(c):
         g = c["g"]; hh = h2h_ht(g["hid"], g["aid"]); od = None
         for m in event_markets(g["eid"]):
@@ -629,13 +636,13 @@ def pick_htdraw(G, LX):
     with ThreadPoolExecutor(8) as ex: D = list(ex.map(detail, C))
     out = []
     for c, hh, od in D:
-        if not od: continue
+        if not od or od > 2.50: continue                                          # above 2.50 won 30% vs 38% implied (57 legs)
         hd = sum(x == y for x, y in hh) / len(hh) if len(hh) >= 3 else None
         if hd is not None and hd < .4: continue      # meetings must not be against it (the usual half-time draw rate is ~40%)
-        g = c["g"]; avg = (c["hr"] + c["ar"]) / 2
+        g = c["g"]; rate = max(.40, .56 - .15 * c["g2"])                               # what the replay says for this many first-half goals
         out.append(dict(eid=g["eid"], mid="60", spec="", oid="2", pick="Half-time draw", odds=od, ts=g["ts"], game=f"{g['h']} vs {g['a']}", lg=g["lg"],
-                        s=min(c["hr"], c["ar"]) * .45 + avg * .25 + (c["lr"] or avg) * .15 + (hd if hd is not None else avg) * .15,
-                        why=f"level at half-time in {c['hr']:.0%} of {g['h']}'s last {c['nh']} and {c['ar']:.0%} of {g['a']}'s last {c['na']} ({c['h0']:.0%} were 0-0)"
+                        s=rate, rate=rate,
+                        why=f"quiet first halves: {c['g2']:.1f} goals before half-time on average in the teams' last games; level at half-time in {c['hr']:.0%} of {g['h']}'s last {c['nh']} and {c['ar']:.0%} of {g['a']}'s last {c['na']} ({c['h0']:.0%} were 0-0)"
                             + (f"; league {c['lr']:.0%} half-time draws" if c["lr"] is not None else "") + (f"; {hd:.0%} of {len(hh)} meetings level at half-time" if hd is not None else "")))
     return sorted(out, key=lambda r: -r["s"])
 
