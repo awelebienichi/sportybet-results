@@ -1,6 +1,222 @@
 [
 {
 "when": "Sun 29 Nov 14:20",
+"at": 1795958440,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "drawweak",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-11-29"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx1va1sxuu27"
+},
+"ok": true,
+"kind": "full-time draw \u2013 two weak teams",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 13 games passed the checks (Sun 29, 274 games on SportyBet), so this ticket has 13 legs instead of 30. Tick more days or use 'Relaxed' for more.",
+"Chance all 13 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "UNZB5S",
+"odds": 2795838.03,
+"legs": [
+{
+"t": "Sun 15:00",
+"game": "FC Sudtirol Bolzano vs Mantova 1911",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.25,
+"why": "two weak sides (won 20% / 40% of last 10), draw 40% / 30%, 2.5 goals a game; Flashscore home/away form 40%",
+"ts": 1795960800.0,
+"eid": "sr:match:73093178",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093178|1||2"
+},
+{
+"t": "Sun 15:30",
+"game": "FC Luanda vs CD Lunda Sul",
+"lg": "Angola - Girabola",
+"pick": "Draw",
+"odds": 2.75,
+"why": "two weak sides (won 20% / 30% of last 10), draw 20% / 30%, 2.2 goals a game; Flashscore home/away form 35%",
+"ts": 1795962600.0,
+"eid": "sr:match:74436840",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74436840|1||2"
+},
+{
+"t": "Sun 15:30",
+"game": "Montfermeil FC vs Olympique Lyon",
+"lg": "France - U19 National",
+"pick": "Draw",
+"odds": 3.5,
+"why": "two weak sides (won 30% / 30% of last 10), draw 20% / 50%, 2.8 goals a game",
+"ts": 1795962600.0,
+"eid": "sr:match:73111558",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73111558|1||2"
+},
+{
+"t": "Sun 15:50",
+"game": "AL Saqer FC vs Al-Orobah",
+"lg": "Saudi Arabia - Division 1",
+"pick": "Draw",
+"odds": 3.25,
+"why": "two weak sides (won 30% / 10% of last 10), draw 30% / 70%, 2.3 goals a game; Flashscore home/away form 35%",
+"ts": 1795963800.0,
+"eid": "sr:match:73206608",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73206608|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "Atletico Saguntino vs UD Vall de Uxo",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 2.95,
+"why": "two weak sides (won 40% / 30% of last 10), draw 30% / 50%, 2.9 goals a game; Flashscore home/away form 25%",
+"ts": 1795968000.0,
+"eid": "sr:match:73579020",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579020|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "CD Tudelano vs Utebo FC",
+"lg": "Spain - Segunda Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "two weak sides (won 20% / 20% of last 10), draw 20% / 40%, 2.8 goals a game; Flashscore home/away form 25%",
+"ts": 1795968000.0,
+"eid": "sr:match:72506862",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72506862|1||2"
+},
+{
+"t": "Sun 17:30",
+"game": "CP Villarrobledo vs CD Illescas",
+"lg": "Spain Amateur - Tercera Federacion, Group 18",
+"pick": "Draw",
+"odds": 2.95,
+"why": "two weak sides (won 40% / 40% of last 10), draw 50% / 20%, 2.2 goals a game; Flashscore home/away form 50%",
+"ts": 1795969800.0,
+"eid": "sr:match:73560468",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73560468|1||2"
+},
+{
+"t": "Sun 17:30",
+"game": "Atalanta BC U23 vs Forli FC",
+"lg": "Italy - Serie C, Group B",
+"pick": "Draw",
+"odds": 3.4,
+"why": "two weak sides (won 30% / 10% of last 10), draw 20% / 50%, 2.3 goals a game; Flashscore home/away form 30%",
+"ts": 1795969800.0,
+"eid": "sr:match:73294118",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73294118|1||2"
+},
+{
+"t": "Sun 18:00",
+"game": "Atletico Porcuna CF vs UD Torre Del Mar",
+"lg": "Spain Amateur - Tercera Federacion, Group 9",
+"pick": "Draw",
+"odds": 3.0,
+"why": "two weak sides (won 20% / 20% of last 10), draw 40% / 30%, 2.3 goals a game; Flashscore home/away form 35%",
+"ts": 1795971600.0,
+"eid": "sr:match:73582948",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73582948|1||2"
+},
+{
+"t": "Sun 18:15",
+"game": "Crevillente Deportivo vs Atzeneta UE",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.2,
+"why": "two weak sides (won 40% / 20% of last 10), draw 40% / 50%, 2.8 goals a game; Flashscore home/away form 25%",
+"ts": 1795972500.0,
+"eid": "sr:match:73579022",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579022|1||2"
+},
+{
+"t": "Sun 19:00",
+"game": "Mouloudia Club of Oujda vs Olympique Club de Safi",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Draw",
+"odds": 2.6,
+"why": "two weak sides (won 30% / 30% of last 10), draw 40% / 40%, 2.3 goals a game; Flashscore home/away form 50%",
+"ts": 1795975200.0,
+"eid": "sr:match:77146782",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77146782|1||2"
+},
+{
+"t": "Sun 19:00",
+"game": "St Andrews FC vs Vittoriosa Stars",
+"lg": "Malta - Challenge League",
+"pick": "Draw",
+"odds": 3.3,
+"why": "two weak sides (won 20% / 10% of last 10), draw 20% / 30%, 2.6 goals a game; Flashscore home/away form 30%",
+"ts": 1795975200.0,
+"eid": "sr:match:74079812",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74079812|1||2"
+},
+{
+"t": "Sun 20:45",
+"game": "Lyon vs Monaco",
+"lg": "France - Ligue 1",
+"pick": "Draw",
+"odds": 3.64,
+"why": "two weak sides (won 40% / 40% of last 10), draw 20% / 40%, 2.5 goals a game; Flashscore home/away form 20%",
+"ts": 1795981500.0,
+"eid": "sr:match:72036320",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72036320|1||2"
+}
+],
+"chance": 0.0
+}
+]
+},
+{
+"when": "Sun 29 Nov 14:20",
 "at": 1795958414,
 "req": {
 "u": "owner-j7k2",
@@ -27922,109 +28138,6 @@
 }
 ],
 "chance": 0.0001
-}
-]
-},
-{
-"when": "Sat 28 Nov 14:35",
-"at": 1795872946,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25quiet",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-11-28"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx0gc7n67wc0"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
-"note": [
-"Only 5 games passed the checks (Sat 28, 508 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 12%."
-],
-"tickets": [
-{
-"code": "SLD8TG",
-"odds": 6.37,
-"legs": [
-{
-"t": "Sat 15:00",
-"game": "VV Sparta Nijkerk vs SC Genemuiden",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices + high-scoring team; SC Genemuiden: Over 2.5 in 6/7 games before, then none in its last 3 (1-0 1-0 0-1); Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 70% / 60%; Flashscore home/away form 70%",
-"ts": 1795874400.0,
-"eid": "sr:match:72595590",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72595590|18|total=2.5|12"
-},
-{
-"t": "Sat 15:00",
-"game": "Clermont Foot Youth vs FC Annecy U19",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices + high-scoring team; Clermont Foot Youth: Over 2.5 in 5/7 games before, then none in its last 3 (1-0 0-1 0-2); Over 2.5 at 1.51: SportyBet's own price gives 62%; teams' last 10 50% / 70%",
-"ts": 1795874400.0,
-"eid": "sr:match:73111586",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111586|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Newington FC vs Glenavon FC",
-"lg": "Northern Ireland - Championship",
-"pick": "Over 2.5",
-"odds": 1.37,
-"why": "Over 2.5 lowest prices + high-scoring team; Newington FC: Over 2.5 in 5/7 games before, then none in its last 3 (1-0 2-0 1-1); Over 2.5 at 1.37: SportyBet's own price gives 69%, 67% of 3 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%",
-"ts": 1795878000.0,
-"eid": "sr:match:72347040",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72347040|18|total=2.5|12"
-},
-{
-"t": "Sat 18:30",
-"game": "FK Partizan Belgrade vs FK Radnicki Nis",
-"lg": "Serbia - Superliga",
-"pick": "Over 2.5",
-"odds": 1.49,
-"why": "Over 2.5 lowest prices + high-scoring team; FK Radnicki Nis: Over 2.5 in 6/7 games before, then none in its last 3 (0-2 1-0 1-0); Over 2.5 at 1.49: SportyBet's own price gives 63%, 75% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%",
-"ts": 1795887000.0,
-"eid": "sr:match:72083154",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72083154|18|total=2.5|12"
-},
-{
-"t": "Sat 19:15",
-"game": "Beitar Jerusalem FC vs Hapoel Jerusalem FC",
-"lg": "Israel - Premier League",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "high-scoring team; Beitar Jerusalem FC: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 1-1 1-0); ; Flashscore home/away form 55%",
-"ts": 1795889700.0,
-"eid": "sr:match:72225438",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72225438|18|total=2.5|12"
-}
-],
-"chance": 0.123
 }
 ]
 }
