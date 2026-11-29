@@ -2,6 +2,240 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "G53BBF",
+"at": 1795943436,
+"when": "Sun 29 Nov 10:10",
+"kind": "rebuild of M039ZM \u2013 safest market per game",
+"odds": 1003.71,
+"status": "open",
+"legs": [
+{
+"t": "Sun 14:00",
+"game": "Qarabag vs Sumgayit FK",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1795957200.0
+},
+{
+"t": "Sun 14:00",
+"game": "FC Luzern vs Lugano",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1795957200.0
+},
+{
+"t": "Sun 14:00",
+"game": "ASC Otelul Galati vs FC Uta Arad",
+"pick": "2nd half Over 0.5",
+"odds": 1.28,
+"ts": 1795957200.0
+},
+{
+"t": "Sun 14:15",
+"game": "Ferencvarosi Budapest vs Zalaegerszeg TE",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"ts": 1795958100.0
+},
+{
+"t": "Sun 14:30",
+"game": "Feyenoord vs Ajax",
+"pick": "Double chance Ajax or draw",
+"odds": 1.64,
+"ts": 1795959000.0
+},
+{
+"t": "Sun 14:30",
+"game": "Marumo Gallants FC vs Richards Bay FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.3,
+"ts": 1795959000.0
+},
+{
+"t": "Sun 15:00",
+"game": "FK Septemvri Sofia vs PFC Levski Sofia",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:00",
+"game": "HNK Gorica vs GNK Dinamo Zagreb",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Manchester United U21 vs Crystal Palace U21",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Modena FC vs Calcio Padova",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1795960800.0
+},
+{
+"t": "Sun 15:05",
+"game": "Fulham vs Bournemouth",
+"pick": "Double chance Bournemouth or draw",
+"odds": 1.43,
+"ts": 1795961100.0
+},
+{
+"t": "Sun 15:30",
+"game": "Freiburg vs RB Leipzig",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1795962600.0
+},
+{
+"t": "Sun 15:30",
+"game": "FK Novi Pazar vs Crvena Zvezda",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"ts": 1795962600.0
+},
+{
+"t": "Sun 16:00",
+"game": "Brighton & Hove Albion U21 vs Southampton U21",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:00",
+"game": "Atromitos Athinon vs Panathinaikos",
+"pick": "Panathinaikos to win (1UP)",
+"odds": 1.27,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:00",
+"game": "Heart of Midlothian FC vs Celtic",
+"pick": "GG (both teams score)",
+"odds": 1.48,
+"ts": 1795964400.0
+},
+{
+"t": "Sun 16:15",
+"game": "RC Deportivo de A Coruna vs Barcelona",
+"pick": "2nd half Over 0.5",
+"odds": 1.12,
+"ts": 1795965300.0
+},
+{
+"t": "Sun 16:30",
+"game": "FC Sion vs Young Boys Bern",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1795966200.0
+},
+{
+"t": "Sun 17:00",
+"game": "Fenerbahce Istanbul vs Erzurumspor FK",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Kristiansund BK",
+"pick": "GG (both teams score)",
+"odds": 1.38,
+"ts": 1795968000.0
+},
+{
+"t": "Sun 18:00",
+"game": "Roma vs Monza",
+"pick": "2nd half Over 0.5",
+"odds": 1.12,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "HNK Hajduk Split vs NK Rudes Zagreb",
+"pick": "2nd half Over 0.5",
+"odds": 1.17,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Pafos FC vs Aris Limassol",
+"pick": "Double chance Aris Limassol or draw",
+"odds": 1.55,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Aris Thessaloniki vs Olympiacos",
+"pick": "1st half Under 2.5",
+"odds": 1.08,
+"ts": 1795971600.0
+},
+{
+"t": "Sun 18:30",
+"game": "Celta vs Villarreal",
+"pick": "2nd half Over 0.5",
+"odds": 1.23,
+"ts": 1795973400.0
+},
+{
+"t": "Sun 18:30",
+"game": "Standard Liege vs Club Brugge",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1795973400.0
+},
+{
+"t": "Sun 19:00",
+"game": "Gil Vicente Barcelos vs Estoril Praia",
+"pick": "2nd half Over 0.5",
+"odds": 1.26,
+"ts": 1795975200.0
+},
+{
+"t": "Sun 19:15",
+"game": "Viking FK vs Vaalerenga IF",
+"pick": "GG (both teams score)",
+"odds": 1.43,
+"ts": 1795976100.0
+},
+{
+"t": "Sun 20:00",
+"game": "NEC Nijmegen vs FC Twente Enschede",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:00",
+"game": "Coritiba FC PR vs CR Flamengo RJ",
+"pick": "CR Flamengo RJ to win (1UP)",
+"odds": 1.35,
+"ts": 1795978800.0
+},
+{
+"t": "Sun 20:45",
+"game": "Como 1907 vs Juventus",
+"pick": "2nd half Over 0.5",
+"odds": 1.24,
+"ts": 1795981500.0
+},
+{
+"t": "Sun 21:00",
+"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
+"pick": "Double chance Kawkab Athletic Club of Marrakech or draw",
+"odds": 1.45,
+"ts": 1795982400.0
+}
+]
+},
+{
 "code": "XQ69G4",
 "at": 1795939894,
 "when": "Sun 29 Nov 09:11",
@@ -88547,420 +88781,6 @@
 "r": "W",
 "sc": "0-3",
 "ht": "0-1"
-}
-]
-},
-{
-"code": "MBKEYV",
-"at": 1794750415,
-"when": "Sun 15 Nov 14:46",
-"kind": "your tracker's best markets",
-"odds": 160176.81,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 15:30",
-"game": "Robres CD vs Illueca CF",
-"pick": "Goal bounds 2-5+",
-"odds": 1.32,
-"ts": 1794753000.0,
-"r": "W",
-"sc": "3-2",
-"ht": "2-1"
-},
-{
-"t": "Sun 15:30",
-"game": "Panthere Sportive vs Victoria United Limbe",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1794753000.0,
-"r": "W",
-"sc": "6-2",
-"ht": "3-0"
-},
-{
-"t": "Sun 16:15",
-"game": "Granada vs Las Palmas",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1794755700.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 16:30",
-"game": "CF Algeciras vs Antequera CF",
-"pick": "Goal bounds 2-5+",
-"odds": 1.34,
-"ts": 1794756600.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:00",
-"game": "Cotillas CD vs CD Algar",
-"pick": "Goal bounds 2-5+",
-"odds": 1.28,
-"ts": 1794758400.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:00",
-"game": "CP Mijas-Las Lagunas vs CD Estepona",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "3-4",
-"ht": "3-2"
-},
-{
-"t": "Sun 17:00",
-"game": "Coruxo FC vs UD Llanera",
-"pick": "Goal bounds 2-5+",
-"odds": 1.28,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "3-1",
-"ht": "2-1"
-},
-{
-"t": "Sun 17:00",
-"game": "Real Balompedica Linense vs RC Portuense",
-"pick": "Goal bounds 2-5+",
-"odds": 1.39,
-"ts": 1794758400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 17:00",
-"game": "SD Gernika Club vs Real Oviedo Vetusta",
-"pick": "Goal bounds 2-5+",
-"odds": 1.37,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 17:00",
-"game": "Tropezon vs CF Vimenor",
-"pick": "Goal bounds 2-5+",
-"odds": 1.34,
-"ts": 1794758400.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 19:30",
-"game": "ZKS Stal Stalowa Wola vs Olimpia Grudziadz",
-"pick": "ZKS Stal Stalowa Wola or GG",
-"odds": 1.24,
-"ts": 1794767400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 20:30",
-"game": "Urena SC vs Barquisimeto SC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1794771000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Sun 20:45",
-"game": "Belgium vs Italy",
-"pick": "Goal bounds 2-5+",
-"odds": 1.2,
-"ts": 1794771900.0,
-"r": "W",
-"sc": "4-1",
-"ht": "3-1"
-},
-{
-"t": "Sun 20:45",
-"game": "France vs Turkiye",
-"pick": "France to win (1UP)",
-"odds": 1.08,
-"ts": 1794771900.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 21:00",
-"game": "Gotham FC vs Kansas City Current",
-"pick": "Goal bounds 2-5+",
-"odds": 1.32,
-"ts": 1794772800.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 23:00",
-"game": "Tampa Bay Sun FC vs Dallas Trinity FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.31,
-"ts": 1794780000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Mon 00:05",
-"game": "CD Suchitepequez vs Antigua GFC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1794783900.0,
-"r": "W",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Mon 02:10",
-"game": "Deportes Quindio vs Real Cartagena FC",
-"pick": "1st half double chance Deportes Quindio or draw",
-"odds": 1.23,
-"ts": 1794791400.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Mon 16:00",
-"game": "Kazakhstan vs Slovakia",
-"pick": "Goal bounds 2-5+",
-"odds": 1.28,
-"ts": 1794841200.0
-},
-{
-"t": "Mon 20:00",
-"game": "Guyana vs Puerto Rico",
-"pick": "Goal bounds 2-5+",
-"odds": 1.21,
-"ts": 1794855600.0
-},
-{
-"t": "Tue 20:00",
-"game": "Rwanda vs Mali",
-"pick": "1st half double chance Rwanda or draw",
-"odds": 1.52,
-"ts": 1794942000.0
-},
-{
-"t": "Tue 20:45",
-"game": "Bosnia & Herzegovina vs Romania",
-"pick": "1st half double chance Bosnia & Herzegovina or draw",
-"odds": 1.22,
-"ts": 1794944700.0
-},
-{
-"t": "Tue 20:45",
-"game": "Ukraine vs Georgia",
-"pick": "1st half double chance Ukraine or draw",
-"odds": 1.26,
-"ts": 1794944700.0
-},
-{
-"t": "Wed 02:30",
-"game": "America de Cali vs Internacional de Bogota.",
-"pick": "Goal bounds 2-5+",
-"odds": 1.33,
-"ts": 1794965400.0
-},
-{
-"t": "Wed 20:30",
-"game": "Club Deportiva Minera vs FC Cartagena",
-"pick": "1st half double chance Club Deportiva Minera or draw",
-"odds": 1.38,
-"ts": 1795030200.0
-},
-{
-"t": "Thu 20:45",
-"game": "Amiens vs SM Caen",
-"pick": "Goal bounds 2-5+",
-"odds": 1.28,
-"ts": 1795117500.0
-},
-{
-"t": "Thu 23:30",
-"game": "EC Vitoria BA vs Red Bull Bragantino SP",
-"pick": "Goal bounds 2-5+",
-"odds": 1.24,
-"ts": 1795127400.0
-},
-{
-"t": "Fri 18:30",
-"game": "Rapid Wien II vs Blau-Weiss Linz",
-"pick": "Blau-Weiss Linz to win (1UP)",
-"odds": 1.21,
-"ts": 1795195800.0
-},
-{
-"t": "Fri 20:30",
-"game": "Inverness Caledonian Thistle FC vs Ayr United FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.26,
-"ts": 1795203000.0
-},
-{
-"t": "Sat 00:00",
-"game": "Velez Sarsfield vs CA Belgrano de Cordoba",
-"pick": "1st half double chance Velez Sarsfield or draw",
-"odds": 1.22,
-"ts": 1795215600.0
-},
-{
-"t": "Sat 05:00",
-"game": "Auckland FC vs Melbourne Victory FC",
-"pick": "1st half double chance Auckland FC or draw",
-"odds": 1.33,
-"ts": 1795233600.0
-},
-{
-"t": "Sat 06:00",
-"game": "FC Ska-Khabarovsk vs SK Rotor Volgograd",
-"pick": "1st half double chance FC Ska-Khabarovsk or draw",
-"odds": 1.35,
-"ts": 1795237200.0
-},
-{
-"t": "Sat 08:30",
-"game": "Seongnam Ilhwa vs Yongin FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.29,
-"ts": 1795246200.0
-},
-{
-"t": "Sat 09:40",
-"game": "Brisbane Roar FC vs Sydney FC",
-"pick": "Brisbane Roar FC or GG",
-"odds": 1.26,
-"ts": 1795250400.0
-},
-{
-"t": "Sat 10:00",
-"game": "SC Popesti Leordeni vs CSC 1599 Selimbar",
-"pick": "SC Popesti Leordeni to win (1UP)",
-"odds": 1.28,
-"ts": 1795251600.0
-},
-{
-"t": "Sat 11:00",
-"game": "FC Orenburg vs FC Baltika Kaliningrad",
-"pick": "1st half double chance FC Orenburg or draw",
-"odds": 1.32,
-"ts": 1795255200.0
-},
-{
-"t": "Sat 13:30",
-"game": "Southampton vs Derby County",
-"pick": "Southampton to win (1UP)",
-"odds": 1.22,
-"ts": 1795264200.0
-},
-{
-"t": "Sat 15:00",
-"game": "Sampdoria Genoa vs Benevento Calcio",
-"pick": "Goal bounds 2-5+",
-"odds": 1.31,
-"ts": 1795269600.0
-},
-{
-"t": "Sat 15:00",
-"game": "SK Sigma Olomouc vs Slavia Prague",
-"pick": "Goal bounds 2-5+",
-"odds": 1.21,
-"ts": 1795269600.0
-},
-{
-"t": "Sat 16:00",
-"game": "Aston Villa vs Sunderland AFC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.23,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Burton Albion vs Luton",
-"pick": "Goal bounds 2-5+",
-"odds": 1.19,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Farnborough FC vs Salisbury FC",
-"pick": "Salisbury FC to win (1UP)",
-"odds": 1.32,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Tonbridge Angels vs Weston-super-Mare",
-"pick": "Tonbridge Angels or GG",
-"odds": 1.24,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Truro City vs Hemel Hempstead Town",
-"pick": "Truro City to win (1UP)",
-"odds": 1.24,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Sutton United vs Boston United FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.21,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:00",
-"game": "Queens Park FC vs Livingston FC",
-"pick": "Goal bounds 2-5+",
-"odds": 1.23,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 18:00",
-"game": "FK Radnicki 1923 Kragujevac vs Cukaricki",
-"pick": "Goal bounds 2-5+",
-"odds": 1.27,
-"ts": 1795280400.0
-},
-{
-"t": "Sat 18:30",
-"game": "Montrose FC vs Alloa Athletic FC",
-"pick": "1st half double chance Montrose FC or draw",
-"odds": 1.29,
-"ts": 1795282200.0
-},
-{
-"t": "Sat 20:30",
-"game": "FC St. Pauli vs Bochum",
-"pick": "Goal bounds 2-5+",
-"odds": 1.2,
-"ts": 1795289400.0
-},
-{
-"t": "Sat 20:45",
-"game": "Lens vs Toulouse",
-"pick": "Goal bounds 2-5+",
-"odds": 1.18,
-"ts": 1795290300.0
 }
 ]
 }
