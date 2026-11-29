@@ -247,14 +247,17 @@
 "when": "Sat 28 Nov 23:31",
 "kind": "goal-fest teams (season data)",
 "odds": 27.82,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 00:00",
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Over 2.5",
 "odds": 1.31,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 02:00",
@@ -980,7 +983,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Auckland City FC to win (1UP)",
 "odds": 1.12,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "W",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 07:00",
@@ -2199,7 +2205,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Auckland City FC to win (1UP)",
 "odds": 1.12,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "W",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 00:00",
@@ -3555,7 +3564,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Auckland City FC to win (1UP)",
 "odds": 1.12,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "W",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 00:00",
@@ -4202,7 +4214,10 @@
 "game": "Colo-Colo vs Deportes La Serena",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.55,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "W",
+"sc": "2-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:30",
@@ -4559,7 +4574,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.31,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 02:00",
@@ -5916,7 +5934,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.31,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 00:30",
@@ -5940,7 +5961,10 @@
 "game": "Colo-Colo vs Deportes La Serena",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.55,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "W",
+"sc": "2-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 01:00",
@@ -6530,7 +6554,10 @@
 "game": "Colo-Colo vs Deportes La Serena",
 "pick": "Over 2.5",
 "odds": 1.55,
-"ts": 1795908600.0
+"ts": 1795908600.0,
+"r": "W",
+"sc": "2-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 02:00",
@@ -7429,7 +7456,7 @@
 "when": "Sat 28 Nov 18:18",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1033.62,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 18:45",
@@ -7486,7 +7513,10 @@
 "game": "Auckland FC Reserves vs Auckland City FC",
 "pick": "Over 2.5",
 "odds": 1.31,
-"ts": 1795906800.0
+"ts": 1795906800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 00:30",
