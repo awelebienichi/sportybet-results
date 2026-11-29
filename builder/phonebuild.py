@@ -162,6 +162,12 @@ def h1_goals(H, A):
     avg = lambda L: sum(m["h1f"] + m["h1a"] for m in L) / len(L)
     return (avg(H1) + avg(A1)) / 2
 
+def goals_avg(H, A):
+    """the two teams' games' average total goals over their last 10. 29 Nov, 122,157 replayed games: Under 3.5 came true 70.5% overall,
+    78.9% when this is under 2.4, 80.6% under 2.2, 82.4% under 2.0, 84.4% under 1.8"""
+    avg = lambda L: sum(m["gf"] + m["ga"] for m in L) / len(L)
+    return (avg(H) + avg(A)) / 2 if H and A else 99
+
 def exp_goals(H, A):
     """expected match goals: each team's scoring against the other's conceding, over their last 10"""
     gf = lambda L: sum(m["gf"] for m in L) / len(L); ga = lambda L: sum(m["ga"] for m in L) / len(L)
@@ -516,6 +522,7 @@ def safe_enough(k, g, LX, rate, odds):
         mx = min(mx, U35_MAX)
         H_, A_ = LX.get(g["hid"], []), LX.get(g["aid"], [])
         if len(H_) < 6 or len(A_) < 6 or exp_goals(H_, A_) >= U35_EXP: return False   # no Under 3.5 between teams that score a lot
+        if goals_avg(H_, A_) >= 2.0 + 2 * ST["L"]: return False                         # teams that hardly score only (29 Nov)
         if min(g["x"].get("1", 99), g["x"].get("3", 99)) < U35_FAV: return False       # nor with a strong favourite (blowouts)
     if k == "o25": mx = min(mx, O25_MAX.get(round(ST["L"], 1), 1.60))
     if odds > mx or rate < bar(k): return False
@@ -827,7 +834,7 @@ def rebuild(req):
             elif k == "h1dc_x2" or (k == "h1u25" and (min(xh, xa) < U35_FAV or h1_goals(LX[g["hid"]], LX[g["aid"]]) >= .8 + ST["L"])): continue     # same rules as safe_enough
             elif k in ("dc_1x", "dc_x2", "h1dc_1x") and od > 1.40: continue           # double chance at most 1.40 (29 Nov); side_ok keeps it on the favourite
             elif k == "u35":
-                if od > U35_MAX or exp_goals(LX[g["hid"]], LX[g["aid"]]) >= U35_EXP or min(xh, xa) < U35_FAV: continue
+                if od > U35_MAX or exp_goals(LX[g["hid"]], LX[g["aid"]]) >= U35_EXP or min(xh, xa) < U35_FAV or goals_avg(LX[g["hid"]], LX[g["aid"]]) >= 2.0 + 2 * ST["L"]: continue
             elif k == "o25":
                 if od > O25_MAX.get(round(ST["L"], 1), 1.60): continue
                 pb = 1 / (od * 1.06)                                              # price-led: hot Over 2.5 runs did worse than the odds
@@ -1044,7 +1051,7 @@ def pick_season(G, LX, kind, want):
             if low:
                 u35 = (f(H, lambda m: m["gf"] + m["ga"] <= 3) + f(A, lambda m: m["gf"] + m["ga"] <= 3)) / 2
                 u25 = (f(H, lambda m: m["gf"] + m["ga"] <= 2) + f(A, lambda m: m["gf"] + m["ga"] <= 2)) / 2
-                if exp_goals(H, A) < U35_EXP and min(g["x"].get("1", 99), g["x"].get("3", 99)) >= U35_FAV:     # same Under 3.5 rules as the other builders
+                if exp_goals(H, A) < U35_EXP and goals_avg(H, A) < 2.0 + 2 * L and min(g["x"].get("1", 99), g["x"].get("3", 99)) >= U35_FAV:     # same Under 3.5 rules as the other builders
                     C.append((g, "18", "total=3.5", "13", "Under 3.5", u35, f"season: {h['gpg']:.1f} and {a['gpg']:.1f} goals a game"))
                 if g2 <= 2.0 + L * 3: C.append((g, "18", "total=2.5", "13", "Under 2.5", u25, f"season: {h['gpg']:.1f} and {a['gpg']:.1f} goals a game"))
             # 25 Nov test (85,335 games): both teams drawing 40%+ of their season AND both teams' games averaging 2.2 goals or less ->
