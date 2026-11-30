@@ -1,5 +1,276 @@
 [
 {
+"when": "Mon 30 Nov 16:59",
+"at": 1796054384,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-11-30"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx3gegblcgjg"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"Only 17 games passed the checks (Mon 30, 46 games on SportyBet), so this ticket has 17 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 17 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "QJNG2W",
+"odds": 434.21,
+"legs": [
+{
+"t": "Mon 17:30",
+"game": "Etihad AL Gharafa vs AL Waab",
+"lg": "Qatar - 2. Division",
+"pick": "Over 2.5",
+"odds": 1.39,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%; teams' last 10 57% / 10%; Flashscore home/away form 65%",
+"ts": 1796056200.0,
+"eid": "sr:match:74289552",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74289552|18|total=2.5|12"
+},
+{
+"t": "Mon 18:00",
+"game": "Hapoel Rishon Lezion FC vs Ironi Modiin",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.49,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.49: SportyBet's own price gives 63%, 50% of 4 meetings; teams' last 10 80% / 90%; Flashscore home/away form 65%",
+"ts": 1796058000.0,
+"eid": "sr:match:75661188",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75661188|18|total=2.5|12"
+},
+{
+"t": "Mon 18:00",
+"game": "Hapoel Ra`anana FC vs FC Ashdod",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 62% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 60%",
+"ts": 1796058000.0,
+"eid": "sr:match:75661186",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75661186|18|total=2.5|12"
+},
+{
+"t": "Mon 18:30",
+"game": "Lecce vs Atalanta",
+"lg": "Italy - Serie A",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.53: SportyBet's own price gives 62%, 62% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 55%, footybets 84%, FotMob: 3.4 goals a game",
+"ts": 1796059800.0,
+"eid": "sr:match:71945434",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71945434|18|total=2.5|12"
+},
+{
+"t": "Mon 18:30",
+"game": "Sporting CP vs Portimonense",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.59: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 60% / 50%; Flashscore home/away form 55%",
+"ts": 1796059800.0,
+"eid": "sr:match:72962398",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72962398|18|total=2.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Odense Boldklub vs Nordsjaelland",
+"lg": "Denmark - Superliga",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%, footybets 82%",
+"ts": 1796061600.0,
+"eid": "sr:match:71925114",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71925114|18|total=2.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Maccabi Netanya FC vs Hapoel Be`er Sheva FC",
+"lg": "Israel - Premier League",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 40% / 60%; Flashscore home/away form 55%",
+"ts": 1796061600.0,
+"eid": "sr:match:72225434",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72225434|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Jeugd Royal Francs Borains  vs RFC Liege",
+"lg": "Belgium - U21 Pro League",
+"pick": "Over 2.5",
+"odds": 1.17,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.17: SportyBet's own price gives 81%, 100% of 4 meetings; teams' last 10 80% / 80%; Flashscore home/away form 90%, season: 4.4 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:77147348",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77147348|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Everton U21 vs Leeds United U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 50% of 4 meetings; teams' last 10 50% / 90%; Flashscore home/away form 75%, FotMob: 3.6 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603224",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603224|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Bournemouth U21 vs Reading U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 90% / 60%; Flashscore home/away form 90%, FotMob: 3.7 goals a game, season: 3.7 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603220",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603220|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Leicester City U21 vs Aston Villa U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 5 meetings; teams' last 10 70% / 80%; Flashscore home/away form 75%, FotMob: 3.5 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603226",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603226|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Blackburn Rovers U21 vs Arsenal U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%, 88% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 85%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603178",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603178|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Wolverhampton Wanderers U21 vs Middlesbrough U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.41: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 70%",
+"ts": 1796065200.0,
+"eid": "sr:match:73603234",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603234|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Newcastle United U21 vs Brentford U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.42: SportyBet's own price gives 66%; teams' last 10 60% / 80%; Flashscore home/away form 70%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603230",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603230|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "England vs Belgium",
+"lg": "International Youth - U23 Friendly Games, Women",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%; teams' last 10 40% / 50%",
+"ts": 1796065200.0,
+"eid": "sr:match:77158238",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77158238|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Scotland vs France",
+"lg": "International Youth - U23 Friendly Games, Women",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 80% / 60%",
+"ts": 1796065200.0,
+"eid": "sr:match:77158334",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77158334|18|total=2.5|12"
+},
+{
+"t": "Mon 20:45",
+"game": "Carshalton Athletic FC vs AFC Whyteleafe",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 80% / 60%; Flashscore home/away form 55%, FotMob: 3.5 goals a game",
+"ts": 1796067900.0,
+"eid": "sr:match:73026030",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026030|18|total=2.5|12"
+}
+],
+"chance": 0.001
+}
+]
+},
+{
 "when": "Mon 30 Nov 16:58",
 "at": 1796054334,
 "req": {
@@ -23390,108 +23661,6 @@
 }
 ],
 "chance": 0.2681
-}
-]
-},
-{
-"when": "Sun 29 Nov 16:31",
-"at": 1795966281,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1zxxrr00mh"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"Chance all 5 legs win: about 18%."
-],
-"tickets": [
-{
-"code": "MRTETA",
-"odds": 4.3,
-"legs": [
-{
-"t": "Fri 18:00",
-"game": "Galatasaray Istanbul vs Caykur Rizespor",
-"lg": "Turkiye - Super Lig",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.34: SportyBet's own price gives 70%, 88% of 8 meetings; teams' last 10 70% / 70%",
-"ts": 1796403600.0,
-"eid": "sr:match:72723370",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72723370|18|total=2.5|12"
-},
-{
-"t": "Fri 18:30",
-"game": "FC Liefering vs SKU Amstetten",
-"lg": "Austria - 2. Liga",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.40: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 100% / 50%; FotMob: 3.5 goals a game",
-"ts": 1796405400.0,
-"eid": "sr:match:72440804",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72440804|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "RKC Waalwijk vs Jong AZ Alkmaar",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%, 83% of 6 meetings; teams' last 10 50% / 80%; FotMob: 3.8 goals a game, season: 3.8 goals a game",
-"ts": 1796410800.0,
-"eid": "sr:match:72044878",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044878|18|total=2.5|12"
-},
-{
-"t": "Fri 20:15",
-"game": "FC Stade Nyonnais vs SC Kriens",
-"lg": "Switzerland - Challenge League",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 80% / 50%",
-"ts": 1796411700.0,
-"eid": "sr:match:72176668",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72176668|18|total=2.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%, 100% of 5 meetings; teams' last 10 70% / 50%; Vitibet tip 4-1",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513346|18|total=2.5|12"
-}
-],
-"chance": 0.1824
 }
 ]
 }
