@@ -1,5 +1,70 @@
 [
 {
+"when": "Mon 30 Nov 20:48",
+"at": 1796068117,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "u25",
+"legs": 2,
+"tickets": 7,
+"days": [
+"2026-11-30",
+"2026-12-01",
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 2,
+"per_day_map": {
+"2026-11-30": 2,
+"2026-12-01": 2,
+"2026-12-02": 2,
+"2026-12-03": 2,
+"2026-12-04": 2,
+"2026-12-05": 2,
+"2026-12-06": 2
+},
+"rid": "mx3ojqr0j88h"
+},
+"ok": true,
+"kind": "Under 2.5 (low-scoring leagues)",
+"note": [
+"Games per day as you set them across all 1 ticket(s): Tue 1/2.",
+"Your day numbers add up to 2 games (you asked for 14 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
+"Under 2.5 has been the weakest market in your tracker.",
+"Chance all 1 legs win: about 67%."
+],
+"tickets": [
+{
+"code": "S3WKFR",
+"odds": 1.43,
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Olympique Akbou vs CR Temouchent",
+"lg": "Algeria - Ligue 1",
+"pick": "Under 2.5",
+"odds": 1.43,
+"why": "Under 2.5 in 70% / 90% of the teams' last 10, league avg 1.7 goals; Flashscore home/away form 65%, footybets 83%, FotMob: 1.7 goals a game, Vitibet tip 1-0",
+"ts": 1796130000.0,
+"eid": "sr:match:75049130",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "75049130|18|total=2.5|13"
+}
+],
+"chance": 0.666
+}
+]
+},
+{
 "when": "Mon 30 Nov 20:00",
 "at": 1796065208,
 "req": {
@@ -20540,314 +20605,6 @@
 }
 ],
 "chance": 0.2245
-}
-]
-},
-{
-"when": "Sun 29 Nov 21:19",
-"at": 1795983584,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-11-29",
-"2026-11-30",
-"2026-12-01",
-"2026-12-02",
-"2026-12-03",
-"2026-12-04",
-"2026-12-05"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"h1u25"
-],
-"rid": "mx2a8m54j64y"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 19 games passed the checks (Sun 29, Mon 30, Tue 01, Wed 02, Thu 03, Fri 04, Sat 05, 598 games on SportyBet), so this ticket has 19 legs instead of 40. Tick more days or use 'Relaxed' for more.",
-"Chance all 19 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "RYKYQ0",
-"odds": 6.66,
-"legs": [
-{
-"t": "Sun 22:00",
-"game": "Deportes Concepcion vs Universidad de Chile",
-"lg": "Chile - Primera Division",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 90% from both teams' last 10 and 6 meetings",
-"ts": 1795986000.0,
-"eid": "sr:match:67682136",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "67682136|68|total=2.5|13"
-},
-{
-"t": "Mon 19:00",
-"game": "Maccabi Netanya FC vs Hapoel Be`er Sheva FC",
-"lg": "Israel - Premier League",
-"pick": "1st half Under 2.5",
-"odds": 1.16,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796061600.0,
-"eid": "sr:match:72225434",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72225434|68|total=2.5|13"
-},
-{
-"t": "Wed 18:00",
-"game": "AE Kifisia FC vs AE Larissa FC",
-"lg": "Greece - Greece Cup",
-"pick": "1st half Under 2.5",
-"odds": 1.07,
-"why": "stats rate 95% from both teams' last 10 and 7 meetings",
-"ts": 1796230800.0,
-"eid": "sr:match:74069158",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74069158|68|total=2.5|13"
-},
-{
-"t": "Thu 15:45",
-"game": "Al-Taawoun FC vs Abha Club",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796309100.0,
-"eid": "sr:match:76638892",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "76638892|68|total=2.5|13"
-},
-{
-"t": "Thu 21:00",
-"game": "Tottenham vs Fulham",
-"lg": "England - Premier League",
-"pick": "1st half Under 2.5",
-"odds": 1.14,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796328000.0,
-"eid": "sr:match:72221454",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72221454|68|total=2.5|13"
-},
-{
-"t": "Fri 17:30",
-"game": "Aluminij Kidricevo vs Mura Murska Sobota",
-"lg": "Slovenia - PrvaLiga",
-"pick": "1st half Under 2.5",
-"odds": 1.08,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796401800.0,
-"eid": "sr:match:72278566",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72278566|68|total=2.5|13"
-},
-{
-"t": "Fri 19:00",
-"game": "Aarhus Fremad vs AB Gladsaxe",
-"lg": "Denmark - 1. Division",
-"pick": "1st half Under 2.5",
-"odds": 1.11,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796407200.0,
-"eid": "sr:match:72044434",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72044434|68|total=2.5|13"
-},
-{
-"t": "Fri 20:00",
-"game": "US Boulogne vs Pau FC",
-"lg": "France - Ligue 2",
-"pick": "1st half Under 2.5",
-"odds": 1.08,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796410800.0,
-"eid": "sr:match:72037472",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72037472|68|total=2.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Blaublitz Akita",
-"lg": "Japan - J2 League",
-"pick": "1st half Under 2.5",
-"odds": 1.06,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796446800.0,
-"eid": "sr:match:72151440",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72151440|68|total=2.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Tokushima Vortis vs Jubilo Iwata",
-"lg": "Japan - J2 League",
-"pick": "1st half Under 2.5",
-"odds": 1.07,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796446800.0,
-"eid": "sr:match:72151442",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72151442|68|total=2.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Yokohama FC vs Vanraure Hachinohe FC",
-"lg": "Japan - J2 League",
-"pick": "1st half Under 2.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 5 meetings",
-"ts": 1796446800.0,
-"eid": "sr:match:72151434",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72151434|68|total=2.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Gimcheon Sangmu FC vs FC Pohang Steelers",
-"lg": "Republic of Korea - K-League 1",
-"pick": "1st half Under 2.5",
-"odds": 1.08,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796446800.0,
-"eid": "sr:match:76045188",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "76045188|68|total=2.5|13"
-},
-{
-"t": "Sat 07:00",
-"game": "V-Varen Nagasaki vs Shimizu S-Pulse",
-"lg": "Japan - J1 League",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796450400.0,
-"eid": "sr:match:72149952",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72149952|68|total=2.5|13"
-},
-{
-"t": "Sat 07:00",
-"game": "Cerezo Osaka vs Mito Hollyhock",
-"lg": "Japan - J1 League",
-"pick": "1st half Under 2.5",
-"odds": 1.13,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796450400.0,
-"eid": "sr:match:72149948",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72149948|68|total=2.5|13"
-},
-{
-"t": "Sat 12:30",
-"game": "FC Goa vs Mumbai City",
-"lg": "India - Indian Super League",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796470200.0,
-"eid": "sr:match:75110536",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75110536|68|total=2.5|13"
-},
-{
-"t": "Sat 13:00",
-"game": "Java United FC vs Psim Yogyakarta",
-"lg": "Indonesia - Super League",
-"pick": "1st half Under 2.5",
-"odds": 1.13,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1796472000.0,
-"eid": "sr:match:73576770",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73576770|68|total=2.5|13"
-},
-{
-"t": "Sat 15:30",
-"game": "Union Berlin vs Hamburger SV",
-"lg": "Germany - Bundesliga",
-"pick": "1st half Under 2.5",
-"odds": 1.14,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings",
-"ts": 1796481000.0,
-"eid": "sr:match:72513358",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72513358|68|total=2.5|13"
-},
-{
-"t": "Sat 15:30",
-"game": "Unia Skierniewice vs LKS Lodz",
-"lg": "Poland - 1. Liga",
-"pick": "1st half Under 2.5",
-"odds": 1.14,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796481000.0,
-"eid": "sr:match:72230920",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72230920|68|total=2.5|13"
-},
-{
-"t": "Sat 16:00",
-"game": "Exeter City vs Stevenage FC",
-"lg": "England - FA Cup",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796482800.0,
-"eid": "sr:match:76511414",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "76511414|68|total=2.5|13"
-}
-],
-"chance": 0.0595
 }
 ]
 }
