@@ -1,5 +1,125 @@
 [
 {
+"when": "Mon 30 Nov 14:34",
+"at": 1796045651,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "mix",
+"legs": 20,
+"tickets": 5,
+"days": [
+"2026-11-30"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mx3b754pdwmc"
+},
+"ok": true,
+"kind": "safest market per game",
+"note": [
+"Only 6 games passed the checks (Mon 30, 53 games on SportyBet), so this ticket has 6 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Only 6 games qualified, enough for 1 ticket(s) of 6 with no game repeated (you asked for 5).",
+"20 game(s) from your last build were skipped, so these tickets have fresh games.",
+"Chance all 6 legs win: about 17%."
+],
+"tickets": [
+{
+"code": "L4RC3H",
+"odds": 4.5,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Bournemouth U21 vs Reading U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "GG (both teams score)",
+"odds": 1.3,
+"why": "stats rate 80% from both teams' last 10; Flashscore home/away form 85%",
+"ts": 1796065200.0,
+"eid": "sr:match:73603220",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73603220|29||74"
+},
+{
+"t": "Mon 20:00",
+"game": "Everton U21 vs Leeds United U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "GG (both teams score)",
+"odds": 1.28,
+"why": "stats rate 78% from both teams' last 10 and 4 meetings; Flashscore home/away form 85%",
+"ts": 1796065200.0,
+"eid": "sr:match:73603224",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73603224|29||74"
+},
+{
+"t": "Mon 20:00",
+"game": "Blackburn Rovers U21 vs Arsenal U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "GG (both teams score)",
+"odds": 1.3,
+"why": "stats rate 78% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%",
+"ts": 1796065200.0,
+"eid": "sr:match:73603178",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73603178|29||74"
+},
+{
+"t": "Mon 20:45",
+"game": "Cagliari vs AC Milan",
+"lg": "Italy - Serie A",
+"pick": "2nd half Over 0.5",
+"odds": 1.26,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796067900.0,
+"eid": "sr:match:71945426",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71945426|90|total=0.5|12"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Getafe",
+"lg": "Spain - LaLiga",
+"pick": "Espanyol or GG",
+"odds": 1.28,
+"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
+"ts": 1796068800.0,
+"eid": "sr:match:72478734",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "72478734|860||74"
+},
+{
+"t": "Mon 21:00",
+"game": "Ittihad Tanger vs Hassania Union Sport Agadir",
+"lg": "Morocco - Botola Pro D1",
+"pick": "2nd half Over 0.5",
+"odds": 1.29,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796068800.0,
+"eid": "sr:match:77114600",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77114600|90|total=0.5|12"
+}
+],
+"chance": 0.1658
+}
+]
+},
+{
 "when": "Mon 30 Nov 14:32",
 "at": 1796045533,
 "req": {
@@ -23018,109 +23138,6 @@
 }
 ],
 "chance": 0.2079
-}
-]
-},
-{
-"when": "Sun 29 Nov 16:26",
-"at": 1795966012,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-11-30"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1zsa83qspu"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 5 legs win: about 21%."
-],
-"tickets": [
-{
-"code": "RBKJUJ",
-"odds": 3.65,
-"legs": [
-{
-"t": "Mon 00:15",
-"game": "Argentina vs Germany",
-"lg": "International - Int. Friendly Games W",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 40% / 60%; Flashscore home/away form 65%",
-"ts": 1795994100.0,
-"eid": "sr:match:76298846",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76298846|18|total=2.5|12"
-},
-{
-"t": "Mon 15:00",
-"game": "Swansea City U21 vs Millwall U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.29: SportyBet's own price gives 73%, 88% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 60%",
-"ts": 1796047200.0,
-"eid": "sr:match:73601850",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73601850|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jeugd Royal Francs Borains  vs RFC Liege",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.26: SportyBet's own price gives 75%, 100% of 4 meetings; teams' last 10 80% / 80%; Flashscore home/away form 90%, season: 4.4 goals a game",
-"ts": 1796065200.0,
-"eid": "sr:match:77147348",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77147348|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Blackburn Rovers U21 vs Arsenal U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%, 88% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 85%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
-"ts": 1796065200.0,
-"eid": "sr:match:73603178",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603178|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Bournemouth U21 vs Reading U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 90% / 60%; Flashscore home/away form 90%, FotMob: 3.7 goals a game, season: 3.7 goals a game",
-"ts": 1796065200.0,
-"eid": "sr:match:73603220",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603220|18|total=2.5|12"
-}
-],
-"chance": 0.2145
 }
 ]
 }
