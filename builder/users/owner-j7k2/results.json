@@ -721,7 +721,7 @@
 "when": "Mon 30 Nov 14:15",
 "kind": "rebuild of KE96R2 \u2013 tracker's best markets",
 "odds": 510.01,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 15:00",
@@ -795,7 +795,10 @@
 "game": "Goztepe Izmir vs Trabzonspor",
 "pick": "Goal bounds 2-5+",
 "odds": 1.18,
-"ts": 1796054400.0
+"ts": 1796054400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 17:00",
@@ -1076,7 +1079,10 @@
 "game": "Goztepe Izmir vs Trabzonspor",
 "pick": "Double chance Trabzonspor or draw",
 "odds": 1.31,
-"ts": 1796054400.0
+"ts": 1796054400.0,
+"r": "W",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 17:35",
