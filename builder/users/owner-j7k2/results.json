@@ -2,6 +2,114 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "RLS0K5",
+"at": 1796064720,
+"when": "Mon 30 Nov 19:52",
+"kind": "combined NASRXT + UTPA44 + S4HC6D + H9FQH2 + JT1ZF0 + KR9S9C + G53YSE",
+"odds": 15.83,
+"status": "open",
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Cardiff City U21 vs Colchester United U21",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.2,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Almere City FC vs VVSB Noordwijkerhout",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.12,
+"ts": 1796151600.0
+},
+{
+"t": "Wed 21:00",
+"game": "Arosa SC vs Celta",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796241600.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796257800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"ts": 1796320800.0
+},
+{
+"t": "Fri 19:00",
+"game": "Molde vs Viking FK",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.26,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 10:00",
+"game": "ACSM Resita vs CS Dinamo Bucuresti",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.25,
+"ts": 1796461200.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Vaduz vs Young Boys Bern",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.19,
+"ts": 1796500800.0
+},
+{
+"t": "Sun 16:45",
+"game": "FC Den Bosch vs Jong Ajax Amsterdam",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796572800.0
+}
+]
+},
+{
 "code": "G53YSE",
 "at": 1796064648,
 "when": "Mon 30 Nov 19:50",
@@ -77482,64 +77590,6 @@
 "pick": "Deportivo Mixco to score in 1st half",
 "odds": 1.52,
 "ts": 1795294800.0
-}
-]
-},
-{
-"code": "QNTX9E",
-"at": 1795204723,
-"when": "Fri 20 Nov 20:58",
-"kind": "your chosen markets",
-"odds": 6.8,
-"status": "open",
-"legs": [
-{
-"t": "Sat 10:00",
-"game": "SC Popesti Leordeni vs CSC 1599 Selimbar",
-"pick": "SC Popesti Leordeni to win",
-"odds": 1.56,
-"ts": 1795251600.0,
-"r": "W",
-"sc": "5-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 13:15",
-"game": "Nejmeh SC vs AL Mabarrah",
-"pick": "Nejmeh SC to win",
-"odds": 1.2,
-"ts": 1795263300.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Galatasaray Istanbul vs Samsunspor",
-"pick": "Galatasaray Istanbul to win",
-"odds": 1.26,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 14:00",
-"game": "Bicskei Tc vs FC Tatabanya",
-"pick": "FC Tatabanya to win",
-"odds": 1.47,
-"ts": 1795266000.0
-},
-{
-"t": "Sat 16:00",
-"game": "Plymouth Parkway vs Malvern Town",
-"pick": "Plymouth Parkway to win",
-"odds": 1.41,
-"ts": 1795273200.0
-},
-{
-"t": "Sat 16:30",
-"game": "Real Zaragoza vs CF Rayo Majadahonda",
-"pick": "Real Zaragoza to win",
-"odds": 1.39,
-"ts": 1795275000.0
 }
 ]
 }
