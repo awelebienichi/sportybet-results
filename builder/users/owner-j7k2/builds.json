@@ -1,5 +1,59 @@
 [
 {
+"when": "Mon 30 Nov 14:21",
+"at": 1796044910,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 15,
+"tickets": 2,
+"days": [
+"2026-11-30"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 15,
+"per_day_map": {
+"2026-11-30": 15
+},
+"fresh": true,
+"rid": "mx3ardfy7ak5"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"Games per day as you set them across all 1 ticket(s): Mon 1/15.",
+"Your day numbers add up to 15 games (you asked for 30 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
+"52 game(s) already on your earlier tickets (not started yet) were skipped, so this ticket has fresh games.",
+"Chance all 1 legs win: about 60%."
+],
+"tickets": [
+{
+"code": "JDDDSY",
+"odds": 1.6,
+"legs": [
+{
+"t": "Mon 17:00",
+"game": "AL Tadamun Buri vs AL Bahrain",
+"lg": "Bahrain - First Division",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 62% of 8 meetings; teams' last 10 60% / 70%",
+"ts": 1796054400.0,
+"eid": "sr:match:76938336",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76938336|18|total=2.5|12"
+}
+],
+"chance": 0.5952
+}
+]
+},
+{
 "when": "Mon 30 Nov 14:19",
 "at": 1796044763,
 "req": {
@@ -23508,179 +23562,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Sun 29 Nov 16:16",
-"at": 1795965385,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-03"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1zer7jcmo3"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 10 legs win: about 2%."
-],
-"tickets": [
-{
-"code": "XHFNM9",
-"odds": 30.17,
-"legs": [
-{
-"t": "Thu 01:00",
-"game": "New England Revolution vs Philadelphia Union",
-"lg": "USA - MLS",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 60% / 60%",
-"ts": 1796256000.0,
-"eid": "sr:match:77287410",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77287410|18|total=2.5|12"
-},
-{
-"t": "Thu 01:30",
-"game": "CR Flamengo RJ vs Chapecoense SC",
-"lg": "Brazil - Brasileiro Serie A",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 62% of 8 meetings; teams' last 10 70% / 70%; Vitibet tip 3-1",
-"ts": 1796257800.0,
-"eid": "sr:match:66887218",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "66887218|18|total=2.5|12"
-},
-{
-"t": "Thu 01:30",
-"game": "SE Palmeiras SP vs Coritiba FC PR",
-"lg": "Brazil - Brasileiro Serie A",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 50% / 30%",
-"ts": 1796257800.0,
-"eid": "sr:match:66887224",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "66887224|18|total=2.5|12"
-},
-{
-"t": "Thu 13:45",
-"game": "Al Wahda FC (UAE) vs Al Wasl FC",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 88% of 8 meetings; teams' last 10 60% / 80%",
-"ts": 1796301900.0,
-"eid": "sr:match:75174752",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75174752|18|total=2.5|12"
-},
-{
-"t": "Thu 16:30",
-"game": "Al Ahli Doha SC vs Al Sadd SC",
-"lg": "Qatar - Stars League",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 75% of 8 meetings; teams' last 10 70% / 60%; FotMob: 4.4 goals a game, season: 4.4 goals a game",
-"ts": 1796311800.0,
-"eid": "sr:match:76805476",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76805476|18|total=2.5|12"
-},
-{
-"t": "Thu 17:45",
-"game": "Ferencvarosi Budapest vs Budapest Honved FC",
-"lg": "Hungary - NB I",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 50% of 8 meetings; teams' last 10 50% / 60%; Vitibet tip 3-1",
-"ts": 1796316300.0,
-"eid": "sr:match:72302584",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302584|18|total=2.5|12"
-},
-{
-"t": "Thu 18:30",
-"game": "Al Hilal SFC vs Diriyah Club",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 60% / 50%; Vitibet tip 3-1",
-"ts": 1796319000.0,
-"eid": "sr:match:76638878",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76638878|18|total=2.5|12"
-},
-{
-"t": "Thu 19:00",
-"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
-"lg": "Romania - Romania Cup",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 80% / 80%",
-"ts": 1796320800.0,
-"eid": "sr:match:73932830",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73932830|18|total=2.5|12"
-},
-{
-"t": "Thu 20:00",
-"game": "Lyngby BK vs Nordsjaelland",
-"lg": "Denmark - DBU Pokalen",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 50% of 8 meetings; teams' last 10 60% / 60%",
-"ts": 1796324400.0,
-"eid": "sr:match:76455602",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76455602|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Juventus vs Sassuolo",
-"lg": "Italy - Coppa Italia",
-"pick": "Over 2.5",
-"odds": 1.53,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 70% / 70%",
-"ts": 1796328000.0,
-"eid": "sr:match:74317748",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74317748|18|total=2.5|12"
-}
-],
-"chance": 0.0204
 }
 ]
 }
