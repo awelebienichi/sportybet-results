@@ -743,14 +743,17 @@
 "when": "Mon 30 Nov 10:05",
 "kind": "combined ZGSFN0 + MWQ34P + KUYEGR",
 "odds": 5994.79,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 12:30",
 "game": "Albirex Niigata (S) Reserve vs Lion City Sailors FC Reserve",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.39,
-"ts": 1796038200.0
+"ts": 1796038200.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 14:00",
@@ -1043,14 +1046,17 @@
 "when": "Mon 30 Nov 10:03",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 19.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 12:30",
 "game": "Albirex Niigata (S) Reserve vs Lion City Sailors FC Reserve",
 "pick": "Over 2.5",
 "odds": 1.39,
-"ts": 1796038200.0
+"ts": 1796038200.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 14:00",

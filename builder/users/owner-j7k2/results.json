@@ -1622,14 +1622,17 @@
 "when": "Mon 30 Nov 10:08",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 583.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 12:30",
 "game": "Albirex Niigata (S) Reserve vs Lion City Sailors FC Reserve",
 "pick": "Over 2.5",
 "odds": 1.39,
-"ts": 1796038200.0
+"ts": 1796038200.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 14:00",
