@@ -1,5 +1,74 @@
 [
 {
+"when": "Mon 30 Nov 15:22",
+"at": 1796048550,
+"req": {
+"u": "saheedabiona-mjm6",
+"name": "Saheed Abiona",
+"type": "o25all",
+"legs": 9,
+"tickets": 1,
+"days": [
+"2026-11-30",
+"2026-12-01"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 1,
+"per_day_map": {
+"2026-11-30": 1,
+"2026-12-01": 1
+},
+"rid": "mx3cwt4tme3k"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"4 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Games per day as you set them across all 1 ticket(s): Mon 1/1, Tue 1/1.",
+"Your day numbers add up to 2 games (you asked for 9 legs in total), so the ticket is shorter. Raise some days or tick more days for more.",
+"Chance all 2 legs win: about 65%."
+],
+"tickets": [
+{
+"code": "GQ2Q7D",
+"odds": 1.4,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Jeugd Royal Francs Borains  vs RFC Liege",
+"lg": "Belgium - U21 Pro League",
+"pick": "Over 2.5",
+"odds": 1.17,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.17: SportyBet's own price gives 81%, 100% of 4 meetings; teams' last 10 80% / 80%; Flashscore home/away form 90%, season: 4.4 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:77147348",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77147348|18|total=2.5|12"
+},
+{
+"t": "Tue 18:00",
+"game": "Cardiff City U21 vs Colchester United U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "Over 2.5",
+"odds": 1.2,
+"why": "goal-fest teams; season: 3.7 and 5.0 goals a game (10/9 games); last 10 rate 85%; Flashscore home/away form 85%, season: 4.3 goals a game",
+"ts": 1796144400.0,
+"eid": "sr:match:73601864",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73601864|18|total=2.5|12"
+}
+],
+"chance": 0.646
+}
+]
+},
+{
 "when": "Thu 12 Nov 21:53",
 "at": 1794516794,
 "req": {
