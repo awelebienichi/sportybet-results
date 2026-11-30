@@ -1082,7 +1082,7 @@ def finish(T, kind, names, note, req):
     """book every ticket, reload and check it, report"""
     if req.get("_legs_only"):                                                    # combined football + basketball ticket: hand the legs back, book later
         return dict(ok=bool(T and T[0]), legs=(T[0] if T else []), note=note, kind=names.get(kind, kind))
-    if AVOID["hit"]: note.append(f"{len(AVOID['hit'])} game(s) already on your earlier tickets (not started yet) were skipped, so this ticket has fresh games.")
+    if AVOID["hit"]: note.append(f"{len(AVOID['hit'])} game(s) from your last build were skipped, so these tickets have fresh games.")
     res = []
     for t in T:
         t.sort(key=lambda p: p["ts"])

@@ -69,7 +69,16 @@ def handle(msgs, state):
         print("building", uid, req, flush=True); t0 = time.time()
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
         if req.get("fresh") and req.get("type") not in ("live", "bblive", "livemix", "rebuild", "combine"):   # OFF unless asked: user, 17 Nov – skipping games cut how many games the builder can use
-            phonebuild.AVOID["eids"] = {l.get("eid") for b in builds if b.get("ok") for t in b.get("tickets") or [] for l in t.get("legs") or []
+            # 30 Nov (user): only the games of the LAST build ("the pull before"), not every ticket – so new pulls still find games.
+            # Automatic rollover tickets and live builds don't count as a pull.
+            def _rq(b):
+                r = b.get("req") or {}
+                if isinstance(r, str):
+                    try: import ast; r = ast.literal_eval(r)
+                    except Exception: r = {}
+                return r
+            last = next((b for b in builds if b.get("ok") and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")), None)
+            phonebuild.AVOID["eids"] = {l.get("eid") for t in ((last or {}).get("tickets") or []) for l in t.get("legs") or []
                                         if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
         try: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
