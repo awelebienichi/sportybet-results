@@ -1,5 +1,318 @@
 [
 {
+"when": "Mon 30 Nov 14:32",
+"at": 1796045533,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "mix",
+"legs": 20,
+"tickets": 5,
+"days": [
+"2026-11-30"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx3b41ob4ak4"
+},
+"ok": true,
+"kind": "safest market per game",
+"note": [
+"Only 26 games qualified, enough for 1 ticket(s) of 20 with no game repeated (you asked for 5).",
+"Chance all 20 legs win: about 2% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "X2SMLA",
+"odds": 24.21,
+"legs": [
+{
+"t": "Mon 15:00",
+"game": "Northeast United FC vs Punjab FC",
+"lg": "India - Indian Super League",
+"pick": "1st half double chance Northeast United FC or draw",
+"odds": 1.23,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796047200.0,
+"eid": "sr:match:75110530",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "75110530|63||9"
+},
+{
+"t": "Mon 15:20",
+"game": "Al-Sulaibikhat SC vs Qadsia SC",
+"lg": "Kuwait - Premier League",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"why": "stats rate 94% from both teams' last 10",
+"ts": 1796048400.0,
+"eid": "sr:match:75953962",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75953962|90|total=0.5|12"
+},
+{
+"t": "Mon 16:00",
+"game": "Gandzasar Kapan FC vs FC Alashkert Yerevan",
+"lg": "Armenia - Premier League",
+"pick": "Double chance FC Alashkert Yerevan or draw",
+"odds": 1.06,
+"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
+"ts": 1796050800.0,
+"eid": "sr:match:75881480",
+"mid": "10",
+"spec": "",
+"oid": "11",
+"k": "75881480|10||11"
+},
+{
+"t": "Mon 16:00",
+"game": "AFC Chindia Targoviste vs Scm Ramnicu Valcea",
+"lg": "Romania - Liga 2",
+"pick": "1st half double chance AFC Chindia Targoviste or draw",
+"odds": 1.12,
+"why": "stats rate 84% from both teams' last 10",
+"ts": 1796050800.0,
+"eid": "sr:match:76989986",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "76989986|63||9"
+},
+{
+"t": "Mon 16:15",
+"game": "Al-Wehda FC vs Al-Najma",
+"lg": "Saudi Arabia - Division 1",
+"pick": "1st half double chance Al-Wehda FC or draw",
+"odds": 1.26,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796051700.0,
+"eid": "sr:match:73206616",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73206616|63||9"
+},
+{
+"t": "Mon 17:00",
+"game": "Shakhtar D vs FSC Bukovyna Chernivtsi",
+"lg": "Ukraine - Premier League",
+"pick": "1st half double chance Shakhtar D or draw",
+"odds": 1.1,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796054400.0,
+"eid": "sr:match:72409818",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "72409818|63||9"
+},
+{
+"t": "Mon 17:35",
+"game": "Kazma SC vs Al-Fahaheel",
+"lg": "Kuwait - Premier League",
+"pick": "Kazma SC or GG",
+"odds": 1.16,
+"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%",
+"ts": 1796056500.0,
+"eid": "sr:match:75953956",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "75953956|860||74"
+},
+{
+"t": "Mon 18:00",
+"game": "Hapoel Afula FC vs Bnei Yehuda Tel Aviv FC",
+"lg": "Israel - National League",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796058000.0,
+"eid": "sr:match:75661184",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75661184|90|total=0.5|12"
+},
+{
+"t": "Mon 18:00",
+"game": "Hapoel Rishon Lezion FC vs Ironi Modiin",
+"lg": "Israel - National League",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796058000.0,
+"eid": "sr:match:75661188",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75661188|68|total=0.5|12"
+},
+{
+"t": "Mon 18:00",
+"game": "Hapoel Ra`anana FC vs FC Ashdod",
+"lg": "Israel - National League",
+"pick": "2nd half Over 0.5",
+"odds": 1.17,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796058000.0,
+"eid": "sr:match:75661186",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75661186|90|total=0.5|12"
+},
+{
+"t": "Mon 18:00",
+"game": "Nea Salamina Famagusta vs AC Omonia Nicosia",
+"lg": "Cyprus - 1st Division",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796058000.0,
+"eid": "sr:match:73160494",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73160494|90|total=0.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Maccabi Netanya FC vs Hapoel Be`er Sheva FC",
+"lg": "Israel - Premier League",
+"pick": "1st half Under 2.5",
+"odds": 1.16,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796061600.0,
+"eid": "sr:match:72225434",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "72225434|68|total=2.5|13"
+},
+{
+"t": "Mon 19:00",
+"game": "Besiktas Istanbul vs Galatasaray Istanbul",
+"lg": "Turkiye - Super Lig",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796061600.0,
+"eid": "sr:match:72723354",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72723354|90|total=0.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Odense Boldklub vs Nordsjaelland",
+"lg": "Denmark - Superliga",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796061600.0,
+"eid": "sr:match:71925114",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71925114|68|total=0.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Academica de Coimbra vs SCU Torreense",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "2nd half Over 0.5",
+"odds": 1.24,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796061600.0,
+"eid": "sr:match:72531682",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72531682|90|total=0.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Wolverhampton Wanderers U21 vs Middlesbrough U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, Vitibet tip 1-2, season: 3.3 goals a game",
+"ts": 1796065200.0,
+"eid": "sr:match:73603234",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73603234|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Newcastle United U21 vs Brentford U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Newcastle United U21 or GG",
+"odds": 1.14,
+"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 90%",
+"ts": 1796065200.0,
+"eid": "sr:match:73603230",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "73603230|860||74"
+},
+{
+"t": "Mon 20:30",
+"game": "Real Oviedo vs RC Celta Fortuna",
+"lg": "Spain - LaLiga 2",
+"pick": "Real Oviedo or GG",
+"odds": 1.12,
+"why": "stats rate 96% from both teams' last 10 and 6 meetings; Flashscore home/away form 60%, footybets 91%",
+"ts": 1796067000.0,
+"eid": "sr:match:72477644",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "72477644|860||74"
+},
+{
+"t": "Mon 20:30",
+"game": "US Catanzaro vs US Avellino",
+"lg": "Italy - Serie B",
+"pick": "2nd half Over 0.5",
+"odds": 1.24,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796067000.0,
+"eid": "sr:match:73093166",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73093166|90|total=0.5|12"
+},
+{
+"t": "Mon 21:15",
+"game": "Benfica vs FC Famalicao",
+"lg": "Portugal - Liga Portugal",
+"pick": "2nd half Over 0.5",
+"odds": 1.15,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796069700.0,
+"eid": "sr:match:72531032",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72531032|90|total=0.5|12"
+}
+],
+"chance": 0.0156
+}
+]
+},
+{
 "when": "Mon 30 Nov 14:27",
 "at": 1796045224,
 "req": {
@@ -22808,109 +23121,6 @@
 }
 ],
 "chance": 0.2145
-}
-]
-},
-{
-"when": "Sun 29 Nov 16:26",
-"at": 1795965960,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1zqrindg4p"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 5 legs win: about 21%."
-],
-"tickets": [
-{
-"code": "K7QVM0",
-"odds": 3.67,
-"legs": [
-{
-"t": "Sun 17:00",
-"game": "SK Brann vs Kristiansund BK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.35: SportyBet's own price gives 70%, 100% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 85%, footybets 99%",
-"ts": 1795968000.0,
-"eid": "sr:match:67015484",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015484|18|total=2.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Augsburg",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.25,
-"why": "goal-fest teams; season: 3.4 and 4.4 goals a game (10/10 games); last 10 rate 80%; Flashscore home/away form 85%, footybets 86%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
-"ts": 1795969800.0,
-"eid": "sr:match:72513332",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513332|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Roma vs Monza",
-"lg": "Italy - Serie A",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.32: SportyBet's own price gives 71%, 50% of 6 meetings; teams' last 10 90% / 90%; Flashscore home/away form 75%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
-"ts": 1795971600.0,
-"eid": "sr:match:71945436",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71945436|18|total=2.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, FotMob: 3.6 goals a game, Vitibet tip 3-1",
-"ts": 1795976100.0,
-"eid": "sr:match:67015496",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015496|18|total=2.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "Inter Club de Escaldes vs CE Casa de Portugal",
-"lg": "Andorra - Primera Divisio",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 50% / 80%; Flashscore home/away form 58%, Vitibet tip 3-1",
-"ts": 1795978800.0,
-"eid": "sr:match:75168776",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75168776|18|total=2.5|12"
-}
-],
-"chance": 0.2138
 }
 ]
 }
