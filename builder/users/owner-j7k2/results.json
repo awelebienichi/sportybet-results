@@ -1841,14 +1841,17 @@
 "when": "Mon 30 Nov 10:08",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 365.49,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:00",
 "game": "Goztepe vs Istanbul Trabzonspor",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1796040000.0
+"ts": 1796040000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Mon 13:10",
