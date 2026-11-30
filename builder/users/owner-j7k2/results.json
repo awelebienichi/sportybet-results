@@ -2,6 +2,65 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "XG8HAY",
+"at": 1796077308,
+"when": "Mon 30 Nov 23:21",
+"kind": "basketball \u2013 total points",
+"odds": 5.12,
+"status": "open",
+"legs": [
+{
+"t": "Tue 01:00",
+"game": "Charlotte Hornets vs Washington Wizards",
+"pick": "Over 200.5 total points",
+"odds": 1.25,
+"ts": 1796083200.0
+},
+{
+"t": "Tue 01:00",
+"game": "Detroit Pistons vs Denver Nuggets",
+"pick": "Over 206.5 total points",
+"odds": 1.27,
+"ts": 1796083200.0
+},
+{
+"t": "Tue 01:30",
+"game": "Brooklyn Nets vs Oklahoma City Thunder",
+"pick": "Over 212.5 total points",
+"odds": 1.25,
+"ts": 1796085000.0
+},
+{
+"t": "Tue 01:30",
+"game": "Houston Rockets vs Los Angeles Lakers",
+"pick": "Over 208.5 total points",
+"odds": 1.25,
+"ts": 1796085000.0
+},
+{
+"t": "Tue 02:00",
+"game": "Milwaukee Bucks vs San Antonio Spurs",
+"pick": "Under 240.5 total points",
+"odds": 1.28,
+"ts": 1796086800.0
+},
+{
+"t": "Tue 02:00",
+"game": "Dallas Mavericks vs Boston Celtics",
+"pick": "Under 232.5 total points",
+"odds": 1.26,
+"ts": 1796086800.0
+},
+{
+"t": "Tue 04:00",
+"game": "Sacramento Kings vs New Orleans Pelicans",
+"pick": "Under 242.5 total points",
+"odds": 1.28,
+"ts": 1796094000.0
+}
+]
+},
+{
 "code": "R16AX0",
 "at": 1796076931,
 "when": "Mon 30 Nov 23:15",
@@ -76739,36 +76798,6 @@
 "r": "W",
 "sc": "2-0",
 "ht": ""
-}
-]
-},
-{
-"code": "QXDANB",
-"at": 1795238562,
-"when": "Sat 21 Nov 06:22",
-"kind": "safest market per game",
-"odds": 1.24,
-"status": "won",
-"legs": [
-{
-"t": "Sat 11:30",
-"game": "Migori Youth FC vs Leopards SC",
-"pick": "Under 3.5",
-"odds": 1.12,
-"ts": 1795257000.0,
-"r": "W",
-"sc": "0-1",
-"ht": ""
-},
-{
-"t": "Sat 18:45",
-"game": "Feyenoord vs Excelsior Rotterdam",
-"pick": "2nd half Over 0.5",
-"odds": 1.11,
-"ts": 1795283100.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
 }
 ]
 }
