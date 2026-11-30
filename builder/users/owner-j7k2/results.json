@@ -2098,14 +2098,17 @@
 "when": "Mon 30 Nov 06:00",
 "kind": "daily rollover \u2013 day 2",
 "odds": 2.23,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 14:00",
 "game": "USM Khenchela vs ES Setif",
 "pick": "1st half double chance USM Khenchela or draw",
 "odds": 1.22,
-"ts": 1796043600.0
+"ts": 1796043600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Mon 16:00",
@@ -2586,14 +2589,17 @@
 "when": "Mon 30 Nov 03:28",
 "kind": "safest market per game",
 "odds": 219.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 14:00",
 "game": "USM Khenchela vs ES Setif",
 "pick": "1st half double chance USM Khenchela or draw",
 "odds": 1.22,
-"ts": 1796043600.0
+"ts": 1796043600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Mon 20:30",
