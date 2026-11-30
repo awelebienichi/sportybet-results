@@ -3403,14 +3403,17 @@
 "when": "Mon 30 Nov 03:10",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 465357.04,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 09:30",
 "game": "Wales vs Israel",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796027400.0
+"ts": 1796027400.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 12:00",
