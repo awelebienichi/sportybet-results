@@ -1316,23 +1316,32 @@ def main(req):
     target = float(req.get("target") or 0)
     try: per_day = max(0, min(int(req.get("per_day") or 0), 50))
     except Exception: per_day = 0
+    pmap = {}                                                                     # 30 Nov: a number for each day ("YYYY-MM-DD": n), set on the page
+    for k_, v_ in (req.get("per_day_map") or {}).items():
+        try: pmap[dt.date.fromisoformat(str(k_))] = max(0, min(int(v_), 50))
+        except Exception: pass
+    if pmap and not per_day: per_day = max(pmap.values())
+    cap = lambda d: pmap.get(d, per_day)
     if per_day and kind != "goalmix" and P:
         # user, 29 Nov: "max legs per day" – each ticket takes at most this many games from any one day (Lagos date), strongest of
         # each day first, so a long ticket is spread over the days ticked instead of bunching on the weekend
         day = lambda p: dt.datetime.fromtimestamp(p["ts"], LAGOS).date()
         rest, T = list(P), []
+        cnt = collections.Counter()     # 30 Nov (user): the limit counts across ALL tickets of the build, not per ticket
         for _ in range(nt):
-            cnt, t, prod = collections.Counter(), [], 1.0
+            t, prod = [], 1.0
             for p in rest:
                 if len(t) >= legs or (target > 1 and prod >= target): break
-                if cnt[day(p)] >= per_day: continue
+                if cnt[day(p)] >= cap(day(p)): continue
                 t.append(p); cnt[day(p)] += 1; prod *= p["odds"]
             if not t: break
             T.append(t); used = {id(p) for p in t}; rest = [p for p in rest if id(p) not in used]
-        per = collections.Counter(day(p) for p in T[0])
-        note.append(f"At most {per_day} leg(s) per day: " + ", ".join(f"{d:%a} {n}" for d, n in sorted(per.items())) + ".")
-        if len(T[0]) < legs and not target > 1: note.append(f"Only {len(T[0])} legs fit {per_day} per day over the days ticked (you asked for {legs}); tick more days for more.")
-        if len(T) < nt: note.append(f"Only enough games for {len(T)} ticket(s) with {per_day} per day.")
+        per = collections.Counter(day(p) for t in T for p in t)
+        note.append(("Games per day as you set them" if pmap else f"At most {per_day} game(s) per day") + f" across all {len(T)} ticket(s): " + ", ".join(f"{d:%a} {n}" + (f"/{cap(d)}" if pmap else "") for d, n in sorted(per.items())) + ".")
+        if (len(T) < nt or any(len(t) < legs for t in T)) and not target > 1:
+            got = sum(len(t) for t in T)
+            note.append((f"Your day numbers add up to {sum(cap(d) for d in {day(p) for p in P})} games" if pmap else f"{per_day} per day over the days ticked allows {got} games")
+                        + f" (you asked for {legs * nt} legs in total), so {'the ticket is' if nt == 1 else 'tickets are'} shorter. Raise some days or tick more days for more.")
         return finish(T, kind, names, note, req)
     if target > 1 and kind != "goalmix":   # fill each ticket with the strongest legs until it reaches the target odds (legs = the most allowed); the goal mix keeps its 35/65 split instead
         T, i = [], 0
