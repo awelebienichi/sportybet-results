@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "J47FDC",
+"at": 1796063751,
+"when": "Mon 30 Nov 19:35",
+"kind": "combined K4GEZK + R62PKH + RLS0AU + JFUQ7U + QPJYSX + KB79GR + QRDCW7",
+"odds": 4844320.81,
+"status": "open",
+"legs": [
+{
+"t": "Tue 13:00",
+"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.1,
+"ts": 1796126400.0
+},
+{
+"t": "Tue 13:00",
+"game": "FC Bregalnica 2008 AD vs FK Sileks Kratovo",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.4,
+"ts": 1796126400.0
+},
+{
+"t": "Wed 00:20",
+"game": "CA Bucaramanga vs Deportivo Cali",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.25,
+"ts": 1796167200.0
+},
+{
+"t": "Fri 15:00",
+"game": "Aluminij Kidricevo vs Mura Murska Sobota",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.3,
+"ts": 1796392800.0
+},
+{
+"t": "Fri 17:00",
+"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.0,
+"ts": 1796400000.0
+},
+{
+"t": "Fri 18:30",
+"game": "Energie Cottbus vs VfL 1899 Osnabruck",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.6,
+"ts": 1796405400.0
+},
+{
+"t": "Sat 06:00",
+"game": "Fujieda MYFC vs Blaublitz Akita",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.1,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 06:00",
+"game": "Gimcheon Sangmu FC vs FC Pohang Steelers",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.2,
+"ts": 1796446800.0
+},
+{
+"t": "Sat 15:40",
+"game": "Al-Riyadh SC vs Al-Hazm",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.5,
+"ts": 1796481600.0
+},
+{
+"t": "Sun 14:00",
+"game": "SK Rotor Volgograd vs FC Shinnik Yaroslavl",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.2,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:00",
+"game": "PAE PS Kalamata vs APO Levadiakos FC",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.33,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 19:30",
+"game": "Virtus Entella vs Empoli",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.25,
+"ts": 1796581800.0
+},
+{
+"t": "Sun 22:00",
+"game": "SD Aucas vs CD Universidad Catolica del Ecuador",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.3,
+"ts": 1796590800.0
+}
+]
+},
+{
 "code": "QRDCW7",
 "at": 1796063612,
 "when": "Mon 30 Nov 19:33",
@@ -669,7 +770,7 @@
 "odds": 1.25,
 "ts": 1796061600.0,
 "r": "W",
-"sc": "1-0",
+"sc": "1-1",
 "ht": ""
 },
 {
@@ -729,7 +830,10 @@
 "game": "Odense Boldklub vs Nordsjaelland",
 "pick": "Over 1.5",
 "odds": 1.14,
-"ts": 1796061600.0
+"ts": 1796061600.0,
+"r": "W",
+"sc": "1-1",
+"ht": ""
 },
 {
 "t": "Mon 20:00",
@@ -1081,7 +1185,10 @@
 "game": "Odense Boldklub vs Nordsjaelland",
 "pick": "Goal bounds 2-5+",
 "odds": 1.13,
-"ts": 1796061600.0
+"ts": 1796061600.0,
+"r": "W",
+"sc": "1-1",
+"ht": ""
 },
 {
 "t": "Mon 19:00",
@@ -1358,7 +1465,10 @@
 "game": "Odense Boldklub vs Nordsjaelland",
 "pick": "Over 1.5",
 "odds": 1.14,
-"ts": 1796061600.0
+"ts": 1796061600.0,
+"r": "W",
+"sc": "1-1",
+"ht": ""
 },
 {
 "t": "Mon 19:00",
@@ -2999,7 +3109,7 @@
 "odds": 1.25,
 "ts": 1796061600.0,
 "r": "W",
-"sc": "1-0",
+"sc": "1-1",
 "ht": ""
 },
 {
@@ -79266,46 +79376,6 @@
 "ts": 1795204800.0,
 "r": "W",
 "sc": "1-2",
-"ht": ""
-}
-]
-},
-{
-"code": "NVM9VF",
-"at": 1795178346,
-"when": "Fri 20 Nov 13:39",
-"kind": "live \u2013 another goal coming",
-"odds": 1.56,
-"status": "lost",
-"legs": [
-{
-"t": "Fri 12:35",
-"game": "Beijing Guoan vs Shanghai Port FC",
-"pick": "Over 1.5",
-"odds": 1.22,
-"ts": 1795174500.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Fri 13:00",
-"game": "CSM Pascani vs CS Gheorgheni",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795176000.0,
-"r": "L",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Fri 13:00",
-"game": "CSC Ghiroda SI Giarmata Vii vs CSM Unirea Alba Iulia",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795176000.0,
-"r": "W",
-"sc": "1-1",
 "ht": ""
 }
 ]
