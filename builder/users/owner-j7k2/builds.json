@@ -1,5 +1,279 @@
 [
 {
+"when": "Mon 30 Nov 19:33",
+"at": 1796063612,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "drawweak",
+"legs": 2,
+"tickets": 7,
+"days": [
+"2026-11-30",
+"2026-12-01",
+"2026-12-02",
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 2,
+"per_day_map": {
+"2026-11-30": 2,
+"2026-12-01": 2,
+"2026-12-02": 2,
+"2026-12-03": 2,
+"2026-12-04": 4,
+"2026-12-05": 4,
+"2026-12-06": 4
+},
+"rid": "mx3lvddnpu7o"
+},
+"ok": true,
+"kind": "full-time draw \u2013 two weak teams",
+"note": [
+"Games per day as you set them across all 7 ticket(s): Tue 2/2, Wed 1/2, Fri 3/4, Sat 3/4, Sun 4/4.",
+"Your day numbers add up to 16 games (you asked for 14 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
+"Chance all 2 legs win: about 10%."
+],
+"tickets": [
+{
+"code": "K4GEZK",
+"odds": 9.3,
+"legs": [
+{
+"t": "Tue 13:00",
+"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
+"lg": "Serbia - Prva Liga",
+"pick": "Draw",
+"odds": 3.1,
+"why": "two weak sides (won 30% / 20% of last 10), draw 30% / 40%, 2.0 goals a game; Flashscore home/away form 30%",
+"ts": 1796126400.0,
+"eid": "sr:match:72121048",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72121048|1||2"
+},
+{
+"t": "Fri 17:00",
+"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
+"lg": "Bulgaria - Parva Liga",
+"pick": "Draw",
+"odds": 3.0,
+"why": "two weak sides (won 20% / 10% of last 10), draw 60% / 40%, 1.6 goals a game",
+"ts": 1796400000.0,
+"eid": "sr:match:71998300",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "71998300|1||2"
+}
+],
+"chance": 0.0975
+},
+{
+"code": "R62PKH",
+"odds": 9.92,
+"legs": [
+{
+"t": "Sat 06:00",
+"game": "Fujieda MYFC vs Blaublitz Akita",
+"lg": "Japan - J2 League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "two weak sides (won 10% / 30% of last 10), draw 30% / 30%, 2.1 goals a game",
+"ts": 1796446800.0,
+"eid": "sr:match:72151440",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72151440|1||2"
+},
+{
+"t": "Sun 14:00",
+"game": "SK Rotor Volgograd vs FC Shinnik Yaroslavl",
+"lg": "Russia - 1. Liga",
+"pick": "Draw",
+"odds": 3.2,
+"why": "two weak sides (won 30% / 30% of last 10), draw 50% / 40%, 2.0 goals a game",
+"ts": 1796562000.0,
+"eid": "sr:match:72578482",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72578482|1||2"
+}
+],
+"chance": 0.0914
+},
+{
+"code": "RLS0AU",
+"odds": 10.82,
+"legs": [
+{
+"t": "Wed 00:20",
+"game": "CA Bucaramanga vs Deportivo Cali",
+"lg": "Colombia - Liga DIMAYOR",
+"pick": "Draw",
+"odds": 3.25,
+"why": "two weak sides (won 30% / 20% of last 10), draw 40% / 70%, 2.2 goals a game",
+"ts": 1796167200.0,
+"eid": "sr:match:76990444",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76990444|1||2"
+},
+{
+"t": "Sun 14:00",
+"game": "PAE PS Kalamata vs APO Levadiakos FC",
+"lg": "Greece - Super League",
+"pick": "Draw",
+"odds": 3.33,
+"why": "two weak sides (won 30% / 10% of last 10), draw 40% / 40%, 2.2 goals a game",
+"ts": 1796562000.0,
+"eid": "sr:match:72936164",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72936164|1||2"
+}
+],
+"chance": 0.0838
+},
+{
+"code": "JFUQ7U",
+"odds": 10.4,
+"legs": [
+{
+"t": "Sat 06:00",
+"game": "Gimcheon Sangmu FC vs FC Pohang Steelers",
+"lg": "Republic of Korea - K-League 1",
+"pick": "Draw",
+"odds": 3.2,
+"why": "two weak sides (won 30% / 0% of last 10), draw 40% / 60%, 2.5 goals a game",
+"ts": 1796446800.0,
+"eid": "sr:match:76045188",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76045188|1||2"
+},
+{
+"t": "Sun 19:30",
+"game": "Virtus Entella vs Empoli",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.25,
+"why": "two weak sides (won 20% / 0% of last 10), draw 30% / 40%, 2.6 goals a game",
+"ts": 1796581800.0,
+"eid": "sr:match:73093198",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093198|1||2"
+}
+],
+"chance": 0.0872
+},
+{
+"code": "QPJYSX",
+"odds": 10.89,
+"legs": [
+{
+"t": "Fri 15:00",
+"game": "Aluminij Kidricevo vs Mura Murska Sobota",
+"lg": "Slovenia - PrvaLiga",
+"pick": "Draw",
+"odds": 3.3,
+"why": "two weak sides (won 10% / 0% of last 10), draw 40% / 70%, 2.4 goals a game",
+"ts": 1796392800.0,
+"eid": "sr:match:72278566",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72278566|1||2"
+},
+{
+"t": "Sun 22:00",
+"game": "SD Aucas vs CD Universidad Catolica del Ecuador",
+"lg": "Ecuador - LigaPro Primera A",
+"pick": "Draw",
+"odds": 3.3,
+"why": "two weak sides (won 30% / 10% of last 10), draw 30% / 50%, 2.5 goals a game",
+"ts": 1796590800.0,
+"eid": "sr:match:74735130",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74735130|1||2"
+}
+],
+"chance": 0.0833
+},
+{
+"code": "KB79GR",
+"odds": 11.9,
+"legs": [
+{
+"t": "Tue 13:00",
+"game": "FC Bregalnica 2008 AD vs FK Sileks Kratovo",
+"lg": "North Macedonia - 1. MFL",
+"pick": "Draw",
+"odds": 3.4,
+"why": "two weak sides (won 20% / 30% of last 10), draw 30% / 50%, 2.7 goals a game; Flashscore home/away form 25%",
+"ts": 1796126400.0,
+"eid": "sr:match:72045856",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72045856|1||2"
+},
+{
+"t": "Sat 15:40",
+"game": "Al-Riyadh SC vs Al-Hazm",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Draw",
+"odds": 3.5,
+"why": "two weak sides (won 30% / 10% of last 10), draw 30% / 40%, 2.7 goals a game",
+"ts": 1796481600.0,
+"eid": "sr:match:76638886",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76638886|1||2"
+}
+],
+"chance": 0.0762
+},
+{
+"code": "QRDCW7",
+"odds": 3.6,
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Energie Cottbus vs VfL 1899 Osnabruck",
+"lg": "Germany - 2. Bundesliga",
+"pick": "Draw",
+"odds": 3.6,
+"why": "two weak sides (won 10% / 20% of last 10), draw 50% / 30%, 2.4 goals a game",
+"ts": 1796405400.0,
+"eid": "sr:match:72514030",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72514030|1||2"
+}
+],
+"chance": 0.2646
+}
+]
+},
+{
 "when": "Mon 30 Nov 17:10",
 "at": 1796055013,
 "req": {
@@ -22904,178 +23178,6 @@
 }
 ],
 "chance": 0.0795
-}
-]
-},
-{
-"when": "Sun 29 Nov 18:12",
-"at": 1795972341,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx23jirx9iag"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"Chance all 10 legs win: about 2%."
-],
-"tickets": [
-{
-"code": "KE8Z2L",
-"odds": 38.3,
-"legs": [
-{
-"t": "Sun 19:00",
-"game": "CD Fas vs AD Isidro Metapan",
-"lg": "El Salvador - Primera Division, Reserves",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 62% of 8 meetings; teams' last 10 70% / 90%; season: 3.9 goals a game",
-"ts": 1795975200.0,
-"eid": "sr:match:77147810",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77147810|18|total=2.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.2,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.20: SportyBet's own price gives 79%, 62% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 86%, FotMob: 3.6 goals a game, Vitibet tip 3-1",
-"ts": 1795976100.0,
-"eid": "sr:match:67015496",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015496|18|total=2.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "Sporting Hasselt vs RFC Liege",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.46: SportyBet's own price gives 65%; teams' last 10 70% / 70%; Flashscore home/away form 55%",
-"ts": 1795976100.0,
-"eid": "sr:match:72302232",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302232|18|total=2.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "Inter Club de Escaldes vs CE Casa de Portugal",
-"lg": "Andorra - Primera Divisio",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 50% / 80%; Flashscore home/away form 58%, Vitibet tip 3-1",
-"ts": 1795978800.0,
-"eid": "sr:match:75168776",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75168776|18|total=2.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "NEC Nijmegen vs FC Twente Enschede",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.39: SportyBet's own price gives 68%, 62% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 75%, footybets 84%, FotMob: 3.5 goals a game",
-"ts": 1795978800.0,
-"eid": "sr:match:72041276",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72041276|18|total=2.5|12"
-},
-{
-"t": "Sun 20:15",
-"game": "Jagiellonia Bialystok vs RKS Radomiak Radom",
-"lg": "Poland - Ekstraklasa",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 62% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%",
-"ts": 1795979700.0,
-"eid": "sr:match:72043358",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72043358|18|total=2.5|12"
-},
-{
-"t": "Sun 22:00",
-"game": "CD Universidad Catolica vs Huachipato",
-"lg": "Chile - Primera Division",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 60% / 20%; Flashscore home/away form 50%",
-"ts": 1795986000.0,
-"eid": "sr:match:67682124",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67682124|18|total=2.5|12"
-},
-{
-"t": "Sun 22:15",
-"game": "Club Bolivar vs Always Ready",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 62% of 8 meetings; teams' last 10 40% / 60%; Flashscore home/away form 65%, footybets 86%",
-"ts": 1795986900.0,
-"eid": "sr:match:75449118",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75449118|18|total=2.5|12"
-},
-{
-"t": "Sun 23:00",
-"game": "CD Trasandino de Los Andes vs Santiago City FC",
-"lg": "Chile - Segunda Division",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%, 60% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65%, footybets 82%",
-"ts": 1795989600.0,
-"eid": "sr:match:73357726",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73357726|18|total=2.5|12"
-},
-{
-"t": "Sun 23:00",
-"game": "Deportes Rengo vs CD Provincial Ovalle FC",
-"lg": "Chile - Segunda Division",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 60% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 50%, footybets 85%",
-"ts": 1795989600.0,
-"eid": "sr:match:111111114202332",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "111111114202332|18|total=2.5|12"
-}
-],
-"chance": 0.016
 }
 ]
 }
