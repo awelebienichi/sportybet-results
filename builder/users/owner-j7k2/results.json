@@ -47,7 +47,7 @@
 "when": "Tue 01 Dec 16:24",
 "kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
 "odds": 9.69,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 17:00",
@@ -121,7 +121,10 @@
 "game": "Berkhamsted FC vs Basingstoke Town FC",
 "pick": "Over 2.5",
 "odds": 1.52,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 20:45",
@@ -645,7 +648,10 @@
 "game": "Berkhamsted FC vs Basingstoke Town FC",
 "pick": "Goal bounds 2-5+",
 "odds": 1.16,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 20:45",
@@ -1017,7 +1023,10 @@
 "game": "Berkhamsted FC vs Basingstoke Town FC",
 "pick": "GG (both teams score)",
 "odds": 1.51,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 20:45",
@@ -1786,7 +1795,10 @@
 "game": "Berkhamsted FC vs Basingstoke Town FC",
 "pick": "GG (both teams score)",
 "odds": 1.51,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 21:00",
@@ -7511,7 +7523,10 @@
 "game": "Berkhamsted FC vs Basingstoke Town FC",
 "pick": "Over 2.5",
 "odds": 1.52,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 20:45",
