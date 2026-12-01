@@ -1336,7 +1336,7 @@
 "when": "Tue 01 Dec 09:59",
 "kind": "combined HNAQ9R + ZBWAPC + ZDQQTM",
 "odds": 176.65,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 11:30",
@@ -1367,7 +1367,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.15,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 18:45",
@@ -1936,7 +1939,7 @@
 "when": "Tue 01 Dec 09:57",
 "kind": "combined HNAQ9R + ZBWAPC + ZDQQTM",
 "odds": 6.81,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 11:30",
@@ -1953,7 +1956,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.15,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 20:00",
@@ -2144,7 +2150,7 @@
 "when": "Tue 01 Dec 09:51",
 "kind": "Over 1.5",
 "odds": 9.69,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 14:00",
@@ -2158,7 +2164,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over 1.5",
 "odds": 1.15,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 20:45",
@@ -6479,7 +6488,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over 2.5",
 "odds": 1.46,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 14:45",

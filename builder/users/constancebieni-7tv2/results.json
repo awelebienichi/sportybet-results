@@ -90,7 +90,7 @@
 "when": "Tue 01 Dec 12:05",
 "kind": "your chosen markets",
 "odds": 9.64,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
@@ -138,7 +138,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Goal bounds 2-5+",
 "odds": 1.15,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 14:00",
@@ -1348,7 +1351,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 18:00",
@@ -1463,7 +1469,7 @@
 "when": "Mon 30 Nov 10:03",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 34.5,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 20:00",
@@ -1500,7 +1506,10 @@
 "game": "Chanmari FC vs Mohammedan SC",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Tue 19:00",
