@@ -130,7 +130,7 @@
 ],
 "start_stake": 1000.0,
 "stake": 1000.0,
-"odds": 2.0,
+"odds": 5.0,
 "hour": 6,
 "day": 1,
 "current": {
@@ -144,5 +144,5 @@
 "started": "2026-11-29",
 "short": "lower",
 "min_odds": 1.5,
-"level": "h1"
+"level": "o25"
 }
