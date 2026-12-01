@@ -1,5 +1,220 @@
 [
 {
+"when": "Tue 01 Dec 08:29",
+"at": 1796110170,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-01"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx4dlnm21dqu"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Only 13 games passed the checks (Tue 01, 187 games on SportyBet), so this ticket has 13 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 13 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "J6NSVF",
+"odds": 8.95,
+"legs": [
+{
+"t": "Tue 11:00",
+"game": "Bursa Nilufer Futbol AS vs Caykur Rizespor",
+"lg": "Turkiye - Turkiye Kupasi",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"why": "goal in the 1st half in 90% of Bursa Nilufer Futbol AS's last 10 and 80% of Caykur Rizespor's last 10",
+"ts": 1796119200.0,
+"eid": "sr:match:76446678",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76446678|68|total=0.5|12"
+},
+{
+"t": "Tue 13:00",
+"game": "Sheffield Wednesday U21 vs Barnsley U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"why": "goal in the 1st half in 80% of Sheffield Wednesday U21's last 10 and 100% of Barnsley U21's last 10",
+"ts": 1796126400.0,
+"eid": "sr:match:73601852",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73601852|68|total=0.5|12"
+},
+{
+"t": "Tue 14:00",
+"game": "Charlton Athletic U21 vs Queens Park Rangers U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "TOP TIER: goal in the 1st half in 90% of Charlton Athletic U21's last 10 and 90% of Queens Park Rangers U21's last 10",
+"ts": 1796130000.0,
+"eid": "sr:match:73601854",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73601854|68|total=0.5|12"
+},
+{
+"t": "Tue 14:00",
+"game": "Huddersfield Town (R) vs Fleetwood Town U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "1st half Over 0.5",
+"odds": 1.17,
+"why": "goal in the 1st half in 90% of Huddersfield Town (R)'s last 10 and 80% of Fleetwood Town U21's last 10",
+"ts": 1796130000.0,
+"eid": "sr:match:73601858",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73601858|68|total=0.5|12"
+},
+{
+"t": "Tue 15:20",
+"game": "AL Tadhamon vs Al Arabi",
+"lg": "Kuwait - Premier League",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "TOP TIER: goal in the 1st half in 100% of AL Tadhamon's last 8 and 89% of Al Arabi's last 9",
+"ts": 1796134800.0,
+"eid": "sr:match:75953960",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75953960|68|total=0.5|12"
+},
+{
+"t": "Tue 17:00",
+"game": "Slovenia vs Netherlands",
+"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "TOP TIER: goal in the 1st half in 80% of Slovenia's last 10 and 100% of Netherlands's last 10",
+"ts": 1796140800.0,
+"eid": "sr:match:75811928",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75811928|68|total=0.5|12"
+},
+{
+"t": "Tue 17:35",
+"game": "Kuwait SC vs Al-Salmiya SC",
+"lg": "Kuwait - Premier League",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "goal in the 1st half in 90% of Kuwait SC's last 10 and 75% of Al-Salmiya SC's last 8",
+"ts": 1796142900.0,
+"eid": "sr:match:75953958",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75953958|68|total=0.5|12"
+},
+{
+"t": "Tue 18:00",
+"game": "Cardiff City U21 vs Colchester United U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "1st half Over 0.5",
+"odds": 1.12,
+"why": "TOP TIER: goal in the 1st half in 90% of Cardiff City U21's last 10 and 100% of Colchester United U21's last 10",
+"ts": 1796144400.0,
+"eid": "sr:match:73601864",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "73601864|68|total=0.5|12"
+},
+{
+"t": "Tue 18:45",
+"game": "RKC Waalwijk vs SC Cambuur",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 80% of RKC Waalwijk's last 10 and 90% of SC Cambuur's last 10",
+"ts": 1796147100.0,
+"eid": "sr:match:76341584",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341584|68|total=0.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Almere City FC vs VVSB Noordwijkerhout",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.09,
+"why": "TOP TIER: goal in the 1st half in 90% of Almere City FC's last 10 and 80% of VVSB Noordwijkerhout's last 10",
+"ts": 1796151600.0,
+"eid": "sr:match:76341578",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341578|68|total=0.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Cdt Real Oruro vs Academia del Balompie Boliviano",
+"lg": "Bolivia - Division Profesional",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 1st half in 80% of Cdt Real Oruro's last 10 and 90% of Academia del Balompie Boliviano's last 10",
+"ts": 1796151600.0,
+"eid": "sr:match:75449122",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75449122|68|total=0.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Harborough Town FC vs Radcliffe FC",
+"lg": "England Amateur - National League North",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "TOP TIER: goal in the 1st half in 100% of Harborough Town FC's last 8 and 89% of Radcliffe FC's last 9",
+"ts": 1796154300.0,
+"eid": "sr:match:76161494",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76161494|68|total=0.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Go Ahead Eagles vs TOP Oss",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"why": "TOP TIER: goal in the 1st half in 80% of Go Ahead Eagles's last 10 and 100% of TOP Oss's last 10",
+"ts": 1796155200.0,
+"eid": "sr:match:76341580",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341580|68|total=0.5|12"
+}
+],
+"chance": 0.0593
+}
+]
+},
+{
 "when": "Tue 01 Dec 07:46",
 "at": 1796107575,
 "req": {
@@ -10394,99 +10609,6 @@
 }
 ],
 "chance": 0.0014
-}
-]
-},
-{
-"when": "Mon 30 Nov 06:00",
-"at": 1796014828,
-"req": {
-"type": "rollover",
-"legs": 5,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 2",
-"note": [
-"Stake \u20a61,730 \u2192 returns \u20a63,858 if it wins"
-],
-"tickets": [
-{
-"code": "QZBMZN",
-"odds": 2.23,
-"legs": [
-{
-"t": "Mon 14:00",
-"game": "USM Khenchela vs ES Setif",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half double chance USM Khenchela or draw",
-"odds": 1.22,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings (1st-half rollover)",
-"ts": 1796043600.0,
-"eid": "sr:match:75049134",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "75049134|63||9"
-},
-{
-"t": "Mon 16:00",
-"game": "FK Septemvri Sofia vs PFC Levski Sofia",
-"lg": "Bulgaria - Parva Liga",
-"pick": "1st half GG \u2013 No",
-"odds": 1.11,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings (1st-half rollover)",
-"ts": 1796050800.0,
-"eid": "sr:match:71998292",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "71998292|75||76"
-},
-{
-"t": "Mon 16:15",
-"game": "Al-Wehda FC vs Al-Najma",
-"lg": "Saudi Arabia - Division 1",
-"pick": "1st half double chance Al-Wehda FC or draw",
-"odds": 1.23,
-"why": "stats rate 95% from both teams' last 10 (1st-half rollover)",
-"ts": 1796051700.0,
-"eid": "sr:match:73206616",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "73206616|63||9"
-},
-{
-"t": "Mon 18:00",
-"game": "Hapoel Rishon Lezion FC vs Ironi Modiin",
-"lg": "Israel - National League",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings (1st-half rollover)",
-"ts": 1796058000.0,
-"eid": "sr:match:75661188",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75661188|68|total=0.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jeugd Royal Francs Borains  vs RFC Liege",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "stats rate 96% from both teams' last 10 and 4 meetings; Flashscore home/away form 95%, season: 4.4 goals a game (1st-half rollover)",
-"ts": 1796065200.0,
-"eid": "sr:match:77147348",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77147348|18|total=1.5|12"
-}
-],
-"chance": 0.3517
 }
 ]
 }
