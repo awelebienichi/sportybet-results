@@ -1,5 +1,178 @@
 [
 {
+"when": "Tue 01 Dec 16:24",
+"at": 1796138663,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "goalmix",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-01"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx4uk1p9zo0v"
+},
+"ok": true,
+"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
+"note": [
+"Only 5 Over 2.5 and 5 Over 1.5 legs passed (Tue 01); this ticket has 5 + 5 instead of 7 + 13. Tick more days for more.",
+"Chance all 10 legs win: about 6%."
+],
+"tickets": [
+{
+"code": "VL0511",
+"odds": 9.69,
+"legs": [
+{
+"t": "Tue 17:00",
+"game": "Slovenia vs Netherlands",
+"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
+"pick": "Over 2.5",
+"odds": 1.46,
+"why": "season: 3.2 and 3.5 goals a game (6/6 games); last 10 rate 70%; Flashscore home/away form 70%",
+"ts": 1796140800.0,
+"eid": "sr:match:75811928",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75811928|18|total=2.5|12"
+},
+{
+"t": "Tue 17:35",
+"game": "Kuwait SC vs Al-Salmiya SC",
+"lg": "Kuwait - Premier League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, 88% of 8 meetings, league avg 3.8 goals; Flashscore home/away form 85%, Vitibet tip 3-1, season: 3.7 goals a game",
+"ts": 1796142900.0,
+"eid": "sr:match:75953958",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "75953958|18|total=1.5|12"
+},
+{
+"t": "Tue 18:00",
+"game": "Cardiff City U21 vs Colchester United U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "Over 2.5",
+"odds": 1.2,
+"why": "season: 3.7 and 5.0 goals a game (10/9 games); last 10 rate 85%; Flashscore home/away form 85%, season: 4.3 goals a game",
+"ts": 1796144400.0,
+"eid": "sr:match:73601864",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73601864|18|total=2.5|12"
+},
+{
+"t": "Tue 18:45",
+"game": "RKC Waalwijk vs SC Cambuur",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 88% of 8 meetings, league avg 3.7 goals; Flashscore home/away form 90%, footybets 96%, CompactStats 90% (bookmaker 89%)",
+"ts": 1796147100.0,
+"eid": "sr:match:76341584",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76341584|18|total=1.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Manchester City U21 vs GNK Dinamo Zagreb U21",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, league avg 4.8 goals; Flashscore home/away form 90%",
+"ts": 1796151600.0,
+"eid": "sr:match:73734952",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73734952|18|total=1.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Almere City FC vs VVSB Noordwijkerhout",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 1.5",
+"odds": 1.02,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 65%",
+"ts": 1796151600.0,
+"eid": "sr:match:76341578",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76341578|18|total=1.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Chatham Town vs St Albans City",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.51,
+"why": "season: 3.5 and 3.6 goals a game (19/16 games); last 10 rate 70%; Flashscore home/away form 75%",
+"ts": 1796154300.0,
+"eid": "sr:match:75997134",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75997134|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Berkhamsted FC vs Basingstoke Town FC",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "season: 2.9 and 3.6 goals a game (17/20 games); last 10 rate 80%; Flashscore home/away form 65%",
+"ts": 1796154300.0,
+"eid": "sr:match:77006778",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77006778|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Warrington Town vs Bury FC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "season: 3.2 and 3.5 goals a game (19/19 games); last 10 rate 70%; Flashscore home/away form 80%",
+"ts": 1796154300.0,
+"eid": "sr:match:75603418",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75603418|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Bayern Munich vs Hertha",
+"lg": "Germany - DFB Pokal",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 88% of 8 meetings, league avg 2.9 goals; Flashscore home/away form 90%, footybets 93%, CompactStats 92% (bookmaker 90%)",
+"ts": 1796154300.0,
+"eid": "sr:match:76314464",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76314464|18|total=1.5|12"
+}
+],
+"chance": 0.0634
+}
+]
+},
+{
 "when": "Tue 01 Dec 13:49",
 "at": 1796129384,
 "req": {
@@ -17619,221 +17792,6 @@
 }
 ],
 "chance": 0.2886
-}
-]
-},
-{
-"when": "Mon 30 Nov 19:35",
-"at": 1796063751,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"K4GEZK",
-"R62PKH",
-"RLS0AU",
-"JFUQ7U",
-"QPJYSX",
-"KB79GR",
-"QRDCW7"
-],
-"rid": "mx3lz5pf5lon"
-},
-"ok": true,
-"kind": "combined K4GEZK + R62PKH + RLS0AU + JFUQ7U + QPJYSX + KB79GR + QRDCW7",
-"note": [
-"Chance all 13 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "J47FDC",
-"odds": 4844320.81,
-"legs": [
-{
-"t": "Tue 13:00",
-"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
-"lg": "Serbia - Prva Liga",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.1,
-"why": "from K4GEZK",
-"ts": 1796126400.0,
-"eid": "sr:match:72121048",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72121048|1||2"
-},
-{
-"t": "Tue 13:00",
-"game": "FC Bregalnica 2008 AD vs FK Sileks Kratovo",
-"lg": "North Macedonia - 1. MFL",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.4,
-"why": "from KB79GR",
-"ts": 1796126400.0,
-"eid": "sr:match:72045856",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72045856|1||2"
-},
-{
-"t": "Wed 00:20",
-"game": "CA Bucaramanga vs Deportivo Cali",
-"lg": "Colombia - Liga DIMAYOR",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.25,
-"why": "from RLS0AU",
-"ts": 1796167200.0,
-"eid": "sr:match:76990444",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76990444|1||2"
-},
-{
-"t": "Fri 15:00",
-"game": "Aluminij Kidricevo vs Mura Murska Sobota",
-"lg": "Slovenia - PrvaLiga",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.3,
-"why": "from QPJYSX",
-"ts": 1796392800.0,
-"eid": "sr:match:72278566",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72278566|1||2"
-},
-{
-"t": "Fri 17:00",
-"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
-"lg": "Bulgaria - Parva Liga",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.0,
-"why": "from K4GEZK",
-"ts": 1796400000.0,
-"eid": "sr:match:71998300",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "71998300|1||2"
-},
-{
-"t": "Fri 18:30",
-"game": "Energie Cottbus vs VfL 1899 Osnabruck",
-"lg": "Germany - 2. Bundesliga",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.6,
-"why": "from QRDCW7",
-"ts": 1796405400.0,
-"eid": "sr:match:72514030",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72514030|1||2"
-},
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Blaublitz Akita",
-"lg": "Japan - J2 League",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.1,
-"why": "from R62PKH",
-"ts": 1796446800.0,
-"eid": "sr:match:72151440",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72151440|1||2"
-},
-{
-"t": "Sat 06:00",
-"game": "Gimcheon Sangmu FC vs FC Pohang Steelers",
-"lg": "Republic of Korea - K-League 1",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.2,
-"why": "from JFUQ7U",
-"ts": 1796446800.0,
-"eid": "sr:match:76045188",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76045188|1||2"
-},
-{
-"t": "Sat 15:40",
-"game": "Al-Riyadh SC vs Al-Hazm",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.5,
-"why": "from KB79GR",
-"ts": 1796481600.0,
-"eid": "sr:match:76638886",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76638886|1||2"
-},
-{
-"t": "Sun 14:00",
-"game": "SK Rotor Volgograd vs FC Shinnik Yaroslavl",
-"lg": "Russia - 1. Liga",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.2,
-"why": "from R62PKH",
-"ts": 1796562000.0,
-"eid": "sr:match:72578482",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72578482|1||2"
-},
-{
-"t": "Sun 14:00",
-"game": "PAE PS Kalamata vs APO Levadiakos FC",
-"lg": "Greece - Super League",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.33,
-"why": "from RLS0AU",
-"ts": 1796562000.0,
-"eid": "sr:match:72936164",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72936164|1||2"
-},
-{
-"t": "Sun 19:30",
-"game": "Virtus Entella vs Empoli",
-"lg": "Italy - Serie B",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.25,
-"why": "from JFUQ7U",
-"ts": 1796581800.0,
-"eid": "sr:match:73093198",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73093198|1||2"
-},
-{
-"t": "Sun 22:00",
-"game": "SD Aucas vs CD Universidad Catolica del Ecuador",
-"lg": "Ecuador - LigaPro Primera A",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.3,
-"why": "from QPJYSX",
-"ts": 1796590800.0,
-"eid": "sr:match:74735130",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74735130|1||2"
-}
-],
-"chance": 0.0
 }
 ]
 }
