@@ -1,5 +1,70 @@
 [
 {
+"when": "Tue 01 Dec 18:13",
+"at": 1796145185,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": "mx4yftf3esh7"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a64,070 if it wins"
+],
+"tickets": [
+{
+"code": "GFB3BC",
+"odds": 4.07,
+"legs": [
+{
+"t": "Tue 20:00",
+"game": "Albacete Balompie vs Las Palmas",
+"lg": "Spain - Copa del Rey",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 60% (Over 2.5 rollover)",
+"ts": 1796151600.0,
+"eid": "sr:match:77107440",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77107440|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Alvechurch vs Hitchin Town",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 80% / 90%; Flashscore home/away form 50% (Over 2.5 rollover)",
+"ts": 1796154300.0,
+"eid": "sr:match:77006592",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77006592|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "CE Europa vs Rayo Vallecano",
+"lg": "Spain - Copa del Rey",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 70% / 44%; Flashscore home/away form 55% (Over 2.5 rollover)",
+"ts": 1796155200.0,
+"eid": "sr:match:77107406",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77107406|18|total=2.5|12"
+}
+],
+"chance": 0.2122
+}
+]
+},
+{
 "when": "Tue 01 Dec 16:24",
 "at": 1796138663,
 "req": {
@@ -17623,175 +17688,6 @@
 }
 ],
 "chance": 0.0008
-}
-]
-},
-{
-"when": "Mon 30 Nov 19:38",
-"at": 1796063903,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "drawweak",
-"legs": 1,
-"tickets": 7,
-"days": [
-"2026-11-30",
-"2026-12-01",
-"2026-12-02",
-"2026-12-03",
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 2,
-"per_day_map": {
-"2026-11-30": 1,
-"2026-12-01": 1,
-"2026-12-02": 2,
-"2026-12-03": 2,
-"2026-12-04": 2,
-"2026-12-05": 1,
-"2026-12-06": 1
-},
-"rid": "mx3m2832591r"
-},
-"ok": true,
-"kind": "full-time draw \u2013 two weak teams",
-"note": [
-"Games per day as you set them across all 6 ticket(s): Tue 1/1, Wed 1/2, Fri 2/2, Sat 1/1, Sun 1/1.",
-"Your day numbers add up to 7 games (you asked for 7 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
-"Chance all 1 legs win: about 32%."
-],
-"tickets": [
-{
-"code": "U2L9U8",
-"odds": 3.0,
-"legs": [
-{
-"t": "Fri 17:00",
-"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
-"lg": "Bulgaria - Parva Liga",
-"pick": "Draw",
-"odds": 3.0,
-"why": "two weak sides (won 20% / 10% of last 10), draw 60% / 40%, 1.6 goals a game",
-"ts": 1796400000.0,
-"eid": "sr:match:71998300",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "71998300|1||2"
-}
-],
-"chance": 0.3175
-},
-{
-"code": "P52N71",
-"odds": 3.1,
-"legs": [
-{
-"t": "Tue 13:00",
-"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
-"lg": "Serbia - Prva Liga",
-"pick": "Draw",
-"odds": 3.1,
-"why": "two weak sides (won 30% / 20% of last 10), draw 30% / 40%, 2.0 goals a game; Flashscore home/away form 30%",
-"ts": 1796126400.0,
-"eid": "sr:match:72121048",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72121048|1||2"
-}
-],
-"chance": 0.3072
-},
-{
-"code": "P01B9R",
-"odds": 3.1,
-"legs": [
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Blaublitz Akita",
-"lg": "Japan - J2 League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "two weak sides (won 10% / 30% of last 10), draw 30% / 30%, 2.1 goals a game",
-"ts": 1796446800.0,
-"eid": "sr:match:72151440",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72151440|1||2"
-}
-],
-"chance": 0.3072
-},
-{
-"code": "SBUYTC",
-"odds": 3.2,
-"legs": [
-{
-"t": "Sun 14:00",
-"game": "SK Rotor Volgograd vs FC Shinnik Yaroslavl",
-"lg": "Russia - 1. Liga",
-"pick": "Draw",
-"odds": 3.2,
-"why": "two weak sides (won 30% / 30% of last 10), draw 50% / 40%, 2.0 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:72578482",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72578482|1||2"
-}
-],
-"chance": 0.2976
-},
-{
-"code": "QRYZSB",
-"odds": 3.25,
-"legs": [
-{
-"t": "Wed 00:20",
-"game": "CA Bucaramanga vs Deportivo Cali",
-"lg": "Colombia - Liga DIMAYOR",
-"pick": "Draw",
-"odds": 3.25,
-"why": "two weak sides (won 30% / 20% of last 10), draw 40% / 70%, 2.2 goals a game",
-"ts": 1796167200.0,
-"eid": "sr:match:76990444",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76990444|1||2"
-}
-],
-"chance": 0.293
-},
-{
-"code": "P6S65P",
-"odds": 3.3,
-"legs": [
-{
-"t": "Fri 15:00",
-"game": "Aluminij Kidricevo vs Mura Murska Sobota",
-"lg": "Slovenia - PrvaLiga",
-"pick": "Draw",
-"odds": 3.3,
-"why": "two weak sides (won 10% / 0% of last 10), draw 40% / 70%, 2.4 goals a game",
-"ts": 1796392800.0,
-"eid": "sr:match:72278566",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72278566|1||2"
-}
-],
-"chance": 0.2886
 }
 ]
 }

@@ -130,19 +130,19 @@
 ],
 "start_stake": 1000.0,
 "stake": 1000.0,
-"odds": 5.0,
-"hour": 6,
+"odds": 4.0,
+"hour": 10,
 "day": 1,
 "current": {
 "date": "2026-12-01",
-"code": "U6W0U2",
-"odds": 1.79,
+"code": "GFB3BC",
+"odds": 4.07,
 "stake": 1000.0,
-"n": 5,
-"result": "lost"
+"n": 3,
+"result": null
 },
-"started": "2026-11-29",
+"started": "2026-12-01",
 "short": "lower",
-"min_odds": 1.5,
+"min_odds": 1.8,
 "level": "o25"
 }
