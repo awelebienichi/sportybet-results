@@ -7,7 +7,7 @@
 "when": "Tue 01 Dec 12:07",
 "kind": "your chosen markets",
 "odds": 2.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
@@ -54,7 +54,10 @@
 "game": "AL Tadhamon vs Al Arabi",
 "pick": "Goal bounds 2-5+",
 "odds": 1.16,
-"ts": 1796134800.0
+"ts": 1796134800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 18:45",
@@ -99,7 +102,7 @@
 "when": "Tue 01 Dec 12:05",
 "kind": "your chosen markets",
 "odds": 9.64,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
@@ -176,7 +179,10 @@
 "game": "AL Tadhamon vs Al Arabi",
 "pick": "Goal bounds 2-5+",
 "odds": 1.16,
-"ts": 1796134800.0
+"ts": 1796134800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 18:00",
