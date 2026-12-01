@@ -6246,14 +6246,17 @@
 "when": "Tue 01 Dec 06:00",
 "kind": "daily rollover \u2013 day 1",
 "odds": 1.79,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
 "game": "Thai Nguyen FC vs Xuan Thien Phu Tho FC",
 "pick": "1st half double chance Thai Nguyen FC or draw",
 "odds": 1.16,
-"ts": 1796122800.0
+"ts": 1796122800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 14:00",
