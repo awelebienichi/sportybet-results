@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "J6NSVF",
+"at": 1796110170,
+"when": "Tue 01 Dec 08:29",
+"kind": "1st half Over 0.5",
+"odds": 8.95,
+"status": "open",
+"legs": [
+{
+"t": "Tue 11:00",
+"game": "Bursa Nilufer Futbol AS vs Caykur Rizespor",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"ts": 1796119200.0
+},
+{
+"t": "Tue 13:00",
+"game": "Sheffield Wednesday U21 vs Barnsley U21",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"ts": 1796126400.0
+},
+{
+"t": "Tue 14:00",
+"game": "Charlton Athletic U21 vs Queens Park Rangers U21",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"ts": 1796130000.0
+},
+{
+"t": "Tue 14:00",
+"game": "Huddersfield Town (R) vs Fleetwood Town U21",
+"pick": "1st half Over 0.5",
+"odds": 1.17,
+"ts": 1796130000.0
+},
+{
+"t": "Tue 15:20",
+"game": "AL Tadhamon vs Al Arabi",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"ts": 1796134800.0
+},
+{
+"t": "Tue 17:00",
+"game": "Slovenia vs Netherlands",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1796140800.0
+},
+{
+"t": "Tue 17:35",
+"game": "Kuwait SC vs Al-Salmiya SC",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796142900.0
+},
+{
+"t": "Tue 18:00",
+"game": "Cardiff City U21 vs Colchester United U21",
+"pick": "1st half Over 0.5",
+"odds": 1.12,
+"ts": 1796144400.0
+},
+{
+"t": "Tue 18:45",
+"game": "RKC Waalwijk vs SC Cambuur",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1796147100.0
+},
+{
+"t": "Tue 20:00",
+"game": "Almere City FC vs VVSB Noordwijkerhout",
+"pick": "1st half Over 0.5",
+"odds": 1.09,
+"ts": 1796151600.0
+},
+{
+"t": "Tue 20:00",
+"game": "Cdt Real Oruro vs Academia del Balompie Boliviano",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"ts": 1796151600.0
+},
+{
+"t": "Tue 20:45",
+"game": "Harborough Town FC vs Radcliffe FC",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796154300.0
+},
+{
+"t": "Tue 21:00",
+"game": "Go Ahead Eagles vs TOP Oss",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"ts": 1796155200.0
+}
+]
+},
+{
 "code": "JDDLTP",
 "at": 1796105392,
 "when": "Tue 01 Dec 07:09",
@@ -236,7 +337,7 @@
 "odds": 1.27,
 "ts": 1796108400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "1-3",
 "ht": ""
 },
 {
@@ -459,7 +560,7 @@
 "odds": 1.27,
 "ts": 1796108400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "1-3",
 "ht": ""
 },
 {
@@ -77313,36 +77414,6 @@
 "r": "L",
 "sc": "0-1",
 "ht": "0-1"
-}
-]
-},
-{
-"code": "HDM5XU",
-"at": 1795239240,
-"when": "Sat 21 Nov 06:33",
-"kind": "2nd half Over 0.5",
-"odds": 1.24,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 15:30",
-"game": "Eintracht Frankfurt vs Hoffenheim",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"ts": 1795271400.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 18:45",
-"game": "Feyenoord vs Excelsior Rotterdam",
-"pick": "2nd half Over 0.5",
-"odds": 1.11,
-"ts": 1795283100.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
 }
 ]
 }
