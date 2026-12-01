@@ -7,7 +7,7 @@
 "when": "Mon 30 Nov 23:21",
 "kind": "basketball \u2013 total points",
 "odds": 5.12,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 01:00",
@@ -34,7 +34,10 @@
 "game": "Brooklyn Nets vs Oklahoma City Thunder",
 "pick": "Over 212.5 total points",
 "odds": 1.25,
-"ts": 1796085000.0
+"ts": 1796085000.0,
+"r": "L",
+"sc": "101-109",
+"ht": "38-26"
 },
 {
 "t": "Tue 01:30",
