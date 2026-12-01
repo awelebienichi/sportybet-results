@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-01",
+"day": 1,
+"code": "U6W0U2",
+"stake": 1000.0,
+"odds": 1.79,
+"result": "lost",
+"returned": 0
+},
+{
 "date": "2026-11-30",
 "day": 2,
 "code": "QZBMZN",
@@ -130,7 +139,7 @@
 "odds": 1.79,
 "stake": 1000.0,
 "n": 5,
-"result": null
+"result": "lost"
 },
 "started": "2026-11-29",
 "short": "lower",
