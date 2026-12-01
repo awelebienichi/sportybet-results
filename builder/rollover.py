@@ -25,7 +25,7 @@ def handle(req, notify, uid=None):
         stake = max(100.0, float(req.get("stake") or 1000)); odds = min(20.0, max(1.5, float(req.get("odds") or 4)))
         hour = int(req.get("hour") or 10) % 24
         s.update(active=True, start_stake=stake, stake=stake, odds=odds, hour=hour, day=1, current=None, started=today(), short="skip" if req.get("short") == "skip" else "lower",
-                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level=req.get("level") if req.get("level") in ("strictest", "h1") else "strong")
+                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level=req.get("level") if req.get("level") in ("strictest", "h1", "o25") else "strong")
         if req.get("keep_today") and (keep or {}).get("date") == today():          # settings change only: today's ticket stays, new settings from tomorrow
             s["current"] = keep; save(s)
             notify("Daily rollover updated", f"Stake {naira(stake)}, about {odds:g} odds a day, ticket every day at {hour:02d}:00.\nToday's ticket {keep.get('code')} stays; the new settings start with tomorrow's ticket."); return
@@ -36,6 +36,7 @@ def handle(req, notify, uid=None):
         ch = []
         if req.get("hour") is not None: s["hour"] = int(req["hour"]) % 24; ch.append(f"ticket at {s['hour']:02d}:00")
         if req.get("odds"): s["odds"] = min(20.0, max(1.3, float(req["odds"]))); ch.append(f"about {s['odds']:g} odds")
+        if req.get("level") in ("strictest", "strong", "h1", "o25"): s["level"] = req["level"]; ch.append({"o25": "Over 2.5 only", "h1": "1st-half markets", "strong": "strong checks", "strictest": "strictest checks"}[s["level"]])
         save(s); notify("Rollover settings changed", ", ".join(ch) + f". Stake {naira(s.get('stake', 0))}, day {s.get('day', 1)} – unchanged.")
     elif t == "rollover_stop":
         s["active"] = False; save(s); notify("Daily rollover stopped", f"Stopped on day {s.get('day', 1)} with stake {naira(s.get('stake', 0))}.")
@@ -301,6 +302,40 @@ def pick_h1(target, max_legs=5):    # user, 29 Nov: at most 5 legs (10-12 short 
         if math.prod(l["odds"] for l in legs) >= target or len(legs) >= max_legs: break
     return legs, math.prod(l["odds"] for l in legs) if legs else 0
 
+O25_WON = ((1.30, .82), (1.45, .69), (1.60, .63), (9, .55))   # Over 2.5 won on the user's tracked legs since 17 Nov, by price (29 Nov review)
+def o25_won(od): return next(r for c, r in O25_WON if od <= c)
+def pick_o25(target, max_legs=7):
+    """user, 1 Dec: an Over 2.5-only rollover at about 5 odds. Legs come from the "Over 2.5 – all together" pools (lowest prices,
+    goal-fest teams, strong youth & women's sides) for today's games, every source check on top. Among the ways to reach the target
+    with 3..max_legs legs, the one with the best chance (product of the prices' own chances, the price being what held up for
+    Over 2.5) is taken – so it uses as few legs as it can instead of stacking very short prices."""
+    now = time.time(); end = dt.datetime.combine(dt.datetime.now(LAGOS).date(), dt.time(23, 59), LAGOS).timestamp()
+    phonebuild.ST["L"] = 0.1
+    G = phonebuild.games_cached(now + 45 * 60, end); LX = phonebuild.fetch_teams(G)
+    P = sorted(phonebuild.pick_o25all(G, LX), key=lambda p: p["odds"])
+    try:
+        import extra
+        P, _ = extra.confirm(P, len(P))
+    except Exception as e: print("rollover o25 checks skipped:", e)
+    seen, pool = set(), []
+    for p in sorted(P, key=lambda p: p["odds"]):
+        if p["eid"] in seen: continue
+        seen.add(p["eid"]); p["why"] = p.get("why", "") + " (Over 2.5 rollover)"; pool.append(p)
+    best = None
+    for k in range(3, max_legs + 1):
+        if len(pool) < k: break
+        legs_k = pool[:k]                                                      # the k strongest (shortest) prices ...
+        while math.prod(p["odds"] for p in legs_k) < target:                    # ... the shortest swapped for the next pricier one until the target is reached
+            nxt = next((p for p in pool if p not in legs_k and p["odds"] > min(l["odds"] for l in legs_k)), None)
+            if not nxt: break
+            legs_k[legs_k.index(min(legs_k, key=lambda l: l["odds"]))] = nxt
+        prod = math.prod(p["odds"] for p in legs_k)
+        if prod < target * .97: continue
+        ch = math.prod(o25_won(p["odds"]) for p in legs_k)                     # judged on what these prices really won, not on the price alone
+        if best is None or ch > best[0]: best = (ch, list(legs_k))
+    legs = best[1] if best else pool[:max_legs]
+    return legs, math.prod(p["odds"] for p in legs) if legs else 0
+
 def page_note(msg):
     """put a message where the person's page can show it next to the rollover button (matched by the request id)"""
     if not CUR.get("rid"): return
@@ -315,7 +350,7 @@ def build_today(s, notify, force=False):
     if s.get("current") and s["current"].get("result") is None and s["current"].get("date") == today():
         notify("Rollover ticket already out", f"Today's code is {s['current']['code']}.", "default"); page_note(f"Today's rollover code is already out: {s['current']['code']}"); return
     level = s.get("level", "strong")
-    legs, prod = pick_h1(s["odds"]) if level == "h1" else pick_safe(s["odds"], level=level)
+    legs, prod = pick_h1(s["odds"]) if level == "h1" else pick_o25(s["odds"]) if level == "o25" else pick_safe(s["odds"], level=level)
     level_note = ""
     if level == "strictest" and (not legs or prod < max(s.get("min_odds", 1.8), s["odds"] * .85)):
         legs2, prod2 = pick_safe(s["odds"], level="strong")     # strictest can't reach it today: use Strong for today only
