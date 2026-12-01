@@ -4,6 +4,15 @@
 {
 "date": "2026-12-01",
 "day": 1,
+"code": "GFB3BC",
+"stake": 1000.0,
+"odds": 4.07,
+"result": "won",
+"returned": 4070
+},
+{
+"date": "2026-12-01",
+"day": 1,
 "code": "U6W0U2",
 "stake": 1000.0,
 "odds": 1.79,
@@ -129,17 +138,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 1000.0,
+"stake": 4070,
 "odds": 4.0,
 "hour": 10,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-12-01",
 "code": "GFB3BC",
 "odds": 4.07,
 "stake": 1000.0,
 "n": 3,
-"result": null
+"result": "won"
 },
 "started": "2026-12-01",
 "short": "lower",
