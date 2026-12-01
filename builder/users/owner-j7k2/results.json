@@ -8660,7 +8660,7 @@
 "when": "Mon 30 Nov 19:35",
 "kind": "combined K4GEZK + R62PKH + RLS0AU + JFUQ7U + QPJYSX + KB79GR + QRDCW7",
 "odds": 4844320.81,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
@@ -8677,7 +8677,10 @@
 "game": "FC Bregalnica 2008 AD vs FK Sileks Kratovo",
 "pick": "1X2 \u2013 Draw",
 "odds": 3.4,
-"ts": 1796126400.0
+"ts": 1796126400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 00:20",
