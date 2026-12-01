@@ -5817,7 +5817,10 @@
 "game": "Olympique Akbou vs CR Temouchent",
 "pick": "Under 3.5",
 "odds": 1.13,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "W",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 17:00",
@@ -7842,14 +7845,17 @@
 "when": "Mon 30 Nov 20:48",
 "kind": "Under 2.5 (low-scoring leagues)",
 "odds": 1.43,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Tue 14:00",
 "game": "Olympique Akbou vs CR Temouchent",
 "pick": "Under 2.5",
 "odds": 1.43,
-"ts": 1796130000.0
+"ts": 1796130000.0,
+"r": "W",
+"sc": "2-0",
+"ht": "0-0"
 }
 ]
 },
