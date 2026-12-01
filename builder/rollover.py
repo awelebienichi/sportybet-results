@@ -319,7 +319,7 @@ def pick_o25(target, max_legs=7):
     except Exception as e: print("rollover o25 checks skipped:", e)
     seen, pool = set(), []
     for p in sorted(P, key=lambda p: p["odds"]):
-        if p["eid"] in seen: continue
+        if p["eid"] in seen or p["odds"] > 1.45: continue                          # 1 Dec (user: "risky prices"): Over 2.5 above 1.45 won only 63% – never in this rollover
         seen.add(p["eid"]); p["why"] = p.get("why", "") + " (Over 2.5 rollover)"; pool.append(p)
     best = None
     for k in range(3, max_legs + 1):
