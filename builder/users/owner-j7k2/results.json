@@ -7,7 +7,7 @@
 "when": "Tue 01 Dec 18:13",
 "kind": "daily rollover \u2013 day 1",
 "odds": 4.07,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Tue 20:00",
@@ -24,7 +24,10 @@
 "game": "Alvechurch vs Hitchin Town",
 "pick": "Over 2.5",
 "odds": 1.6,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Tue 21:00",
@@ -561,8 +564,8 @@
 "odds": 1.22,
 "ts": 1796154300.0,
 "r": "W",
-"sc": "2-0",
-"ht": ""
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Tue 20:45",
@@ -919,7 +922,10 @@
 "game": "Cambridge United vs Leicester",
 "pick": "2nd half Over 0.5",
 "odds": 1.21,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Tue 20:45",
@@ -1246,7 +1252,10 @@
 "game": "FK Zeljeznicar Sarajevo vs FK Sloga Doboj",
 "pick": "FK Zeljeznicar Sarajevo or GG",
 "odds": 1.29,
-"ts": 1796153400.0
+"ts": 1796153400.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Tue 20:30",
@@ -1554,7 +1563,10 @@
 "game": "FK Zeljeznicar Sarajevo vs FK Sloga Doboj",
 "pick": "2nd half Over 0.5",
 "odds": 1.29,
-"ts": 1796153400.0
+"ts": 1796153400.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Tue 20:30",
@@ -7513,7 +7525,10 @@
 "game": "Alvechurch vs Hitchin Town",
 "pick": "Over 2.5",
 "odds": 1.57,
-"ts": 1796154300.0
+"ts": 1796154300.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Tue 21:00",
