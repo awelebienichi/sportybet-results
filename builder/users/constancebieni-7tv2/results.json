@@ -7,14 +7,17 @@
 "when": "Wed 02 Dec 12:44",
 "kind": "daily rollover \u2013 day 1",
 "odds": 4.96,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:00",
 "game": "Ilisiakos FC vs Asteras Magoulas",
 "pick": "Under 3.5",
 "odds": 1.19,
-"ts": 1796216400.0
+"ts": 1796216400.0,
+"r": "L",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Wed 15:00",
@@ -73,14 +76,17 @@
 "when": "Wed 02 Dec 12:43",
 "kind": "daily rollover \u2013 day 1",
 "odds": 6.19,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:00",
 "game": "Ilisiakos FC vs Asteras Magoulas",
 "pick": "Under 3.5",
 "odds": 1.19,
-"ts": 1796216400.0
+"ts": 1796216400.0,
+"r": "L",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Wed 15:00",
