@@ -22,10 +22,10 @@ def handle(req, notify, uid=None):
     s = load(); t = req.get("type")
     if t == "rollover_start":
         keep = s.get("current")
-        stake = max(100.0, float(req.get("stake") or 1000)); odds = min(20.0, max(1.5, float(req.get("odds") or 4)))
-        hour = int(req.get("hour") or 10) % 24
+        stake = max(100.0, float(req.get("stake") or 1000)); odds = min(20.0, max(1.5, float(req.get("odds") or 6)))
+        hour = int(req.get("hour") if req.get("hour") is not None else 6) % 24
         s.update(active=True, start_stake=stake, stake=stake, odds=odds, hour=hour, day=1, current=None, started=today(), short="skip" if req.get("short") == "skip" else "lower",
-                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level=req.get("level") if req.get("level") in ("strictest", "h1", "o25") else "strong")
+                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level="o25")   # user, 3 Dec: the rollover is Over 2.5 only (all Over 2.5 pickers together)
         if req.get("keep_today") and (keep or {}).get("date") == today():          # settings change only: today's ticket stays, new settings from tomorrow
             s["current"] = keep; save(s)
             notify("Daily rollover updated", f"Stake {naira(stake)}, about {odds:g} odds a day, ticket every day at {hour:02d}:00.\nToday's ticket {keep.get('code')} stays; the new settings start with tomorrow's ticket."); return
