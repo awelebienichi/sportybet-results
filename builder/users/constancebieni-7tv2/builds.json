@@ -1,5 +1,140 @@
 [
 {
+"when": "Wed 02 Dec 12:44",
+"at": 1796211866,
+"req": {
+"type": "rollover",
+"legs": 8,
+"rid": "mx625t2dtyt3"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a6100 \u2192 returns \u20a6496 if it wins"
+],
+"tickets": [
+{
+"code": "RFW3YK",
+"odds": 4.96,
+"legs": [
+{
+"t": "Wed 14:00",
+"game": "Ilisiakos FC vs Asteras Magoulas",
+"lg": "Greece - Gamma Ethniki",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "both teams 100%+ in their own last 10 (home 100%, away 100%); head-to-head 100%, Flashscore home/away 85%; season: 1.3 goals a game",
+"ts": 1796216400.0,
+"eid": "sr:match:74041100",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "74041100|18|total=3.5|13"
+},
+{
+"t": "Wed 15:00",
+"game": "SSC Napoli U20 vs SSC Bari",
+"lg": "Italy - Coppa Italia Primavera",
+"pick": "Handicap 0:2 \u2013 SSC Bari",
+"odds": 1.32,
+"why": "both teams 100%+ in their own last 10 (home 100%, away 100%); no head-to-head/Flashscore data, nothing against",
+"ts": 1796220000.0,
+"eid": "sr:match:76215770",
+"mid": "14",
+"spec": "hcp=0:2",
+"oid": "1713",
+"k": "76215770|14|hcp=0:2|1713"
+},
+{
+"t": "Wed 17:30",
+"game": "AL Markhiya vs Al Mesaimeer",
+"lg": "Qatar - 2. Division",
+"pick": "1st half double chance AL Markhiya or draw",
+"odds": 1.18,
+"why": "both teams 90%+ in their own last 10 (home 100%, away 90%); head-to-head 100%",
+"ts": 1796229000.0,
+"eid": "sr:match:74289560",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "74289560|63||9"
+},
+{
+"t": "Wed 18:30",
+"game": "AD Ceuta vs Cadiz",
+"lg": "Spain - Copa del Rey",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"why": "both teams 100%+ in their own last 10 (home 100%, away 100%); head-to-head 80%",
+"ts": 1796232600.0,
+"eid": "sr:match:77107444",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77107444|90|total=0.5|12"
+},
+{
+"t": "Wed 20:45",
+"game": "St. Johnstone FC vs St Mirren FC",
+"lg": "Scotland - Premiership",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"why": "both teams 90%+ in their own last 10 (home 90%, away 90%); head-to-head 100%",
+"ts": 1796240700.0,
+"eid": "sr:match:72201752",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72201752|90|total=0.5|12"
+},
+{
+"t": "Wed 21:15",
+"game": "Newcastle vs Man Utd",
+"lg": "England - Premier League",
+"pick": "1st half Under 2.5",
+"odds": 1.18,
+"why": "both teams 90%+ in their own last 10 (home 90%, away 90%); head-to-head 100%",
+"ts": 1796242500.0,
+"eid": "sr:match:72221452",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "72221452|68|total=2.5|13"
+},
+{
+"t": "Wed 22:00",
+"game": "CD Olimpico Litoral vs Independiente FC",
+"lg": "El Salvador - Liga de Ascenso",
+"pick": "Goal bounds 2-5+",
+"odds": 1.26,
+"why": "both teams 100%+ in their own last 10 (home 100%, away 100%); no head-to-head/Flashscore data, nothing against",
+"ts": 1796245200.0,
+"eid": "sr:match:77367974",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "77367974|450001||25"
+},
+{
+"t": "Wed 22:30",
+"game": "Santos FC SP vs Botafogo FR RJ",
+"lg": "Brazil - Brasileiro Serie A",
+"pick": "Under 4.5",
+"odds": 1.24,
+"why": "both teams 90%+ in their own last 10 (home 90%, away 100%); head-to-head 100%; season: 2.9 goals a game",
+"ts": 1796247000.0,
+"eid": "sr:match:66887222",
+"mid": "18",
+"spec": "total=4.5",
+"oid": "13",
+"k": "66887222|18|total=4.5|13"
+}
+],
+"chance": 0.1353
+}
+]
+},
+{
 "when": "Wed 02 Dec 12:43",
 "at": 1796211824,
 "req": {
@@ -9858,67 +9993,6 @@
 }
 ],
 "chance": 0.5108
-}
-]
-},
-{
-"when": "Sun 22 Nov 20:53",
-"at": 1795377202,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o15",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-11-22"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mws5xugygu4m"
-},
-"ok": true,
-"kind": "Over 1.5",
-"note": [
-"Only 2 games passed the checks (Sun 22, 19 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 2 legs win: about 65%."
-],
-"tickets": [
-{
-"code": "HD1BDT",
-"odds": 1.4,
-"legs": [
-{
-"t": "Sun 22:00",
-"game": "Nashville SC vs FC Cincinnati",
-"lg": "USA - MLS",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.1 goals; footybets 99%, Vitibet tip 2-1, season: 3.5 goals a game",
-"ts": 1795381200.0,
-"eid": "sr:match:76907548",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76907548|18|total=1.5|12"
-},
-{
-"t": "Sun 23:00",
-"game": "Inter San Carlos vs Sporting FC",
-"lg": "Costa Rica - Primera Division",
-"pick": "Over 1.5",
-"odds": 1.24,
-"why": "Over 1.5 in 100% / 80% of the teams' last 10, league avg 3.5 goals; FotMob: 3.0 goals a game, season: 3.0 goals a game",
-"ts": 1795384800.0,
-"eid": "sr:match:72053704",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72053704|18|total=1.5|12"
-}
-],
-"chance": 0.6473
 }
 ]
 }
