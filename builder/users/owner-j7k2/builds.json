@@ -1,5 +1,176 @@
 [
 {
+"when": "Wed 02 Dec 11:46",
+"at": 1796208406,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "combine",
+"codes": [
+"T8FSLQ",
+"KHYMY6",
+"XT9FGV",
+"Z136WC",
+"KR9S9C"
+],
+"rid": "mx603oob8qnb"
+},
+"ok": true,
+"kind": "combined T8FSLQ + KHYMY6 + XT9FGV + Z136WC + KR9S9C",
+"note": [
+"Chance all 10 legs win: about 9%."
+],
+"tickets": [
+{
+"code": "YVCYL2",
+"odds": 7.0,
+"legs": [
+{
+"t": "Wed 16:00",
+"game": "Hungary vs Luxembourg",
+"lg": "International Youth - U19 European Championship, Women, Qualification",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.17,
+"why": "from T8FSLQ",
+"ts": 1796223600.0,
+"eid": "sr:match:73469320",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73469320|18|total=2.5|12"
+},
+{
+"t": "Wed 19:00",
+"game": "Bayern Munich II vs DJK Vilzing",
+"lg": "Germany Amateur - Regionalliga Bavaria",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"why": "from Z136WC",
+"ts": 1796234400.0,
+"eid": "sr:match:76566752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76566752|18|total=2.5|12"
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"lg": "Brazil - Brasileiro Serie A",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"why": "from KHYMY6",
+"ts": 1796257800.0,
+"eid": "sr:match:66887218",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "66887218|18|total=2.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"lg": "Germany - Bundesliga",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"why": "from KHYMY6",
+"ts": 1796412600.0,
+"eid": "sr:match:72513346",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513346|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Connah`s Quay Nomads FC vs Holywell Town",
+"lg": "Wales - Cymru Premier",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"why": "from Z136WC",
+"ts": 1796413500.0,
+"eid": "sr:match:72522210",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72522210|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"lg": "Norway - Eliteserien",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.19,
+"why": "from T8FSLQ",
+"ts": 1796482800.0,
+"eid": "sr:match:67015512",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015512|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "FC Vaduz vs Young Boys Bern",
+"lg": "Switzerland - Super League",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"why": "from KR9S9C",
+"ts": 1796490000.0,
+"eid": "sr:match:74379786",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74379786|18|total=2.5|12"
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"why": "from XT9FGV",
+"ts": 1796500800.0,
+"eid": "sr:match:72478752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478752|18|total=2.5|12"
+},
+{
+"t": "Sun 16:45",
+"game": "FC Den Bosch vs Jong Ajax Amsterdam",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"why": "from XT9FGV",
+"ts": 1796571900.0,
+"eid": "sr:match:72044870",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044870|18|total=2.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"lg": "Norway - Eliteserien",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"why": "from KR9S9C",
+"ts": 1796572800.0,
+"eid": "sr:match:77318020",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77318020|18|total=2.5|12"
+}
+],
+"chance": 0.0877
+}
+]
+},
+{
 "when": "Wed 02 Dec 11:45",
 "at": 1796208343,
 "req": {
@@ -22027,137 +22198,6 @@
 }
 ],
 "chance": 0.4386
-}
-]
-},
-{
-"when": "Mon 30 Nov 23:22",
-"at": 1796077368,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "bball",
-"kind": "total",
-"legs": 40,
-"days": [
-"2026-11-30",
-"2026-12-01"
-],
-"strict": "normal",
-"rid": "mx3u332bct37"
-},
-"ok": true,
-"kind": "basketball \u2013 total points",
-"note": [
-"Only 7 basketball games passed the checks (Mon 30, Tue 01, 42 judged), so the ticket has 7 legs.",
-"Normal: in testing about 85 in 100 such legs came true.",
-"Chance all 7 legs win: about 14%."
-],
-"tickets": [
-{
-"code": "XG8HAY",
-"odds": 5.12,
-"legs": [
-{
-"t": "Tue 01:00",
-"game": "Charlotte Hornets vs Washington Wizards",
-"lg": "USA - NBA",
-"pick": "Over 200.5 total points",
-"odds": 1.25,
-"why": "expected Charlotte Hornets 114 \u2013 Washington Wizards 110 (last 10/10 games, home edge included); 90% by the stats, 83% with the price; h2h 88% of 8 meetings, Flashscore home/away form 80%, NBA ratings say 218 points",
-"ts": 1796083200.0,
-"eid": "sr:match:73719798",
-"mid": "225",
-"spec": "total=200.5",
-"oid": "12",
-"k": "73719798|225|total=200.5|12"
-},
-{
-"t": "Tue 01:00",
-"game": "Detroit Pistons vs Denver Nuggets",
-"lg": "USA - NBA",
-"pick": "Over 206.5 total points",
-"odds": 1.27,
-"why": "expected Detroit Pistons 115 \u2013 Denver Nuggets 109 (last 10/10 games, home edge included, Detroit Pistons on 2nd game in 2 days, Denver Nuggets on 2nd game in 2 days); 83% by the stats, 78% with the price; h2h 100% of 8 meetings, Flashscore home/away form 85%, NBA ratings say 222 points",
-"ts": 1796083200.0,
-"eid": "sr:match:73719800",
-"mid": "225",
-"spec": "total=206.5",
-"oid": "12",
-"k": "73719800|225|total=206.5|12"
-},
-{
-"t": "Tue 01:30",
-"game": "Brooklyn Nets vs Oklahoma City Thunder",
-"lg": "USA - NBA",
-"pick": "Over 212.5 total points",
-"odds": 1.25,
-"why": "expected Brooklyn Nets 117 \u2013 Oklahoma City Thunder 116 (last 10/10 games, home edge included); 87% by the stats, 81% with the price; Flashscore home/away form 85%, NBA ratings say 226 points",
-"ts": 1796085000.0,
-"eid": "sr:match:73719802",
-"mid": "225",
-"spec": "total=212.5",
-"oid": "12",
-"k": "73719802|225|total=212.5|12"
-},
-{
-"t": "Tue 01:30",
-"game": "Houston Rockets vs Los Angeles Lakers",
-"lg": "USA - NBA",
-"pick": "Over 208.5 total points",
-"odds": 1.25,
-"why": "expected Houston Rockets 115 \u2013 Los Angeles Lakers 107 (last 10/10 games, home edge included, Los Angeles Lakers on 2nd game in 2 days); 79% by the stats, 77% with the price; Flashscore home/away form 75%, NBA ratings say 228 points",
-"ts": 1796085000.0,
-"eid": "sr:match:73719804",
-"mid": "225",
-"spec": "total=208.5",
-"oid": "12",
-"k": "73719804|225|total=208.5|12"
-},
-{
-"t": "Tue 02:00",
-"game": "Milwaukee Bucks vs San Antonio Spurs",
-"lg": "USA - NBA",
-"pick": "Under 240.5 total points",
-"odds": 1.28,
-"why": "expected Milwaukee Bucks 110 \u2013 San Antonio Spurs 113 (last 10/10 games, home edge included, San Antonio Spurs on 2nd game in 2 days); 85% by the stats, 79% with the price; 76 pts a game missing through injury, OddsShark h2h O/U 70% of last 10, Flashscore home/away form 90%, NBA ratings say 225 points",
-"ts": 1796086800.0,
-"eid": "sr:match:73719808",
-"mid": "225",
-"spec": "total=240.5",
-"oid": "13",
-"k": "73719808|225|total=240.5|13"
-},
-{
-"t": "Tue 02:00",
-"game": "Dallas Mavericks vs Boston Celtics",
-"lg": "USA - NBA",
-"pick": "Under 232.5 total points",
-"odds": 1.26,
-"why": "expected Dallas Mavericks 110 \u2013 Boston Celtics 105 (last 10/10 games, home edge included, Boston Celtics on 2nd game in 2 days); 83% by the stats, 79% with the price; 15 pts a game missing through injury, OddsShark O/U records 62% (DAL 7-12, BOS 8-12), OddsShark h2h O/U 70% of last 10, h2h 88% of 8 meetings, Flashscore home/away form 85%, NBA ratings say 219 points",
-"ts": 1796086800.0,
-"eid": "sr:match:73719806",
-"mid": "225",
-"spec": "total=232.5",
-"oid": "13",
-"k": "73719806|225|total=232.5|13"
-},
-{
-"t": "Tue 04:00",
-"game": "Sacramento Kings vs New Orleans Pelicans",
-"lg": "USA - NBA",
-"pick": "Under 242.5 total points",
-"odds": 1.28,
-"why": "expected Sacramento Kings 112 \u2013 New Orleans Pelicans 110 (last 10/10 games, home edge included, Sacramento Kings on 2nd game in 2 days, New Orleans Pelicans on 2nd game in 2 days); 88% by the stats, 81% with the price; 48 pts a game missing through injury, Flashscore home/away form 80%, NBA ratings say 228 points",
-"ts": 1796094000.0,
-"eid": "sr:match:73719810",
-"mid": "225",
-"spec": "total=242.5",
-"oid": "13",
-"k": "73719810|225|total=242.5|13"
-}
-],
-"chance": 0.1388
 }
 ]
 }
