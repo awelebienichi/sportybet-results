@@ -7737,7 +7737,7 @@
 "when": "Tue 01 Dec 09:00",
 "kind": "combined MT1JXN + GEQ4TE + XHG637 + UZTFX8 + VEGSRP + WK8G80",
 "odds": 580.18,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
@@ -7774,7 +7774,10 @@
 "game": "Port FC vs Kashima Antlers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796213700.0
+"ts": 1796213700.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Wed 19:30",
@@ -8749,7 +8752,10 @@
 "game": "Port FC vs Kashima Antlers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796213700.0
+"ts": 1796213700.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Wed 17:00",
@@ -9605,7 +9611,7 @@
 "when": "Tue 01 Dec 08:57",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 750.22,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 11:00",
@@ -9622,7 +9628,10 @@
 "game": "Port FC vs Kashima Antlers",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1796213700.0
+"ts": 1796213700.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Wed 20:45",
