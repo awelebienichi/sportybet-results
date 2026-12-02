@@ -1133,7 +1133,7 @@
 "odds": 1.24,
 "ts": 1796240700.0,
 "r": "L",
-"sc": "0-2",
+"sc": "1-2",
 "ht": "0-2"
 },
 {
@@ -1216,7 +1216,10 @@
 "game": "Aston Villa vs Everton",
 "pick": "1st half double chance Aston Villa or draw",
 "odds": 1.23,
-"ts": 1796242500.0
+"ts": 1796242500.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 21:30",
@@ -1456,7 +1459,10 @@
 "game": "St. Johnstone FC vs St Mirren FC",
 "pick": "2nd half Over 0.5",
 "odds": 1.2,
-"ts": 1796240700.0
+"ts": 1796240700.0,
+"r": "W",
+"sc": "1-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 20:45",
@@ -1475,8 +1481,8 @@
 "odds": 1.17,
 "ts": 1796240700.0,
 "r": "W",
-"sc": "1-0",
-"ht": ""
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 21:00",
@@ -1538,7 +1544,10 @@
 "game": "Aston Villa vs Everton",
 "pick": "1st half double chance Aston Villa or draw",
 "odds": 1.23,
-"ts": 1796242500.0
+"ts": 1796242500.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 21:30",
@@ -1851,7 +1860,10 @@
 "game": "Rangers vs Dundee United",
 "pick": "Over 1.5",
 "odds": 1.09,
-"ts": 1796240700.0
+"ts": 1796240700.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 20:45",
@@ -2120,7 +2132,10 @@
 "game": "Aston Villa vs Everton",
 "pick": "1st half double chance Aston Villa or draw",
 "odds": 1.24,
-"ts": 1796242500.0
+"ts": 1796242500.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 21:15",
@@ -2403,7 +2418,10 @@
 "game": "Aston Villa vs Everton",
 "pick": "1st half double chance Aston Villa or draw",
 "odds": 1.24,
-"ts": 1796242500.0
+"ts": 1796242500.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Wed 21:15",
@@ -7372,7 +7390,10 @@
 "game": "Rangers vs Dundee United",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.08,
-"ts": 1796240700.0
+"ts": 1796240700.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 20:45",
@@ -7822,7 +7843,10 @@
 "game": "Rangers vs Dundee United",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.08,
-"ts": 1796240700.0
+"ts": 1796240700.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 23:30",
@@ -8170,7 +8194,10 @@
 "game": "Rangers vs Dundee United",
 "pick": "Over 1.5",
 "odds": 1.08,
-"ts": 1796240700.0
+"ts": 1796240700.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 20:45",
@@ -12260,8 +12287,8 @@
 "odds": 1.16,
 "ts": 1796240700.0,
 "r": "W",
-"sc": "1-0",
-"ht": ""
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 20:00",
@@ -12656,8 +12683,8 @@
 "odds": 1.16,
 "ts": 1796240700.0,
 "r": "W",
-"sc": "1-0",
-"ht": ""
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 19:00",
