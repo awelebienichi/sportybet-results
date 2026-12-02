@@ -323,14 +323,17 @@
 "when": "Wed 02 Dec 13:17",
 "kind": "rebuild of R2EEAT \u2013 tracker's best markets",
 "odds": 969.66,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 16:00",
 "game": "Skenderbeu Korce vs FK Vora",
 "pick": "Skenderbeu Korce or GG",
 "odds": 1.19,
-"ts": 1796223600.0
+"ts": 1796223600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 16:00",
@@ -602,14 +605,17 @@
 "when": "Wed 02 Dec 13:16",
 "kind": "rebuild of R2EEAT \u2013 safest market per game",
 "odds": 499.26,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 16:00",
 "game": "Skenderbeu Korce vs FK Vora",
 "pick": "Skenderbeu Korce or GG",
 "odds": 1.19,
-"ts": 1796223600.0
+"ts": 1796223600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 16:00",
@@ -1393,7 +1399,7 @@
 "when": "Wed 02 Dec 09:09",
 "kind": "rebuild of ZJMH86 \u2013 safest market per game",
 "odds": 230.4,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:00",
@@ -1470,7 +1476,10 @@
 "game": "Doqarah FC vs Al Baqaa",
 "pick": "Double chance Al Baqaa or draw",
 "odds": 1.38,
-"ts": 1796223600.0
+"ts": 1796223600.0,
+"r": "L",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Wed 16:00",
