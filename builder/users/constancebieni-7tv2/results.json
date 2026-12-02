@@ -2,6 +2,72 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "WRSSEY",
+"at": 1796211824,
+"when": "Wed 02 Dec 12:43",
+"kind": "daily rollover \u2013 day 1",
+"odds": 6.19,
+"status": "open",
+"legs": [
+{
+"t": "Wed 14:00",
+"game": "Ilisiakos FC vs Asteras Magoulas",
+"pick": "Under 3.5",
+"odds": 1.19,
+"ts": 1796216400.0
+},
+{
+"t": "Wed 15:00",
+"game": "SSC Napoli U20 vs SSC Bari",
+"pick": "Handicap 0:2 \u2013 SSC Bari",
+"odds": 1.32,
+"ts": 1796220000.0
+},
+{
+"t": "Wed 19:00",
+"game": "SL Benfica B vs AVS Futebol SAD",
+"pick": "1st half Under 2.5",
+"odds": 1.12,
+"ts": 1796234400.0
+},
+{
+"t": "Wed 19:00",
+"game": "Club Portugalete vs RC Deportivo de A Coruna",
+"pick": "Handicap 2:0 \u2013 Club Portugalete",
+"odds": 1.59,
+"ts": 1796234400.0
+},
+{
+"t": "Wed 20:45",
+"game": "St. Johnstone FC vs St Mirren FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1796240700.0
+},
+{
+"t": "Wed 21:15",
+"game": "Newcastle vs Man Utd",
+"pick": "1st half Under 2.5",
+"odds": 1.18,
+"ts": 1796242500.0
+},
+{
+"t": "Wed 22:00",
+"game": "CD Olimpico Litoral vs Independiente FC",
+"pick": "Goal bounds 2-5+",
+"odds": 1.26,
+"ts": 1796245200.0
+},
+{
+"t": "Wed 22:30",
+"game": "Santos FC SP vs Botafogo FR RJ",
+"pick": "Under 4.5",
+"odds": 1.24,
+"ts": 1796247000.0
+}
+]
+},
+{
 "code": "L7TZM3",
 "at": 1796211266,
 "when": "Wed 02 Dec 12:34",
