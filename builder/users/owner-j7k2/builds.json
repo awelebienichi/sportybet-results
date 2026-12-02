@@ -1,5 +1,35 @@
 [
 {
+"when": "Thu 03 Dec 00:47",
+"at": 1796255227,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 5,
+"tickets": 4,
+"days": [
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 5,
+"per_day_map": {
+"2026-12-03": 5,
+"2026-12-04": 7,
+"2026-12-05": 10,
+"2026-12-06": 10
+},
+"rid": "mx6rz8m65upy"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 03, Fri 04, Sat 05, Sun 06) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Thu 03 Dec 00:35",
 "at": 1796254560,
 "req": {
@@ -23093,204 +23123,6 @@
 }
 ],
 "chance": 0.2127
-}
-]
-},
-{
-"when": "Tue 01 Dec 08:48",
-"at": 1796111318,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 5,
-"tickets": 6,
-"days": [
-"2026-12-01",
-"2026-12-02",
-"2026-12-03",
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 5,
-"per_day_map": {
-"2026-12-01": 5,
-"2026-12-02": 5,
-"2026-12-03": 5,
-"2026-12-04": 5,
-"2026-12-05": 10,
-"2026-12-06": 10
-},
-"markets": [
-"u35"
-],
-"rid": "mx4eadq2j4sc"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Games per day as you set them across all 2 ticket(s): Tue 2/5, Wed 2/5, Thu 2/5, Fri 1/5, Sat 2/10, Sun 1/10.",
-"Your day numbers add up to 40 games (you asked for 30 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
-"Chance all 5 legs win: about 42%."
-],
-"tickets": [
-{
-"code": "JQ02WQ",
-"odds": 1.87,
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Olympique Akbou vs CR Temouchent",
-"lg": "Algeria - Ligue 1",
-"pick": "Under 3.5",
-"odds": 1.13,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 95%, FotMob: 1.7 goals a game, Vitibet tip 1-0, season: 1.7 goals a game",
-"ts": 1796130000.0,
-"eid": "sr:match:75049130",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "75049130|18|total=3.5|13"
-},
-{
-"t": "Tue 17:00",
-"game": "Ben Aknoun vs MC Oran",
-"lg": "Algeria - Ligue 1",
-"pick": "Under 3.5",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10 and 4 meetings; Flashscore home/away form 70%, FotMob: 1.6 goals a game, Vitibet tip 1-1, season: 1.6 goals a game",
-"ts": 1796140800.0,
-"eid": "sr:match:75049126",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "75049126|18|total=3.5|13"
-},
-{
-"t": "Wed 18:30",
-"game": "KF Teuta vs Vllaznia Shkoder",
-"lg": "Albania - Kategoria Superiore",
-"pick": "Under 3.5",
-"odds": 1.19,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 75%, FotMob: 2.1 goals a game, Vitibet tip 1-0, season: 2.1 goals a game",
-"ts": 1796232600.0,
-"eid": "sr:match:72814326",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "72814326|18|total=3.5|13"
-},
-{
-"t": "Thu 00:00",
-"game": "Colon de Santa Fe vs CSD Tristan Suarez",
-"lg": "Argentina - Primera Nacional",
-"pick": "Under 3.5",
-"odds": 1.08,
-"why": "stats rate 90% from both teams' last 10; Vitibet tip 0-0, season: 1.7 goals a game",
-"ts": 1796252400.0,
-"eid": "sr:match:77360262",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77360262|18|total=3.5|13"
-},
-{
-"t": "Thu 00:00",
-"game": "Deportivo Madryn vs CA Atlanta",
-"lg": "Argentina - Primera Nacional",
-"pick": "Under 3.5",
-"odds": 1.12,
-"why": "stats rate 85% from both teams' last 10 and 7 meetings; Vitibet tip 1-0, season: 2.2 goals a game",
-"ts": 1796252400.0,
-"eid": "sr:match:77360260",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77360260|18|total=3.5|13"
-}
-],
-"chance": 0.4189
-},
-{
-"code": "K7JKXD",
-"odds": 2.55,
-"legs": [
-{
-"t": "Wed 18:00",
-"game": "Niki Volou 1924 PAE vs GS Marko",
-"lg": "Greece - Greece Cup",
-"pick": "Under 3.5",
-"odds": 1.18,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 85%",
-"ts": 1796230800.0,
-"eid": "sr:match:74069176",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "74069176|18|total=3.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "PFC Slavia Sofia vs POFC Botev Vratsa",
-"lg": "Bulgaria - Parva Liga",
-"pick": "Under 3.5",
-"odds": 1.2,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings; FotMob: 1.9 goals a game, season: 1.9 goals a game",
-"ts": 1796400000.0,
-"eid": "sr:match:71998300",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "71998300|18|total=3.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Blaublitz Akita",
-"lg": "Japan - J2 League",
-"pick": "Under 3.5",
-"odds": 1.21,
-"why": "stats rate 82% from both teams' last 10 and 8 meetings; FotMob: 2.2 goals a game, season: 2.2 goals a game",
-"ts": 1796446800.0,
-"eid": "sr:match:72151440",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "72151440|18|total=3.5|13"
-},
-{
-"t": "Sat 16:00",
-"game": "Pas Pyrgos vs Kallithea FC",
-"lg": "Greece - Super League 2",
-"pick": "Under 3.5",
-"odds": 1.24,
-"why": "stats rate 90% from both teams' last 10; season: 2.0 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:74172590",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "74172590|18|total=3.5|13"
-},
-{
-"t": "Sun 14:00",
-"game": "SK Rotor Volgograd vs FC Shinnik Yaroslavl",
-"lg": "Russia - 1. Liga",
-"pick": "Under 3.5",
-"odds": 1.2,
-"why": "stats rate 82% from both teams' last 10 and 8 meetings; FotMob: 2.3 goals a game, season: 2.3 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:72578482",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "72578482|18|total=3.5|13"
-}
-],
-"chance": 0.3073
 }
 ]
 }
