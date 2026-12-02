@@ -1322,6 +1322,10 @@ def main(req):
         except Exception: pass
     if pmap and not per_day: per_day = max(pmap.values())
     cap = lambda d: pmap.get(d, per_day)
+    if pmap and kind != "goalmix" and P:
+        # 3 Dec (user: "make it be exact games I selected"): the day numbers decide the total – legs per ticket grow to fit them all
+        days_in = {dt.datetime.fromtimestamp(p["ts"], LAGOS).date() for p in P}
+        legs = max(legs, -(-sum(pmap.get(d, per_day) for d in days_in) // nt))
     if per_day and kind != "goalmix" and P:
         # user, 29 Nov: "max legs per day" – each ticket takes at most this many games from any one day (Lagos date), strongest of
         # each day first, so a long ticket is spread over the days ticked instead of bunching on the weekend
