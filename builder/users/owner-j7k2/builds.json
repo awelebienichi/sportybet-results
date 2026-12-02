@@ -1,5 +1,35 @@
 [
 {
+"when": "Thu 03 Dec 00:35",
+"at": 1796254560,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 8,
+"tickets": 4,
+"days": [
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 10,
+"per_day_map": {
+"2026-12-03": 7,
+"2026-12-04": 9,
+"2026-12-05": 12,
+"2026-12-06": 12
+},
+"rid": "mx6rksswf3tr"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 03, Fri 04, Sat 05, Sun 06) out of 148 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Wed 02 Dec 22:10",
 "at": 1796245853,
 "req": {
@@ -23261,224 +23291,6 @@
 }
 ],
 "chance": 0.3073
-}
-]
-},
-{
-"when": "Tue 01 Dec 08:45",
-"at": 1796111109,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 5,
-"tickets": 6,
-"days": [
-"2026-12-01",
-"2026-12-02",
-"2026-12-03",
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 5,
-"per_day_map": {
-"2026-12-01": 5,
-"2026-12-02": 5,
-"2026-12-03": 5,
-"2026-12-04": 5,
-"2026-12-05": 10,
-"2026-12-06": 10
-},
-"fresh": true,
-"rid": "mx4e5ov7ua0j"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"Games per day as you set them across all 3 ticket(s): Tue 5/5, Thu 1/5, Fri 3/5, Sat 1/10, Sun 1/10.",
-"Your day numbers add up to 35 games (you asked for 30 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
-"27 game(s) from your last build were skipped, so these tickets have fresh games.",
-"Chance all 5 legs win: about 34%."
-],
-"tickets": [
-{
-"code": "YXTSLR",
-"odds": 2.33,
-"legs": [
-{
-"t": "Tue 13:00",
-"game": "Sheffield Wednesday U21 vs Barnsley U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "1st half Over 0.5",
-"odds": 1.16,
-"why": "goal in the 1st half in 80% of Sheffield Wednesday U21's last 10 and 100% of Barnsley U21's last 10",
-"ts": 1796126400.0,
-"eid": "sr:match:73601852",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73601852|68|total=0.5|12"
-},
-{
-"t": "Tue 14:00",
-"game": "Huddersfield Town (R) vs Fleetwood Town U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "1st half Over 0.5",
-"odds": 1.17,
-"why": "goal in the 1st half in 90% of Huddersfield Town (R)'s last 10 and 80% of Fleetwood Town U21's last 10",
-"ts": 1796130000.0,
-"eid": "sr:match:73601858",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73601858|68|total=0.5|12"
-},
-{
-"t": "Tue 17:00",
-"game": "Slovenia vs Netherlands",
-"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "TOP TIER: goal in the 1st half in 80% of Slovenia's last 10 and 100% of Netherlands's last 10",
-"ts": 1796140800.0,
-"eid": "sr:match:75811928",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75811928|68|total=0.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "Go Ahead Eagles vs TOP Oss",
-"lg": "Netherlands - KNVB beker",
-"pick": "1st half Over 0.5",
-"odds": 1.18,
-"why": "TOP TIER: goal in the 1st half in 80% of Go Ahead Eagles's last 10 and 100% of TOP Oss's last 10",
-"ts": 1796155200.0,
-"eid": "sr:match:76341580",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76341580|68|total=0.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "RKC Waalwijk vs Jong AZ Alkmaar",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 1st half in 80% of RKC Waalwijk's last 10 and 90% of Jong AZ Alkmaar's last 10",
-"ts": 1796410800.0,
-"eid": "sr:match:72044878",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72044878|68|total=0.5|12"
-}
-],
-"chance": 0.337
-},
-{
-"code": "YP8HC1",
-"odds": 2.68,
-"legs": [
-{
-"t": "Tue 11:00",
-"game": "Bursa Nilufer Futbol AS vs Caykur Rizespor",
-"lg": "Turkiye - Turkiye Kupasi",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 90% of Bursa Nilufer Futbol AS's last 10 and 80% of Caykur Rizespor's last 10",
-"ts": 1796119200.0,
-"eid": "sr:match:76446678",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76446678|68|total=0.5|12"
-},
-{
-"t": "Thu 17:00",
-"game": "Aris Limassol vs Als Omonia",
-"lg": "Cyprus - 1st Division",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"why": "goal in the 1st half in 90% of Aris Limassol's last 10 and 80% of Als Omonia's last 10",
-"ts": 1796313600.0,
-"eid": "sr:match:73160500",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73160500|68|total=0.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Helmond Sport vs Jong FC Utrecht",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "goal in the 1st half in 90% of Helmond Sport's last 10 and 80% of Jong FC Utrecht's last 10",
-"ts": 1796410800.0,
-"eid": "sr:match:72044872",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72044872|68|total=0.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "Qatar SC vs AL Wakrah SC",
-"lg": "Qatar - Stars League",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 80% of Qatar SC's last 10 and 90% of AL Wakrah SC's last 10",
-"ts": 1796475600.0,
-"eid": "sr:match:76805482",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76805482|68|total=0.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "FK Kosice vs FK Zeleziarne Podbrezova",
-"lg": "Slovakia - Superliga",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 80% of FK Kosice's last 10 and 90% of FK Zeleziarne Podbrezova's last 10",
-"ts": 1796576400.0,
-"eid": "sr:match:72042366",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72042366|68|total=0.5|12"
-}
-],
-"chance": 0.2924
-},
-{
-"code": "RACFFF",
-"odds": 1.25,
-"legs": [
-{
-"t": "Fri 16:25",
-"game": "Al-Nasr Dubai CSC vs Shabab Al Ahli Dubai",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "goal in the 1st half in 90% of Al-Nasr Dubai CSC's last 10 and 80% of Shabab Al Ahli Dubai's last 10",
-"ts": 1796397900.0,
-"eid": "sr:match:75174758",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75174758|68|total=0.5|12"
-}
-],
-"chance": 0.7619
 }
 ]
 }
