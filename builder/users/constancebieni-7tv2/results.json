@@ -145,14 +145,17 @@
 "when": "Wed 02 Dec 12:34",
 "kind": "Over 1.5",
 "odds": 3.57,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:30",
 "game": "Sampdoria Genoa vs AC Renate",
 "pick": "Over 1.5",
 "odds": 1.13,
-"ts": 1796218200.0
+"ts": 1796218200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 18:00",
@@ -293,7 +296,10 @@
 "game": "Sampdoria Genoa vs AC Renate",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796218200.0
+"ts": 1796218200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 16:00",
@@ -478,14 +484,17 @@
 "when": "Wed 02 Dec 11:41",
 "kind": "Over 2.5 (strong teams in youth & women's leagues)",
 "odds": 2.32,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:30",
 "game": "Sampdoria Genoa vs AC Renate",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796218200.0
+"ts": 1796218200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 16:00",
