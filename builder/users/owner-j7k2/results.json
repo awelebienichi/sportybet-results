@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "YVCYL2",
+"at": 1796208406,
+"when": "Wed 02 Dec 11:46",
+"kind": "combined T8FSLQ + KHYMY6 + XT9FGV + Z136WC + KR9S9C",
+"odds": 7.0,
+"status": "open",
+"legs": [
+{
+"t": "Wed 16:00",
+"game": "Hungary vs Luxembourg",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.17,
+"ts": 1796223600.0
+},
+{
+"t": "Wed 19:00",
+"game": "Bayern Munich II vs DJK Vilzing",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.23,
+"ts": 1796234400.0
+},
+{
+"t": "Thu 01:30",
+"game": "CR Flamengo RJ vs Chapecoense SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796257800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Connah`s Quay Nomads FC vs Holywell Town",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796413500.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.19,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Vaduz vs Young Boys Bern",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796500800.0
+},
+{
+"t": "Sun 16:45",
+"game": "FC Den Bosch vs Jong Ajax Amsterdam",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.22,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796572800.0
+}
+]
+},
+{
 "code": "Z136WC",
 "at": 1796208343,
 "when": "Wed 02 Dec 11:45",
@@ -76724,46 +76804,6 @@
 "r": "W",
 "sc": "0-0",
 "ht": "0-0"
-}
-]
-},
-{
-"code": "XAMSZP",
-"at": 1795343025,
-"when": "Sun 22 Nov 11:23",
-"kind": "your chosen markets",
-"odds": 1.19,
-"status": "won",
-"legs": [
-{
-"t": "Sun 15:00",
-"game": "GD Vitoria Sernache vs Lusitania FC Lourosa",
-"pick": "GD Vitoria Sernache Under 2.5 goals",
-"odds": 1.06,
-"ts": 1795356000.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 19:30",
-"game": "ACS Champions FC Arges vs Fotbal Club FCSB",
-"pick": "ACS Champions FC Arges Under 2.5 goals",
-"odds": 1.06,
-"ts": 1795372200.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 21:00",
-"game": "Chapelton Maroons FC vs Cavalier FC",
-"pick": "Chapelton Maroons FC Under 2.5 goals",
-"odds": 1.06,
-"ts": 1795377600.0,
-"r": "W",
-"sc": "0-0",
-"ht": ""
 }
 ]
 }
