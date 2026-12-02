@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-02",
+"day": 1,
+"code": "MH9042",
+"stake": 1000.0,
+"odds": 5.49,
+"result": "won",
+"returned": 5490
+},
+{
 "date": "2026-12-01",
 "day": 1,
 "code": "GFB3BC",
@@ -138,17 +147,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 1000.0,
+"stake": 5490,
 "odds": 5.0,
 "hour": 6,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-12-02",
 "code": "MH9042",
 "odds": 5.49,
 "stake": 1000.0,
 "n": 7,
-"result": null
+"result": "won"
 },
 "started": "2026-12-02",
 "short": "lower",
