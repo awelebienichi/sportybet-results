@@ -236,7 +236,7 @@
 "when": "Tue 01 Dec 23:45",
 "kind": "combined M5MP80 + ZJ0MHE + JWR734 + VCNN1Q + R2E97W + KT4KTJ",
 "odds": 33746.98,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 13:00",
@@ -290,7 +290,10 @@
 "game": "Manchester United U21 vs Juventus Next Gen",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.36,
-"ts": 1796238000.0
+"ts": 1796238000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Wed 20:30",
@@ -742,7 +745,7 @@
 "when": "Tue 01 Dec 23:40",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 22.12,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 18:00",
@@ -769,7 +772,10 @@
 "game": "Manchester United U21 vs Juventus Next Gen",
 "pick": "Over 2.5",
 "odds": 1.37,
-"ts": 1796238000.0
+"ts": 1796238000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Wed 21:00",
