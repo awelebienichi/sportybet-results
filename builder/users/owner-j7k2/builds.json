@@ -1,5 +1,126 @@
 [
 {
+"when": "Wed 02 Dec 06:07",
+"at": 1796188051,
+"req": {
+"type": "rollover",
+"legs": 7,
+"rid": "mx5ny3dbeilo"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a65,490 if it wins"
+],
+"tickets": [
+{
+"code": "MH9042",
+"odds": 5.49,
+"legs": [
+{
+"t": "Wed 12:00",
+"game": "CS Gloria 2018 Bistrita-Nasaud vs AFC Universitatea Olimpia Cluj",
+"lg": "Romania - Superliga, Women",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.28: SportyBet's own price gives 74%, 100% of 3 meetings; teams' last 10 90% / 80%; season: 5.2 goals a game (Over 2.5 rollover)",
+"ts": 1796209200.0,
+"eid": "sr:match:73842754",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73842754|18|total=2.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Simmeringer SC vs LAC Inter",
+"lg": "Austria Amateur - Wiener Stadtliga",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 4 meetings; teams' last 10 50% / 50%; Flashscore home/away form 70% (Over 2.5 rollover)",
+"ts": 1796230800.0,
+"eid": "sr:match:77247918",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77247918|18|total=2.5|12"
+},
+{
+"t": "Wed 19:00",
+"game": "Bayern Munich II vs DJK Vilzing",
+"lg": "Germany Amateur - Regionalliga Bavaria",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 50% of 8 meetings; teams' last 10 50% / 60%; Flashscore home/away form 55% (Over 2.5 rollover)",
+"ts": 1796234400.0,
+"eid": "sr:match:76566752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76566752|18|total=2.5|12"
+},
+{
+"t": "Wed 19:00",
+"game": "Real Sociedad vs Real Madrid",
+"lg": "Spain - LaLiga",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 70% / 100%; Flashscore home/away form 75%, footybets 91% (Over 2.5 rollover)",
+"ts": 1796234400.0,
+"eid": "sr:match:72478922",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478922|18|total=2.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "Always Ready vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%, 50% of 8 meetings; teams' last 10 70% / 40%; Flashscore home/away form 75%, footybets 68%, Vitibet tip 3-1 (Over 2.5 rollover)",
+"ts": 1796238000.0,
+"eid": "sr:match:75449128",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75449128|18|total=2.5|12"
+},
+{
+"t": "Wed 20:45",
+"game": "Rangers vs Dundee United",
+"lg": "Scotland - Premiership",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%, Vitibet tip 3-1 (Over 2.5 rollover)",
+"ts": 1796240700.0,
+"eid": "sr:match:72201750",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72201750|18|total=2.5|12"
+},
+{
+"t": "Wed 21:30",
+"game": "Barcelona vs Atletico Madrid",
+"lg": "Spain - LaLiga",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 100% / 30%; Flashscore home/away form 80%, footybets 99%, Vitibet tip 3-1, season: 4.0 goals a game (Over 2.5 rollover)",
+"ts": 1796243400.0,
+"eid": "sr:match:72478918",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478918|18|total=2.5|12"
+}
+],
+"chance": 0.1294
+}
+]
+},
+{
 "when": "Wed 02 Dec 04:07",
 "at": 1796180872,
 "req": {
@@ -20662,294 +20783,6 @@
 }
 ],
 "chance": 0.0319
-}
-]
-},
-{
-"when": "Mon 30 Nov 19:50",
-"at": 1796064648,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 2,
-"tickets": 7,
-"days": [
-"2026-11-30",
-"2026-12-01",
-"2026-12-02",
-"2026-12-03",
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 2,
-"per_day_map": {
-"2026-11-30": 2,
-"2026-12-01": 2,
-"2026-12-02": 2,
-"2026-12-03": 2,
-"2026-12-04": 5,
-"2026-12-05": 6,
-"2026-12-06": 7
-},
-"rid": "mx3mgvd7dyif"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Games per day as you set them across all 7 ticket(s): Tue 2/2, Wed 1/2, Thu 2/2, Fri 2/5, Sat 5/6, Sun 2/7.",
-"Chance all 2 legs win: about 68%."
-],
-"tickets": [
-{
-"code": "NASRXT",
-"odds": 1.33,
-"legs": [
-{
-"t": "Tue 20:00",
-"game": "Almere City FC vs VVSB Noordwijkerhout",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 2.5",
-"odds": 1.12,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.12: SportyBet's own price gives 84%; teams' last 10 80% / 80%; Flashscore home/away form 60%",
-"ts": 1796151600.0,
-"eid": "sr:match:76341578",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76341578|18|total=2.5|12"
-},
-{
-"t": "Sat 21:00",
-"game": "Barcelona vs Celta",
-"lg": "Spain - LaLiga",
-"pick": "Over 2.5",
-"odds": 1.19,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.19: SportyBet's own price gives 79%, 75% of 8 meetings; teams' last 10 100% / 80%; FotMob: 3.5 goals a game, Vitibet tip 3-1",
-"ts": 1796500800.0,
-"eid": "sr:match:72478752",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72478752|18|total=2.5|12"
-}
-],
-"chance": 0.6805
-},
-{
-"code": "UTPA44",
-"odds": 1.45,
-"legs": [
-{
-"t": "Tue 18:00",
-"game": "Cardiff City U21 vs Colchester United U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Over 2.5",
-"odds": 1.2,
-"why": "goal-fest teams; season: 3.7 and 5.0 goals a game (10/9 games); last 10 rate 85%; Flashscore home/away form 85%, season: 4.3 goals a game",
-"ts": 1796144400.0,
-"eid": "sr:match:73601864",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73601864|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Arosa SC vs Celta",
-"lg": "Spain - Copa del Rey",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%; teams' last 10 50% / 80%",
-"ts": 1796241600.0,
-"eid": "sr:match:77107398",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77107398|18|total=2.5|12"
-}
-],
-"chance": 0.6247
-},
-{
-"code": "S4HC6D",
-"odds": 1.46,
-"legs": [
-{
-"t": "Thu 01:30",
-"game": "CR Flamengo RJ vs Chapecoense SC",
-"lg": "Brazil - Brasileiro Serie A",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 70% / 70%; Vitibet tip 3-1",
-"ts": 1796257800.0,
-"eid": "sr:match:66887218",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "66887218|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Aalesunds FK vs Bodoe/Glimt",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 50% of 8 meetings; teams' last 10 90% / 40%; FotMob: 3.8 goals a game, Vitibet tip 1-3, season: 3.8 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:67015512",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015512|18|total=2.5|12"
-}
-],
-"chance": 0.6195
-},
-{
-"code": "H9FQH2",
-"odds": 1.5,
-"legs": [
-{
-"t": "Thu 19:00",
-"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
-"lg": "Romania - Romania Cup",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 80% / 80%",
-"ts": 1796320800.0,
-"eid": "sr:match:73932830",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73932830|18|total=2.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "FC Den Bosch vs Jong Ajax Amsterdam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.22: SportyBet's own price gives 77%, 75% of 8 meetings; teams' last 10 60% / 80%; FotMob: 3.7 goals a game",
-"ts": 1796571900.0,
-"eid": "sr:match:72044870",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044870|18|total=2.5|12"
-}
-],
-"chance": 0.6044
-},
-{
-"code": "JT1ZF0",
-"odds": 1.54,
-"legs": [
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 100% of 5 meetings; teams' last 10 70% / 50%; Vitibet tip 4-1",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513346|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Frosinone vs Inter",
-"lg": "Italy - Serie A",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 67% of 6 meetings; teams' last 10 60% / 60%; footybets 87%, FotMob: 3.9 goals a game, season: 3.9 goals a game",
-"ts": 1796490000.0,
-"eid": "sr:match:71945450",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71945450|18|total=2.5|12"
-}
-],
-"chance": 0.5899
-},
-{
-"code": "KR9S9C",
-"odds": 1.54,
-"legs": [
-{
-"t": "Sat 18:00",
-"game": "FC Vaduz vs Young Boys Bern",
-"lg": "Switzerland - Super League",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "goal-fest teams; season: 4.1 and 4.8 goals a game (15/15 games); last 10 rate 85%; footybets 90%, FotMob: 4.4 goals a game, season: 4.4 goals a game",
-"ts": 1796490000.0,
-"eid": "sr:match:74379786",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74379786|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 62% of 8 meetings; teams' last 10 90% / 70%",
-"ts": 1796572800.0,
-"eid": "sr:match:77318020",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77318020|18|total=2.5|12"
-}
-],
-"chance": 0.5899
-},
-{
-"code": "G53YSE",
-"odds": 1.57,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "Molde vs Viking FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 62% of 8 meetings; teams' last 10 100% / 90%; FotMob: 4.1 goals a game, season: 4.1 goals a game",
-"ts": 1796407200.0,
-"eid": "sr:match:67015504",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015504|18|total=2.5|12"
-},
-{
-"t": "Sat 10:00",
-"game": "ACSM Resita vs CS Dinamo Bucuresti",
-"lg": "Romania - Liga 2",
-"pick": "Over 2.5",
-"odds": 1.25,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%; teams' last 10 30% / 80%; Vitibet tip 3-1",
-"ts": 1796461200.0,
-"eid": "sr:match:73086792",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73086792|18|total=2.5|12"
-}
-],
-"chance": 0.5759
 }
 ]
 }
