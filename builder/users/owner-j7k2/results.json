@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "L7TZM3",
+"at": 1796207105,
+"when": "Wed 02 Dec 11:25",
+"kind": "Over 1.5",
+"odds": 3.6,
+"status": "open",
+"legs": [
+{
+"t": "Wed 14:30",
+"game": "Sampdoria Genoa vs AC Renate",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796218200.0
+},
+{
+"t": "Wed 18:00",
+"game": "Bayer Leverkusen vs RB Leipzig",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796230800.0
+},
+{
+"t": "Wed 18:30",
+"game": "Amed Sportif Faaliyetler vs Karsiyaka",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1796232600.0
+},
+{
+"t": "Wed 18:45",
+"game": "SC Heerenveen vs De Treffers Groesbeek",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1796233500.0
+},
+{
+"t": "Wed 19:00",
+"game": "Real Sociedad vs Real Madrid",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1796234400.0
+},
+{
+"t": "Wed 19:00",
+"game": "Yverdon-Sport vs FC Thun",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796234400.0
+},
+{
+"t": "Wed 20:00",
+"game": "Tottenham Hotspur U21 vs Borussia Monchengladbach U21",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796238000.0
+},
+{
+"t": "Wed 20:00",
+"game": "Manchester United U21 vs Juventus Next Gen",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1796238000.0
+},
+{
+"t": "Wed 20:30",
+"game": "Brighton & Hove Albion U21 vs PSV Eindhoven U21",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1796239800.0
+},
+{
+"t": "Wed 20:45",
+"game": "Rangers vs Dundee United",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796240700.0
+},
+{
+"t": "Wed 20:45",
+"game": "Dundee FC vs Celtic",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796240700.0
+},
+{
+"t": "Wed 21:30",
+"game": "Barcelona vs Atletico Madrid",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796243400.0
+},
+{
+"t": "Wed 23:30",
+"game": "The Strongest vs CA Nacional Potosi",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1796250600.0
+}
+]
+},
+{
 "code": "GZPCFC",
 "at": 1796199200,
 "when": "Wed 02 Dec 09:13",
@@ -76727,46 +76828,6 @@
 "r": "W",
 "sc": "0-3",
 "ht": "0-2"
-}
-]
-},
-{
-"code": "KBQLZ4",
-"at": 1795342461,
-"when": "Sun 22 Nov 11:14",
-"kind": "Over 1.5",
-"odds": 1.25,
-"status": "won",
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "Swift Hesperange vs Atert Bissen",
-"pick": "Over 1.5",
-"odds": 1.06,
-"ts": 1795359600.0,
-"r": "W",
-"sc": "0-4",
-"ht": "0-2"
-},
-{
-"t": "Sun 16:00",
-"game": "Servette Geneva W vs FC St. Gallen-Staad",
-"pick": "Over 1.5",
-"odds": 1.06,
-"ts": 1795359600.0,
-"r": "W",
-"sc": "5-0",
-"ht": "3-0"
-},
-{
-"t": "Sun 16:30",
-"game": "FC Zurich vs FC Yverdon",
-"pick": "Over 1.5",
-"odds": 1.11,
-"ts": 1795361400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
 }
 ]
 }
