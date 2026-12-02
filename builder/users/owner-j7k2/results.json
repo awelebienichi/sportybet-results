@@ -1129,7 +1129,7 @@
 "when": "Wed 02 Dec 09:13",
 "kind": "rebuild of ZJMH86 \u2013 tracker's best markets",
 "odds": 116.63,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:00",
@@ -1146,7 +1146,10 @@
 "game": "Foolad Khuzestan FC vs Tractor Tabriz",
 "pick": "Goal bounds 2-5+",
 "odds": 1.49,
-"ts": 1796216400.0
+"ts": 1796216400.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 15:00",
