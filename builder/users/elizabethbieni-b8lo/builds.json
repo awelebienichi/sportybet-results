@@ -1,6 +1,29 @@
 [
 {
 "when": "Thu 03 Dec 20:59",
+"at": 1796327973,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-04"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "06:00",
+"markets": [
+"gb25"
+],
+"rid": "mx7z9wo3187p"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Fri 04, 00:00\u201306:00) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Thu 03 Dec 20:59",
 "at": 1796327958,
 "req": {
 "u": "elizabethbieni-b8lo",
