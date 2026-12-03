@@ -1,7 +1,220 @@
 [
 {
-"when": "Thu 03 Dec 12:59",
-"at": 1796299167,
+"when": "Thu 03 Dec 13:07",
+"at": 1796299666,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o25quiet",
+"legs": 40,
+"tickets": 4,
+"days": [
+"2026-12-03",
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 10,
+"per_day_map": {
+"2026-12-03": 10,
+"2026-12-04": 10,
+"2026-12-05": 10,
+"2026-12-06": 10
+},
+"rid": "mx7i5l4d9q26"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Games per day as you set them across all 1 ticket(s): Thu 1/10, Fri 1/10, Sat 1/10, Sun 9/10.",
+"Your day numbers add up to 40 games (you asked for 160 legs in total), so tickets are shorter. Raise some days or tick more days for more.",
+"Chance all 12 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "JFVPFP",
+"odds": 155.19,
+"legs": [
+{
+"t": "Thu 17:30",
+"game": "NK Celje vs NK Radomlje",
+"lg": "Slovenia - PrvaLiga",
+"pick": "Over 2.5",
+"odds": 1.39,
+"why": "Over 2.5 lowest prices + high-scoring team; NK Celje: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 0-0 2-0); Over 2.5 at 1.39: SportyBet's own price gives 68%, 88% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 60%, footybets 90%, Vitibet tip 3-1",
+"ts": 1796315400.0,
+"eid": "sr:match:75929084",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75929084|18|total=2.5|12"
+},
+{
+"t": "Fri 19:30",
+"game": "SCR Altach vs Salzburg",
+"lg": "Austria - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices + high-scoring team; Salzburg: Over 2.5 in 6/7 games before, then none in its last 3 (1-1 2-0 0-1); Over 2.5 at 1.57: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%",
+"ts": 1796409000.0,
+"eid": "sr:match:72345614",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72345614|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Worthing FC vs Boston United FC",
+"lg": "England - National League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices + high-scoring team; Boston United FC: Over 2.5 in 5/7 games before, then none in its last 3 (0-2 0-1 0-1); Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 90% / 50%",
+"ts": 1796482800.0,
+"eid": "sr:match:72740904",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72740904|18|total=2.5|12"
+},
+{
+"t": "Sun 11:00",
+"game": "Iskenderun FK vs Hekimoglu Trabzon",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "high-scoring team; Hekimoglu Trabzon: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 2-0 0-1); ",
+"ts": 1796551200.0,
+"eid": "sr:match:72837968",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837968|18|total=2.5|12"
+},
+{
+"t": "Sun 12:30",
+"game": "Ratchaburi FC vs Uthai Thani FC",
+"lg": "Thailand - Thai League 1",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices + high-scoring team; Ratchaburi FC: Over 2.5 in 6/7 games before, then none in its last 3 (1-0 1-1 0-1); Over 2.5 at 1.54: SportyBet's own price gives 61%, 50% of 6 meetings; teams' last 10 60% / 80%",
+"ts": 1796556600.0,
+"eid": "sr:match:72942598",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72942598|18|total=2.5|12"
+},
+{
+"t": "Sun 13:00",
+"game": "Buriram United vs Port FC",
+"lg": "Thailand - Thai League 1",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices + high-scoring team; Port FC: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 1-1 0-2); Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 40% / 50%",
+"ts": 1796558400.0,
+"eid": "sr:match:72942600",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72942600|18|total=2.5|12"
+},
+{
+"t": "Sun 13:40",
+"game": "FC Palm City vs Dibba Al Fujairah",
+"lg": "United Arab Emirates - First Division",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices + high-scoring team; Dibba Al Fujairah: Over 2.5 in 5/7 games before, then none in its last 3 (0-1 0-0 1-1); Over 2.5 at 1.53: SportyBet's own price gives 62%; teams' last 10 70% / 50%",
+"ts": 1796560800.0,
+"eid": "sr:match:75548402",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75548402|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "FC Midtjylland vs Silkeborg IF",
+"lg": "Denmark - Superliga",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 lowest prices + high-scoring team; FC Midtjylland: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-0 2-0); Over 2.5 at 1.40: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 50% / 70%; Vitibet tip 3-1",
+"ts": 1796562000.0,
+"eid": "sr:match:71925124",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71925124|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "APS Zakynthos vs Olympiacos Piraeus B",
+"lg": "Greece - Super League 2",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices + high-scoring team; Olympiacos Piraeus B: Over 2.5 in 5/7 games before, then none in its last 3 (0-0 1-1 0-2); Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 50% / 50%",
+"ts": 1796562000.0,
+"eid": "sr:match:74172594",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74172594|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "FC Rapperswil-Jona vs Neuchatel Xamax",
+"lg": "Switzerland - Challenge League",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices + high-scoring team; Neuchatel Xamax: Over 2.5 in 6/7 games before, then none in its last 3 (1-0 1-0 0-0); Over 2.5 at 1.55: SportyBet's own price gives 61%, 88% of 8 meetings; teams' last 10 70% / 60%; CompactStats 64% (bookmaker 61%)",
+"ts": 1796562000.0,
+"eid": "sr:match:72176664",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176664|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "Basel vs Servette Geneva",
+"lg": "Switzerland - Super League",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices + high-scoring team; Servette Geneva: Over 2.5 in 6/7 games before, then none in its last 3 (0-0 0-2 0-0); Over 2.5 at 1.59: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 80% / 60%; CompactStats 63% (bookmaker 61%)",
+"ts": 1796562000.0,
+"eid": "sr:match:74379792",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74379792|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "KAS Eupen vs RFC Seraing",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices + high-scoring team; RFC Seraing: Over 2.5 in 6/7 games before, then none in its last 3 (1-1 0-1 1-0); Over 2.5 at 1.57: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 70% / 60%",
+"ts": 1796569200.0,
+"eid": "sr:match:72302250",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302250|18|total=2.5|12"
+}
+],
+"chance": 0.0036
+}
+]
+},
+{
+"when": "Thu 03 Dec 13:07",
+"at": 1796299631,
 "req": {
 "u": "constancebieni-7tv2",
 "name": "Constance Bienichi",
@@ -17,7 +230,7 @@
 "rid": "mx7hq0coteob"
 },
 "ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Thu 03) out of 84 on SportyBet. Try 'Relaxed', more days, or another type."
+"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Thu 03) out of 81 on SportyBet. Try 'Relaxed', more days, or another type."
 },
 {
 "when": "Thu 03 Dec 06:22",
@@ -9976,175 +10189,6 @@
 }
 ],
 "chance": 0.0316
-}
-]
-},
-{
-"when": "Wed 25 Nov 15:39",
-"at": 1795617587,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "mix",
-"legs": 10,
-"strict": "normal",
-"rid": "mww8c8ksocqq"
-},
-"ok": true,
-"kind": "live \u2013 best of all",
-"note": [
-"Normal safety: in testing about 88 in 100 such legs came true.",
-"Live odds move fast \u2013 load the code on SportyBet straight away.",
-"Chance all 10 legs win: about 34%."
-],
-"tickets": [
-{
-"code": "PN02VK",
-"odds": 1.79,
-"legs": [
-{
-"t": "Wed 14:00",
-"game": "Kabwe Warriors vs Nkwazi",
-"lg": "Zambia - Super League",
-"pick": "Kabwe Warriors Under 2.5",
-"odds": 1.06,
-"why": "LIVE 1-1 68': Kabwe Warriors expected 0.2 and Nkwazi 0.2 more goals (last 10 + season); 1-1 at 68' \u2013 97% chance; goals record 90% / 100% in both sides' last games, h2h 75% of 8 meetings",
-"ts": 1795611600.0,
-"eid": "sr:match:74201368",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74201368|19|total=2.5|13"
-},
-{
-"t": "Wed 14:00",
-"game": "FK Bokelj Kotor vs OFK Petrovac",
-"lg": "Montenegro - 1. CFL",
-"pick": "OFK Petrovac or draw",
-"odds": 1.03,
-"why": "LIVE 0-0 82': FK Bokelj Kotor expected 0.1 and OFK Petrovac 0.1 more goals (last 10 + season); 0-0 at 82' \u2013 91% chance; Flashscore home/away form 60%",
-"ts": 1795611600.0,
-"eid": "sr:match:76811380",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "76811380|10||11"
-},
-{
-"t": "Wed 14:00",
-"game": "Napsa Stars vs Konkola Blades",
-"lg": "Zambia - Super League",
-"pick": "Under 3.5",
-"odds": 1.05,
-"why": "LIVE 1-1 76': Napsa Stars expected 0.2 and Konkola Blades 0.3 more goals (last 10 + season); 1-1 at 76' \u2013 91% chance; Flashscore home/away form 95%, season: 2.4 goals a game, h2h 100% of 8 meetings (3.5 line)",
-"ts": 1795611600.0,
-"eid": "sr:match:74201100",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "74201100|18|total=3.5|13"
-},
-{
-"t": "Wed 14:00",
-"game": "Zanaco FC vs Nkana FC",
-"lg": "Zambia - Super League",
-"pick": "Under 2.5",
-"odds": 1.07,
-"why": "LIVE 0-1 75': Zanaco FC expected 0.2 and Nkana FC 0.3 more goals (last 10 + season); 0-1 at 75' \u2013 89% chance; Flashscore home/away form 80%, h2h 62% of 8 meetings (2.5 line)",
-"ts": 1795611600.0,
-"eid": "sr:match:74201104",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74201104|18|total=2.5|13"
-},
-{
-"t": "Wed 14:22",
-"game": "Kema Aswan vs Suhag FC",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Under 4.5",
-"odds": 1.06,
-"why": "LIVE 1-1 55': no team stats for this game \u2013 SportyBet's own price says 89%",
-"ts": 1795612920.0,
-"eid": "sr:match:111111114668600",
-"mid": "18",
-"spec": "total=4.5",
-"oid": "13",
-"k": "111111114668600|18|total=4.5|13"
-},
-{
-"t": "Wed 14:30",
-"game": "Audace Cerignola vs Inter Milano U23",
-"lg": "Italy - Serie C, Group C",
-"pick": "Under 4.5",
-"odds": 1.05,
-"why": "LIVE 1-0 46': Audace Cerignola expected 0.7 and Inter Milano U23 0.8 more goals (last 10 + season); 1-0 at 46' \u2013 92% chance; Flashscore home/away form 75%, FotMob: 2.8 goals a game",
-"ts": 1795613400.0,
-"eid": "sr:match:76627464",
-"mid": "18",
-"spec": "total=4.5",
-"oid": "13",
-"k": "76627464|18|total=4.5|13"
-},
-{
-"t": "Wed 14:45",
-"game": "PFC Nasaf vs AL-Khaldiya SC",
-"lg": "International Clubs - AFC Champions League Two",
-"pick": "Under 3.5",
-"odds": 1.03,
-"why": "LIVE 0-0 45': PFC Nasaf expected 0.7 and AL-Khaldiya SC 0.6 more goals (last 10); 0-0 at 45' \u2013 93% chance; FotMob: 2.4 goals a game",
-"ts": 1795614300.0,
-"eid": "sr:match:73835168",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73835168|18|total=3.5|13"
-},
-{
-"t": "Wed 15:00",
-"game": "Inter Milano vs VfB Stuttgart",
-"lg": "International Youth - UEFA Youth League",
-"pick": "Handicap 0:1 \u2013 VfB Stuttgart",
-"odds": 1.09,
-"why": "LIVE 0-2 38': Inter Milano expected 1.3 and VfB Stuttgart 1.2 more goals (last 10); 0-2 at 38' \u2013 91% chance",
-"ts": 1795615200.0,
-"eid": "sr:match:74560714",
-"mid": "14",
-"spec": "hcp=0:1",
-"oid": "1713",
-"k": "74560714|14|hcp=0:1|1713"
-},
-{
-"t": "Wed 15:00",
-"game": "Club Brugge vs Liverpool",
-"lg": "International Youth - UEFA Youth League",
-"pick": "Handicap 0:3 \u2013 Liverpool",
-"odds": 1.08,
-"why": "LIVE 2-2 37': Club Brugge expected 1.6 and Liverpool 1.2 more goals (last 10); 2-2 at 37' \u2013 88% chance; margin record 90% / 80% in both sides' last games",
-"ts": 1795615200.0,
-"eid": "sr:match:74560720",
-"mid": "14",
-"spec": "hcp=0:3",
-"oid": "1713",
-"k": "74560720|14|hcp=0:3|1713"
-},
-{
-"t": "Wed 15:00",
-"game": "LOSC Lille vs Bayern Munich",
-"lg": "International Youth - UEFA Youth League",
-"pick": "Bayern Munich or draw",
-"odds": 1.1,
-"why": "LIVE 1-2 39': LOSC Lille expected 1.0 and Bayern Munich 1.3 more goals (last 10); 1-2 at 39' \u2013 88% chance; Flashscore home/away form 55%",
-"ts": 1795615200.0,
-"eid": "sr:match:74560716",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "74560716|10||11"
-}
-],
-"chance": 0.3371
 }
 ]
 }
