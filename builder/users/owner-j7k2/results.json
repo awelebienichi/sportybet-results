@@ -111,7 +111,7 @@
 "when": "Thu 03 Dec 14:13",
 "kind": "rebuild of RN0HTD \u2013 safest market per game",
 "odds": 21.83,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 15:45",
@@ -158,7 +158,10 @@
 "game": "AL Mosul SC vs AL Minaa",
 "pick": "Double chance AL Minaa or draw",
 "odds": 1.36,
-"ts": 1796311800.0
+"ts": 1796311800.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:00",
