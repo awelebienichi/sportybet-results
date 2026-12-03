@@ -2,6 +2,51 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "RVCDRX",
+"at": 1796332005,
+"when": "Thu 03 Dec 22:06",
+"kind": "your chosen markets",
+"odds": 1.77,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
+"pick": "Goal bounds 2-5+",
+"odds": 1.17,
+"ts": 1796407200.0
+},
+{
+"t": "Sat 15:00",
+"game": "Guilsfield FC vs CPD Y Rhyl 1879",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"ts": 1796479200.0
+},
+{
+"t": "Sat 16:00",
+"game": "Quorn FC vs Warrington Rylands 1906 FC",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"ts": 1796482800.0
+},
+{
+"t": "Sun 11:00",
+"game": "Sebat Genclik Spor vs Hatayspor Antakya",
+"pick": "Goal bounds 2-5+",
+"odds": 1.09,
+"ts": 1796551200.0
+},
+{
+"t": "Sun 14:30",
+"game": "Sarpsborg 08 vs SK Brann",
+"pick": "Goal bounds 2-5+",
+"odds": 1.09,
+"ts": 1796563800.0
+}
+]
+},
+{
 "code": "RP8BWK",
 "at": 1796330734,
 "when": "Thu 03 Dec 21:45",
