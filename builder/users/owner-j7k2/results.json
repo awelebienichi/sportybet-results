@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "W6EJPZ",
+"at": 1796331017,
+"when": "Thu 03 Dec 21:50",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 41.28,
+"status": "open",
+"legs": [
+{
+"t": "Fri 10:30",
+"game": "FC Tokyo vs Kawasaki Frontale",
+"pick": "Over 2.5",
+"odds": 1.52,
+"ts": 1796376600.0
+},
+{
+"t": "Fri 11:00",
+"game": "Hapoel Ironi Arraba vs Hapoel Beit Shean Mesilot",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796378400.0
+},
+{
+"t": "Fri 12:35",
+"game": "China vs Malawi",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796384100.0
+},
+{
+"t": "Fri 13:00",
+"game": "Dewa United vs Madura United",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796385600.0
+},
+{
+"t": "Fri 13:40",
+"game": "Al-Hamriyah vs AL Jazira AL Hamra",
+"pick": "Over 2.5",
+"odds": 1.54,
+"ts": 1796388000.0
+},
+{
+"t": "Fri 13:45",
+"game": "AL Ain FC vs AL Jazira",
+"pick": "Over 2.5",
+"odds": 1.42,
+"ts": 1796388300.0
+},
+{
+"t": "Fri 14:00",
+"game": "Al Shahaniya vs Al Gharafa SC",
+"pick": "Over 2.5",
+"odds": 1.4,
+"ts": 1796389200.0
+},
+{
+"t": "Fri 14:00",
+"game": "Kelantan Red Warrior FC vs Negeri Sembilan",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796389200.0
+},
+{
+"t": "Fri 14:00",
+"game": "FC Ashdod vs Maccabi Achi Nazareth FC",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796389200.0
+},
+{
+"t": "Fri 14:00",
+"game": "France vs Germany",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796389200.0
+}
+]
+},
+{
 "code": "MXK0F6",
 "at": 1796325657,
 "when": "Thu 03 Dec 20:20",
@@ -941,7 +1021,10 @@
 "game": "Ajax vs FC Den Bosch",
 "pick": "1st half double chance Ajax or draw",
 "odds": 1.06,
-"ts": 1796328000.0
+"ts": 1796328000.0,
+"r": "W",
+"sc": "3-1",
+"ht": "3-1"
 },
 {
 "t": "Thu 21:00",
@@ -78041,86 +78124,6 @@
 "r": "W",
 "sc": "2-1",
 "ht": ""
-}
-]
-},
-{
-"code": "ZXDA95",
-"at": 1795522311,
-"when": "Tue 24 Nov 13:11",
-"kind": "daily rollover \u2013 day 1",
-"odds": 4.12,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Sreenidi Deccan FC vs Chanmari FC",
-"pick": "Handicap 0:2 \u2013 Chanmari FC",
-"odds": 1.44,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Tue 17:00",
-"game": "Shabab Al Ahli Dubai vs Al Qadsiah",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795536000.0,
-"r": "W",
-"sc": "1-5",
-"ht": "0-2"
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Worksop Town",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Hampton & Richmond Borough vs Dover Athletic FC",
-"pick": "Handicap 0:2 \u2013 Dover Athletic FC",
-"odds": 1.2,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "0-5",
-"ht": "0-2"
-},
-{
-"t": "Tue 20:45",
-"game": "Weston-super-Mare vs Walton and Hersham FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Crawley Town vs Barnet FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 21:00",
-"game": "Arsenal vs Borussia Dortmund",
-"pick": "2nd half Over 0.5",
-"odds": 1.23,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
 }
 ]
 }
