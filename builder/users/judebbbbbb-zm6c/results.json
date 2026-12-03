@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "U52HQW",
+"at": 1796312861,
+"when": "Thu 03 Dec 16:47",
+"kind": "Over 1.5",
+"odds": 1.31,
+"status": "open",
+"legs": [
+{
+"t": "Thu 17:45",
+"game": "Ferencvarosi Budapest vs Budapest Honved FC",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796316300.0
+},
+{
+"t": "Thu 20:00",
+"game": "Roda JC Kerkrade vs Rkav Volendam",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796324400.0
+}
+]
+},
+{
 "code": "VCP8NJ",
 "at": 1796312843,
 "when": "Thu 03 Dec 16:47",
