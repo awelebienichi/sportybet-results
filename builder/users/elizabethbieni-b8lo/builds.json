@@ -1,1 +1,221 @@
-[]
+[
+{
+"when": "Thu 03 Dec 13:45",
+"at": 1796301935,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"markets": [
+"h2",
+"xg1"
+],
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-03"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "19:00",
+"rid": "mx7jgxbd01s8"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 13 games passed the checks (Thu 03, 00:00\u201319:00, 48 games on SportyBet), so this ticket has 13 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 13 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "HVP6QJ",
+"odds": 8.47,
+"legs": [
+{
+"t": "Thu 14:00",
+"game": "AL Salt vs AL Arabi",
+"lg": "Jordan - Jordan League",
+"pick": "1st half excluded goals: 2",
+"odds": 1.2,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1796302800.0,
+"eid": "sr:match:76638412",
+"mid": "810002",
+"spec": "",
+"oid": "2",
+"k": "76638412|810002||2"
+},
+{
+"t": "Thu 14:00",
+"game": "Al Quwa Al Jawiya vs Zakho FC",
+"lg": "Iraq - Stars League",
+"pick": "1st half excluded goals: 2",
+"odds": 1.18,
+"why": "stats rate 94% from both teams' last 10 and 4 meetings",
+"ts": 1796302800.0,
+"eid": "sr:match:75949164",
+"mid": "810002",
+"spec": "",
+"oid": "2",
+"k": "75949164|810002||2"
+},
+{
+"t": "Thu 15:45",
+"game": "Al-Taawoun FC vs Abha Club",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.09,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796309100.0,
+"eid": "sr:match:76638892",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "76638892|810002||3"
+},
+{
+"t": "Thu 16:00",
+"game": "MKE Ankaragucu vs Genclerbirligi SK",
+"lg": "Turkiye - Turkiye Kupasi",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796310000.0,
+"eid": "sr:match:76446696",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76446696|90|total=0.5|12"
+},
+{
+"t": "Thu 16:30",
+"game": "AL Mosul SC vs AL Minaa",
+"lg": "Iraq - Stars League",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.06,
+"why": "stats rate 94% from both teams' last 10",
+"ts": 1796311800.0,
+"eid": "sr:match:75949166",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "75949166|810002||3"
+},
+{
+"t": "Thu 17:00",
+"game": "Al Ittifaq BHR vs Sitra Club",
+"lg": "Bahrain - Premier League",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.08,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796313600.0,
+"eid": "sr:match:76937372",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "76937372|810002||3"
+},
+{
+"t": "Thu 17:00",
+"game": "AL Jazeera Club Amman vs Al Hussein Irbid",
+"lg": "Jordan - Jordan League",
+"pick": "1st half excluded goals: 2",
+"odds": 1.23,
+"why": "stats rate 94% from both teams' last 10 and 8 meetings",
+"ts": 1796313600.0,
+"eid": "sr:match:76638414",
+"mid": "810002",
+"spec": "",
+"oid": "2",
+"k": "76638414|810002||2"
+},
+{
+"t": "Thu 17:30",
+"game": "PFC Levski Sofia vs Ludogorets",
+"lg": "Bulgaria - Parva Liga",
+"pick": "2nd half Over 0.5",
+"odds": 1.3,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings",
+"ts": 1796315400.0,
+"eid": "sr:match:75413680",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75413680|90|total=0.5|12"
+},
+{
+"t": "Thu 18:00",
+"game": "HNK Rijeka vs GNK Dinamo Zagreb",
+"lg": "Croatia - HNL",
+"pick": "1st half excluded goals: 0",
+"odds": 1.35,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796317200.0,
+"eid": "sr:match:75042940",
+"mid": "810002",
+"spec": "",
+"oid": "0",
+"k": "75042940|810002||0"
+},
+{
+"t": "Thu 19:00",
+"game": "Real Avila CF vs Getafe",
+"lg": "Spain - Copa del Rey",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.1,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796320800.0,
+"eid": "sr:match:77107400",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "77107400|810002||3"
+},
+{
+"t": "Thu 19:00",
+"game": "Hapoel Tel Aviv FC vs Maccabi Netanya FC",
+"lg": "Israel - Premier League",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"why": "stats rate 94% from both teams' last 10 and 8 meetings",
+"ts": 1796320800.0,
+"eid": "sr:match:72225458",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72225458|90|total=0.5|12"
+},
+{
+"t": "Thu 19:00",
+"game": "CD Atletico Paso vs Sevilla",
+"lg": "Spain - Copa del Rey",
+"pick": "2nd half Over 0.5",
+"odds": 1.15,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796320800.0,
+"eid": "sr:match:77107426",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77107426|90|total=0.5|12"
+},
+{
+"t": "Thu 19:00",
+"game": "Varbergs BoIS vs Orgryte IS",
+"lg": "Sweden - Allsvenskan",
+"pick": "2nd half Over 0.5",
+"odds": 1.23,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings",
+"ts": 1796320800.0,
+"eid": "sr:match:76445420",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76445420|90|total=0.5|12"
+}
+],
+"chance": 0.0626
+}
+]
+}
+]
