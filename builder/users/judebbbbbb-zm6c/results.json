@@ -1229,7 +1229,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.4,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 17:00",
@@ -1722,7 +1725,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.4,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 17:30",
@@ -1957,7 +1963,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.4,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:30",
@@ -2334,14 +2343,17 @@
 "when": "Tue 01 Dec 23:14",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 26.27,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 17:00",

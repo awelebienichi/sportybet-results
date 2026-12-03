@@ -2,6 +2,177 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "JBL29E",
+"at": 1796299635,
+"when": "Thu 03 Dec 13:07",
+"kind": "combined MQU0QB + JAZ8MW + NWDEX8 + ZV1KH8",
+"odds": 4372.72,
+"status": "open",
+"legs": [
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"ts": 1796311800.0
+},
+{
+"t": "Thu 17:00",
+"game": "Aris Limassol vs Als Omonia",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.41,
+"ts": 1796313600.0
+},
+{
+"t": "Thu 17:30",
+"game": "NK Celje vs NK Radomlje",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.39,
+"ts": 1796315400.0
+},
+{
+"t": "Thu 17:45",
+"game": "Ferencvarosi Budapest vs Budapest Honved FC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.46,
+"ts": 1796316300.0
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.38,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.26,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CD Atletico Paso vs Sevilla",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.45,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 21:00",
+"game": "Juventus vs Sassuolo",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.54,
+"ts": 1796328000.0
+},
+{
+"t": "Fri 01:00",
+"game": "Club Aurora vs Independiente Petrolero",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.47,
+"ts": 1796342400.0
+},
+{
+"t": "Fri 05:00",
+"game": "New Zealand vs Philippines",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.54,
+"ts": 1796356800.0
+},
+{
+"t": "Fri 11:00",
+"game": "Hapoel Ironi Arraba vs Hapoel Beit Shean Mesilot",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.5,
+"ts": 1796378400.0
+},
+{
+"t": "Fri 12:35",
+"game": "China vs Malawi",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.46,
+"ts": 1796384100.0
+},
+{
+"t": "Fri 13:00",
+"game": "Dewa United vs Madura United",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.5,
+"ts": 1796385600.0
+},
+{
+"t": "Fri 13:00",
+"game": "Universitatea Alba Iulia vs ACS Progresul Pecica",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.54,
+"ts": 1796385600.0
+},
+{
+"t": "Fri 13:40",
+"game": "Al-Hamriyah vs AL Jazira AL Hamra",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.52,
+"ts": 1796388000.0
+},
+{
+"t": "Fri 14:00",
+"game": "Al Shahaniya vs Al Gharafa SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.41,
+"ts": 1796389200.0
+},
+{
+"t": "Fri 14:00",
+"game": "France vs Germany",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.45,
+"ts": 1796389200.0
+},
+{
+"t": "Fri 16:00",
+"game": "AL-Khaldiya SC vs Malkiya Club",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.37,
+"ts": 1796396400.0
+},
+{
+"t": "Fri 16:00",
+"game": "Belgium vs Netherlands",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.51,
+"ts": 1796396400.0
+},
+{
+"t": "Fri 16:00",
+"game": "Portugal vs England",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.49,
+"ts": 1796396400.0
+},
+{
+"t": "Fri 16:15",
+"game": "Al Ahli Saudi FC vs Al-Faisaly FC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.41,
+"ts": 1796397300.0
+},
+{
+"t": "Fri 16:25",
+"game": "Al-Nasr Dubai CSC vs Shabab Al Ahli Dubai",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.52,
+"ts": 1796397900.0
+},
+{
+"t": "Fri 16:30",
+"game": "Al-Sailiya SC vs Al Duhail SC",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.35,
+"ts": 1796398200.0
+}
+]
+},
+{
 "code": "MQU0QB",
 "at": 1796297783,
 "when": "Thu 03 Dec 12:36",
@@ -942,14 +1113,17 @@
 "when": "Thu 03 Dec 01:42",
 "kind": "combined PYGDXE + L2XG2P + LP40HM + K53PDE",
 "odds": 42733.63,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 11:00",
@@ -1488,14 +1662,17 @@
 "when": "Thu 03 Dec 01:39",
 "kind": "combined PYGDXE + L2XG2P + LP40HM + K53PDE",
 "odds": 317.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:30",
@@ -1631,14 +1808,17 @@
 "when": "Thu 03 Dec 01:37",
 "kind": "combined PYGDXE + L2XG2P + LP40HM + K53PDE",
 "odds": 25718216.27,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 11:00",
@@ -2039,7 +2219,7 @@
 "when": "Thu 03 Dec 01:34",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 5058.54,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
@@ -2076,7 +2256,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 12:15",
@@ -7586,7 +7769,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.38,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 17:45",
@@ -8430,7 +8616,10 @@
 "game": "Shanghai Shenhua FC vs PKR Svay Rieng",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.38,
-"ts": 1796292000.0
+"ts": 1796292000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 11:00",
@@ -77909,96 +78098,6 @@
 "r": "W",
 "sc": "2-2",
 "ht": "0-2"
-}
-]
-},
-{
-"code": "XJLPCF",
-"at": 1795437290,
-"when": "Mon 23 Nov 13:34",
-"kind": "goal-fest teams (season data)",
-"odds": 16.49,
-"status": "lost",
-"legs": [
-{
-"t": "Mon 14:00",
-"game": "Barnsley U21 vs Bolton Wanderers",
-"pick": "Over 2.5",
-"odds": 1.14,
-"ts": 1795438800.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Mon 17:00",
-"game": "Torino FC vs Bologna FC",
-"pick": "Over 2.5",
-"odds": 1.67,
-"ts": 1795449600.0,
-"r": "W",
-"sc": "4-2",
-"ht": "2-0"
-},
-{
-"t": "Mon 18:00",
-"game": "Istanbul BB vs Corum FK",
-"pick": "Over 2.5",
-"odds": 1.5,
-"ts": 1795453200.0,
-"r": "W",
-"sc": "4-2",
-"ht": "0-1"
-},
-{
-"t": "Mon 19:00",
-"game": "Wieczysta Krakow vs LKP Motor Lublin",
-"pick": "Over 2.5",
-"odds": 1.47,
-"ts": 1795456800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Mon 19:30",
-"game": "Diosgyori VTK vs Karcag SE",
-"pick": "Over 2.5",
-"odds": 1.47,
-"ts": 1795458600.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Mon 20:00",
-"game": "Cdt Real Oruro vs Guabira Montero",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795460400.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-1"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong Ajax Amsterdam vs Jong AZ Alkmaar",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795460400.0,
-"r": "W",
-"sc": "3-0",
-"ht": "0-0"
-},
-{
-"t": "Mon 20:45",
-"game": "Monza vs Fiorentina",
-"pick": "Over 2.5",
-"odds": 1.57,
-"ts": 1795463100.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
 }
 ]
 }
