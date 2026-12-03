@@ -1,6 +1,70 @@
 [
 {
 "when": "Thu 03 Dec 16:47",
+"at": 1796312861,
+"req": {
+"u": "judebbbbbb-zm6c",
+"name": "Jude Bbbbbb",
+"type": "o15",
+"legs": 10,
+"tickets": 10,
+"days": [
+"2026-12-03"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mx7q7obf769y"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Only 2 games passed the checks (Thu 03, 40 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Only 2 games qualified, enough for 1 ticket(s) of 2 with no game repeated (you asked for 10).",
+"1 game(s) from your last build were skipped, so these tickets have fresh games.",
+"Chance all 2 legs win: about 69%."
+],
+"tickets": [
+{
+"code": "U52HQW",
+"odds": 1.31,
+"legs": [
+{
+"t": "Thu 17:45",
+"game": "Ferencvarosi Budapest vs Budapest Honved FC",
+"lg": "Hungary - NB I",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, 62% of 8 meetings, league avg 3.0 goals; Flashscore home/away form 85%, Vitibet tip 3-1, season: 2.8 goals a game",
+"ts": 1796316300.0,
+"eid": "sr:match:72302584",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72302584|18|total=1.5|12"
+},
+{
+"t": "Thu 20:00",
+"game": "Roda JC Kerkrade vs Rkav Volendam",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 3.6 goals; Flashscore home/away form 75%, footybets 82%",
+"ts": 1796324400.0,
+"eid": "sr:match:76341576",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76341576|18|total=1.5|12"
+}
+],
+"chance": 0.6919
+}
+]
+},
+{
+"when": "Thu 03 Dec 16:47",
 "at": 1796312843,
 "req": {
 "u": "judebbbbbb-zm6c",
@@ -10381,161 +10445,6 @@
 "spec": "",
 "oid": "1",
 "k": "68932798|450005||1"
-}
-]
-}
-]
-},
-{
-"when": "Fri 13 Nov 04:35",
-"at": 1794540924,
-"req": {
-"u": "judebbbbbb-zm6c",
-"name": "Jude Bbbbbb",
-"type": "markets",
-"markets": [
-"o15",
-"o25",
-"gg",
-"win",
-"up",
-"dc",
-"hgg",
-"gb25",
-"h1",
-"h2",
-"h1dc",
-"htx",
-"wu25",
-"h1u25",
-"u35",
-"u45",
-"u55",
-"h1ggy",
-"h1ggn",
-"eh",
-"m5x",
-"m10x",
-"xg",
-"xgt",
-"xg1"
-],
-"legs": 50,
-"tickets": 1,
-"days": [
-"2026-11-13"
-],
-"strict": "strict",
-"from": "00:00",
-"to": "23:59",
-"target": 10,
-"rid": "mwefbqp3hacz"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [],
-"tickets": [
-{
-"code": "ZBPJLJ",
-"odds": 10.11,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "ACS Axi Arena vs FC Dinamo Bucuresti 1948 2",
-"lg": "Romania - Liga 3",
-"pick": "Double chance ACS Axi Arena or FC Dinamo Bucuresti 1948 2",
-"odds": 1.19,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1794571200.0,
-"eid": "sr:match:74087806",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "74087806|10||10"
-},
-{
-"t": "Fri 16:00",
-"game": "Al-Shabab vs AL Bahrain",
-"lg": "Bahrain - First Division",
-"pick": "Double chance Al-Shabab or AL Bahrain",
-"odds": 1.3,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings",
-"ts": 1794582000.0,
-"eid": "sr:match:75947224",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "75947224|10||10"
-},
-{
-"t": "Fri 17:00",
-"game": "Nigeria vs Tanzania",
-"lg": "International - Africa Cup of Nations Qualification",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"why": "stats rate 100% from both teams' last 10 and 3 meetings",
-"ts": 1794585600.0,
-"eid": "sr:match:75802320",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75802320|90|total=0.5|12"
-},
-{
-"t": "Fri 17:30",
-"game": "Norway vs Poland",
-"lg": "International Youth - U21 Friendly Games",
-"pick": "Norway excluded goals: 2",
-"odds": 1.25,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1794587400.0,
-"eid": "sr:match:76624926",
-"mid": "450005",
-"spec": "",
-"oid": "2",
-"k": "76624926|450005||2"
-},
-{
-"t": "Fri 18:00",
-"game": "JS Saoura vs USM Khenchela",
-"lg": "Algeria - Ligue 1",
-"pick": "Half-time draw",
-"odds": 2.0,
-"why": "stats rate 72% from both teams' last 10 and 8 meetings",
-"ts": 1794589200.0,
-"eid": "sr:match:75722348",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "75722348|60||2"
-},
-{
-"t": "Fri 20:00",
-"game": "Grenada vs Saint Kitts and Nevis",
-"lg": "International - CONCACAF Nations League",
-"pick": "Grenada excluded goals: 1",
-"odds": 1.46,
-"why": "stats rate 93% from both teams' last 10 and 4 meetings",
-"ts": 1794596400.0,
-"eid": "sr:match:75468428",
-"mid": "450005",
-"spec": "",
-"oid": "1",
-"k": "75468428|450005||1"
-},
-{
-"t": "Fri 20:45",
-"game": "Luxembourg vs Estonia",
-"lg": "International - UEFA Nations League",
-"pick": "Luxembourg excluded goals: 1",
-"odds": 1.48,
-"why": "stats rate 93% from both teams' last 10 and 3 meetings",
-"ts": 1794599100.0,
-"eid": "sr:match:68932280",
-"mid": "450005",
-"spec": "",
-"oid": "1",
-"k": "68932280|450005||1"
 }
 ]
 }
