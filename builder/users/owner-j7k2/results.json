@@ -2333,14 +2333,17 @@
 "when": "Wed 02 Dec 22:02",
 "kind": "combined TKPG9M + SNGE1D + Z2XW48 + N6HXJ2",
 "odds": 2463.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 01:30",
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.2,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 11:00",
@@ -2765,14 +2768,17 @@
 "when": "Wed 02 Dec 22:01",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 4.75,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 01:30",
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over 2.5",
 "odds": 1.2,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 19:00",
@@ -4018,7 +4024,7 @@
 "when": "Wed 02 Dec 11:46",
 "kind": "combined T8FSLQ + KHYMY6 + XT9FGV + Z136WC + KR9S9C",
 "odds": 7.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 16:00",
@@ -4045,7 +4051,10 @@
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.21,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:30",
@@ -4155,14 +4164,17 @@
 "when": "Wed 02 Dec 11:45",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1.46,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 01:30",
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over 2.5",
 "odds": 1.21,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:30",
@@ -5460,7 +5472,7 @@
 "when": "Wed 02 Dec 07:01",
 "kind": "combined JBKJL2 + L0G9CY + W0PP2X + VYV8YK + WSDGS6",
 "odds": 1064.77,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 09:00",
@@ -5527,7 +5539,10 @@
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.22,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 11:00",
@@ -5921,7 +5936,7 @@
 "when": "Wed 02 Dec 06:59",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 2.85,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 09:00",
@@ -5938,7 +5953,10 @@
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:30",
@@ -6103,7 +6121,10 @@
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.21,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:30",
@@ -7378,7 +7399,10 @@
 "game": "CR Flamengo RJ vs Chapecoense SC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.21,
-"ts": 1796257800.0
+"ts": 1796257800.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 03:00",
