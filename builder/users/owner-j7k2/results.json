@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "PBPMGK",
+"at": 1796310969,
+"when": "Thu 03 Dec 16:16",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 91.8,
+"status": "open",
+"legs": [
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1796311800.0
+},
+{
+"t": "Thu 17:00",
+"game": "Aris Limassol vs Als Omonia",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796313600.0
+},
+{
+"t": "Thu 17:30",
+"game": "NK Celje vs NK Radomlje",
+"pick": "Over 2.5",
+"odds": 1.39,
+"ts": 1796315400.0
+},
+{
+"t": "Thu 17:45",
+"game": "Ferencvarosi Budapest vs Budapest Honved FC",
+"pick": "Over 2.5",
+"odds": 1.46,
+"ts": 1796316300.0
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"pick": "Over 2.5",
+"odds": 1.39,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 18:30",
+"game": "Goztepe Izmir vs Talasgucu Belediyespor",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 18:45",
+"game": "FC Emmen vs FC Utrecht",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796319900.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CD Atletico Paso vs Sevilla",
+"pick": "Over 2.5",
+"odds": 1.42,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 20:00",
+"game": "San Antonio Bulo Bulo vs GV Club Deportivo San Jose de Oruro",
+"pick": "Over 2.5",
+"odds": 1.36,
+"ts": 1796324400.0
+},
+{
+"t": "Thu 20:00",
+"game": "Roda JC Kerkrade vs Rkav Volendam",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796324400.0
+},
+{
+"t": "Thu 20:00",
+"game": "Lyngby BK vs Nordsjaelland",
+"pick": "Over 2.5",
+"odds": 1.56,
+"ts": 1796324400.0
+},
+{
+"t": "Thu 21:00",
+"game": "Juventus vs Sassuolo",
+"pick": "Over 2.5",
+"odds": 1.54,
+"ts": 1796328000.0
+}
+]
+},
+{
 "code": "HXHLU8",
 "at": 1796303620,
 "when": "Thu 03 Dec 14:13",
@@ -94,7 +195,10 @@
 "game": "CD Huarte vs CD Izarra",
 "pick": "Goal bounds 2-5+",
 "odds": 1.16,
-"ts": 1796310000.0
+"ts": 1796310000.0,
+"r": "W",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Thu 16:20",
@@ -78181,56 +78285,6 @@
 "r": "W",
 "sc": "101-120",
 "ht": "17-24"
-}
-]
-},
-{
-"code": "ZDMVCX",
-"at": 1795504037,
-"when": "Tue 24 Nov 08:07",
-"kind": "Over 2.5 (strong teams in youth & women's leagues)",
-"odds": 3.09,
-"status": "won",
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Slovan Bratislava vs Real Betis Balompie",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Tue 16:00",
-"game": "Real Madrid vs PSV Eindhoven",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "2-3",
-"ht": ""
-},
-{
-"t": "Tue 16:00",
-"game": "Manchester City FC vs SSC Napoli U20",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "3-1",
-"ht": "3-0"
-},
-{
-"t": "Tue 16:00",
-"game": "Lithuania vs Faroe Islands",
-"pick": "Over 2.5",
-"odds": 1.56,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
 }
 ]
 }
