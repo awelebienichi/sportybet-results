@@ -106,7 +106,7 @@ def games(lo, hi):
                         for o in m.get("outcomes", []):
                             if not o.get("isActive"): continue
                             if m["id"] == "1": g["x"][o["id"]] = float(o["odds"])
-                            if m["id"] == "18" and m.get("specifier") in ("total=1.5", "total=2.5"): g["ou"][(m["specifier"], o["id"])] = float(o["odds"])
+                            if m["id"] == "18" and m.get("specifier") in ("total=1.5", "total=2.5", "total=3.5"): g["ou"][(m["specifier"], o["id"])] = float(o["odds"])
             if p * 100 >= (total or 0): break
             p += 1
     print(f"games: {len(G)} games read from SportyBet", flush=True)
@@ -416,11 +416,12 @@ def pick_o35all(G, LX):
     member, first = {}, {}
     for p in pick_season(G, LX, "goalfest", 200):
         if p["spec"] == "total=3.5" and p["odds"] <= cap: member.setdefault(p["eid"], []).append("goal-fest teams"); first.setdefault(p["eid"], p)
-    hot = sorted((g for g in G if len(LX.get(g["hid"], [])) >= 6 and len(LX.get(g["aid"], [])) >= 6 and exp_goals(LX[g["hid"]], LX[g["aid"]]) >= 3.0),
-                 key=lambda g: -exp_goals(LX[g["hid"]], LX[g["aid"]]))[:150]
-    with ThreadPoolExecutor(8) as ex: MKS = list(ex.map(lambda g: event_game(g["eid"])[1], hot))
-    for g, mk in zip(hot, MKS):
-        od = mk.get(("18", "total=3.5", "12"))
+    # 3 Dec: every game's Over 3.5 price now comes with the game list, so ALL high-scoring matchups (expected 2.8+ goals) are checked
+    hot = [g for g in G if len(LX.get(g["hid"], [])) >= 6 and len(LX.get(g["aid"], [])) >= 6 and exp_goals(LX[g["hid"]], LX[g["aid"]]) >= 2.8]
+    need = [g for g in hot if ("total=3.5", "12") not in g["ou"]][:60]                 # the few without it in the list: asked one by one
+    with ThreadPoolExecutor(8) as ex: EXTRA = dict(zip([g["eid"] for g in need], ex.map(lambda g: event_game(g["eid"])[1].get(("18", "total=3.5", "12")), need)))
+    for g in hot:
+        od = g["ou"].get(("total=3.5", "12")) or EXTRA.get(g["eid"])
         if not od or od > cap: continue
         e3 = exp_goals(LX[g["hid"]], LX[g["aid"]])
         member.setdefault(g["eid"], []).append("Over 3.5 lowest prices")
