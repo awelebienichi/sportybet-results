@@ -1,5 +1,113 @@
 [
 {
+"when": "Thu 03 Dec 22:06",
+"at": 1796332005,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-04",
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "19:00",
+"markets": [
+"gb25"
+],
+"rid": "mx81dphu9qyi"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 5 games passed the checks (Fri 04, Sat 05, Sun 06, 00:00\u201319:00, 1025 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 5 legs win: about 44%."
+],
+"tickets": [
+{
+"code": "RVCDRX",
+"odds": 1.77,
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
+"lg": "Germany - 3. Liga",
+"pick": "Goal bounds 2-5+",
+"odds": 1.17,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, Vitibet tip 2-1, CompactStats 87% (bookmaker 84%)",
+"ts": 1796407200.0,
+"eid": "sr:match:72680328",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72680328|450001||25"
+},
+{
+"t": "Sat 15:00",
+"game": "Guilsfield FC vs CPD Y Rhyl 1879",
+"lg": "Wales - Cymru Championship, North",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"why": "stats rate 86% from both teams' last 10 and 8 meetings",
+"ts": 1796479200.0,
+"eid": "sr:match:72546746",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72546746|450001||25"
+},
+{
+"t": "Sat 16:00",
+"game": "Quorn FC vs Warrington Rylands 1906 FC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1796482800.0,
+"eid": "sr:match:73018772",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73018772|450001||25"
+},
+{
+"t": "Sun 11:00",
+"game": "Sebat Genclik Spor vs Hatayspor Antakya",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Goal bounds 2-5+",
+"odds": 1.09,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796551200.0,
+"eid": "sr:match:72837384",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72837384|450001||25"
+},
+{
+"t": "Sun 14:30",
+"game": "Sarpsborg 08 vs SK Brann",
+"lg": "Norway - Eliteserien",
+"pick": "Goal bounds 2-5+",
+"odds": 1.09,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings",
+"ts": 1796563800.0,
+"eid": "sr:match:67015506",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "67015506|450001||25"
+}
+],
+"chance": 0.4414
+}
+]
+},
+{
 "when": "Thu 03 Dec 21:45",
 "at": 1796330734,
 "req": {
