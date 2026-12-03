@@ -35,6 +35,48 @@ def load(code):
         time.sleep(2)
     return []
 
+
+# ---------- MSport (3 Dec, user: "an option to also pull from MSport") – same Sportradar match ids and market ids as SportyBet ----------
+BOOK = {"site": "sportybet"}          # set by poll.py from the request ("book": "msport"); SportyBet unless asked
+MS = "https://www.msport.com/api/ng"; MSM = "1,60,18,10,11,29,68,19,20,16"
+def msreq(path, body=None):
+    cmd = ["curl", "-s", "--compressed", "-m", "40", "-A", UA, "-H", "Accept: application/json", "-H", "operId: 2", "-H", "Referer: https://www.msport.com/ng/web"]
+    if body is not None: cmd += ["-X", "POST", "-H", "Content-Type: application/json", "--data", json.dumps(body)]
+    for i in range(4):
+        try:
+            d = json.loads(subprocess.run(cmd + [MS + path], capture_output=True, text=True).stdout)
+            if d.get("bizCode") == 10000: return d.get("data")
+        except Exception: pass
+        time.sleep(2 + 2 * i)
+    return None
+_MSIDS = {"at": 0, "ids": set()}
+def ms_ids():
+    """the match ids MSport lists for upcoming football (kept 15 minutes)"""
+    if time.time() - _MSIDS["at"] < 15 * 60 and _MSIDS["ids"]: return _MSIDS["ids"]
+    menu = msreq("/facts-center/query/frontend/sports-matches-list/menu/v2?sportId=sr:sport:1") or {}
+    T = [(t["tournamentId"], t["count"]) for c in menu.get("azs") or [] for t in c["tournaments"]]
+    batches, cur, n = [], [], 0
+    for tid, c in T:                                   # MSport answers at most ~50 games per request: pack leagues into batches
+        if cur and n + c > 45: batches.append(cur); cur, n = [], 0
+        cur.append(tid); n += c
+    if cur: batches.append(cur)
+    def one(b):
+        d = msreq(f"/facts-center/query/frontend/sports-matches-list?sportId=sr:sport:1&marketIds=1", b) or {}
+        return [e["eventId"] for t in d.get("tournaments") or [] for e in t.get("events") or []]
+    with ThreadPoolExecutor(8) as ex: ids = {i for r in ex.map(one, batches) for i in r}
+    if ids: _MSIDS.update(at=time.time(), ids=ids)
+    print(f"msport: {len(ids)} games listed", flush=True)
+    return ids or _MSIDS["ids"]
+def ms_post(sel):
+    d = msreq("/orders/real-sports/order/share", {"selections": sel})
+    return (d or {}).get("shareCode")
+def ms_load(code):
+    for i in range(4):
+        d = msreq(f"/orders/real-sports/order/share/{code}")
+        if d and d.get("bettableBetSlip"): return d["bettableBetSlip"]
+        time.sleep(2)
+    return []
+
 # ---------- games ----------
 def games(lo, hi):
     """every real (non-virtual) game kicking off in [lo, hi] with 1X2 and Over/Under 1.5/2.5 prices.
@@ -82,6 +124,9 @@ def games_cached(lo, hi, fresh=15 * 60):
         far = max(hi, time.time() + 7 * 86400)
         _GAMES.update(at=time.time(), hi=far, list=games(time.time() + 5 * 60, far))
     out = [g for g in _GAMES["list"] if lo <= g["ts"] <= hi]
+    if BOOK["site"] == "msport":                                                   # MSport chosen: only games MSport also lists
+        ids = ms_ids()
+        if ids: out = [g for g in out if g["eid"] in ids]
     if AVOID["eids"]:
         AVOID["hit"] |= {g["eid"] for g in out if g["eid"] in AVOID["eids"]}
         out = [g for g in out if g["eid"] not in AVOID["eids"]]
@@ -1092,6 +1137,30 @@ def finish(T, kind, names, note, req):
         return dict(ok=bool(T and T[0]), legs=(T[0] if T else []), note=note, kind=names.get(kind, kind))
     if AVOID["hit"]: note.append(f"{len(AVOID['hit'])} game(s) from your last build were skipped, so these tickets have fresh games.")
     res = []
+    if BOOK["site"] == "msport" and kind not in ("live", "bblive", "livemix"):
+        for t in T:
+            t.sort(key=lambda p: p["ts"])
+            for attempt in range(2):                                              # a market MSport doesn't offer for a game is left out and the rest rebooked
+                code = ms_post([dict(eventId=p["eid"], marketId=p["mid"], specifier=p["spec"] or "", outcomeId=p["oid"]) for p in t])
+                o = ms_load(code) if code else []
+                got = {(str(b["event"]["eventId"]), str(b["market"]["id"]), str(b["market"].get("specifiers") or ""), str(b["outcome"]["id"])): b for b in o}
+                keep = [p for p in t if (p["eid"], str(p["mid"]), p["spec"] or "", str(p["oid"])) in got]
+                if code and o and len(keep) == len(t) == len(o): break
+                if keep and len(keep) < len(t):
+                    note.append(f"{len(t) - len(keep)} leg(s) left out: MSport doesn't offer that market for the game.")
+                    t[:] = keep; continue
+                break
+            if not code or not o or len(o) != len(t):
+                note.append("MSport refused one booking."); continue
+            if not all(b["event"]["startTime"] / 1000 > time.time() for b in o):
+                note.append(f"{code} failed the reload check and was not used."); continue
+            for p in t: p["odds"] = float(got[(p["eid"], str(p["mid"]), p["spec"] or "", str(p["oid"]))]["outcome"]["odds"])   # MSport's own prices
+            odds = math.prod(p["odds"] for p in t)
+            res.append(dict(code=code, book="MSport", odds=round(odds, 2), legs=[dict(t=hm(p["ts"]), game=p["game"], lg=p["lg"], pick=p["pick"], odds=p["odds"], why=p["why"],
+                                                                                      ts=p["ts"], eid=p["eid"], mid=p["mid"], spec=p["spec"], oid=p["oid"],
+                                                                                      k=f"{p['eid'].split(':')[-1]}|{p['mid']}|{p['spec']}|{p['oid']}") for p in t]))
+        if res: note.insert(0, "Booked on MSport – load the code(s) on msport.com or the MSport app.")
+        T = []                                                                    # nothing left for the SportyBet booking below
     for t in T:
         t.sort(key=lambda p: p["ts"])
         code = post([dict(eventId=p["eid"], marketId=p["mid"], specifier=p["spec"], outcomeId=p["oid"]) for p in t])
@@ -1112,7 +1181,8 @@ def finish(T, kind, names, note, req):
     if res:
         c = res[0]["chance"]
         note.append(f"Chance all {len(res[0]['legs'])} legs win: about {c:.0%}" + (" – in your results, tickets of 11+ legs have won 0 of 29; 1–3 legs won 64%." if len(res[0]["legs"]) >= 11 else "."))
-    return dict(ok=bool(res), kind=names[kind], req=req, tickets=res, note=note, first=min((p["ts"] for t in T for p in t), default=None))
+    return dict(ok=bool(res), kind=names[kind] + (" (MSport)" if res and res[0].get("book") == "MSport" else ""), req=req, tickets=res, note=note,
+                first=min((l["ts"] for r_ in res for l in r_["legs"]), default=None))
 
 # ---------- football + basketball on one ticket ----------
 def fbmix(req):
