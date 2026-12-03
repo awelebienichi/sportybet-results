@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-03",
+"day": 2,
+"code": "L91YTB",
+"stake": 5490,
+"odds": 6.55,
+"result": "won",
+"returned": 35960
+},
+{
 "date": "2026-12-02",
 "day": 1,
 "code": "MH9042",
@@ -147,17 +156,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 5490,
+"stake": 35960,
 "odds": 6.0,
 "hour": 6,
-"day": 2,
+"day": 3,
 "current": {
 "date": "2026-12-03",
 "code": "L91YTB",
 "odds": 6.55,
 "stake": 5490,
 "n": 7,
-"result": null
+"result": "won"
 },
 "started": "2026-12-02",
 "short": "lower",

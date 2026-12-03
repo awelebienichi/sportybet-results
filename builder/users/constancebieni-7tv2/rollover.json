@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-03",
+"day": 1,
+"code": "MXJT8B",
+"stake": 100.0,
+"odds": 4.43,
+"result": "won",
+"returned": 443
+},
+{
 "date": "2026-11-19",
 "day": 1,
 "code": "GDBLZX",
@@ -93,17 +102,17 @@
 }
 ],
 "start_stake": 100.0,
-"stake": 100.0,
+"stake": 443,
 "odds": 4.0,
 "hour": 6,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-12-03",
 "code": "MXJT8B",
 "odds": 4.43,
 "stake": 100.0,
 "n": 6,
-"result": null
+"result": "won"
 },
 "started": "2026-12-03",
 "short": "lower",
