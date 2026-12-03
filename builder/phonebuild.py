@@ -41,12 +41,19 @@ def games(lo, hi):
     1X2 and Over/Under are listed separately: asking for both at once makes the reply too big and it gets cut off."""
     G = {}; tl = max(24, int((hi - time.time()) / 3600) + 2)
     for mk in ("1", "18"):
-        p = 1
+        p, total = 1, None
         while True:
-            r = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/",
-                      f"https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId={mk}&pageSize=100&pageNum={p}&timeline={tl}"], 180)
-            d = (r or {}).get("data")
-            if not d: break
+            d = None
+            for k in range(6):          # 3 Dec: SportyBet sometimes refuses a page from the cloud ("0 games") – wait and ask again
+                r = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/",
+                          f"https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId={mk}&pageSize=100&pageNum={p}&timeline={tl}"], 180)
+                d = (r or {}).get("data")
+                if d: break
+                print(f"games: page {p} (market {mk}) refused: {str(r)[:120]} – retry {k + 1}", flush=True); time.sleep(3 + 4 * k)
+            if not d:
+                if total and p * 100 < total: p += 1; continue          # skip just that page, keep reading the rest
+                break
+            total = d.get("totalNum") or total
             for t in d["tournaments"]:
                 for e in t["events"]:
                     s = e["estimateStartTime"] / 1000; cat = e["sport"]["category"]["name"]; trn = e["sport"]["category"]["tournament"]["name"]
@@ -58,8 +65,9 @@ def games(lo, hi):
                             if not o.get("isActive"): continue
                             if m["id"] == "1": g["x"][o["id"]] = float(o["odds"])
                             if m["id"] == "18" and m.get("specifier") in ("total=1.5", "total=2.5"): g["ou"][(m["specifier"], o["id"])] = float(o["odds"])
-            if p * 100 >= d["totalNum"]: break
+            if p * 100 >= (total or 0): break
             p += 1
+    print(f"games: {len(G)} games read from SportyBet", flush=True)
     return list(G.values())
 
 _GAMES = {"at": 0, "hi": 0, "list": []}
