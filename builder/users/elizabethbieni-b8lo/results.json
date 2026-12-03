@@ -2,6 +2,68 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "RP8BWK",
+"at": 1796330734,
+"when": "Thu 03 Dec 21:45",
+"kind": "your chosen markets",
+"odds": 1.39,
+"status": "open",
+"legs": [
+{
+"t": "Fri 04:00",
+"game": "CF Monterrey vs CD Guadalajara",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.07,
+"ts": 1796353200.0
+},
+{
+"t": "Fri 12:00",
+"game": "Cong an TP Ho Chi Minh vs Nam Dinh FC",
+"pick": "1st half excluded goals: 2",
+"odds": 1.2,
+"ts": 1796382000.0
+},
+{
+"t": "Fri 14:15",
+"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.08,
+"ts": 1796390100.0
+}
+]
+},
+{
+"code": "W35JYN",
+"at": 1796330719,
+"when": "Thu 03 Dec 21:45",
+"kind": "your chosen markets",
+"odds": 1.88,
+"status": "open",
+"legs": [
+{
+"t": "Fri 09:30",
+"game": "Preston Lions FC vs Sydney United 58 FC",
+"pick": "Goal bounds 2-5+",
+"odds": 1.23,
+"ts": 1796373000.0
+},
+{
+"t": "Fri 13:55",
+"game": "Al-Khaleej Club vs Al-Ittihad Club",
+"pick": "Goal bounds 2-5+",
+"odds": 1.16,
+"ts": 1796388900.0
+},
+{
+"t": "Fri 14:15",
+"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
+"pick": "Goal bounds 2-5+",
+"odds": 1.32,
+"ts": 1796390100.0
+}
+]
+},
+{
 "code": "HVP6QJ",
 "at": 1796301935,
 "when": "Thu 03 Dec 13:45",
