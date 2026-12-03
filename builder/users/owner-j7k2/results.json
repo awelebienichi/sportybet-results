@@ -658,7 +658,7 @@
 "when": "Thu 03 Dec 13:59",
 "kind": "rebuild of LLPB8L \u2013 safest market per game",
 "odds": 29.01,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 16:20",
@@ -682,7 +682,10 @@
 "game": "Al Ittifaq BHR vs Sitra Club",
 "pick": "1st half double chance Al Ittifaq BHR or draw",
 "odds": 1.22,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Thu 17:00",
