@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "YNNJ7L",
+"at": 1796301973,
+"when": "Thu 03 Dec 13:46",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 17.8,
+"status": "open",
+"legs": [
+{
+"t": "Thu 15:40",
+"game": "AL Hilal (Ksa) vs AL Watan U21",
+"pick": "Over 2.5",
+"odds": 1.1,
+"ts": 1796308800.0
+},
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"pick": "Over 2.5",
+"odds": 1.24,
+"ts": 1796311800.0
+},
+{
+"t": "Thu 17:00",
+"game": "Aris Limassol vs Als Omonia",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796313600.0
+},
+{
+"t": "Thu 17:30",
+"game": "NK Celje vs NK Radomlje",
+"pick": "Over 2.5",
+"odds": 1.39,
+"ts": 1796315400.0
+},
+{
+"t": "Thu 18:30",
+"game": "Al Hilal SFC vs Diriyah Club",
+"pick": "Over 2.5",
+"odds": 1.38,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 18:30",
+"game": "Goztepe Izmir vs Talasgucu Belediyespor",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796319000.0
+},
+{
+"t": "Thu 18:45",
+"game": "FC Emmen vs FC Utrecht",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796319900.0
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 19:00",
+"game": "CD Atletico Paso vs Sevilla",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796320800.0
+},
+{
+"t": "Thu 20:00",
+"game": "Middlesbrough U21 vs AS Monaco",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1796324400.0
+}
+]
+},
+{
 "code": "T930TE",
 "at": 1796300298,
 "when": "Thu 03 Dec 13:18",
@@ -78116,46 +78196,6 @@
 "r": "W",
 "sc": "2-1",
 "ht": "2-0"
-}
-]
-},
-{
-"code": "RMWV92",
-"at": 1795503276,
-"when": "Tue 24 Nov 07:54",
-"kind": "goal-fest bounce-back (Over 2.5 after a quiet game)",
-"odds": 3.04,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 15:25",
-"game": "AL Ettifaq U21 vs AL Nassr",
-"pick": "Over 2.5",
-"odds": 1.47,
-"ts": 1795530300.0,
-"r": "L",
-"sc": "0-1",
-"ht": ""
-},
-{
-"t": "Tue 15:30",
-"game": "AL Fateh vs AL Taawoun U21",
-"pick": "Over 2.5",
-"odds": 1.63,
-"ts": 1795530600.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-2"
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "Over 2.5",
-"odds": 1.27,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "0-3",
-"ht": ""
 }
 ]
 }
