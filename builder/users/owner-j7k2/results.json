@@ -138,7 +138,10 @@
 "game": "Al Jazira (UAE) vs Al Ain FC",
 "pick": "Al Jazira (UAE) or GG",
 "odds": 1.24,
-"ts": 1796311500.0
+"ts": 1796311500.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-0"
 },
 {
 "t": "Thu 16:30",
@@ -203,7 +206,7 @@
 "when": "Thu 03 Dec 14:07",
 "kind": "rebuild of LLPB8L \u2013 tracker's best markets",
 "odds": 599.61,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 16:00",
@@ -220,14 +223,20 @@
 "game": "Fanja vs Al-Seeb",
 "pick": "Goal bounds 2-5+",
 "odds": 1.35,
-"ts": 1796311200.0
+"ts": 1796311200.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:25",
 "game": "Al Jazira (UAE) vs Al Ain FC",
 "pick": "Al Jazira (UAE) or GG",
 "odds": 1.24,
-"ts": 1796311500.0
+"ts": 1796311500.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-0"
 },
 {
 "t": "Thu 16:30",
@@ -456,7 +465,10 @@
 "game": "Fanja vs Al-Seeb",
 "pick": "Double chance Al-Seeb or draw",
 "odds": 1.15,
-"ts": 1796311200.0
+"ts": 1796311200.0,
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:30",
@@ -671,7 +683,10 @@
 "game": "Fanja vs Al-Seeb",
 "pick": "Double chance Al-Seeb or draw",
 "odds": 1.15,
-"ts": 1796311200.0
+"ts": 1796311200.0,
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Thu 16:30",
