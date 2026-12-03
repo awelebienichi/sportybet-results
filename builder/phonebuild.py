@@ -407,6 +407,27 @@ def pick_o25all(G, LX):
             member.setdefault(p["eid"], []).append(name); first.setdefault(p["eid"], p)
     return [dict(p, rate=1 / (p["odds"] * 1.06), why=" + ".join(dict.fromkeys(member[e])) + "; " + p.get("why", "")) for e, p in first.items()]
 
+O35_MAX = {0.0: 1.65, 0.1: 1.80, 0.2: 2.00}   # Over 3.5 price cap by strictness (goal-fest games went Over 3.5 ~42-46% in the replay)
+def pick_o35all(G, LX):
+    """user's type (3 Dec): Over 3.5 the same way as "Over 2.5 – all together": goal-fest teams' Over 3.5 (pick_season goalfest) plus the
+    lowest Over 3.5 prices among the highest-scoring matchups (expected goals 3.0+), under the cap, price-led (shortest first); every
+    source check runs on each leg in the normal builder flow. One leg per game; the reason names every pool the game is in."""
+    cap = O35_MAX.get(round(ST["L"], 1), 1.80)
+    member, first = {}, {}
+    for p in pick_season(G, LX, "goalfest", 200):
+        if p["spec"] == "total=3.5" and p["odds"] <= cap: member.setdefault(p["eid"], []).append("goal-fest teams"); first.setdefault(p["eid"], p)
+    hot = sorted((g for g in G if len(LX.get(g["hid"], [])) >= 6 and len(LX.get(g["aid"], [])) >= 6 and exp_goals(LX[g["hid"]], LX[g["aid"]]) >= 3.0),
+                 key=lambda g: -exp_goals(LX[g["hid"]], LX[g["aid"]]))[:150]
+    with ThreadPoolExecutor(8) as ex: MKS = list(ex.map(lambda g: event_game(g["eid"])[1], hot))
+    for g, mk in zip(hot, MKS):
+        od = mk.get(("18", "total=3.5", "12"))
+        if not od or od > cap: continue
+        e3 = exp_goals(LX[g["hid"]], LX[g["aid"]])
+        member.setdefault(g["eid"], []).append("Over 3.5 lowest prices")
+        first.setdefault(g["eid"], dict(eid=g["eid"], mid="18", spec="total=3.5", oid="12", pick="Over 3.5", odds=od, ts=g["ts"], game=f"{g['h']} vs {g['a']}",
+                                         lg=g["lg"], s=0, rate=0, why=f"expected goals {e3:.1f} (each team's scoring v the other's conceding, last 10)"))
+    return [dict(p, rate=1 / (p["odds"] * 1.06), why=" + ".join(dict.fromkeys(member[e])) + "; " + p.get("why", "")) for e, p in first.items()]
+
 def pick_h1bounce(G, LX):
     """user's own type (23 Nov): a team that usually has a goal before half-time (85%+ of its other recent games) but whose last 3
     games were 0-0 at the break -> 1st half Over 0.5 now. Tested first on 3,190 teams' 100-game histories: after three 0-0 first halves
@@ -1375,7 +1396,7 @@ def main(req):
             return f_ <= m <= t_ if f_ <= t_ else (m >= f_ or m <= t_)
         G = [g for g in G if _in(g)]; span += f", {req['from']}–{req['to']}"
     LX = fetch_teams(G)
-    P = pick_fav(G, LX, kind == "smallfav") if kind in ("fav", "smallfav") else pick_fav1h(G, LX) if kind == "fav1h" else pick_fav1h(G, LX, 2) if kind == "fav2h" else pick_h1o05(G, LX) if kind == "h1o05" else pick_h1bounce(G, LX) if kind == "h1bounce" else pick_goalmix(G, LX) if kind == "goalmix" else pick_o25all(G, LX) if kind == "o25all" else pick_o25quiet(G, LX) if kind == "o25quiet" else pick_o25quiet(G, LX, 2) if kind == "o25quiet2" else pick_markets(G, LX, ["m5x", "m10x"], legs * nt) if kind == "earlynogoal" else pick_h1o05(G, LX, 2) if kind == "h2o05" else pick_yw_strong(G, LX) if kind == "o25yw" else pick_markets(G, LX, req.get("markets") or [], legs * nt) if kind == "markets" else pick_multi(G, LX, kind, legs * nt) if kind in SETS else pick_htdraw(G, LX) if kind == "htdraw" else pick_draw_weak(G, LX) if kind == "drawweak" else pick_draw_weak(G, LX, True) if kind == "htdrawweak" else pick_season(G, LX, kind, legs * nt) if kind in ("goalfest", "gfbounce", "lowbounce", "beaten", "drawlow") else pick_goals(G, LX, kind)
+    P = pick_fav(G, LX, kind == "smallfav") if kind in ("fav", "smallfav") else pick_fav1h(G, LX) if kind == "fav1h" else pick_fav1h(G, LX, 2) if kind == "fav2h" else pick_h1o05(G, LX) if kind == "h1o05" else pick_h1bounce(G, LX) if kind == "h1bounce" else pick_goalmix(G, LX) if kind == "goalmix" else pick_o25all(G, LX) if kind == "o25all" else pick_o35all(G, LX) if kind == "o35all" else pick_o25quiet(G, LX) if kind == "o25quiet" else pick_o25quiet(G, LX, 2) if kind == "o25quiet2" else pick_markets(G, LX, ["m5x", "m10x"], legs * nt) if kind == "earlynogoal" else pick_h1o05(G, LX, 2) if kind == "h2o05" else pick_yw_strong(G, LX) if kind == "o25yw" else pick_markets(G, LX, req.get("markets") or [], legs * nt) if kind == "markets" else pick_multi(G, LX, kind, legs * nt) if kind in SETS else pick_htdraw(G, LX) if kind == "htdraw" else pick_draw_weak(G, LX) if kind == "drawweak" else pick_draw_weak(G, LX, True) if kind == "htdrawweak" else pick_season(G, LX, kind, legs * nt) if kind in ("goalfest", "gfbounce", "lowbounce", "beaten", "drawlow") else pick_goals(G, LX, kind)
     # strongest first (user, 15 Nov: "make the top priority the best of the best"): every leg ranked by its chance of coming true –
     # its stats rate and the bookmaker's own price together – so weaker legs are only used once all stronger ones are on the ticket
     if P and all(p.get("rate") is not None for p in P):
@@ -1388,7 +1409,7 @@ def main(req):
             import extra
             P, dropped = extra.confirm(P, legs * nt)
         except Exception as e: print("extra checks skipped:", e)
-    names = {"drawweak": "full-time draw – two weak teams", "htdrawweak": "half-time draw – weak teams", "goalfest": "goal-fest teams (season data)", "gfbounce": "goal-fest bounce-back (Over 2.5 after a quiet game)", "lowbounce": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)", "h1bounce": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)", "goalmix": "Over 2.5 + Over 1.5 mix (high-scoring teams)", "o25all": "Over 2.5 – all pickers together (lowest prices, goal-fest, youth & women)", "o25quiet": "Over 2.5 – strong teams after 3 games without Over 2.5", "o25quiet2": "Over 2.5 – strong teams after 2 games without Over 2.5", "earlynogoal": "no goal in the first minutes (1–5 / 1–10 minutes draw)", "beaten": "always-beaten teams (season data)", "drawlow": "draw & low-scoring teams (season data)", "markets": "your chosen markets", "htdraw": "half-time draw", "gg": "GG (both teams score)", "best": "your tracker's best markets", "mix": "safest market per game", "h2o05": "2nd half Over 0.5", "fav2h": "strong team to score in the 2nd half", "h1o05": "1st half Over 0.5", "fav1h": "strong team to score in the 1st half", "fav": "strong favourites to win", "smallfav": "smallest-odds favourites to win", "o15": "Over 1.5", "o25": "Over 2.5 (lowest prices first)",
+    names = {"drawweak": "full-time draw – two weak teams", "htdrawweak": "half-time draw – weak teams", "goalfest": "goal-fest teams (season data)", "gfbounce": "goal-fest bounce-back (Over 2.5 after a quiet game)", "lowbounce": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)", "h1bounce": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)", "goalmix": "Over 2.5 + Over 1.5 mix (high-scoring teams)", "o25all": "Over 2.5 – all pickers together (lowest prices, goal-fest, youth & women)", "o35all": "Over 3.5 – all together (lowest prices + goal-fest)", "o25quiet": "Over 2.5 – strong teams after 3 games without Over 2.5", "o25quiet2": "Over 2.5 – strong teams after 2 games without Over 2.5", "earlynogoal": "no goal in the first minutes (1–5 / 1–10 minutes draw)", "beaten": "always-beaten teams (season data)", "drawlow": "draw & low-scoring teams (season data)", "markets": "your chosen markets", "htdraw": "half-time draw", "gg": "GG (both teams score)", "best": "your tracker's best markets", "mix": "safest market per game", "h2o05": "2nd half Over 0.5", "fav2h": "strong team to score in the 2nd half", "h1o05": "1st half Over 0.5", "fav1h": "strong team to score in the 1st half", "fav": "strong favourites to win", "smallfav": "smallest-odds favourites to win", "o15": "Over 1.5", "o25": "Over 2.5 (lowest prices first)",
              "o25yw": "Over 2.5 (strong teams in youth & women's leagues)", "u25": "Under 2.5 (low-scoring leagues)"}
     note = [f"{dropped} leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."] if dropped else []
     target = float(req.get("target") or 0)
