@@ -2,6 +2,44 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "G552N9",
+"at": 1796323742,
+"when": "Thu 03 Dec 19:49",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 7.98,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "Molde vs Viking FK",
+"pick": "Over 3.5",
+"odds": 1.57,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Cardiff City U21",
+"pick": "Over 3.5",
+"odds": 1.69,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Charlton Athletic U21 vs Stoke City U21",
+"pick": "Over 3.5",
+"odds": 1.7,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Hzvv Hoogeveen vs VV Eemdijk",
+"pick": "Over 3.5",
+"odds": 1.77,
+"ts": 1796412600.0
+}
+]
+},
+{
 "code": "TT1E9C",
 "at": 1796323596,
 "when": "Thu 03 Dec 19:46",
@@ -78286,136 +78324,6 @@
 "r": "L",
 "sc": "3-0",
 "ht": "2-0"
-}
-]
-},
-{
-"code": "P0KDFG",
-"at": 1795510845,
-"when": "Tue 24 Nov 10:00",
-"kind": "daily rollover \u2013 day 1",
-"odds": 6.2,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "FK Arsenal Tivat vs FK Decic Tuzi",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "0-6",
-"ht": "0-2"
-},
-{
-"t": "Tue 14:00",
-"game": "Blacks Power FC vs Entebbe UPPC FC",
-"pick": "1st half double chance Entebbe UPPC FC or draw",
-"odds": 1.15,
-"ts": 1795525200.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Tue 14:15",
-"game": "AGMK FC vs Navbahor",
-"pick": "1st half double chance Navbahor or draw",
-"odds": 1.22,
-"ts": 1795526100.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 16:00",
-"game": "Zed FC vs Abo Qair Semads",
-"pick": "1st half double chance Zed FC or draw",
-"odds": 1.19,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 16:00",
-"game": "Smouha SC vs National Bank of Egypt SC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Tue 18:30",
-"game": "Orlando Pirates FC vs Lamontville Golden Arrows",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795541400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 19:00",
-"game": "Al-Masry vs Asyut Petroleum",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795543200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Tue 19:00",
-"game": "Al Mokawloon Al Arab vs El Qanah FC",
-"pick": "1st half double chance Al Mokawloon Al Arab or draw",
-"odds": 1.19,
-"ts": 1795543200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Kings Lynn FC vs Radcliffe FC",
-"pick": "1st half Under 2.5",
-"odds": 1.15,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Port Vale vs Northampton Town",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Tue 22:00",
-"game": "Chapecoense SC vs SE Palmeiras SP",
-"pick": "1st half double chance SE Palmeiras SP or draw",
-"odds": 1.26,
-"ts": 1795554000.0,
-"r": "L",
-"sc": "2-0",
-"ht": "2-0"
-},
-{
-"t": "Tue 23:00",
-"game": "Coquimbo Unido vs Deportes Union La Calera",
-"pick": "1st half double chance Coquimbo Unido or draw",
-"odds": 1.16,
-"ts": 1795557600.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
 }
 ]
 }
