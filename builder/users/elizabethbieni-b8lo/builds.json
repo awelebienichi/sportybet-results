@@ -1,5 +1,162 @@
 [
 {
+"when": "Thu 03 Dec 21:45",
+"at": 1796330734,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"markets": [
+"h2",
+"xg1"
+],
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-04"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "16:00",
+"rid": "mx80qjezrzua"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 3 games passed the checks (Fri 04, 00:00\u201316:00, 120 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 62%."
+],
+"tickets": [
+{
+"code": "RP8BWK",
+"odds": 1.39,
+"legs": [
+{
+"t": "Fri 04:00",
+"game": "CF Monterrey vs CD Guadalajara",
+"lg": "Mexico - Liga MX",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.07,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings",
+"ts": 1796353200.0,
+"eid": "sr:match:77357948",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "77357948|810002||3"
+},
+{
+"t": "Fri 12:00",
+"game": "Cong an TP Ho Chi Minh vs Nam Dinh FC",
+"lg": "Vietnam - V-League 1",
+"pick": "1st half excluded goals: 2",
+"odds": 1.2,
+"why": "stats rate 100% from both teams' last 10 and 8 meetings",
+"ts": 1796382000.0,
+"eid": "sr:match:74090534",
+"mid": "810002",
+"spec": "",
+"oid": "2",
+"k": "74090534|810002||2"
+},
+{
+"t": "Fri 14:15",
+"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
+"lg": "Bulgaria - Vtora Liga",
+"pick": "1st half excluded goals: 3+",
+"odds": 1.08,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings",
+"ts": 1796390100.0,
+"eid": "sr:match:72466682",
+"mid": "810002",
+"spec": "",
+"oid": "3",
+"k": "72466682|810002||3"
+}
+],
+"chance": 0.6229
+}
+]
+},
+{
+"when": "Thu 03 Dec 21:45",
+"at": 1796330719,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-04"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "16:00",
+"markets": [
+"gb25"
+],
+"rid": "mx80qhhcog4i"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 3 games passed the checks (Fri 04, 00:00\u201316:00, 120 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 46%."
+],
+"tickets": [
+{
+"code": "W35JYN",
+"odds": 1.88,
+"legs": [
+{
+"t": "Fri 09:30",
+"game": "Preston Lions FC vs Sydney United 58 FC",
+"lg": "Australia - Australian Championship",
+"pick": "Goal bounds 2-5+",
+"odds": 1.23,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 80%",
+"ts": 1796373000.0,
+"eid": "sr:match:77321690",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "77321690|450001||25"
+},
+{
+"t": "Fri 13:55",
+"game": "Al-Khaleej Club vs Al-Ittihad Club",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.16,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, footybets 99%, Vitibet tip 1-2",
+"ts": 1796388900.0,
+"eid": "sr:match:76638882",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "76638882|450001||25"
+},
+{
+"t": "Fri 14:15",
+"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
+"lg": "Bulgaria - Vtora Liga",
+"pick": "Goal bounds 2-5+",
+"odds": 1.32,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
+"ts": 1796390100.0,
+"eid": "sr:match:72466682",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72466682|450001||25"
+}
+],
+"chance": 0.4587
+}
+]
+},
+{
 "when": "Thu 03 Dec 21:36",
 "at": 1796330216,
 "req": {
