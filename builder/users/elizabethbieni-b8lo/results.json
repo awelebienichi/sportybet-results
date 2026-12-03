@@ -2,6 +2,44 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "UAKVN1",
+"at": 1796332038,
+"when": "Thu 03 Dec 22:07",
+"kind": "your chosen markets",
+"odds": 2.06,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
+"pick": "2nd half Over 0.5",
+"odds": 1.17,
+"ts": 1796407200.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aston Villa vs Crystal Palace",
+"pick": "1st half excluded goals: 2",
+"odds": 1.26,
+"ts": 1796482800.0
+},
+{
+"t": "Sun 14:30",
+"game": "Sarpsborg 08 vs SK Brann",
+"pick": "2nd half Over 0.5",
+"odds": 1.12,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 17:30",
+"game": "Tottenham vs Arsenal",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796574600.0
+}
+]
+},
+{
 "code": "RVCDRX",
 "at": 1796332005,
 "when": "Thu 03 Dec 22:06",
