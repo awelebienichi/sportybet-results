@@ -1,5 +1,5 @@
 {
-"active": false,
+"active": true,
 "history": [
 {
 "date": "2026-11-19",
@@ -94,19 +94,19 @@
 ],
 "start_stake": 100.0,
 "stake": 100.0,
-"odds": 5.0,
-"hour": 10,
+"odds": 4.0,
+"hour": 6,
 "day": 1,
 "current": {
-"date": "2026-12-02",
-"code": "RFW3YK",
-"odds": 4.96,
+"date": "2026-12-03",
+"code": "MXJT8B",
+"odds": 4.43,
 "stake": 100.0,
-"n": 8,
+"n": 6,
 "result": null
 },
-"started": "2026-12-02",
+"started": "2026-12-03",
 "short": "lower",
 "min_odds": 1.8,
-"level": "strong"
+"level": "o25"
 }

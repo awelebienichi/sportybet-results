@@ -1,5 +1,112 @@
 [
 {
+"when": "Thu 03 Dec 06:11",
+"at": 1796274688,
+"req": {
+"type": "rollover",
+"legs": 6,
+"rid": "mx73jrahdt6p"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a6100 \u2192 returns \u20a6443 if it wins"
+],
+"tickets": [
+{
+"code": "MXJT8B",
+"odds": 4.43,
+"legs": [
+{
+"t": "Thu 11:00",
+"game": "Bitlis Ozguzelderespor vs Kasimpasa Istanbul",
+"lg": "Turkiye - Turkiye Kupasi",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%; teams' last 10 50% / 70%; Flashscore home/away form 63% (Over 2.5 rollover)",
+"ts": 1796292000.0,
+"eid": "sr:match:76446726",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76446726|18|total=2.5|12"
+},
+{
+"t": "Thu 11:00",
+"game": "Machida Zelvia vs BG Tampines Rovers",
+"lg": "International Clubs - AFC Champions League Two",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 20% / 60% (Over 2.5 rollover)",
+"ts": 1796292000.0,
+"eid": "sr:match:73835314",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73835314|18|total=2.5|12"
+},
+{
+"t": "Thu 13:30",
+"game": "Ittihad AL Ramtha vs Al Aqaba",
+"lg": "Jordan - First Division",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 50% / 70% (Over 2.5 rollover)",
+"ts": 1796301000.0,
+"eid": "sr:match:74205894",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74205894|18|total=2.5|12"
+},
+{
+"t": "Thu 16:30",
+"game": "Al Ahli Doha SC vs Al Sadd SC",
+"lg": "Qatar - Stars League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 75% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 75%, footybets 99%, season: 4.4 goals a game (Over 2.5 rollover)",
+"ts": 1796311800.0,
+"eid": "sr:match:76805476",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76805476|18|total=2.5|12"
+},
+{
+"t": "Thu 19:00",
+"game": "CS Sporting Liesti vs AFC Chindia Targoviste",
+"lg": "Romania - Romania Cup",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 80% / 90%; Flashscore home/away form 80% (Over 2.5 rollover)",
+"ts": 1796320800.0,
+"eid": "sr:match:73932830",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73932830|18|total=2.5|12"
+},
+{
+"t": "Thu 20:00",
+"game": "Middlesbrough U21 vs AS Monaco",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 70% / 89%; Flashscore home/away form 65% (Over 2.5 rollover)",
+"ts": 1796324400.0,
+"eid": "sr:match:73734904",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73734904|18|total=2.5|12"
+}
+],
+"chance": 0.1684
+}
+]
+},
+{
 "when": "Wed 02 Dec 12:44",
 "at": 1796211866,
 "req": {
@@ -9893,106 +10000,6 @@
 }
 ],
 "chance": 0.0225
-}
-]
-},
-{
-"when": "Mon 23 Nov 23:14",
-"at": 1795472045,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "mix",
-"legs": 8,
-"strict": "normal",
-"rid": "mwttjxasi6pm"
-},
-"ok": true,
-"kind": "live \u2013 best of all",
-"note": [
-"Only 5 live leg(s) were strong enough right now (you asked for 8).",
-"Normal safety: in testing about 88 in 100 such legs came true.",
-"Live odds move fast \u2013 load the code on SportyBet straight away.",
-"Chance all 5 legs win: about 51%."
-],
-"tickets": [
-{
-"code": "UGKZQW",
-"odds": 1.52,
-"legs": [
-{
-"t": "Mon 21:56",
-"game": "Real San Joaquin vs Atletico Colina",
-"lg": "Chile - Segunda Division",
-"pick": "Under 3.5",
-"odds": 1.09,
-"why": "LIVE 0-1 58': Real San Joaquin expected 0.5 and Atletico Colina 0.6 more goals (last 10 + season); 0-1 at 58' \u2013 89% chance; h2h 67% of 3 meetings (3.5 line)",
-"ts": 1795467360.0,
-"eid": "sr:match:73204194",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73204194|18|total=3.5|13"
-},
-{
-"t": "Mon 22:00",
-"game": "Santa Clara vs Maritimo Madeira",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Santa Clara to win",
-"odds": 1.03,
-"why": "LIVE 2-0 60': Santa Clara expected 0.5 and Maritimo Madeira 0.5 more goals (last 10 + season); 2-0 at 60' \u2013 90% chance",
-"ts": 1795467600.0,
-"eid": "sr:match:72962364",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72962364|1||1"
-},
-{
-"t": "Mon 22:00",
-"game": "CS 2 de Mayo vs Sportivo San Lorenzo",
-"lg": "Paraguay - Division de Honor",
-"pick": "Under 2.5",
-"odds": 1.1,
-"why": "LIVE 0-0 56': CS 2 de Mayo expected 0.5 and Sportivo San Lorenzo 0.5 more goals (last 10 + season); 0-0 at 56' \u2013 88% chance; h2h 62% of 8 meetings (2.5 line)",
-"ts": 1795467600.0,
-"eid": "sr:match:73038666",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73038666|18|total=2.5|13"
-},
-{
-"t": "Mon 22:00",
-"game": "Penarol Montevideo vs Montevideo Wanderers",
-"lg": "Uruguay - Tercera Division, Reserves",
-"pick": "Penarol Montevideo or Montevideo Wanderers",
-"odds": 1.08,
-"why": "LIVE 1-0 52': Penarol Montevideo expected 0.9 and Montevideo Wanderers 0.5 more goals (last 10); 1-0 at 52' \u2013 86% chance",
-"ts": 1795467600.0,
-"eid": "sr:match:111111114710578",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "111111114710578|10||10"
-},
-{
-"t": "Mon 22:15",
-"game": "FC Universitario de Vinto vs GV Club Deportivo San Jose de Oruro",
-"lg": "Bolivia - Division Profesional",
-"pick": "FC Universitario de Vinto Under 2.5",
-"odds": 1.15,
-"why": "LIVE 0-0 45': FC Universitario de Vinto expected 0.9 and GV Club Deportivo San Jose de Oruro 0.9 more goals (last 10 + season); 0-0 at 45' \u2013 92% chance; h2h 80% of 5 meetings",
-"ts": 1795468500.0,
-"eid": "sr:match:75449104",
-"mid": "19",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75449104|19|total=2.5|13"
-}
-],
-"chance": 0.5108
 }
 ]
 }
