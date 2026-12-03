@@ -1,6 +1,48 @@
 [
 {
 "when": "Thu 03 Dec 13:45",
+"at": 1796301953,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "fbmix",
+"fb_type": "mk_up",
+"fb_legs": 10,
+"bb_kind": "total",
+"bb_legs": 10,
+"days": [
+"2026-12-03"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "19:00",
+"rid": "mx7jmfgr49vg"
+},
+"ok": false,
+"msg": "Football: 0 of 10 legs passed the checks (Only 0 game(s) pass the checks for your chosen markets (Thu 03, 00:00\u201319:00) out of 40 on SportyBet. Try 'Relaxed', more days, or another type.). Basketball: 0 of 10 legs passed the checks (No basketball game passed the checks for Thu 03, 00:00\u201319:00 (17 games judged). Try Normal/Relaxed or more days.)."
+},
+{
+"when": "Thu 03 Dec 13:45",
+"at": 1796301950,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "h1bounce",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-03"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "19:00",
+"rid": "mx7jlcxy1jv5"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 bounce-back (after 3 half-time 0-0s) (Thu 03, 00:00\u201319:00) out of 40 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Thu 03 Dec 13:45",
 "at": 1796301935,
 "req": {
 "u": "elizabethbieni-b8lo",
