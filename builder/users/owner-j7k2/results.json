@@ -45,7 +45,7 @@
 "when": "Thu 03 Dec 16:16",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 91.8,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 16:30",
@@ -62,7 +62,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over 2.5",
 "odds": 1.41,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
@@ -324,9 +327,9 @@
 "pick": "Goal bounds 2-5+",
 "odds": 1.11,
 "ts": 1796313600.0,
-"r": "W",
-"sc": "2-0",
-"ht": ""
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:00",
@@ -619,7 +622,10 @@
 "game": "FC Emmen vs FC Utrecht",
 "pick": "1st half Over 0.5",
 "odds": 1.23,
-"ts": 1796319900.0
+"ts": 1796319900.0,
+"r": "W",
+"sc": "0-1",
+"ht": ""
 },
 {
 "t": "Thu 19:00",
@@ -909,7 +915,7 @@
 "when": "Thu 03 Dec 13:46",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 17.8,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 15:40",
@@ -936,7 +942,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over 2.5",
 "odds": 1.41,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
@@ -1636,14 +1645,17 @@
 "when": "Thu 03 Dec 13:18",
 "kind": "combined MQU0QB + JAZ8MW + NWDEX8 + ZV1KH8",
 "odds": 1793.63,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 17:00",
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.41,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 21:00",
@@ -1967,7 +1979,7 @@
 "when": "Thu 03 Dec 13:07",
 "kind": "combined MQU0QB + JAZ8MW + NWDEX8 + ZV1KH8",
 "odds": 4372.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 16:30",
@@ -1984,7 +1996,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.41,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
@@ -3132,7 +3147,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
@@ -3497,7 +3515,7 @@
 "when": "Thu 03 Dec 01:39",
 "kind": "combined PYGDXE + L2XG2P + LP40HM + K53PDE",
 "odds": 285.96,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 11:00",
@@ -3514,7 +3532,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 18:30",
@@ -3839,7 +3860,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
@@ -4316,7 +4340,10 @@
 "game": "Aris Limassol vs Als Omonia",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796313600.0
+"ts": 1796313600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 17:30",
