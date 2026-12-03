@@ -101,18 +101,15 @@
 "returned": 0
 }
 ],
-"start_stake": 100.0,
-"stake": 443,
+"start_stake": 400.0,
+"stake": 400.0,
 "odds": 4.0,
 "hour": 6,
-"day": 2,
+"day": 1,
 "current": {
 "date": "2026-12-03",
-"code": "MXJT8B",
-"odds": 4.43,
-"stake": 100.0,
-"n": 6,
-"result": "won"
+"code": null,
+"result": "skip"
 },
 "started": "2026-12-03",
 "short": "lower",
