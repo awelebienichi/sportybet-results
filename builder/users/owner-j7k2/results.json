@@ -2,6 +2,114 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "G3QVP2",
+"at": 1796370642,
+"when": "Fri 04 Dec 08:50",
+"kind": "rebuild of N1URZS \u2013 safest market per game",
+"odds": 48.77,
+"status": "open",
+"legs": [
+{
+"t": "Fri 16:15",
+"game": "Al Ahli Saudi FC vs Al-Faisaly FC",
+"pick": "Al Ahli Saudi FC to win",
+"odds": 1.24,
+"ts": 1796397300.0
+},
+{
+"t": "Fri 17:45",
+"game": "ES Setif vs Js El Biar",
+"pick": "2nd half Over 0.5",
+"odds": 1.36,
+"ts": 1796402700.0
+},
+{
+"t": "Fri 18:00",
+"game": "Galatasaray Istanbul vs Caykur Rizespor",
+"pick": "Galatasaray Istanbul to win",
+"odds": 1.45,
+"ts": 1796403600.0
+},
+{
+"t": "Fri 18:30",
+"game": "Al Nassr Club vs Al Qadsiah",
+"pick": "GG (both teams score)",
+"odds": 1.39,
+"ts": 1796405400.0
+},
+{
+"t": "Fri 20:00",
+"game": "SC Telstar vs FC Groningen",
+"pick": "Double chance FC Groningen or draw",
+"odds": 1.38,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Norwich City U21 vs Reading U21",
+"pick": "GG (both teams score)",
+"odds": 1.27,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "West Bromwich Albion FC U21 vs Ipswich Town U21",
+"pick": "Double chance Ipswich Town U21 or draw",
+"odds": 1.38,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Bayern Munich to win",
+"odds": 1.17,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Bologna vs Roma",
+"pick": "Roma to win (1UP)",
+"odds": 1.37,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 20:45",
+"game": "Toulouse vs PSG",
+"pick": "PSG to win",
+"odds": 1.46,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 21:00",
+"game": "Alaves vs Espanyol",
+"pick": "2nd half Over 0.5",
+"odds": 1.32,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:00",
+"game": "Sheffield United vs West Ham",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:00",
+"game": "Union Gilloise vs KVC Westerlo",
+"pick": "Union Gilloise to win",
+"odds": 1.23,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:15",
+"game": "Sporting vs Maritimo Madeira",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796415300.0
+}
+]
+},
+{
 "code": "LTM8UP",
 "at": 1796370546,
 "when": "Fri 04 Dec 08:49",
@@ -77490,146 +77598,6 @@
 "r": "W",
 "sc": "0-2",
 "ht": "0-1"
-}
-]
-},
-{
-"code": "V58110",
-"at": 1795538535,
-"when": "Tue 24 Nov 17:42",
-"kind": "goal-fest teams (season data)",
-"odds": 174.78,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 20:00",
-"game": "FC Dietikon vs USV Eschen-Mauren",
-"pick": "Over 2.5",
-"odds": 1.4,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Tue 20:45",
-"game": "Ebbsfleet United FC vs Billericay Town",
-"pick": "Over 2.5",
-"odds": 1.55,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Woking FC vs Worthing FC",
-"pick": "Over 2.5",
-"odds": 1.55,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "4-3",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Leek Town FC vs Gainsborough Trinity",
-"pick": "Over 2.5",
-"odds": 1.61,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Malvern Town vs Hanworth Villa",
-"pick": "Over 2.5",
-"odds": 1.49,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "3-2",
-"ht": "1-2"
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-3"
-},
-{
-"t": "Tue 20:45",
-"game": "AFC Fylde vs FC Halifax Town",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "AFC Telford United vs Buxton FC",
-"pick": "Over 2.5",
-"odds": 1.69,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Forest Green Rovers vs Southend United",
-"pick": "Over 2.5",
-"odds": 1.39,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Slough Town vs Farnborough FC",
-"pick": "Over 2.5",
-"odds": 1.44,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "4-2",
-"ht": "2-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Anstey Nomads vs Redditch United",
-"pick": "Over 2.5",
-"odds": 1.52,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-1",
-"ht": "2-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Leatherhead FC vs Ramsgate FC",
-"pick": "Over 2.5",
-"odds": 1.49,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Cray Wanderers vs Wingate & Finchley",
-"pick": "Over 2.5",
-"odds": 1.52,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-0"
 }
 ]
 }
