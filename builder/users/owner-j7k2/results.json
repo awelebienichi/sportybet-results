@@ -2,6 +2,128 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "XXKSFW",
+"at": 1796372978,
+"when": "Fri 04 Dec 09:29",
+"kind": "rebuild of N1URZS \u2013 safest market per game",
+"odds": 76.16,
+"status": "open",
+"legs": [
+{
+"t": "Fri 16:00",
+"game": "FC Dinamo Minsk vs Maxline Vitebsk",
+"pick": "Double chance Maxline Vitebsk or draw",
+"odds": 1.33,
+"ts": 1796396400.0
+},
+{
+"t": "Fri 16:15",
+"game": "Al Ahli Saudi FC vs Al-Faisaly FC",
+"pick": "Al Ahli Saudi FC to win",
+"odds": 1.24,
+"ts": 1796397300.0
+},
+{
+"t": "Fri 17:45",
+"game": "ES Setif vs Js El Biar",
+"pick": "2nd half Over 0.5",
+"odds": 1.36,
+"ts": 1796402700.0
+},
+{
+"t": "Fri 17:45",
+"game": "MB Rouissat vs CS Constantine",
+"pick": "2nd half Over 0.5",
+"odds": 1.4,
+"ts": 1796402700.0
+},
+{
+"t": "Fri 18:00",
+"game": "Galatasaray Istanbul vs Caykur Rizespor",
+"pick": "Galatasaray Istanbul to win",
+"odds": 1.45,
+"ts": 1796403600.0
+},
+{
+"t": "Fri 18:30",
+"game": "Al Nassr Club vs Al Qadsiah",
+"pick": "GG (both teams score)",
+"odds": 1.39,
+"ts": 1796405400.0
+},
+{
+"t": "Fri 20:00",
+"game": "SC Telstar vs FC Groningen",
+"pick": "Double chance FC Groningen or draw",
+"odds": 1.38,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "RFC Liege vs KSC Lokeren Temse",
+"pick": "Double chance KSC Lokeren Temse or draw",
+"odds": 1.32,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Bayern Munich to win",
+"odds": 1.16,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:30",
+"game": "Club Brugge vs KV Waasland-Beveren",
+"pick": "Club Brugge to win",
+"odds": 1.24,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Bologna vs Roma",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 20:45",
+"game": "Toulouse vs PSG",
+"pick": "PSG to win",
+"odds": 1.46,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 21:00",
+"game": "Alaves vs Espanyol",
+"pick": "2nd half Over 0.5",
+"odds": 1.32,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:00",
+"game": "Sheffield United vs West Ham",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:00",
+"game": "Union Gilloise vs KVC Westerlo",
+"pick": "Union Gilloise to win",
+"odds": 1.23,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:15",
+"game": "Sporting vs Maritimo Madeira",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796415300.0
+}
+]
+},
+{
 "code": "MLBT7J",
 "at": 1796371562,
 "when": "Fri 04 Dec 09:06",
@@ -77358,116 +77480,6 @@
 "r": "W",
 "sc": "2-2",
 "ht": "1-0"
-}
-]
-},
-{
-"code": "YMBF9F",
-"at": 1795541202,
-"when": "Tue 24 Nov 18:26",
-"kind": "goal-fest bounce-back (Over 2.5 after a quiet game)",
-"odds": 130.19,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 20:45",
-"game": "Leek Town FC vs Gainsborough Trinity",
-"pick": "Over 2.5",
-"odds": 1.61,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-3"
-},
-{
-"t": "Wed 20:00",
-"game": "RBC Roosendaal vs VV Gemert",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795633200.0,
-"r": "L",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sat 13:30",
-"game": "Barry Town United FC vs Caernarfon Town FC",
-"pick": "Over 2.5",
-"odds": 1.5,
-"ts": 1795869000.0
-},
-{
-"t": "Sat 16:30",
-"game": "SG Sonnenhof Grossaspach vs MSV Duisburg",
-"pick": "Over 2.5",
-"odds": 1.6,
-"ts": 1795879800.0
-},
-{
-"t": "Sat 17:30",
-"game": "Blau-Weiss Linz vs SK Sturm Graz II",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795883400.0
-},
-{
-"t": "Sat 18:00",
-"game": "Grasshopper Club Zurich vs Basel",
-"pick": "Over 2.5",
-"odds": 1.46,
-"ts": 1795885200.0
-},
-{
-"t": "Sat 20:00",
-"game": "KSC Lokeren Temse vs K Beerschot VA",
-"pick": "Over 2.5",
-"odds": 1.57,
-"ts": 1795892400.0
-},
-{
-"t": "Sat 20:45",
-"game": "Le Havre vs Strasbourg",
-"pick": "Over 2.5",
-"odds": 1.62,
-"ts": 1795895100.0
-},
-{
-"t": "Sun 14:00",
-"game": "FC Luzern vs Lugano",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795957200.0
-},
-{
-"t": "Sun 17:00",
-"game": "Salzburg vs LASK Linz",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Augsburg",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795969800.0
-},
-{
-"t": "Sun 19:15",
-"game": "Sporting Hasselt vs RFC Liege",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795976100.0
 }
 ]
 }
