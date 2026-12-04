@@ -2,6 +2,121 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "ZJ1HS8",
+"at": 1796392023,
+"when": "Fri 04 Dec 14:47",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 856.41,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "Molde vs Viking FK",
+"pick": "Over 3.5",
+"odds": 1.48,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:00",
+"game": "Nottingham Forest U21 vs Peterborough United U21",
+"pick": "Over 3.5",
+"odds": 1.59,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Norwich City U21 vs Reading U21",
+"pick": "Over 3.5",
+"odds": 1.63,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Charlton Athletic U21 vs Stoke City U21",
+"pick": "Over 3.5",
+"odds": 1.7,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over 3.5",
+"odds": 1.5,
+"ts": 1796412600.0
+},
+{
+"t": "Sat 11:00",
+"game": "Fehervar FC vs Budapest Honved",
+"pick": "Over 3.5",
+"odds": 1.58,
+"ts": 1796464800.0
+},
+{
+"t": "Sat 13:30",
+"game": "Hapoel Petah Tikva Nahum vs Maccabi Haifa",
+"pick": "Over 3.5",
+"odds": 1.69,
+"ts": 1796473800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds FK vs Bodoe/Glimt",
+"pick": "Over 3.5",
+"odds": 1.5,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over 3.5",
+"odds": 1.65,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Vaduz vs Young Boys Bern",
+"pick": "Over 3.5",
+"odds": 1.65,
+"ts": 1796490000.0
+},
+{
+"t": "Sun 13:15",
+"game": "Johor Darul Tazim FC vs Kuala Lumpur City FC",
+"pick": "Over 3.5",
+"odds": 1.32,
+"ts": 1796559300.0
+},
+{
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"pick": "Over 3.5",
+"odds": 1.66,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:45",
+"game": "FC Den Bosch vs Jong Ajax Amsterdam",
+"pick": "Over 3.5",
+"odds": 1.56,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"pick": "Over 3.5",
+"odds": 1.62,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 21:00",
+"game": "Always Ready vs GV Club Deportivo San Jose de Oruro",
+"pick": "Over 3.5",
+"odds": 1.45,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "Q15DAC",
 "at": 1796390600,
 "when": "Fri 04 Dec 14:23",
@@ -77794,82 +77909,6 @@
 "r": "W",
 "sc": "3-0",
 "ht": ""
-}
-]
-},
-{
-"code": "Y61HZJ",
-"at": 1795589684,
-"when": "Wed 25 Nov 07:54",
-"kind": "Over 2.5 \u2013 strong teams after 2 games without Over 2.5",
-"odds": 20.35,
-"status": "open",
-"legs": [
-{
-"t": "Wed 11:00",
-"game": "Kirovets-Voskhozhdeniye Youth vs FK Nizhny Novgorod",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795600800.0,
-"r": "W",
-"sc": "0-4",
-"ht": ""
-},
-{
-"t": "Sat 10:00",
-"game": "CS Concordia Chiajna vs Csl Stefanestii de Jos",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795856400.0
-},
-{
-"t": "Sat 13:00",
-"game": "Persija Jakarta vs Garuda Yaksa",
-"pick": "Over 2.5",
-"odds": 1.46,
-"ts": 1795867200.0
-},
-{
-"t": "Sat 18:00",
-"game": "Slovan Bratislava vs FK Kosice",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795885200.0
-},
-{
-"t": "Sat 18:00",
-"game": "Neuchatel Xamax vs FC Stade Nyonnais",
-"pick": "Over 2.5",
-"odds": 1.47,
-"ts": 1795885200.0
-},
-{
-"t": "Sat 18:45",
-"game": "PSV Eindhoven vs Go Ahead Eagles",
-"pick": "Over 2.5",
-"odds": 1.21,
-"ts": 1795887900.0
-},
-{
-"t": "Sat 22:30",
-"game": "Philadelphia Union vs New England Revolution",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795901400.0
-},
-{
-"t": "Sun 15:30",
-"game": "Freiburg vs RB Leipzig",
-"pick": "Over 2.5",
-"odds": 1.46,
-"ts": 1795962600.0
-},
-{
-"t": "Sun 19:15",
-"game": "Sporting Hasselt vs RFC Liege",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795976100.0
 }
 ]
 }
