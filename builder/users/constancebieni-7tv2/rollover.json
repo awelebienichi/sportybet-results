@@ -110,20 +110,17 @@
 "returned": 0
 }
 ],
-"start_stake": 400.0,
-"stake": 1652,
+"start_stake": 100.0,
+"stake": 100.0,
 "odds": 4.0,
 "hour": 6,
-"day": 2,
+"day": 1,
 "current": {
 "date": "2026-12-04",
-"code": "YL7J16",
-"odds": 4.13,
-"stake": 400.0,
-"n": 6,
-"result": "won"
+"code": null,
+"result": "skip"
 },
-"started": "2026-12-03",
+"started": "2026-12-04",
 "short": "lower",
 "min_odds": 1.8,
 "level": "o25"
