@@ -108,7 +108,7 @@
 "when": "Wed 02 Dec 00:12",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 18.38,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 18:30",
@@ -125,7 +125,10 @@
 "game": "FC Liefering vs SKU Amstetten",
 "pick": "Over 2.5",
 "odds": 1.33,
-"ts": 1796405400.0
+"ts": 1796405400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Fri 20:00",
@@ -355,7 +358,7 @@
 "odds": 1.25,
 "ts": 1796407200.0,
 "r": "W",
-"sc": "2-4",
+"sc": "3-4",
 "ht": "2-2"
 },
 {
