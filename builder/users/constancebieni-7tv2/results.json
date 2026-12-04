@@ -7,7 +7,7 @@
 "when": "Fri 04 Dec 06:08",
 "kind": "daily rollover \u2013 day 1",
 "odds": 4.13,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Fri 12:35",
@@ -54,7 +54,10 @@
 "game": "Club Brugge vs KV Waasland-Beveren",
 "pick": "Over 2.5",
 "odds": 1.27,
-"ts": 1796412600.0
+"ts": 1796412600.0,
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:45",
