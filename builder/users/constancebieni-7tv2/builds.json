@@ -1,5 +1,81 @@
 [
 {
+"when": "Fri 04 Dec 23:12",
+"at": 1796422320,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o25quiet",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-04",
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx9jf5l0w23s"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
+"note": [
+"Only 3 games passed the checks (Fri 04, Sat 05, 723 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 29%."
+],
+"tickets": [
+{
+"code": "M5NTE2",
+"odds": 2.96,
+"legs": [
+{
+"t": "Sat 14:00",
+"game": "FSV Frankfurt 1899 vs FSV Mainz II",
+"lg": "Germany Amateur - Regionalliga Southwest",
+"pick": "Over 2.5",
+"odds": 1.5,
+"why": "high-scoring team; FSV Frankfurt 1899: Over 2.5 in 7/7 games before, then none in its last 3 (0-1 2-0 1-0); ; Flashscore home/away form 65%",
+"ts": 1796475600.0,
+"eid": "sr:match:72809426",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72809426|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "VfL Bochum II vs FC Gutersloh 2000",
+"lg": "Germany Amateur - Regionalliga West",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices + high-scoring team; FC Gutersloh 2000: Over 2.5 in 6/7 games before, then none in its last 3 (0-1 0-2 1-0); Over 2.5 at 1.52: SportyBet's own price gives 62%, 62% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%",
+"ts": 1796475600.0,
+"eid": "sr:match:72808166",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72808166|18|total=2.5|12"
+},
+{
+"t": "Sat 14:30",
+"game": "AS Monaco vs Cavigal Nice SF U19",
+"lg": "France - U19 National",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices + high-scoring team; Cavigal Nice SF U19: Over 2.5 in 6/7 games before, then none in its last 3 (0-0 1-1 1-0); Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 3 meetings; teams' last 10 80% / 60%",
+"ts": 1796477400.0,
+"eid": "sr:match:73111952",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73111952|18|total=2.5|12"
+}
+],
+"chance": 0.2914
+}
+]
+},
+{
 "when": "Fri 04 Dec 22:46",
 "at": 1796420772,
 "req": {
@@ -8237,178 +8313,6 @@
 }
 ],
 "chance": 0.0668
-}
-]
-},
-{
-"when": "Sat 28 Nov 12:58",
-"at": 1795867127,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "goalfest",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-11-28"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx0cvtptzszl"
-},
-"ok": true,
-"kind": "goal-fest teams (season data)",
-"note": [
-"Chance all 10 legs win: about 5%."
-],
-"tickets": [
-{
-"code": "LYVBU8",
-"odds": 11.8,
-"legs": [
-{
-"t": "Sat 13:30",
-"game": "1. FC Frankfurt vs FSV Budissa Bautzen",
-"lg": "Germany Amateur - Oberliga NOFV South",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "season: 4.6 and 3.8 goals a game (12/12 games); last 10 rate 85%; Flashscore home/away form 75%, season: 4.2 goals a game",
-"ts": 1795869000.0,
-"eid": "sr:match:72729494",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72729494|18|total=2.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "FC 1980 Wien vs FAC Wien Amateure",
-"lg": "Austria Amateur - Wiener Stadtliga",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "season: 3.9 and 3.5 goals a game (14/14 games); last 10 rate 90%; Flashscore home/away form 80%, season: 3.7 goals a game",
-"ts": 1795870800.0,
-"eid": "sr:match:72676188",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72676188|18|total=2.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "FC Kilia Kiel vs TSB Flensburg",
-"lg": "Germany Amateur - Oberliga Schleswig-Holstein",
-"pick": "Over 2.5",
-"odds": 1.18,
-"why": "season: 5.6 and 4.0 goals a game (17/18 games); last 10 rate 80%; Flashscore home/away form 80%, season: 4.8 goals a game",
-"ts": 1795870800.0,
-"eid": "sr:match:72730372",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72730372|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "1 FC Phonix Lubeck II vs Kaltenkirchener Turnerschaft",
-"lg": "Germany Amateur - Oberliga Schleswig-Holstein",
-"pick": "Over 2.5",
-"odds": 1.15,
-"why": "season: 4.7 and 4.6 goals a game (18/18 games); last 10 rate 80%; Flashscore home/away form 90%, season: 4.7 goals a game",
-"ts": 1795872600.0,
-"eid": "sr:match:72730366",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72730366|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "Tec vs ADO 20 Heemskerk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "season: 4.9 and 3.9 goals a game (14/14 games); last 10 rate 85%; Flashscore home/away form 75%, season: 4.4 goals a game",
-"ts": 1795872600.0,
-"eid": "sr:match:72595596",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72595596|18|total=2.5|12"
-},
-{
-"t": "Sat 15:00",
-"game": "VV Kloetinge vs Jong Almere City FC",
-"lg": "Netherlands - Tweede Divisie",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "season: 4.3 and 4.0 goals a game (14/14 games); last 10 rate 90%; Flashscore home/away form 70%, FotMob: 4.1 goals a game, season: 4.1 goals a game",
-"ts": 1795874400.0,
-"eid": "sr:match:72594700",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72594700|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Boreham Wood FC vs Gateshead FC",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "season: 3.9 and 2.9 goals a game (19/18 games); last 10 rate 85%; Flashscore home/away form 90%, FotMob: 3.4 goals a game, Vitibet tip 4-1",
-"ts": 1795878000.0,
-"eid": "sr:match:72740870",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740870|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Rosenborg BK vs Molde",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "season: 3.3 and 4.2 goals a game (27/27 games); last 10 rate 90%; Flashscore home/away form 95%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
-"ts": 1795885200.0,
-"eid": "sr:match:67015490",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015490|18|total=2.5|12"
-},
-{
-"t": "Sat 23:00",
-"game": "Cdm FC vs Real Refineros Cds",
-"lg": "Mexico - Liga Premier Serie A",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "season: 4.3 and 4.2 goals a game (13/13 games); last 10 rate 90%; Flashscore home/away form 77%, season: 4.3 goals a game",
-"ts": 1795903200.0,
-"eid": "sr:match:74063648",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74063648|18|total=2.5|12"
-},
-{
-"t": "Sat 23:00",
-"game": "Guerreros de Autlan vs Saltillo Soccer FC",
-"lg": "Mexico - Liga Premier Serie A",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "season: 4.3 and 4.3 goals a game (13/13 games); last 10 rate 85%; Flashscore home/away form 85%, season: 4.3 goals a game",
-"ts": 1795903200.0,
-"eid": "sr:match:74063646",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74063646|18|total=2.5|12"
-}
-],
-"chance": 0.052
 }
 ]
 }
