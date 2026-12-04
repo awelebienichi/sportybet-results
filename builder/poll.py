@@ -68,7 +68,6 @@ def handle(msgs, state):
         builds = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
         print("building", uid, req, flush=True); t0 = time.time()
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
-        phonebuild.BOOK["site"] = "msport" if req.get("book") == "msport" and req.get("type") not in ("live", "bblive", "livemix", "rollover") else "sportybet"
         if req.get("fresh") and req.get("type") not in ("live", "bblive", "livemix", "rebuild", "combine"):   # OFF unless asked: user, 17 Nov – skipping games cut how many games the builder can use
             # 30 Nov (user): only the games of the LAST build ("the pull before"), not every ticket – so new pulls still find games.
             # Automatic rollover tickets and live builds don't count as a pull.
@@ -83,7 +82,7 @@ def handle(msgs, state):
                                         if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
         try: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
-        phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set(); phonebuild.BOOK["site"] = "sportybet"
+        phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
         when = dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M")
         if not res.get("ok"):
             msg = res.get("msg") or "; ".join(res.get("note", [])) or "No ticket passed the checks."
@@ -91,7 +90,7 @@ def handle(msgs, state):
             builds.insert(0, dict(when=when, at=int(time.time()), req=req, ok=False, msg=msg))
         else:
             codes = [t["code"] for t in res["tickets"]]
-            if P["track"] and not any(t.get("book") == "MSport" for t in res["tickets"]):      # only the owner's SportyBet codes go to the main results tracker (it reads codes from SportyBet)
+            if P["track"]:      # only the owner's codes go to the main results tracker
                 name = f"{dt.datetime.now(LAGOS).strftime('%a %d %b')} - phone: {res['kind']} {len(res['tickets'][0]['legs'])} legs"
                 subprocess.run([sys.executable, os.path.join(SITE, "tracker", "track.py"), "add", name, *codes], capture_output=True)
             for t in res["tickets"]:
