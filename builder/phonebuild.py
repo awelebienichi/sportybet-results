@@ -87,9 +87,9 @@ def games_cached(lo, hi, fresh=15 * 60):
         out = [g for g in out if g["eid"] not in AVOID["eids"]]
     return out
 
-def lastx(t):
+def lastx(t, fresh=False):
     f = os.path.join(CACHE, t + ".json")
-    if not (os.path.exists(f) and time.time() - os.path.getmtime(f) < 6 * 3600):
+    if fresh or not (os.path.exists(f) and time.time() - os.path.getmtime(f) < 6 * 3600):
         d = get(f"https://stats.fn.sportradar.com/sportybet/en/Europe:Berlin/gismo/stats_team_lastx/{t}/10", "https://www.sportybet.com/")
         if d:   # atomic, and a temp name of its own: the listener's warm-up thread may fetch the same team at the same moment
             tmp = f"{f}.{os.getpid()}.{threading.get_ident()}.tmp"
@@ -117,7 +117,14 @@ def h2h(h, a):
     return out
 def fetch_teams(G):
     T = sorted({t for g in G for t in (g["hid"], g["aid"])})
-    with ThreadPoolExecutor(16) as ex: return dict(zip(T, ex.map(lastx, T)))
+    with ThreadPoolExecutor(16) as ex: LX = dict(zip(T, ex.map(lastx, T)))
+    # 4 Dec: on a busy GitHub runner the stats site sometimes answered with nothing, and a rebuild dropped 26 of 31 games as
+    # "not strong enough" (the same code rebuilt fine minutes later) – teams with too few games are asked once more, gently
+    miss = [t for t in T if len(LX[t]) < 6]
+    if miss:
+        time.sleep(3)
+        with ThreadPoolExecutor(4) as ex: LX.update(zip(miss, ex.map(lambda t: lastx(t, fresh=True), miss)))
+    return LX
 
 ST = {"L": 0.1}     # strictness: strict 0, normal 0.1 (default), relaxed 0.2; lowers the stats bars by about that much
 YW = re.compile(r"U1[5-9]|U2[0-3]|Youth|Junior|Juniori|Primavera|Reserve|Women|Femin|Frauen|Damallsvenskan|Elitettan|Toppserien|Next Gen|Development", re.I)
@@ -833,6 +840,9 @@ def rebuild(req):
     with ThreadPoolExecutor(8) as ex: EG = list(ex.map(lambda e: event_game(e["eventId"]), live))
     G = [(g, mk) for g, mk in EG if g]
     LX = fetch_teams([g for g, _ in G])
+    nostats = sum(1 for g, _ in G if len(LX.get(g["hid"], [])) < 6 or len(LX.get(g["aid"], [])) < 6)
+    busy = f"Team stats didn't load for {nostats} of {len(G)} games (the stats site may be busy) – send the rebuild again in a minute." \
+        if nostats >= 5 and nostats >= len(G) / 4 else ""
     with ThreadPoolExecutor(8) as ex: HH = list(ex.map(lambda gm: h2h(gm[0]["hid"], gm[0]["aid"]), G))
     games = []
     for (g, mk), hh in zip(G, HH):
@@ -872,7 +882,7 @@ def rebuild(req):
         if not opts: continue
         opts.sort(key=lambda o: (-value(o["k"], o["r"], o["od"]) if o["r"] >= .7 else 1 - o["r"], o["od"]))   # strong options by value first
         games.append(dict(g=g, opts=opts, i=0))
-    if not games: return dict(ok=False, msg=f"None of the games on {code} offer the markets you ticked (or they have all started).")
+    if not games: return dict(ok=False, msg=busy or f"None of the games on {code} offer the markets you ticked (or they have all started).")
     import math
     prod = lambda: math.prod(x["opts"][x["i"]]["od"] for x in games)
     dropped = 0; usable = len(games)
@@ -905,7 +915,7 @@ def rebuild(req):
         o = x["opts"][x["i"]]; g = x["g"]
         legs.append(dict(eid=g["eid"], mid=o["mid"], spec=o["spec"], oid=o["oid"], pick=o["lab"], odds=o["od"], ts=g["ts"], game=f"{g['h']} vs {g['a']}", lg=g["lg"],
                          why=f"stats rate {o['rs']:.0%} from both teams' last 10, {o['r']:.0%} with the bookmaker's price" + (f" (chosen to land on your odds)" if x["i"] > 0 else " (safest of your markets for this game)")))
-    note = []
+    note = [busy] if busy else []
     if gone: note.append(f"{gone} game(s) on {code} had already started and were left out.")
     if usable < len(live): note.append(f"{len(live) - usable} game(s) had none of your markets with strong enough stats (55%+) and were left out.")
     p = math.prod(l["odds"] for l in legs)
