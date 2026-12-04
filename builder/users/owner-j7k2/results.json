@@ -2,6 +2,51 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "KZW8T7",
+"at": 1796374334,
+"when": "Fri 04 Dec 09:52",
+"kind": "rebuild of N1URZS \u2013 safest market per game",
+"odds": 4.04,
+"status": "open",
+"legs": [
+{
+"t": "Fri 17:30",
+"game": "FC Dynamo-Makhachkala vs PFK Krylia Sovetov Samara",
+"pick": "FC Dynamo-Makhachkala or GG",
+"odds": 1.36,
+"ts": 1796401800.0
+},
+{
+"t": "Fri 18:30",
+"game": "Al Nassr Club vs Al Qadsiah",
+"pick": "GG (both teams score)",
+"odds": 1.39,
+"ts": 1796405400.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Bayern Munich to win",
+"odds": 1.17,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Bologna vs Roma",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 20:45",
+"game": "Toulouse vs PSG",
+"pick": "PSG to win",
+"odds": 1.46,
+"ts": 1796413500.0
+}
+]
+},
+{
 "code": "XXKSFW",
 "at": 1796372978,
 "when": "Fri 04 Dec 09:29",
@@ -77350,136 +77395,6 @@
 "pick": "Under 2.5",
 "odds": 1.59,
 "ts": 1795802400.0
-}
-]
-},
-{
-"code": "YCS9AJ",
-"at": 1795550564,
-"when": "Tue 24 Nov 21:02",
-"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
-"odds": 8.68,
-"status": "lost",
-"legs": [
-{
-"t": "Wed 01:30",
-"game": "Sao Paulo FC SP vs Atletico Mineiro MG",
-"pick": "Over 1.5",
-"odds": 1.22,
-"ts": 1795566600.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Wed 11:00",
-"game": "Sigma Olomouc vs FC Banik Ostrava",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795600800.0,
-"r": "W",
-"sc": "5-2",
-"ht": "0-2"
-},
-{
-"t": "Wed 11:00",
-"game": "Gamba Osaka vs Port FC",
-"pick": "Over 1.5",
-"odds": 1.11,
-"ts": 1795600800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Wed 11:00",
-"game": "V-Varen Nagasaki vs Kawasaki Frontale",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795600800.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-1"
-},
-{
-"t": "Wed 11:00",
-"game": "Kashima Antlers vs Jeonbuk FC",
-"pick": "Over 1.5",
-"odds": 1.23,
-"ts": 1795600800.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Wed 13:00",
-"game": "Lech II Poznan vs Baltyk Koszalin",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795608000.0,
-"r": "L",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Wed 13:00",
-"game": "Deltras FC vs Persik Kediri",
-"pick": "Over 1.5",
-"odds": 1.21,
-"ts": 1795608000.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-1"
-},
-{
-"t": "Wed 20:00",
-"game": "RBC Roosendaal vs VV Gemert",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795633200.0,
-"r": "L",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Wed 20:45",
-"game": "Hartlepool United vs Solihull Moors FC",
-"pick": "Over 1.5",
-"odds": 1.2,
-"ts": 1795635900.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Wed 21:00",
-"game": "Club Brugge vs Liverpool",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795636800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Wed 21:00",
-"game": "PSG vs Roma",
-"pick": "Over 1.5",
-"odds": 1.09,
-"ts": 1795636800.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Wed 21:00",
-"game": "Sporting vs Man Utd",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795636800.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
 }
 ]
 }
