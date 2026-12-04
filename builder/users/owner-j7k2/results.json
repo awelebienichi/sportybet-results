@@ -2,6 +2,65 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "THNHEQ",
+"at": 1796357421,
+"when": "Fri 04 Dec 05:10",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 35.37,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "Molde vs Viking FK",
+"pick": "Over 3.5",
+"odds": 1.54,
+"ts": 1796407200.0
+},
+{
+"t": "Fri 20:00",
+"game": "Norwich City U21 vs Reading U21",
+"pick": "Over 3.5",
+"odds": 1.63,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Charlton Athletic U21 vs Stoke City U21",
+"pick": "Over 3.5",
+"odds": 1.7,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Cardiff City U21",
+"pick": "Over 3.5",
+"odds": 1.71,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Paderborn",
+"pick": "Over 3.5",
+"odds": 1.52,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:30",
+"game": "Hzvv Hoogeveen vs VV Eemdijk",
+"pick": "Over 3.5",
+"odds": 1.77,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Caerau Ely FC vs Carmarthen Town",
+"pick": "Over 3.5",
+"odds": 1.79,
+"ts": 1796413500.0
+}
+]
+},
+{
 "code": "W6EJPZ",
 "at": 1796331017,
 "when": "Thu 03 Dec 21:50",
@@ -78073,126 +78132,6 @@
 "r": "L",
 "sc": "1-0",
 "ht": "0-0"
-}
-]
-},
-{
-"code": "HPFG48",
-"at": 1795522465,
-"when": "Tue 24 Nov 13:14",
-"kind": "daily rollover \u2013 day 1",
-"odds": 4.16,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "FK Arsenal Tivat vs FK Decic Tuzi",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "0-6",
-"ht": "0-2"
-},
-{
-"t": "Tue 16:00",
-"game": "Zed FC vs Abo Qair Semads",
-"pick": "1st half double chance Zed FC or draw",
-"odds": 1.19,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 16:00",
-"game": "Smouha SC vs National Bank of Egypt SC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Tue 19:00",
-"game": "Al-Masry vs Asyut Petroleum",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795543200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Tue 19:00",
-"game": "Al Mokawloon Al Arab vs El Qanah FC",
-"pick": "1st half double chance Al Mokawloon Al Arab or draw",
-"odds": 1.19,
-"ts": 1795543200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Huddersfield Town (R) vs Swansea City U21",
-"pick": "Over 1.5",
-"odds": 1.07,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Queens Park Rangers U21 vs Southampton U21",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Worksop Town",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "0-1",
-"ht": ""
-},
-{
-"t": "Tue 20:45",
-"game": "Salisbury FC vs AFC Totton",
-"pick": "1st half double chance Salisbury FC or draw",
-"odds": 1.18,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "0-3",
-"ht": ""
-},
-{
-"t": "Tue 20:45",
-"game": "Slough Town vs Farnborough FC",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-1",
-"ht": ""
 }
 ]
 }
