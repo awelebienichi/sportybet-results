@@ -2,6 +2,75 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "ZD4Z6X",
+"at": 1796368908,
+"when": "Fri 04 Dec 08:21",
+"kind": "rebuild of N1URZS \u2013 safest market per game",
+"odds": 4.07,
+"status": "open",
+"legs": [
+{
+"t": "Fri 16:15",
+"game": "Al Ahli Saudi FC vs Al-Faisaly FC",
+"pick": "Al Ahli Saudi FC to win",
+"odds": 1.25,
+"ts": 1796397300.0
+},
+{
+"t": "Fri 18:00",
+"game": "Galatasaray Istanbul vs Caykur Rizespor",
+"pick": "Galatasaray Istanbul to win",
+"odds": 1.44,
+"ts": 1796403600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Bologna vs Roma",
+"pick": "Roma to win (1UP)",
+"odds": 1.37,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 21:00",
+"game": "Alaves vs Espanyol",
+"pick": "2nd half Over 0.5",
+"odds": 1.32,
+"ts": 1796414400.0
+},
+{
+"t": "Fri 21:00",
+"game": "Sheffield United vs West Ham",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796414400.0
+}
+]
+},
+{
+"code": "MLBSWE",
+"at": 1796368862,
+"when": "Fri 04 Dec 08:21",
+"kind": "rebuild of N1URZS \u2013 safest market per game",
+"odds": 1.65,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:45",
+"game": "Bologna vs Roma",
+"pick": "2nd half Over 0.5",
+"odds": 1.25,
+"ts": 1796413500.0
+},
+{
+"t": "Fri 21:00",
+"game": "Alaves vs Espanyol",
+"pick": "2nd half Over 0.5",
+"odds": 1.32,
+"ts": 1796414400.0
+}
+]
+},
+{
 "code": "QZD109",
 "at": 1796360992,
 "when": "Fri 04 Dec 06:09",
@@ -77590,476 +77659,6 @@
 "r": "L",
 "sc": "0-0",
 "ht": "0-0"
-}
-]
-},
-{
-"code": "P94TWD",
-"at": 1795538305,
-"when": "Tue 24 Nov 17:38",
-"kind": "Over 2.5 (lowest prices first)",
-"odds": 1360.29,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 18:45",
-"game": "Bodoe/Glimt vs LASK Linz",
-"pick": "Over 2.5",
-"odds": 1.24,
-"ts": 1795542300.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 19:15",
-"game": "Al Nassr Club vs Al Sadd SC",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795544100.0,
-"r": "W",
-"sc": "2-1",
-"ht": ""
-},
-{
-"t": "Tue 20:00",
-"game": "Oxford United vs Tottenham Hotspur U21",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Salford City vs Sunderland U21",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "3-2",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Huddersfield Town (R) vs Swansea City U21",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Queens Park Rangers U21 vs Southampton U21",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Ipswich Town U21 vs Bromley FC U21",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "5-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:00",
-"game": "Fleetwood Town vs Leeds United U21",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Tue 20:00",
-"game": "Tranmere Rovers FC vs Everton U21",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:00",
-"game": "FC Dietikon vs USV Eschen-Mauren",
-"pick": "Over 2.5",
-"odds": 1.4,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Tue 20:00",
-"game": "Sheffield United U21 vs Millwall U21",
-"pick": "Over 2.5",
-"odds": 1.45,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "2-1",
-"ht": ""
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-3"
-},
-{
-"t": "Tue 20:45",
-"game": "Forest Green Rovers vs Southend United",
-"pick": "Over 2.5",
-"odds": 1.39,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Harland And Wolff Welders vs Linfield FC",
-"pick": "Over 2.5",
-"odds": 1.4,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Carlisle United vs Tamworth FC",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Eastbourne Borough vs Aveley FC",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "3-1",
-"ht": "2-1"
-},
-{
-"t": "Tue 20:45",
-"game": "AFC Fylde vs FC Halifax Town",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Blackpool FC vs Leicester",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:45",
-"game": "Merthyr Town vs Bedford Town Football Club",
-"pick": "Over 2.5",
-"odds": 1.44,
-"ts": 1795549500.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Worksop Town",
-"pick": "Over 2.5",
-"odds": 1.44,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 21:00",
-"game": "Real Madrid vs PSV Eindhoven",
-"pick": "Over 2.5",
-"odds": 1.15,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "5-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 21:00",
-"game": "Man City vs Napoli",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "2-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 21:00",
-"game": "RB Leipzig vs Lens",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "3-1",
-"ht": "2-0"
-},
-{
-"t": "Tue 21:00",
-"game": "Rangers vs Aberdeen",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "3-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 21:00",
-"game": "Slovan Bratislava vs Betis",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795550400.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-}
-]
-},
-{
-"code": "NZYN95",
-"at": 1795523580,
-"when": "Tue 24 Nov 13:33",
-"kind": "Over 2.5 (lowest prices first)",
-"odds": 131.69,
-"status": "lost",
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Charlton Athletic U21 vs Coventry City U21",
-"pick": "Over 2.5",
-"odds": 1.25,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "4-2",
-"ht": "2-0"
-},
-{
-"t": "Tue 14:00",
-"game": "Slovan Bratislava vs Real Betis Balompie",
-"pick": "Over 2.5",
-"odds": 1.26,
-"ts": 1795525200.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Tue 14:30",
-"game": "Persiraja Banda vs Dewa United",
-"pick": "Over 2.5",
-"odds": 1.35,
-"ts": 1795527000.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-3"
-},
-{
-"t": "Tue 16:00",
-"game": "Real Madrid vs PSV Eindhoven",
-"pick": "Over 2.5",
-"odds": 1.19,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "3-3",
-"ht": "2-3"
-},
-{
-"t": "Tue 16:00",
-"game": "Manchester City FC vs SSC Napoli U20",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795532400.0,
-"r": "W",
-"sc": "4-1",
-"ht": "3-0"
-},
-{
-"t": "Tue 16:00",
-"game": "Feyenoord Rotterdam vs FC Porto",
-"pick": "Over 2.5",
-"odds": 1.32,
-"ts": 1795532400.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 18:45",
-"game": "Bodoe/Glimt vs LASK Linz",
-"pick": "Over 2.5",
-"odds": 1.25,
-"ts": 1795542300.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 19:15",
-"game": "Al Nassr Club vs Al Sadd SC",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795544100.0,
-"r": "W",
-"sc": "2-1",
-"ht": ""
-},
-{
-"t": "Tue 20:00",
-"game": "Oxford United vs Tottenham Hotspur U21",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Salford City vs Sunderland U21",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "3-2",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Huddersfield Town (R) vs Swansea City U21",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Queens Park Rangers U21 vs Southampton U21",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Tue 20:00",
-"game": "Ipswich Town U21 vs Bromley FC U21",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "5-0",
-"ht": "0-0"
-},
-{
-"t": "Tue 20:00",
-"game": "Fleetwood Town vs Leeds United U21",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795546800.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Tue 20:00",
-"game": "Tranmere Rovers FC vs Everton U21",
-"pick": "Over 2.5",
-"odds": 1.36,
-"ts": 1795546800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Tue 20:45",
-"game": "Holywell Town vs Pen-y-Bont FC",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795549500.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-3"
-},
-{
-"t": "Tue 21:00",
-"game": "Real Madrid vs PSV Eindhoven",
-"pick": "Over 2.5",
-"odds": 1.16,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-1"
-},
-{
-"t": "Tue 21:00",
-"game": "Man City vs Napoli",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Tue 21:00",
-"game": "RB Leipzig vs Lens",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "2-0"
-},
-{
-"t": "Tue 21:00",
-"game": "Rangers vs Aberdeen",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795550400.0,
-"r": "W",
-"sc": "3-2",
-"ht": "0-1"
 }
 ]
 }
