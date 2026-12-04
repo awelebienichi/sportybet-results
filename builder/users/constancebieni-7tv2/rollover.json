@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-04",
+"day": 1,
+"code": "YL7J16",
+"stake": 400.0,
+"odds": 4.13,
+"result": "won",
+"returned": 1652
+},
+{
 "date": "2026-12-03",
 "day": 1,
 "code": "MXJT8B",
@@ -102,17 +111,17 @@
 }
 ],
 "start_stake": 400.0,
-"stake": 400.0,
+"stake": 1652,
 "odds": 4.0,
 "hour": 6,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-12-04",
 "code": "YL7J16",
 "odds": 4.13,
 "stake": 400.0,
 "n": 6,
-"result": null
+"result": "won"
 },
 "started": "2026-12-03",
 "short": "lower",
