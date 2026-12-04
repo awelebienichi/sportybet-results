@@ -738,7 +738,7 @@ def event_game(eid):
     return res
 
 def _event_game(eid):
-    d = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/", f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={eid}&productId=3"], 180)
+    d = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/", f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={eid}&productId=3"], 40)
     e = (d or {}).get("data") or {}
     if not e: return None, {}
     g = dict(eid=eid, ts=e["estimateStartTime"] / 1000, h=e["homeTeamName"], a=e["awayTeamName"], lg=e["sport"]["category"]["name"] + " - " + e["sport"]["category"]["tournament"]["name"],
@@ -837,8 +837,13 @@ def rebuild(req):
     now = time.time()
     live = [e for e in old if e["estimateStartTime"] / 1000 > now + 120]
     gone = len(old) - len(live)
-    with ThreadPoolExecutor(8) as ex: EG = list(ex.map(lambda e: event_game(e["eventId"]), live))
+    # 4 Dec: on GitHub SportyBet stopped answering after the first 16 of 31 games and the other 15 were dropped as "weak stats" –
+    # fewer at once, and the games that didn't load are asked again one by one
+    with ThreadPoolExecutor(4) as ex: EG = list(ex.map(lambda e: event_game(e["eventId"]), live))
+    for i, (g, _) in enumerate(EG):
+        if not g: time.sleep(1); EG[i] = event_game(live[i]["eventId"])
     G = [(g, mk) for g, mk in EG if g]
+    unloaded = len(live) - len(G)
     LX = fetch_teams([g for g, _ in G])
     nostats = sum(1 for g, _ in G if len(LX.get(g["hid"], [])) < 6 or len(LX.get(g["aid"], [])) < 6)
     busy = f"Team stats didn't load for {nostats} of {len(G)} games (the stats site may be busy) – send the rebuild again in a minute." \
@@ -882,6 +887,7 @@ def rebuild(req):
         if not opts: continue
         opts.sort(key=lambda o: (-value(o["k"], o["r"], o["od"]) if o["r"] >= .7 else 1 - o["r"], o["od"]))   # strong options by value first
         games.append(dict(g=g, opts=opts, i=0))
+    if not G and live: return dict(ok=False, msg=f"SportyBet didn't send the games on {code} (it may be busy) – send the rebuild again in a minute.")
     if not games: return dict(ok=False, msg=busy or f"None of the games on {code} offer the markets you ticked (or they have all started).")
     import math
     prod = lambda: math.prod(x["opts"][x["i"]]["od"] for x in games)
@@ -917,7 +923,8 @@ def rebuild(req):
                          why=f"stats rate {o['rs']:.0%} from both teams' last 10, {o['r']:.0%} with the bookmaker's price" + (f" (chosen to land on your odds)" if x["i"] > 0 else " (safest of your markets for this game)")))
     note = [busy] if busy else []
     if gone: note.append(f"{gone} game(s) on {code} had already started and were left out.")
-    if usable < len(live): note.append(f"{len(live) - usable} game(s) had none of your markets with strong enough stats (55%+) and were left out.")
+    if unloaded: note.append(f"{unloaded} game(s) couldn't be loaded from SportyBet (it may be busy) and were left out – send the rebuild again in a minute.")
+    if usable < len(G): note.append(f"{len(G) - usable} game(s) had none of your markets with strong enough stats (55%+) and were left out.")
     p = math.prod(l["odds"] for l in legs)
     if dropped: note.append(f"{dropped} game(s) were left out: even their safest market would have taken the total past {target:g}.")
     if target > 1:

@@ -13,7 +13,11 @@ def warm():
     while time.time() < END - 600:
         try:
             t0 = time.time()
-            with LOCK: G = phonebuild.games_cached(time.time(), time.time() + 7 * 86400, fresh=0)   # fresh list
+            # fresh 7-day list, fetched OUTSIDE the lock (4 Dec: right after a restart a rebuild waited minutes for it) and swapped in
+            far = time.time() + 7 * 86400; L = phonebuild.games(time.time() + 5 * 60, far)
+            with LOCK:
+                if L: phonebuild._GAMES.update(at=time.time(), hi=far, list=L)
+                G = phonebuild.games_cached(time.time(), far)
             phonebuild.fetch_teams(G)                                                           # cached files < 6h old are reused
             import extra, scores
             print("warm: footybets tips", extra.warm_footybets(), "| flashscore games", len(scores.day_list(True)), flush=True)
