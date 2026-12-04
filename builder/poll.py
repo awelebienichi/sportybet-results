@@ -80,7 +80,10 @@ def handle(msgs, state):
             last = next((b for b in builds if b.get("ok") and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")), None)
             phonebuild.AVOID["eids"] = {l.get("eid") for t in ((last or {}).get("tickets") or []) for l in t.get("legs") or []
                                         if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
-        try: res = phonebuild.main(req)
+        try:
+            if req.get("book") == "bet9ja":                                     # Bet9ja's own games, booked on Bet9ja (bet9ja.py); nothing else changes
+                import bet9ja; res = bet9ja.build(req)
+            else: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
         when = dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M")
@@ -90,7 +93,7 @@ def handle(msgs, state):
             builds.insert(0, dict(when=when, at=int(time.time()), req=req, ok=False, msg=msg))
         else:
             codes = [t["code"] for t in res["tickets"]]
-            if P["track"]:      # only the owner's codes go to the main results tracker
+            if P["track"] and not any(t.get("book") == "Bet9ja" for t in res["tickets"]):      # only the owner's SportyBet codes go to the main results tracker (it reads codes from SportyBet)
                 name = f"{dt.datetime.now(LAGOS).strftime('%a %d %b')} - phone: {res['kind']} {len(res['tickets'][0]['legs'])} legs"
                 subprocess.run([sys.executable, os.path.join(SITE, "tracker", "track.py"), "add", name, *codes], capture_output=True)
             for t in res["tickets"]:
