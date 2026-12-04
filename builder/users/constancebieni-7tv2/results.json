@@ -2,6 +2,58 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "YL7J16",
+"at": 1796360917,
+"when": "Fri 04 Dec 06:08",
+"kind": "daily rollover \u2013 day 1",
+"odds": 4.13,
+"status": "open",
+"legs": [
+{
+"t": "Fri 12:35",
+"game": "China vs Malawi",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1796384100.0
+},
+{
+"t": "Fri 20:00",
+"game": "Norwich City U21 vs Reading U21",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Cardiff City U21",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:00",
+"game": "Southampton U21 vs Bolton Wanderers",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1796410800.0
+},
+{
+"t": "Fri 20:30",
+"game": "Club Brugge vs KV Waasland-Beveren",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1796412600.0
+},
+{
+"t": "Fri 20:45",
+"game": "Connah`s Quay Nomads FC vs Holywell Town",
+"pick": "Over 2.5",
+"odds": 1.24,
+"ts": 1796413500.0
+}
+]
+},
+{
 "code": "PTLMXW",
 "at": 1796327915,
 "when": "Thu 03 Dec 20:58",

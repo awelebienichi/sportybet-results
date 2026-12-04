@@ -1,5 +1,112 @@
 [
 {
+"when": "Fri 04 Dec 06:08",
+"at": 1796360917,
+"req": {
+"type": "rollover",
+"legs": 6,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a6400 \u2192 returns \u20a61,652 if it wins"
+],
+"tickets": [
+{
+"code": "YL7J16",
+"odds": 4.13,
+"legs": [
+{
+"t": "Fri 12:35",
+"game": "China vs Malawi",
+"lg": "International - Int. Friendly Games W",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 40% / 90%; Flashscore home/away form 60% (Over 2.5 rollover)",
+"ts": 1796384100.0,
+"eid": "sr:match:76915654",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76915654|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Norwich City U21 vs Reading U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%, 88% of 8 meetings; teams' last 10 90% / 50%; Flashscore home/away form 75%, season: 3.9 goals a game (Over 2.5 rollover)",
+"ts": 1796410800.0,
+"eid": "sr:match:73685058",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73685058|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Cardiff City U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 60% / 90%; Flashscore home/away form 70%, season: 4.2 goals a game (Over 2.5 rollover)",
+"ts": 1796410800.0,
+"eid": "sr:match:73684686",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73684686|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Southampton U21 vs Bolton Wanderers",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 70% / 70%; Flashscore home/away form 70% (Over 2.5 rollover)",
+"ts": 1796410800.0,
+"eid": "sr:match:73684662",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73684662|18|total=2.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Club Brugge vs KV Waasland-Beveren",
+"lg": "Belgium - Beker van Belgie",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 75%, footybets 85% (Over 2.5 rollover)",
+"ts": 1796412600.0,
+"eid": "sr:match:75797292",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75797292|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Connah`s Quay Nomads FC vs Holywell Town",
+"lg": "Wales - Cymru Premier",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 67% of 3 meetings; teams' last 10 50% / 70%; Flashscore home/away form 65%, Vitibet tip 4-1 (Over 2.5 rollover)",
+"ts": 1796413500.0,
+"eid": "sr:match:72522210",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72522210|18|total=2.5|12"
+}
+],
+"chance": 0.1808
+}
+]
+},
+{
 "when": "Thu 03 Dec 20:59",
 "at": 1796327943,
 "req": {
@@ -9147,109 +9254,6 @@
 }
 ],
 "chance": 0.011
-}
-]
-},
-{
-"when": "Fri 27 Nov 08:20",
-"at": 1795764009,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25yw",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-11-27"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mwynijyj4vwd"
-},
-"ok": true,
-"kind": "Over 2.5 (strong teams in youth & women's leagues)",
-"note": [
-"Only 5 games passed the checks (Fri 27, 251 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 20%."
-],
-"tickets": [
-{
-"code": "MYH35V",
-"odds": 3.93,
-"legs": [
-{
-"t": "Fri 11:00",
-"game": "Budapest Honved vs Puskas Akademia",
-"lg": "Hungary - U19 National",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "strong side Budapest Honved (win 1.23) scores 2.3 a game, 60% of its games over 2.5; Puskas Akademia concedes 2.7 a game; season: 4.2 goals a game",
-"ts": 1795773600.0,
-"eid": "sr:match:73549286",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73549286|18|total=2.5|12"
-},
-{
-"t": "Fri 14:30",
-"game": "US Cremonese vs Union Brescia",
-"lg": "Italy - Primavera 2",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "strong side US Cremonese (win 1.41) scores 1.8 a game, 70% of its games over 2.5; Union Brescia concedes 2.0 a game; Flashscore home/away form 75%",
-"ts": 1795786200.0,
-"eid": "sr:match:73711540",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73711540|18|total=2.5|12"
-},
-{
-"t": "Fri 19:30",
-"game": "KV RS Waasland Beveren vs Jeugd Sporting Hasselt",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 2.5",
-"odds": 1.13,
-"why": "strong side KV RS Waasland Beveren (win 1.1) scores 4.1 a game, 100% of its games over 2.5; Jeugd Sporting Hasselt concedes 3.3 a game; Flashscore home/away form 65%, season: 5.2 goals a game",
-"ts": 1795804200.0,
-"eid": "sr:match:73831516",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73831516|18|total=2.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "KVC Westerlo vs Jeugd Lierse Kempenzonen",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "strong side KVC Westerlo (win 1.47) scores 2.7 a game, 90% of its games over 2.5; Jeugd Lierse Kempenzonen concedes 2.7 a game; 75% of 8 meetings over; Flashscore home/away form 95%, season: 4.1 goals a game",
-"ts": 1795807800.0,
-"eid": "sr:match:73831524",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73831524|18|total=2.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "KV Kortrijk vs RFC Seraing",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 2.5",
-"odds": 1.37,
-"why": "strong side KV Kortrijk (win 1.61) scores 2.2 a game, 60% of its games over 2.5; RFC Seraing concedes 2.1 a game; 100% of 4 meetings over; Flashscore home/away form 75%",
-"ts": 1795807800.0,
-"eid": "sr:match:73831522",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73831522|18|total=2.5|12"
-}
-],
-"chance": 0.1992
 }
 ]
 }
