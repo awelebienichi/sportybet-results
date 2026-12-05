@@ -49,16 +49,33 @@ def handle(req):
         entry = dict(when=when, at=int(time.time()), req=req, ok=True, kind=res["kind"], note=res.get("note", []), tickets=res["tickets"])
     print("saved" if save(uid, entry) else "COULD NOT SAVE", uid, f"{time.time() - t0:.0f}s", flush=True)
 
+def warm():
+    """keeps Bet9ja's list and the stats a build needs ready, like the cloud listener does (5 Dec: without it a Bet9ja build
+    took ~7 minutes fetching team form, footybets and the other sources from scratch); runs beside the request loop"""
+    import bet9ja, phonebuild
+    while True:
+        try:
+            t0 = time.time()
+            G = bet9ja.games(time.time(), time.time() + 7 * 86400) if bet9ja.warm() else []
+            phonebuild.fetch_teams([x for x in G if x["ts"] < time.time() + 3 * 86400])
+            import extra, scores
+            print("warm: footybets tips", extra.warm_footybets(), "| flashscore games", len(scores.day_list(True)), flush=True)
+            import sources
+            print("warm: fotmob / dfp / vitibet per day", sources.warm([x["ts"] for x in G]), flush=True)
+            import cstats
+            print("warm: compactstats games listed", cstats.warm(), flush=True)
+            print(f"warm: {len(G)} Bet9ja games, stats ready in {time.time() - t0:.0f}s", flush=True)
+        except Exception: traceback.print_exc()
+        time.sleep(90 * 60)
+
 def main():
     if not B9: sys.exit("B9_TOPIC not set")
     refresh()
     try: st = json.load(open(STATE))
     except Exception: st = {"since": "10m", "done": []}
-    last_warm = 0
+    import threading; threading.Thread(target=warm, daemon=True).start()
     while True:
         try:
-            if time.time() - last_warm > 90 * 60:                  # Bet9ja's list kept ready (Bet9ja only)
-                import bet9ja; print("warm: bet9ja games", bet9ja.warm(), flush=True); last_warm = time.time()
             raw = subprocess.run(["curl", "-s", "-m", "30", f"https://ntfy.sh/{B9}/json?poll=1&since={st['since']}"], capture_output=True, text=True).stdout
             for l in raw.splitlines():
                 try: m = json.loads(l)

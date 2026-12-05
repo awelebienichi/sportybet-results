@@ -142,15 +142,17 @@ def finish(T, kind, names, note, req_):
     """stands in for phonebuild.finish during a Bet9ja build: each ticket re-priced with Bet9ja's odds, booked and reloaded"""
     if req_.get("_legs_only"): return dict(ok=bool(T and T[0]), legs=(T[0] if T else []), note=note, kind=names.get(kind, kind))
     res, missing = [], 0
+    EV = _GL["ev"]                                                    # this build's list (the warm-up may swap in a newer one meanwhile)
     for t in T:
+        t = [p for p in t if p["eid"] in EV]
         t.sort(key=lambda p: p["ts"])
         eids = list(dict.fromkeys(p["eid"] for p in t))
-        with ThreadPoolExecutor(6) as ex: OD = dict(zip(eids, ex.map(lambda eid: event_odds(_GL["ev"][eid]["ID"]), eids)))
+        with ThreadPoolExecutor(6) as ex: OD = dict(zip(eids, ex.map(lambda eid: event_odds(EV[eid]["ID"]), eids)))
         legs, keep = [], []
         for p in t:
             k = key(p); od = OD.get(p["eid"], {}).get(k) if k else None
             if not od: missing += 1; continue
-            legs.append((_GL["ev"][p["eid"]], k, od)); keep.append(dict(p, odds=od))
+            legs.append((EV[p["eid"]], k, od)); keep.append(dict(p, odds=od))
         if not legs: continue
         code = book(legs)
         got = load(code) if code else {}
