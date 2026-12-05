@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "K87484",
+"at": 1796482100,
+"when": "Sat 05 Dec 15:48",
+"kind": "Over 1.5",
+"odds": 3.18,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Ross County FC vs East Fife FC",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Tonbridge Angels vs Dorking Wanderers",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Walton and Hersham FC vs Billericay Town",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796482800.0
+},
+{
+"t": "Sat 16:30",
+"game": "Willem II Tilburg vs Feyenoord",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796484600.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Thun vs FC Luzern",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Vaalerenga IF vs Rosenborg BK",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 19:30",
+"game": "SK Rapid vs LASK Linz",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796495400.0
+},
+{
+"t": "Sat 20:00",
+"game": "Alkmaar vs PSV Eindhoven",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1796497200.0
+},
+{
+"t": "Sat 20:30",
+"game": "FC Zurich vs Lugano",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796499000.0
+}
+]
+},
+{
 "code": "SBWUFY",
 "at": 1796481218,
 "when": "Sat 05 Dec 15:33",
@@ -77921,134 +78001,6 @@
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.25,
 "ts": 1795976100.0
-}
-]
-},
-{
-"code": "YJAJ4V",
-"at": 1795797522,
-"when": "Fri 27 Nov 17:38",
-"kind": "combined V8XZZP + TM8RCV + MYH87V",
-"odds": 63.95,
-"status": "lost",
-"legs": [
-{
-"t": "Fri 19:30",
-"game": "Wuppertaler SV vs Spvg. Solingen-Wald",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.32,
-"ts": 1795804200.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Fri 20:30",
-"game": "Carmarthen Town vs Swansea University",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795807800.0,
-"r": "W",
-"sc": "1-5",
-"ht": "1-2"
-},
-{
-"t": "Sat 10:00",
-"game": "CS Concordia Chiajna vs Csl Stefanestii de Jos",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.29,
-"ts": 1795856400.0,
-"r": "W",
-"sc": "4-0",
-"ht": "3-0"
-},
-{
-"t": "Sat 12:00",
-"game": "Chemik Bydgoszcz vs Lech II Poznan",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.39,
-"ts": 1795863600.0,
-"r": "W",
-"sc": "2-3",
-"ht": "0-2"
-},
-{
-"t": "Sat 14:00",
-"game": "SV Waldhof Mannheim 07 vs VfB Stuttgart II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "AE Kifisia vs Kalamata",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.34,
-"ts": 1795874400.0,
-"r": "L",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Threave Rovers vs Alloa Athletic FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-5",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Malvern Town vs Chertsey Town",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 17:30",
-"game": "Blau-Weiss Linz vs SK Sturm Graz II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.4,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 21:00",
-"game": "Real Madrid vs Alaves",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.32,
-"ts": 1795896000.0
-},
-{
-"t": "Sun 12:00",
-"game": "Lechia Tomaszow Mazowiecki vs Wisla Plock II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795950000.0
-},
-{
-"t": "Sun 16:00",
-"game": "Residence Walferdange vs RFC Union Luxembourg",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 18:30",
-"game": "Standard Liege vs Club Brugge",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795973400.0
 }
 ]
 }
