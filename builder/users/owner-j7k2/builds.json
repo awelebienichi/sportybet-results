@@ -1,5 +1,320 @@
 [
 {
+"when": "Sat 05 Dec 10:16",
+"at": 1796462195,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mxa6vflfkphq"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
+"note": [
+"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app.",
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."
+],
+"tickets": [
+{
+"code": "63SRLRS",
+"book": "Bet9ja",
+"odds": 39.82,
+"legs": [
+{
+"t": "Sat 11:00",
+"game": "Adana Demirspor vs Corluspor 1947",
+"lg": "Turkey - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 60%; Flashscore home/away form 65%",
+"ts": 1796464800,
+"eid": "sr:match:72837394",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837394|18|total=2.5|12"
+},
+{
+"t": "Sat 11:00",
+"game": "Fehervar U19 vs Budapest Honved",
+"lg": "Hungary - U19 League",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 70% / 70%",
+"ts": 1796464800,
+"eid": "sr:match:73549298",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73549298|18|total=2.5|12"
+},
+{
+"t": "Sat 12:00",
+"game": "Real Betis Balompie vs Sporting Atletico Ceuta",
+"lg": "Spain - Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.15: SportyBet's own price gives 82%; teams' last 10 90% / 30%",
+"ts": 1796468400,
+"eid": "sr:match:72884364",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72884364|18|total=2.5|12"
+},
+{
+"t": "Sat 12:15",
+"game": "Feyenoord Rotterdam vs FC Twente Heracles",
+"lg": "Netherlands - U21 KNVB",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.25: SportyBet's own price gives 75%, 88% of 8 meetings; teams' last 10 90% / 60%; Flashscore home/away form 80%, season: 3.8 goals a game",
+"ts": 1796469300,
+"eid": "sr:match:74025206",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74025206|18|total=2.5|12"
+},
+{
+"t": "Sat 12:30",
+"game": "Young Lions Reserve vs Lion City Sailors FC Reserve",
+"lg": "Singapore - Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 33% of 3 meetings; teams' last 10 90% / 90%; Flashscore home/away form 80%, season: 4.3 goals a game",
+"ts": 1796470200,
+"eid": "sr:match:73737098",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73737098|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "AC Horsens vs FC Midtjylland U19",
+"lg": "Denmark - U19 Ligaen",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 70%; season: 4.4 goals a game",
+"ts": 1796472000,
+"eid": "sr:match:72594424",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594424|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Maccabi Netanya vs Hapoel Nir Ramat Hasharon",
+"lg": "Israel - U19 Premier League",
+"pick": "Over 2.5",
+"odds": 1.18,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.18: SportyBet's own price gives 80%; teams' last 10 70% / 70%",
+"ts": 1796473800,
+"eid": "sr:match:73930438",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73930438|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Hapoel Petah Tikva Nahum vs Maccabi Haifa U19",
+"lg": "Israel - U19 Premier League",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.27: SportyBet's own price gives 74%, 67% of 3 meetings; teams' last 10 40% / 90%",
+"ts": 1796473800,
+"eid": "sr:match:73930436",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73930436|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "Young Boys U19 vs FC Thun Berner Oberland",
+"lg": "Switzerland - U19 Elite",
+"pick": "Over 2.5",
+"odds": 1.16,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.16: SportyBet's own price gives 81%, 100% of 3 meetings; teams' last 10 80% / 90%; season: 4.5 goals a game",
+"ts": 1796475600,
+"eid": "sr:match:72582292",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72582292|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "Denmark vs Zambia",
+"lg": "International - International Friendly Games, Women",
+"pick": "Over 2.5",
+"odds": 1.19,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.19: SportyBet's own price gives 79%; teams' last 10 60% / 60%; Flashscore home/away form 55%",
+"ts": 1796475600,
+"eid": "sr:match:76915702",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76915702|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "Maccabi Tel Aviv vs Ironi Tiberias",
+"lg": "Israel - Premier League",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 50% of 4 meetings; teams' last 10 80% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1",
+"ts": 1796475600,
+"eid": "sr:match:72225470",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72225470|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Jong Sparta Rotterdam vs VV Kloetinge",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.19,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.19: SportyBet's own price gives 79%; teams' last 10 80% / 90%; Flashscore home/away form 95%, Vitibet tip 3-2, season: 4.6 goals a game",
+"ts": 1796479200,
+"eid": "sr:match:72594712",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594712|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Treowen Stars vs Llanelli Town",
+"lg": "Wales - Cymru Championship",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 70% / 70%; Flashscore home/away form 75%",
+"ts": 1796479200,
+"eid": "sr:match:72546214",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72546214|18|total=2.5|12"
+},
+{
+"t": "Sat 15:15",
+"game": "Team Xamax-Bejune FA vs Zurich U19",
+"lg": "Switzerland - U19 Elite",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 67% of 3 meetings; teams' last 10 90% / 70%; season: 4.4 goals a game",
+"ts": 1796480100,
+"eid": "sr:match:72582296",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72582296|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds vs Bodoe/Glimt",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%, 50% of 8 meetings; teams' last 10 90% / 40%; Flashscore home/away form 80%, Vitibet tip 1-3, season: 3.8 goals a game",
+"ts": 1796482800,
+"eid": "sr:match:67015512",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015512|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Enfield Town vs Maldon & Tiptree",
+"lg": "England - Isthmian League, Premier Division",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 70% / 70%; Flashscore home/away form 70%, season: 3.8 goals a game",
+"ts": 1796482800,
+"eid": "sr:match:73026168",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026168|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Netherlands vs Slovenia",
+"lg": "International - World Cup Qualification, Women, UEFA Playoffs",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.23: SportyBet's own price gives 77%, 80% of 5 meetings; teams' last 10 90% / 50%; Flashscore home/away form 70%",
+"ts": 1796490000,
+"eid": "sr:match:75646778",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75646778|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"lg": "Italy - Serie A",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 67% of 6 meetings; teams' last 10 60% / 50%; Flashscore home/away form 70%, DFP 76%, season: 3.9 goals a game",
+"ts": 1796490000,
+"eid": "sr:match:71945450",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71945450|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Vaduz vs Young Boys Bern",
+"lg": "Switzerland - Super League",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "goal-fest teams; season: 4.1 and 4.8 goals a game (15/15 games); last 10 rate 85%; Flashscore home/away form 90%, DFP 77%, season: 4.4 goals a game",
+"ts": 1796490000,
+"eid": "sr:match:74379786",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74379786|18|total=2.5|12"
+},
+{
+"t": "Sat 18:30",
+"game": "England vs Ukraine",
+"lg": "International - World Cup Qualification, Women, UEFA Playoffs",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.15: SportyBet's own price gives 82%, 100% of 5 meetings; teams' last 10 60% / 70%; Flashscore home/away form 70%",
+"ts": 1796491800,
+"eid": "sr:match:75811930",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75811930|18|total=2.5|12"
+}
+],
+"chance": 0.0095
+}
+]
+},
+{
 "when": "Sat 05 Dec 08:59",
 "at": 1796457574,
 "req": {
@@ -20396,89 +20711,6 @@
 }
 ],
 "chance": 0.1926
-}
-]
-},
-{
-"when": "Fri 04 Dec 08:21",
-"at": 1796368862,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "rebuild",
-"code": "N1URZS",
-"markets": [
-"o15",
-"o25",
-"gg",
-"win",
-"up",
-"dc",
-"hgg",
-"gb25",
-"h1",
-"h2",
-"h1dc",
-"htx",
-"wu25",
-"h1u25",
-"u35",
-"u45",
-"u55",
-"h1ggy",
-"h1ggn",
-"eh",
-"m5x",
-"m10x",
-"xg",
-"xgt",
-"xg1"
-],
-"strict": "normal",
-"preset": "mix",
-"rid": "mx8nmsuibqzi"
-},
-"ok": true,
-"kind": "rebuild of N1URZS \u2013 safest market per game",
-"note": [
-"29 game(s) had none of your markets with strong enough stats (55%+) and were left out.",
-"Chance all 2 legs win: about 55%."
-],
-"tickets": [
-{
-"code": "MLBSWE",
-"odds": 1.65,
-"legs": [
-{
-"t": "Fri 20:45",
-"game": "Bologna vs Roma",
-"lg": "Italy - Serie A",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 95% from both teams' last 10, 85% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796413500.0,
-"eid": "sr:match:71945446",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "71945446|90|total=0.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Alaves vs Espanyol",
-"lg": "Spain - LaLiga",
-"pick": "2nd half Over 0.5",
-"odds": 1.32,
-"why": "stats rate 80% from both teams' last 10, 76% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796414400.0,
-"eid": "sr:match:72478746",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72478746|90|total=0.5|12"
-}
-],
-"chance": 0.5497
 }
 ]
 }
