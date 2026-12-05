@@ -7,7 +7,7 @@
 "when": "Sat 05 Dec 16:24",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 340.51,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 17:00",
@@ -91,7 +91,10 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 18:00",
@@ -129,7 +132,10 @@
 "game": "Eintracht Frankfurt vs Werder Bremen",
 "pick": "Over 2.5",
 "odds": 1.47,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 19:30",
@@ -6472,7 +6478,10 @@
 "game": "Eintracht Frankfurt vs Werder Bremen",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 20:45",
@@ -6713,7 +6722,10 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 18:30",
@@ -7075,7 +7087,10 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 21:00",
@@ -7608,7 +7623,10 @@
 "game": "Eintracht Frankfurt vs Werder Bremen",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 }
 ]
 },
@@ -8223,14 +8241,20 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 18:30",
 "game": "Eintracht Frankfurt vs Werder Bremen",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 21:00",
@@ -9963,7 +9987,10 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over 2.5",
 "odds": 1.34,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 18:00",
@@ -10001,7 +10028,10 @@
 "game": "Eintracht Frankfurt vs Werder Bremen",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 20:00",
@@ -10299,7 +10329,10 @@
 "game": "VV Una vs Excelsior Maassluis",
 "pick": "Over 2.5",
 "odds": 1.34,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 18:15",
