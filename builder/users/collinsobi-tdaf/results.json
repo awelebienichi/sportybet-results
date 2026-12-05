@@ -237,7 +237,7 @@
 "when": "Sat 05 Dec 18:17",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1364.42,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 18:30",
@@ -274,7 +274,10 @@
 "game": "Hapoel Haifa FC vs Maccabi Haifa FC",
 "pick": "Over 2.5",
 "odds": 1.52,
-"ts": 1796491800.0
+"ts": 1796491800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sat 18:30",
