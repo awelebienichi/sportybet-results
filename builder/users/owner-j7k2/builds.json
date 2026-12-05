@@ -1,5 +1,80 @@
 [
 {
+"when": "Sat 05 Dec 09:09",
+"at": 1796458162,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
+"note": [
+"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app."
+],
+"tickets": [
+{
+"code": "63SGT2J",
+"book": "Bet9ja",
+"odds": 1.49,
+"legs": [
+{
+"t": "Sat 11:00",
+"game": "Adana Demirspor vs Corluspor 1947",
+"lg": "Turkey - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 60%",
+"ts": 1796464800,
+"eid": "sr:match:72837394",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837394|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "AC Horsens vs FC Midtjylland U19",
+"lg": "Denmark - U19 Ligaen",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 70%; season: 4.4 goals a game",
+"ts": 1796472000,
+"eid": "sr:match:72594424",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594424|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds vs Bodoe/Glimt",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%, 50% of 8 meetings; teams' last 10 90% / 40%; Vitibet tip 1-3, season: 3.8 goals a game",
+"ts": 1796482800,
+"eid": "sr:match:67015512",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015512|18|total=2.5|12"
+}
+],
+"chance": 0.578
+}
+]
+},
+{
 "when": "Sat 05 Dec 07:24",
 "at": 1796451848,
 "req": {
@@ -20458,99 +20533,6 @@
 }
 ],
 "chance": 0.5497
-}
-]
-},
-{
-"when": "Fri 04 Dec 06:09",
-"at": 1796360992,
-"req": {
-"type": "rollover",
-"legs": 5,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 3",
-"note": [
-"Stake \u20a635,960 \u2192 returns \u20a6216,479 if it wins"
-],
-"tickets": [
-{
-"code": "QZD109",
-"odds": 6.02,
-"legs": [
-{
-"t": "Fri 11:30",
-"game": "Myanmar vs Hong Kong",
-"lg": "International - Int. Friendly Games W",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%; teams' last 10 50% / 56%; Flashscore home/away form 70% (Over 2.5 rollover)",
-"ts": 1796380200.0,
-"eid": "sr:match:76916360",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76916360|18|total=2.5|12"
-},
-{
-"t": "Fri 14:00",
-"game": "France vs Germany",
-"lg": "International Youth - U23 Friendly Games, Women",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 60% / 50% (Over 2.5 rollover)",
-"ts": 1796389200.0,
-"eid": "sr:match:77158754",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77158754|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "TOP Oss vs Almere City FC",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%, 88% of 8 meetings; teams' last 10 70% / 80%; Flashscore home/away form 75%, footybets 93% (Over 2.5 rollover)",
-"ts": 1796410800.0,
-"eid": "sr:match:72044880",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044880|18|total=2.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Newport City FC vs Cardiff Draconians",
-"lg": "Wales - Cymru Championship South",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 33% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 70% (Over 2.5 rollover)",
-"ts": 1796412600.0,
-"eid": "sr:match:72546206",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72546206|18|total=2.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Harland And Wolff Welders vs Newry City AFC",
-"lg": "Northern Ireland - Championship",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%, 100% of 8 meetings; teams' last 10 50% / 60%; Flashscore home/away form 65% (Over 2.5 rollover)",
-"ts": 1796413500.0,
-"eid": "sr:match:72347060",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72347060|18|total=2.5|12"
-}
-],
-"chance": 0.1301
 }
 ]
 }
