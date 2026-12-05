@@ -2,6 +2,44 @@
 "from": 1796149635,
 "tickets": [
 {
+"code": "SY3MKD",
+"at": 1796507948,
+"when": "Sat 05 Dec 22:59",
+"kind": "safest market per game",
+"odds": 1.94,
+"status": "open",
+"legs": [
+{
+"t": "Sun 06:00",
+"game": "Gainare Tottori vs Kagoshima United",
+"pick": "1st half Under 2.5",
+"odds": 1.14,
+"ts": 1796533200.0
+},
+{
+"t": "Sun 08:00",
+"game": "Kashiwa Reysol vs Avispa Fukuoka",
+"pick": "2nd half Over 0.5",
+"odds": 1.26,
+"ts": 1796540400.0
+},
+{
+"t": "Sun 12:00",
+"game": "Sevilla FC vs Tomares UD",
+"pick": "Sevilla FC to win",
+"odds": 1.1,
+"ts": 1796554800.0
+},
+{
+"t": "Sun 20:00",
+"game": "CD Cuenca vs Delfin SC",
+"pick": "1st half double chance CD Cuenca or draw",
+"odds": 1.23,
+"ts": 1796583600.0
+}
+]
+},
+{
 "code": "RAEDBX",
 "at": 1796507709,
 "when": "Sat 05 Dec 22:55",
