@@ -2,6 +2,86 @@
 "from": 1796149635,
 "tickets": [
 {
+"code": "JZN1K2",
+"at": 1796498625,
+"when": "Sat 05 Dec 20:23",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 140.7,
+"status": "open",
+"legs": [
+{
+"t": "Sun 05:00",
+"game": "V-Varen Nagasaki U21 vs Tokyo Verdy U21",
+"pick": "Over 3.5",
+"odds": 1.67,
+"ts": 1796529600.0
+},
+{
+"t": "Sun 06:30",
+"game": "Resources Capital FC vs Yuen Long FC",
+"pick": "Over 3.5",
+"odds": 1.66,
+"ts": 1796535000.0
+},
+{
+"t": "Sun 13:15",
+"game": "Johor Darul Tazim FC vs Kuala Lumpur City FC",
+"pick": "Over 3.5",
+"odds": 1.32,
+"ts": 1796559300.0
+},
+{
+"t": "Sun 14:00",
+"game": "VV Gemert vs EVV Echt",
+"pick": "Over 3.5",
+"odds": 1.75,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:30",
+"game": "VV Goes vs SV Togb",
+"pick": "Over 3.5",
+"odds": 1.58,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 16:00",
+"game": "FC Victoria Rosport vs Atert Bissen",
+"pick": "Over 3.5",
+"odds": 1.73,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"pick": "Over 3.5",
+"odds": 1.73,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:45",
+"game": "NAC Breda vs FC Volendam",
+"pick": "Over 3.5",
+"odds": 1.76,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"pick": "Over 3.5",
+"odds": 1.76,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 21:00",
+"game": "Always Ready vs GV Club Deportivo San Jose de Oruro",
+"pick": "Over 3.5",
+"odds": 1.5,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "NDGUV2",
 "at": 1796496661,
 "when": "Sat 05 Dec 19:51",
@@ -176,7 +256,7 @@
 "odds": 1.45,
 "ts": 1796491800.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "0-0"
 },
 {
