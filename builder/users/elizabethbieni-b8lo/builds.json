@@ -1,6 +1,25 @@
 [
 {
 "when": "Sat 05 Dec 10:46",
+"at": 1796464005,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "bball",
+"kind": "total",
+"legs": 15,
+"days": [
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "relaxed",
+"rid": "mxa8a4s3sznn"
+},
+"ok": false,
+"msg": "No basketball game passed the checks for Sat 05, Sun 06 (76 games judged). Try Normal/Relaxed or more days."
+},
+{
+"when": "Sat 05 Dec 10:46",
 "at": 1796463976,
 "req": {
 "u": "elizabethbieni-b8lo",
