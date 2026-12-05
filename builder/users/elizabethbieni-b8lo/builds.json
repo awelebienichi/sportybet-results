@@ -1,5 +1,107 @@
 [
 {
+"when": "Sat 05 Dec 10:46",
+"at": 1796463976,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "livemix",
+"fb_legs": 5,
+"bb_legs": 7,
+"strict": "normal",
+"strategy": "mix",
+"bb_kind": "mix",
+"rid": "mxa88yjyncy9"
+},
+"ok": true,
+"kind": "live football + basketball (4 \u26bd + 1 \ud83c\udfc0)",
+"note": [
+"Live football: 4 of 5 legs passed.",
+"Live basketball: 1 of 7 legs passed.",
+"Live odds move fast \u2013 load the code on SportyBet straight away.",
+"Chance all 5 legs win: about 50%."
+],
+"tickets": [
+{
+"code": "TQDV2H",
+"odds": 1.57,
+"legs": [
+{
+"t": "Sat 09:30",
+"game": "Lam Dong FC vs Hung Yen FC",
+"lg": "Vietnam - V-League 2",
+"pick": "Hung Yen FC to win",
+"odds": 1.13,
+"why": "LIVE 0-1 60': Lam Dong FC expected 0.3 and Hung Yen FC 0.9 more goals (last 10 + season); 0-1 at 60' \u2013 87% chance; Flashscore home/away form 58%, season: won 70%, rival lost 70%",
+"ts": 1796459400.0,
+"eid": "sr:match:74672894",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "74672894|1||3"
+},
+{
+"t": "Sat 10:00",
+"game": "FC Cetate Suceava vs CS Afumati",
+"lg": "Romania - Liga 2",
+"pick": "FC Cetate Suceava to win",
+"odds": 1.04,
+"why": "LIVE 2-0 42': FC Cetate Suceava expected 1.0 and CS Afumati 0.8 more goals (last 10 + season); 2-0 at 42' \u2013 88% chance; Flashscore home/away form 60%",
+"ts": 1796461200.0,
+"eid": "sr:match:73086790",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "73086790|1||1"
+},
+{
+"t": "Sat 10:00",
+"game": "Scm Ramnicu Valcea vs CSC 1599 Selimbar",
+"lg": "Romania - Liga 2",
+"pick": "Scm Ramnicu Valcea or CSC 1599 Selimbar",
+"odds": 1.08,
+"why": "LIVE 1-0 41': Scm Ramnicu Valcea expected 1.2 and CSC 1599 Selimbar 0.6 more goals (last 10 + season); 1-0 at 41' \u2013 87% chance",
+"ts": 1796461200.0,
+"eid": "sr:match:73086794",
+"mid": "10",
+"spec": "",
+"oid": "10",
+"k": "73086794|10||10"
+},
+{
+"t": "Sat 10:00",
+"game": "FC Bihor Oradea vs Metaloglobus Bucuresti",
+"lg": "Romania - Liga 2",
+"pick": "Handicap 0:2 \u2013 Metaloglobus Bucuresti",
+"odds": 1.18,
+"why": "LIVE 1-1 42': FC Bihor Oradea expected 0.8 and Metaloglobus Bucuresti 0.7 more goals (last 10 + season); 1-1 at 42' \u2013 86% chance",
+"ts": 1796461200.0,
+"eid": "sr:match:73086800",
+"mid": "14",
+"spec": "hcp=0:2",
+"oid": "1713",
+"k": "73086800|14|hcp=0:2|1713"
+},
+{
+"t": "Sat 10:30",
+"game": "Dinamo Vladivostok vs BC Samara",
+"lg": "International - United League",
+"pick": "Dinamo Vladivostok to win (incl. OT)",
+"odds": 1.04,
+"why": "LIVE 21-15, 9 of 40 min: expected final 94-77; 89% by the stats, 90% with the price",
+"ts": 1796463000.0,
+"eid": "sr:match:73734736",
+"mid": "219",
+"spec": "",
+"oid": "4",
+"k": "73734736|219||4"
+}
+],
+"chance": 0.503
+}
+]
+},
+{
 "when": "Sat 05 Dec 10:45",
 "at": 1796463917,
 "req": {
