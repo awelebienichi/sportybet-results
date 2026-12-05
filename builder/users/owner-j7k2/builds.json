@@ -1,5 +1,81 @@
 [
 {
+"when": "Sat 05 Dec 10:38",
+"at": 1796463493,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
+"note": [
+"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app.",
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."
+],
+"tickets": [
+{
+"code": "63SVTGN",
+"book": "Bet9ja",
+"odds": 1.47,
+"legs": [
+{
+"t": "Sat 11:00",
+"game": "Adana Demirspor vs Corluspor 1947",
+"lg": "Turkey - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 60%; Flashscore home/away form 65%",
+"ts": 1796464800,
+"eid": "sr:match:72837394",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837394|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds vs Bodoe/Glimt",
+"lg": "Norway - Eliteserien",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%, 50% of 8 meetings; teams' last 10 90% / 40%; Flashscore home/away form 80%, Vitibet tip 1-3, season: 3.8 goals a game",
+"ts": 1796482800,
+"eid": "sr:match:67015512",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "67015512|18|total=2.5|12"
+},
+{
+"t": "Sat 18:30",
+"game": "England vs Ukraine",
+"lg": "International - World Cup Qualification, Women, UEFA Playoffs",
+"pick": "Over 2.5",
+"odds": 1.13,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.15: SportyBet's own price gives 82%, 100% of 5 meetings; teams' last 10 60% / 70%; Flashscore home/away form 70%",
+"ts": 1796491800,
+"eid": "sr:match:75811930",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75811930|18|total=2.5|12"
+}
+],
+"chance": 0.5882
+}
+]
+},
+{
 "when": "Sat 05 Dec 10:34",
 "at": 1796463298,
 "req": {
@@ -20733,243 +20809,6 @@
 }
 ],
 "chance": 0.0104
-}
-]
-},
-{
-"when": "Fri 04 Dec 08:49",
-"at": 1796370546,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "rebuild",
-"code": "N1URZS",
-"markets": [
-"o15",
-"o25",
-"gg",
-"win",
-"up",
-"dc",
-"hgg",
-"gb25",
-"h1",
-"h2",
-"h1dc",
-"htx",
-"wu25",
-"h1u25",
-"u35",
-"u45",
-"u55",
-"h1ggy",
-"h1ggn",
-"eh",
-"m5x",
-"m10x",
-"xg",
-"xgt",
-"xg1"
-],
-"strict": "normal",
-"preset": "mix",
-"rid": "mx8omv9fie7t"
-},
-"ok": true,
-"kind": "rebuild of N1URZS \u2013 safest market per game",
-"note": [
-"18 game(s) had none of your markets with strong enough stats (55%+) and were left out.",
-"Chance all 13 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "LTM8UP",
-"odds": 9.0,
-"legs": [
-{
-"t": "Fri 16:15",
-"game": "Al Ahli Saudi FC vs Al-Faisaly FC",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "stats rate 86% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796397300.0,
-"eid": "sr:match:76638872",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76638872|18|total=1.5|12"
-},
-{
-"t": "Fri 17:45",
-"game": "ES Setif vs Js El Biar",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half double chance ES Setif or draw",
-"odds": 1.14,
-"why": "stats rate 75% from both teams' last 10, 79% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796402700.0,
-"eid": "sr:match:75049150",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "75049150|63||9"
-},
-{
-"t": "Fri 18:00",
-"game": "Galatasaray Istanbul vs Caykur Rizespor",
-"lg": "Turkiye - Super Lig",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "stats rate 86% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796403600.0,
-"eid": "sr:match:72723370",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72723370|18|total=1.5|12"
-},
-{
-"t": "Fri 18:30",
-"game": "Al Nassr Club vs Al Qadsiah",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 86% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796405400.0,
-"eid": "sr:match:76638884",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76638884|18|total=1.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "SC Telstar vs FC Groningen",
-"lg": "Netherlands - Eredivisie",
-"pick": "Double chance FC Groningen or draw",
-"odds": 1.38,
-"why": "stats rate 79% from both teams' last 10, 73% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796410800.0,
-"eid": "sr:match:72041298",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "72041298|10||11"
-},
-{
-"t": "Fri 20:00",
-"game": "Norwich City U21 vs Reading U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "GG (both teams score)",
-"odds": 1.27,
-"why": "stats rate 82% from both teams' last 10, 78% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796410800.0,
-"eid": "sr:match:73685058",
-"mid": "29",
-"spec": "",
-"oid": "74",
-"k": "73685058|29||74"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 1.5",
-"odds": 1.04,
-"why": "stats rate 82% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72513346|18|total=1.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Bologna vs Roma",
-"lg": "Italy - Serie A",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 95% from both teams' last 10, 85% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796413500.0,
-"eid": "sr:match:71945446",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "71945446|90|total=0.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Toulouse vs PSG",
-"lg": "France - Ligue 1",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "stats rate 86% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796413500.0,
-"eid": "sr:match:72036342",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72036342|18|total=1.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Alaves vs Espanyol",
-"lg": "Spain - LaLiga",
-"pick": "2nd half Over 0.5",
-"odds": 1.32,
-"why": "stats rate 80% from both teams' last 10, 76% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796414400.0,
-"eid": "sr:match:72478746",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72478746|90|total=0.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Sheffield United vs West Ham",
-"lg": "England - Championship",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 80% from both teams' last 10, 78% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796414400.0,
-"eid": "sr:match:72340120",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72340120|90|total=0.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Union Gilloise vs KVC Westerlo",
-"lg": "Belgium - Beker van Belgie",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10, 92% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796414400.0,
-"eid": "sr:match:75797288",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75797288|90|total=0.5|12"
-},
-{
-"t": "Fri 21:15",
-"game": "Sporting vs Maritimo Madeira",
-"lg": "Portugal - Liga Portugal",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"why": "stats rate 95% from both teams' last 10, 88% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796415300.0,
-"eid": "sr:match:72531052",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72531052|90|total=0.5|12"
-}
-],
-"chance": 0.059
 }
 ]
 }
