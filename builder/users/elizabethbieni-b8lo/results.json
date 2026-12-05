@@ -2,6 +2,51 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "TQDV2H",
+"at": 1796463976,
+"when": "Sat 05 Dec 10:46",
+"kind": "live football + basketball (4 \u26bd + 1 \ud83c\udfc0)",
+"odds": 1.57,
+"status": "open",
+"legs": [
+{
+"t": "Sat 09:30",
+"game": "Lam Dong FC vs Hung Yen FC",
+"pick": "Hung Yen FC to win",
+"odds": 1.13,
+"ts": 1796459400.0
+},
+{
+"t": "Sat 10:00",
+"game": "FC Cetate Suceava vs CS Afumati",
+"pick": "FC Cetate Suceava to win",
+"odds": 1.04,
+"ts": 1796461200.0
+},
+{
+"t": "Sat 10:00",
+"game": "Scm Ramnicu Valcea vs CSC 1599 Selimbar",
+"pick": "Scm Ramnicu Valcea or CSC 1599 Selimbar",
+"odds": 1.08,
+"ts": 1796461200.0
+},
+{
+"t": "Sat 10:00",
+"game": "FC Bihor Oradea vs Metaloglobus Bucuresti",
+"pick": "Handicap 0:2 \u2013 Metaloglobus Bucuresti",
+"odds": 1.18,
+"ts": 1796461200.0
+},
+{
+"t": "Sat 10:30",
+"game": "Dinamo Vladivostok vs BC Samara",
+"pick": "Dinamo Vladivostok to win (incl. OT)",
+"odds": 1.04,
+"ts": 1796463000.0
+}
+]
+},
+{
 "code": "HF7E1T",
 "at": 1796463618,
 "when": "Sat 05 Dec 10:40",
