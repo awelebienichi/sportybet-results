@@ -87,14 +87,17 @@
 "when": "Sat 05 Dec 07:06",
 "kind": "daily rollover \u2013 day 1",
 "odds": 6.08,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 10:00",
 "game": "ACSM Resita vs CS Dinamo Bucuresti",
 "pick": "Over 2.5",
 "odds": 1.28,
-"ts": 1796461200.0
+"ts": 1796461200.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 12:00",

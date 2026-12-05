@@ -301,7 +301,7 @@
 "when": "Wed 02 Dec 00:12",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 11.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 09:30",
@@ -378,7 +378,10 @@
 "game": "ACSM Resita vs CS Dinamo Bucuresti",
 "pick": "Over 2.5",
 "odds": 1.25,
-"ts": 1796461200.0
+"ts": 1796461200.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 14:00",
