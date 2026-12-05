@@ -1,5 +1,26 @@
 [
 {
+"when": "Sat 05 Dec 04:40",
+"at": 1796442042,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mx9uv2r1e0z5"
+},
+"ok": false,
+"msg": "Couldn't read Bet9ja's games just now \u2013 try again in a minute."
+},
+{
 "when": "Fri 04 Dec 23:11",
 "at": 1796422297,
 "req": {
@@ -20685,25 +20706,5 @@
 "chance": 0.0149
 }
 ]
-},
-{
-"when": "Thu 03 Dec 21:48",
-"at": 1796330899,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-03"
-],
-"strict": "normal",
-"from": "06:00",
-"to": "15:00",
-"rid": "mx8115occ42c"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 03, 06:00\u201315:00) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
