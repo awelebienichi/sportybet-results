@@ -1,5 +1,21 @@
 [
 {
+"when": "Sat 05 Dec 10:45",
+"at": 1796463917,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "live",
+"strategy": "mix",
+"legs": 10,
+"strict": "normal",
+"rid": "mxa87s7owa9u",
+"target": 100
+},
+"ok": false,
+"msg": "100 odds can't be reached right now: 7 live leg(s) are strong enough, and the most they make with up to 10 legs is 1.96 odds. Lower the target, allow more legs, or try again in a few minutes."
+},
+{
 "when": "Sat 05 Dec 10:40",
 "at": 1796463618,
 "req": {
