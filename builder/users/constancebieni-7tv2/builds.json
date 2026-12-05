@@ -1,5 +1,45 @@
 [
 {
+"when": "Sat 05 Dec 07:07",
+"at": 1796450820,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o25quiet",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxa03vernsqk"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Sat 05) out of 657 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Sat 05 Dec 07:06",
+"at": 1796450809,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o25quiet",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mx9zwermf4k5"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Sat 05) out of 657 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 05 Dec 07:06",
 "at": 1796450790,
 "req": {
@@ -7898,211 +7938,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Sun 29 Nov 11:18",
-"at": 1795947499,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "drawweak",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1orkz5l0br"
-},
-"ok": true,
-"kind": "full-time draw \u2013 two weak teams",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 5 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "NXKHY9",
-"odds": 192.23,
-"legs": [
-{
-"t": "Sun 12:30",
-"game": "SD Solares Medio Cudeyo vs SD Torina",
-"lg": "Spain Amateur - Tercera Federacion, Group 3",
-"pick": "Draw",
-"odds": 3.1,
-"why": "two weak sides (won 20% / 20% of last 10), draw 30% / 60%, 1.9 goals a game; Flashscore home/away form 35%",
-"ts": 1795951800.0,
-"eid": "sr:match:73556508",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73556508|1||2"
-},
-{
-"t": "Sun 13:00",
-"game": "Adama City FC vs Hawassa Kenema SC",
-"lg": "Ethiopia - Premier League",
-"pick": "Draw",
-"odds": 2.65,
-"why": "two weak sides (won 30% / 20% of last 10), draw 40% / 40%, 2.0 goals a game; Flashscore home/away form 30%",
-"ts": 1795953600.0,
-"eid": "sr:match:77156320",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77156320|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "K-Sport Montecchio Gallo vs Termoli",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.0,
-"why": "two weak sides (won 20% / 30% of last 10), draw 50% / 30%, 2.2 goals a game; Flashscore home/away form 22%",
-"ts": 1795959000.0,
-"eid": "sr:match:73630728",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630728|1||2"
-},
-{
-"t": "Sun 18:00",
-"game": "Atletico Porcuna CF vs UD Torre Del Mar",
-"lg": "Spain Amateur - Tercera Federacion, Group 9",
-"pick": "Draw",
-"odds": 3.0,
-"why": "two weak sides (won 20% / 20% of last 10), draw 40% / 30%, 2.3 goals a game; Flashscore home/away form 35%",
-"ts": 1795971600.0,
-"eid": "sr:match:73582948",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73582948|1||2"
-},
-{
-"t": "Sun 19:00",
-"game": "Mouloudia Club of Oujda vs Olympique Club de Safi",
-"lg": "Morocco - Botola Pro D2",
-"pick": "Draw",
-"odds": 2.6,
-"why": "two weak sides (won 30% / 30% of last 10), draw 40% / 40%, 2.3 goals a game; Flashscore home/away form 50%",
-"ts": 1795975200.0,
-"eid": "sr:match:77146782",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77146782|1||2"
-}
-],
-"chance": 0.0041
-}
-]
-},
-{
-"when": "Sun 29 Nov 11:10",
-"at": 1795947039,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "drawlow",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-11-29"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx1ohrijcn18"
-},
-"ok": true,
-"kind": "draw & low-scoring teams (season data)",
-"note": [
-"Chance all 5 legs win: about 39%."
-],
-"tickets": [
-{
-"code": "M1XVAD",
-"odds": 1.98,
-"legs": [
-{
-"t": "Sun 12:45",
-"game": "HNK Cibalia Vinkovci vs NK Opatija",
-"lg": "Croatia - Prva NL",
-"pick": "Under 3.5",
-"odds": 1.21,
-"why": "season: 2.0 and 2.4 goals a game; last 10 rate 90%; Flashscore home/away form 80%, Vitibet tip 1-0, season: 2.2 goals a game",
-"ts": 1795952700.0,
-"eid": "sr:match:73070242",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73070242|18|total=3.5|13"
-},
-{
-"t": "Sun 13:30",
-"game": "Leopards SC vs Tusker Football Club",
-"lg": "Kenya - Premier League",
-"pick": "Under 3.5",
-"odds": 1.08,
-"why": "season: 0.8 and 2.6 goals a game; last 10 rate 90%; Flashscore home/away form 90%, Vitibet tip 1-0, season: 1.7 goals a game",
-"ts": 1795955400.0,
-"eid": "sr:match:74056968",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "74056968|18|total=3.5|13"
-},
-{
-"t": "Sun 13:30",
-"game": "Moyale Barracks vs Big Bullets",
-"lg": "Malawi - Super League",
-"pick": "Under 3.5",
-"odds": 1.19,
-"why": "season: 2.1 and 1.9 goals a game; last 10 rate 90%; Flashscore home/away form 80%, season: 2.0 goals a game",
-"ts": 1795955400.0,
-"eid": "sr:match:70381760",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "70381760|18|total=3.5|13"
-},
-{
-"t": "Sun 16:30",
-"game": "Stella Club D'Adjame vs Club Omnisports de Korhogo",
-"lg": "Ivory Coast - Ligue 1",
-"pick": "Under 3.5",
-"odds": 1.16,
-"why": "season: 1.8 and 2.7 goals a game; last 10 rate 90%; Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.2 goals a game",
-"ts": 1795966200.0,
-"eid": "sr:match:77188082",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77188082|18|total=3.5|13"
-},
-{
-"t": "Sun 21:00",
-"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Under 3.5",
-"odds": 1.1,
-"why": "season: 1.4 and 2.3 goals a game; last 10 rate 95%; Flashscore home/away form 100%, FotMob: 1.9 goals a game, season: 1.9 goals a game",
-"ts": 1795982400.0,
-"eid": "sr:match:77114598",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77114598|18|total=3.5|13"
-}
-],
-"chance": 0.3949
 }
 ]
 }

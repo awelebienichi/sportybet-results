@@ -1,5 +1,26 @@
 [
 {
+"when": "Sat 05 Dec 07:18",
+"at": 1796451493,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mxa068yyn0lm"
+},
+"ok": false,
+"msg": "Couldn't read Bet9ja's games just now \u2013 try again in a minute."
+},
+{
 "when": "Sat 05 Dec 06:12",
 "at": 1796447573,
 "req": {
@@ -20520,138 +20541,6 @@
 }
 ],
 "chance": 0.0208
-}
-]
-},
-{
-"when": "Fri 04 Dec 05:10",
-"at": 1796357421,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx8gt47k3k18"
-},
-"ok": true,
-"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 7 games passed the checks (Fri 04, 248 games on SportyBet), so this ticket has 7 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 7 legs win: about 2%."
-],
-"tickets": [
-{
-"code": "THNHEQ",
-"odds": 35.37,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "Molde vs Viking FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 3.5",
-"odds": 1.54,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 4.2 and 3.9 goals a game (28/28 games); last 10 rate 85%; Flashscore home/away form 60%, footybets 93%",
-"ts": 1796407200.0,
-"eid": "sr:match:67015504",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "67015504|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Norwich City U21 vs Reading U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.63,
-"why": "Over 3.5 lowest prices; expected goals 4.1 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685058",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685058|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Charlton Athletic U21 vs Stoke City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.7,
-"why": "Over 3.5 lowest prices; expected goals 4.4 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 75%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685112",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685112|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Leicester City U21 vs Cardiff City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.71,
-"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
-"ts": 1796410800.0,
-"eid": "sr:match:73684686",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73684686|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 3.5",
-"odds": 1.52,
-"why": "Over 3.5 lowest prices; expected goals 3.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, footybets 85%, Vitibet tip 4-1",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72513346|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Hzvv Hoogeveen vs VV Eemdijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 3.5",
-"odds": 1.77,
-"why": "Over 3.5 lowest prices; expected goals 4.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 80%",
-"ts": 1796412600.0,
-"eid": "sr:match:72595612",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72595612|18|total=3.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Caerau Ely FC vs Carmarthen Town",
-"lg": "Wales - Cymru Championship South",
-"pick": "Over 3.5",
-"odds": 1.79,
-"why": "Over 3.5 lowest prices; expected goals 3.6 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
-"ts": 1796413500.0,
-"eid": "sr:match:72546202",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72546202|18|total=3.5|12"
-}
-],
-"chance": 0.0202
 }
 ]
 }
