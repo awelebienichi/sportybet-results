@@ -223,14 +223,17 @@
 "when": "Sat 05 Dec 10:39",
 "kind": "your chosen markets",
 "odds": 102.44,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 14:00",
 "game": "Borussia Monchengladbach II vs SC Paderborn 07 II",
 "pick": "Over 2.5",
 "odds": 1.46,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -417,14 +420,17 @@
 "when": "Sat 05 Dec 10:37",
 "kind": "your chosen markets",
 "odds": 106.16,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 14:00",
 "game": "Borussia Monchengladbach II vs SC Paderborn 07 II",
 "pick": "Over 2.5",
 "odds": 1.46,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -556,14 +562,17 @@
 "when": "Sat 05 Dec 10:36",
 "kind": "your chosen markets",
 "odds": 50.25,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 14:00",
 "game": "Borussia Monchengladbach II vs SC Paderborn 07 II",
 "pick": "Over 2.5",
 "odds": 1.46,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
