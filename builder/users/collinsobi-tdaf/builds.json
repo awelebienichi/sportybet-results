@@ -1,5 +1,23 @@
 [
 {
+"when": "Sat 05 Dec 12:29",
+"at": 1796470192,
+"req": {
+"u": "collinsobi-tdaf",
+"name": "Collins Obi",
+"type": "combine",
+"codes": [
+"63TJSRT",
+"63TFHRJ"
+],
+"legs": 20,
+"tickets": 5,
+"rid": "mxabygjx6xhj"
+},
+"ok": false,
+"msg": "Could not load: 63TJSRT, 63TFHRJ."
+},
+{
 "when": "Tue 01 Dec 22:18",
 "at": 1796159899,
 "req": {
