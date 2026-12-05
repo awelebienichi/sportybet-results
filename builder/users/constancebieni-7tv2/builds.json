@@ -1,5 +1,49 @@
 [
 {
+"when": "Sun 06 Dec 00:15",
+"at": 1796512515,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "live",
+"strategy": "hold",
+"legs": 10,
+"strict": "normal",
+"rid": "mxb15ka1ckw0"
+},
+"ok": true,
+"kind": "live \u2013 favourite holding a lead",
+"note": [
+"Only 1 live leg(s) were strong enough right now (you asked for 10).",
+"Normal safety: in testing about 88 in 100 such legs came true.",
+"Live odds move fast \u2013 load the code on SportyBet straight away.",
+"Chance all 1 legs win: about 89%."
+],
+"tickets": [
+{
+"code": "VSSTRM",
+"odds": 1.07,
+"legs": [
+{
+"t": "Sat 22:30",
+"game": "SD Aucas vs CD Universidad Catolica del Ecuador",
+"lg": "Ecuador - LigaPro Primera A",
+"pick": "CD Universidad Catolica del Ecuador or draw",
+"odds": 1.07,
+"why": "LIVE 0-0 77': SD Aucas expected 0.2 and CD Universidad Catolica del Ecuador 0.2 more goals (last 10 + season); 0-0 at 77' \u2013 86% chance; Flashscore home/away form 80%",
+"ts": 1796506200.0,
+"eid": "sr:match:74735130",
+"mid": "10",
+"spec": "",
+"oid": "11",
+"k": "74735130|10||11"
+}
+],
+"chance": 0.8901
+}
+]
+},
+{
 "when": "Sun 06 Dec 00:13",
 "at": 1796512380,
 "req": {
@@ -4654,321 +4698,6 @@
 }
 ],
 "chance": 0.2253
-}
-]
-},
-{
-"when": "Tue 01 Dec 12:05",
-"at": 1796123136,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "markets",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-01"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"gb25"
-],
-"rid": "mx4lbink12z6"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Chance all 20 legs win: about 4% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "TDBVHS",
-"odds": 9.64,
-"legs": [
-{
-"t": "Tue 13:00",
-"game": "Sheffield Wednesday U21 vs Barnsley U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.07,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%",
-"ts": 1796126400.0,
-"eid": "sr:match:73601852",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73601852|450001||25"
-},
-{
-"t": "Tue 13:15",
-"game": "Johor Darul Tazim FC vs Daejeon Citizen FC",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796127300.0,
-"eid": "sr:match:73836164",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73836164|450001||25"
-},
-{
-"t": "Tue 14:00",
-"game": "de Graafschap vs Feyenoord Rotterdam",
-"lg": "Netherlands - U21, Divisie 1",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%",
-"ts": 1796130000.0,
-"eid": "sr:match:74025186",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "74025186|450001||25"
-},
-{
-"t": "Tue 14:00",
-"game": "Hull City U21 vs Sheffield United U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%",
-"ts": 1796130000.0,
-"eid": "sr:match:73601860",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73601860|450001||25"
-},
-{
-"t": "Tue 14:00",
-"game": "Coventry City U21 vs Bristol City U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.06,
-"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%",
-"ts": 1796130000.0,
-"eid": "sr:match:73601856",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73601856|450001||25"
-},
-{
-"t": "Tue 14:00",
-"game": "Chanmari FC vs Mohammedan SC",
-"lg": "India - IFL",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 85%, Vitibet tip 2-1",
-"ts": 1796130000.0,
-"eid": "sr:match:75834506",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "75834506|450001||25"
-},
-{
-"t": "Tue 14:00",
-"game": "AC Monza vs Virtus Entella",
-"lg": "Italy - Coppa Italia Primavera",
-"pick": "Goal bounds 2-5+",
-"odds": 1.17,
-"why": "stats rate 90% from both teams' last 10 and 3 meetings; Flashscore home/away form 75%",
-"ts": 1796130000.0,
-"eid": "sr:match:76215762",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76215762|450001||25"
-},
-{
-"t": "Tue 15:20",
-"game": "AL Tadhamon vs Al Arabi",
-"lg": "Kuwait - Premier League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.16,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 1-2",
-"ts": 1796134800.0,
-"eid": "sr:match:75953960",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "75953960|450001||25"
-},
-{
-"t": "Tue 18:00",
-"game": "Gerasd. Stammersd. vs SC Red Star Penzing",
-"lg": "Austria Amateur - Wiener Stadtliga",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"why": "stats rate 90% from both teams' last 10 and 3 meetings; Flashscore home/away form 80%",
-"ts": 1796144400.0,
-"eid": "sr:match:77284882",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77284882|450001||25"
-},
-{
-"t": "Tue 18:45",
-"game": "RKC Waalwijk vs SC Cambuur",
-"lg": "Netherlands - KNVB beker",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 99%, CompactStats 90% (bookmaker 90%)",
-"ts": 1796147100.0,
-"eid": "sr:match:76341584",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76341584|450001||25"
-},
-{
-"t": "Tue 19:00",
-"game": "Germany vs Norway",
-"lg": "International Youth - U19 European Championship, Women, Qualification",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 75%",
-"ts": 1796148000.0,
-"eid": "sr:match:73469160",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73469160|450001||25"
-},
-{
-"t": "Tue 19:00",
-"game": "Reus FC Reddis vs Racing Santander",
-"lg": "Spain - Copa del Rey",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 70%",
-"ts": 1796148000.0,
-"eid": "sr:match:77107402",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77107402|450001||25"
-},
-{
-"t": "Tue 19:00",
-"game": "SC Bruhl St Gallen vs FC Aarau",
-"lg": "Switzerland - Schweizer Cup",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 80%, footybets 85%",
-"ts": 1796148000.0,
-"eid": "sr:match:75763086",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "75763086|450001||25"
-},
-{
-"t": "Tue 19:00",
-"game": "CSM Corona Brasov vs CS Gloria Bistrita",
-"lg": "Romania - Romania Cup",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 85%",
-"ts": 1796148000.0,
-"eid": "sr:match:73932812",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73932812|450001||25"
-},
-{
-"t": "Tue 20:00",
-"game": "Nykoebing FC vs Broendby IF",
-"lg": "Denmark - DBU Pokalen",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 95%, footybets 90%",
-"ts": 1796151600.0,
-"eid": "sr:match:76455596",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76455596|450001||25"
-},
-{
-"t": "Tue 20:00",
-"game": "Wycombe Wanderers Development Team vs Derby County U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"why": "stats rate 87% from both teams' last 10",
-"ts": 1796151600.0,
-"eid": "sr:match:74041836",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "74041836|450001||25"
-},
-{
-"t": "Tue 20:45",
-"game": "Berkhamsted FC vs Basingstoke Town FC",
-"lg": "England Amateur - Southern League Premier South",
-"pick": "Goal bounds 2-5+",
-"odds": 1.16,
-"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 80%, FotMob: 3.3 goals a game",
-"ts": 1796154300.0,
-"eid": "sr:match:77006778",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77006778|450001||25"
-},
-{
-"t": "Tue 20:45",
-"game": "Cheshunt FC vs Dartford FC",
-"lg": "England Amateur - Isthmian League, Pr. Div",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 91% from both teams' last 10 and 6 meetings; Flashscore home/away form 90%, FotMob: 3.1 goals a game",
-"ts": 1796154300.0,
-"eid": "sr:match:76678090",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76678090|450001||25"
-},
-{
-"t": "Tue 20:45",
-"game": "Bayern Munich vs Hertha",
-"lg": "Germany - DFB Pokal",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 86% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 93%, CompactStats 92% (bookmaker 92%)",
-"ts": 1796154300.0,
-"eid": "sr:match:76314464",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76314464|450001||25"
-},
-{
-"t": "Tue 20:45",
-"game": "Barnsley FC vs Wycombe Wanderers",
-"lg": "England - League One",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, footybets 84%, FotMob: 3.2 goals a game",
-"ts": 1796154300.0,
-"eid": "sr:match:72341430",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72341430|450001||25"
-}
-],
-"chance": 0.0391
 }
 ]
 }
