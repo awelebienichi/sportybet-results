@@ -1,5 +1,20 @@
 [
 {
+"when": "Sun 06 Dec 00:11",
+"at": 1796512312,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "live",
+"strategy": "goals",
+"legs": 10,
+"strict": "normal",
+"rid": "mxb11ffa1ixm"
+},
+"ok": false,
+"msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
+},
+{
 "when": "Sat 05 Dec 23:49",
 "at": 1796510972,
 "req": {
@@ -5392,188 +5407,6 @@
 }
 ],
 "chance": 0.0902
-}
-]
-},
-{
-"when": "Mon 30 Nov 10:27",
-"at": 1796030862,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25all",
-"legs": 3,
-"tickets": 3,
-"days": [
-"2026-11-30",
-"2026-12-01",
-"2026-12-02"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 3,
-"per_day_map": {
-"2026-11-30": 3,
-"2026-12-01": 3,
-"2026-12-02": 3
-},
-"rid": "mx32e3z9je8y"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Games per day as you set them across all 3 ticket(s): Mon 3/3, Tue 3/3, Wed 3/3.",
-"Chance all 3 legs win: about 53%."
-],
-"tickets": [
-{
-"code": "MJG08P",
-"odds": 1.62,
-"legs": [
-{
-"t": "Mon 14:00",
-"game": "Albania vs Moldova",
-"lg": "International Youth - U19 European Championship, Women, Qualification",
-"pick": "Over 2.5",
-"odds": 1.12,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.12: SportyBet's own price gives 84%; teams' last 10 90% / 90%; Flashscore home/away form 95%",
-"ts": 1796043600.0,
-"eid": "sr:match:73469186",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73469186|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jeugd Royal Francs Borains  vs RFC Liege",
-"lg": "Belgium - U21 Pro League",
-"pick": "Over 2.5",
-"odds": 1.17,
-"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.17: SportyBet's own price gives 81%, 100% of 4 meetings; teams' last 10 80% / 80%; Flashscore home/away form 90%, season: 4.4 goals a game",
-"ts": 1796065200.0,
-"eid": "sr:match:77147348",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77147348|18|total=2.5|12"
-},
-{
-"t": "Tue 18:00",
-"game": "Ukraine vs England",
-"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%, 100% of 4 meetings; teams' last 10 60% / 60%; Flashscore home/away form 55%",
-"ts": 1796144400.0,
-"eid": "sr:match:75811922",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75811922|18|total=2.5|12"
-}
-],
-"chance": 0.5316
-},
-{
-"code": "ULY9LN",
-"odds": 2.06,
-"legs": [
-{
-"t": "Mon 20:00",
-"game": "Everton U21 vs Leeds United U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 50% of 4 meetings; teams' last 10 50% / 90%; Flashscore home/away form 75%, FotMob: 3.6 goals a game",
-"ts": 1796065200.0,
-"eid": "sr:match:73603224",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603224|18|total=2.5|12"
-},
-{
-"t": "Tue 18:00",
-"game": "Stuttgart vs Dynamo Dresden",
-"lg": "Germany - DFB Pokal",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 30% / 50%; Flashscore home/away form 75%, footybets 81%",
-"ts": 1796144400.0,
-"eid": "sr:match:76314468",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76314468|18|total=2.5|12"
-},
-{
-"t": "Wed 21:30",
-"game": "Barcelona vs Atletico Madrid",
-"lg": "Spain - LaLiga",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 100% / 30%; FotMob: 4.0 goals a game, Vitibet tip 3-1, season: 4.0 goals a game",
-"ts": 1796243400.0,
-"eid": "sr:match:72478918",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72478918|18|total=2.5|12"
-}
-],
-"chance": 0.4184
-},
-{
-"code": "JF7RPS",
-"odds": 2.13,
-"legs": [
-{
-"t": "Tue 20:45",
-"game": "Bayern Munich vs Hertha",
-"lg": "Germany - DFB Pokal",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 80%, footybets 84%, CompactStats 78% (bookmaker 78%)",
-"ts": 1796154300.0,
-"eid": "sr:match:76314464",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76314464|18|total=2.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Simmeringer SC vs LAC Inter",
-"lg": "Austria Amateur - Wiener Stadtliga",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 4 meetings; teams' last 10 50% / 50%",
-"ts": 1796230800.0,
-"eid": "sr:match:77247918",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77247918|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Rangers vs Dundee United",
-"lg": "Scotland - Premiership",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 70% / 60%; Vitibet tip 3-1",
-"ts": 1796240700.0,
-"eid": "sr:match:72201750",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72201750|18|total=2.5|12"
-}
-],
-"chance": 0.4056
 }
 ]
 }
