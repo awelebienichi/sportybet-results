@@ -1,5 +1,96 @@
 [
 {
+"when": "Sat 05 Dec 22:59",
+"at": 1796507948,
+"req": {
+"u": "collinsobi-tdaf",
+"name": "Collins Obi",
+"type": "mix",
+"legs": 35,
+"tickets": 1,
+"days": [
+"2026-12-05",
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxayfbjyxdb6"
+},
+"ok": true,
+"kind": "safest market per game",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 4 games passed the checks (Sat 05, Sun 06, 656 games on SportyBet), so this ticket has 4 legs instead of 35. Tick more days or use 'Relaxed' for more.",
+"Chance all 4 legs win: about 42%."
+],
+"tickets": [
+{
+"code": "SY3MKD",
+"odds": 1.94,
+"legs": [
+{
+"t": "Sun 06:00",
+"game": "Gainare Tottori vs Kagoshima United",
+"lg": "Japan - J3 League",
+"pick": "1st half Under 2.5",
+"odds": 1.14,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796533200.0,
+"eid": "sr:match:72152274",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "72152274|68|total=2.5|13"
+},
+{
+"t": "Sun 08:00",
+"game": "Kashiwa Reysol vs Avispa Fukuoka",
+"lg": "Japan - J1 League",
+"pick": "2nd half Over 0.5",
+"odds": 1.26,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796540400.0,
+"eid": "sr:match:72149940",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72149940|90|total=0.5|12"
+},
+{
+"t": "Sun 12:00",
+"game": "Sevilla FC vs Tomares UD",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Sevilla FC to win",
+"odds": 1.1,
+"why": "stats rate 73% from both teams' last 10",
+"ts": 1796554800.0,
+"eid": "sr:match:72884348",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "72884348|1||1"
+},
+{
+"t": "Sun 20:00",
+"game": "CD Cuenca vs Delfin SC",
+"lg": "Ecuador - LigaPro Primera A",
+"pick": "1st half double chance CD Cuenca or draw",
+"odds": 1.23,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1796583600.0,
+"eid": "sr:match:74735346",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "74735346|63||9"
+}
+],
+"chance": 0.4233
+}
+]
+},
+{
 "when": "Sat 05 Dec 22:55",
 "at": 1796507709,
 "req": {
