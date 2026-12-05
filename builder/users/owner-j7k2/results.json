@@ -2,6 +2,156 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "S8UUZR",
+"at": 1796484245,
+"when": "Sat 05 Dec 16:24",
+"kind": "Over 2.5 (lowest prices first)",
+"odds": 340.51,
+"status": "open",
+"legs": [
+{
+"t": "Sat 17:00",
+"game": "CF Valencia vs Penya Arrabal",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1796486400.0
+},
+{
+"t": "Sat 17:00",
+"game": "Ujpest FC Budapest vs Paksi FC",
+"pick": "Over 2.5",
+"odds": 1.37,
+"ts": 1796486400.0
+},
+{
+"t": "Sat 18:00",
+"game": "Netherlands vs Slovenia",
+"pick": "Over 2.5",
+"odds": 1.18,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "SC Cambuur vs GO Ahead Eagles",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Dongen vs VVSB Noordwijkerhout",
+"pick": "Over 2.5",
+"odds": 1.32,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "FC Thun vs FC Luzern",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Vaalerenga IF vs Rosenborg BK",
+"pick": "Over 2.5",
+"odds": 1.34,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "VV Una vs Excelsior Maassluis",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:00",
+"game": "Real Madrid vs Atletico Madrid",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796490000.0
+},
+{
+"t": "Sat 18:15",
+"game": "Dover Athletic FC vs Leicester",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796490900.0
+},
+{
+"t": "Sat 18:30",
+"game": "England vs Ukraine",
+"pick": "Over 2.5",
+"odds": 1.1,
+"ts": 1796491800.0
+},
+{
+"t": "Sat 18:30",
+"game": "Villarreal vs Real Sociedad",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796491800.0
+},
+{
+"t": "Sat 18:30",
+"game": "Eintracht Frankfurt vs Werder Bremen",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796491800.0
+},
+{
+"t": "Sat 19:30",
+"game": "Groene Ster vs VV Noordwijk",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796495400.0
+},
+{
+"t": "Sat 19:30",
+"game": "SK Rapid vs LASK Linz",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796495400.0
+},
+{
+"t": "Sat 20:00",
+"game": "Alkmaar vs PSV Eindhoven",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796497200.0
+},
+{
+"t": "Sat 20:30",
+"game": "FC Universitario de Vinto vs Oriente Petrolero",
+"pick": "Over 2.5",
+"odds": 1.42,
+"ts": 1796499000.0
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Celta",
+"pick": "Over 2.5",
+"odds": 1.37,
+"ts": 1796500800.0
+},
+{
+"t": "Sat 21:10",
+"game": "France vs Morocco",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796501400.0
+}
+]
+},
+{
 "code": "K87484",
 "at": 1796482100,
 "when": "Sat 05 Dec 15:48",
@@ -824,7 +974,10 @@
 "game": "Young Boys U19 vs FC Thun Berner Oberland",
 "pick": "Over 2.5",
 "odds": 1.16,
-"ts": 1796475600
+"ts": 1796475600,
+"r": "W",
+"sc": "4-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -938,7 +1091,10 @@
 "game": "Hannover 96 II vs Bremer 1906",
 "pick": "Over 2.5",
 "odds": 1.37,
-"ts": 1796479200
+"ts": 1796479200,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:15",
@@ -1215,7 +1371,10 @@
 "game": "Young Boys U19 vs FC Thun Berner Oberland",
 "pick": "Over 2.5",
 "odds": 1.16,
-"ts": 1796475600
+"ts": 1796475600,
+"r": "W",
+"sc": "4-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -1242,7 +1401,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over 2.5",
 "odds": 1.38,
-"ts": 1796475600
+"ts": 1796475600,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -1333,7 +1495,10 @@
 "game": "Hannover 96 II vs Bremer 1906",
 "pick": "Over 2.5",
 "odds": 1.37,
-"ts": 1796479200
+"ts": 1796479200,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -1807,7 +1972,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -1862,7 +2030,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -1878,7 +2049,7 @@
 "odds": 1.42,
 "ts": 1796479200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "2-1"
 },
 {
@@ -2377,7 +2548,10 @@
 "game": "Young Boys U19 vs FC Thun Berner Oberland",
 "pick": "Over 2.5",
 "odds": 1.16,
-"ts": 1796475600
+"ts": 1796475600,
+"r": "W",
+"sc": "4-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -2589,7 +2763,10 @@
 "game": "Young Boys U19 vs FC Thun Berner Oberland",
 "pick": "Over 2.5",
 "odds": 1.16,
-"ts": 1796475600
+"ts": 1796475600,
+"r": "W",
+"sc": "4-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -3846,7 +4023,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -3888,7 +4068,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -4080,7 +4263,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -4145,7 +4331,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -4162,7 +4351,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -4186,7 +4378,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -4437,7 +4632,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -4454,7 +4652,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -4608,7 +4809,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -4635,7 +4839,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -4666,7 +4873,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -4743,7 +4953,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -4792,7 +5005,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -4983,7 +5199,7 @@
 "odds": 1.42,
 "ts": 1796479200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "2-1"
 },
 {
@@ -5139,7 +5355,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -5365,7 +5584,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -5414,7 +5636,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -5428,7 +5653,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -5585,7 +5813,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -5793,7 +6024,7 @@
 "when": "Fri 04 Dec 22:24",
 "kind": "combined UQNRRV + QTW380",
 "odds": 26.42,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 12:00",
@@ -5810,7 +6041,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -6078,7 +6312,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 15:00",
@@ -6272,7 +6509,7 @@
 "odds": 1.42,
 "ts": 1796479200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "2-1"
 },
 {
@@ -6280,7 +6517,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -6355,7 +6595,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -6468,7 +6711,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -6790,7 +7036,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -6830,7 +7079,7 @@
 "odds": 1.42,
 "ts": 1796479200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "2-1"
 },
 {
@@ -6845,7 +7094,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -6982,7 +7234,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -7195,7 +7450,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -7311,7 +7569,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 15:00",
@@ -7546,7 +7807,10 @@
 "game": "FC Groningen vs de Graafschap",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796475600.0
+"ts": 1796475600.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -7573,7 +7837,10 @@
 "game": "Illes Akademia vs Budai Futball Club SE",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1796476500.0
+"ts": 1796476500.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -7604,7 +7871,10 @@
 "game": "Hannover 96 II vs Bremer SV 1906",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -7681,7 +7951,10 @@
 "game": "Aldershot Town FC vs Forest Green Rovers",
 "pick": "Over 2.5",
 "odds": 1.47,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -7737,7 +8010,10 @@
 "game": "Kettering Town vs Bishop\u00c2\u00b4s Stortford",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1796482800.0
+"ts": 1796482800.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 16:00",
@@ -8006,7 +8282,7 @@
 "odds": 1.42,
 "ts": 1796479200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "2-1"
 },
 {
@@ -78086,131 +78362,6 @@
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.39,
 "ts": 1795978800.0
-}
-]
-},
-{
-"code": "L8CUTN",
-"at": 1795797522,
-"when": "Fri 27 Nov 17:38",
-"kind": "combined V8XZZP + TM8RCV + MYH87V",
-"odds": 50.47,
-"status": "lost",
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "FC Groningen vs Willem II Tilburg",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.44,
-"ts": 1795806000.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Fri 20:30",
-"game": "Llanelli Town vs Cardiff Draconians",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.36,
-"ts": 1795807800.0,
-"r": "L",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 10:00",
-"game": "Gyori ETO FC vs Fehervar FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.3,
-"ts": 1795856400.0,
-"r": "W",
-"sc": "3-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 12:30",
-"game": "Balestier Khalsa FC vs Hougang United FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"ts": 1795865400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "SC Weiche Flensburg 08 vs HSC Hannover",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"ts": 1795870800.0
-},
-{
-"t": "Sat 15:00",
-"game": "VV Kloetinge vs Jong Almere City FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.36,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-6",
-"ht": "0-3"
-},
-{
-"t": "Sat 16:00",
-"game": "Forest Green Rovers vs Tamworth FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Rangers vs Falkirk FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.38,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 18:00",
-"game": "Slovan Bratislava vs FK Kosice",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 23:00",
-"game": "Cdm FC vs Real Refineros Cds",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.39,
-"ts": 1795903200.0
-},
-{
-"t": "Sun 12:00",
-"game": "Zaglebie Lubin II vs KS Polonia Nysa",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.39,
-"ts": 1795950000.0
-},
-{
-"t": "Sun 16:00",
-"game": "US Rumelange vs Un Kaerjeng 97",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.28,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.25,
-"ts": 1795976100.0
 }
 ]
 }
