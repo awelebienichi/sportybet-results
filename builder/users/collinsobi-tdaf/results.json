@@ -87,21 +87,27 @@
 "when": "Sat 05 Dec 19:51",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 484.51,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 20:30",
 "game": "FC Universitario de Vinto vs Oriente Petrolero",
 "pick": "Over 2.5",
 "odds": 1.46,
-"ts": 1796499000.0
+"ts": 1796499000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 20:30",
 "game": "FC Zurich vs Lugano",
 "pick": "Over 2.5",
 "odds": 1.5,
-"ts": 1796499000.0
+"ts": 1796499000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Sat 20:30",
@@ -110,7 +116,7 @@
 "odds": 1.57,
 "ts": 1796499000.0,
 "r": "W",
-"sc": "2-3",
+"sc": "3-3",
 "ht": "0-2"
 },
 {
@@ -370,14 +376,20 @@
 "game": "FC Universitario de Vinto vs Oriente Petrolero",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1796499000.0
+"ts": 1796499000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 20:30",
 "game": "FC Zurich vs Lugano",
 "pick": "Over 2.5",
 "odds": 1.5,
-"ts": 1796499000.0
+"ts": 1796499000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Sat 20:45",
