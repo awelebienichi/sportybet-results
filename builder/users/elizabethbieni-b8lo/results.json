@@ -67,7 +67,7 @@
 "when": "Sat 05 Dec 10:40",
 "kind": "your chosen markets",
 "odds": 90.9,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:00",
@@ -84,7 +84,10 @@
 "game": "Jong Sparta Rotterdam vs VV Kloetinge",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -252,7 +255,10 @@
 "game": "Jong Sparta Rotterdam vs VV Kloetinge",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -358,14 +364,17 @@
 "when": "Sat 05 Dec 10:38",
 "kind": "football + basketball (10 \u26bd + 0 \ud83c\udfc0)",
 "odds": 20.12,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 15:00",
 "game": "Jong Sparta Rotterdam vs VV Kloetinge",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -467,7 +476,10 @@
 "game": "Jong Sparta Rotterdam vs VV Kloetinge",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -615,7 +627,10 @@
 "game": "Jong Sparta Rotterdam vs VV Kloetinge",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796479200.0
+"ts": 1796479200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
