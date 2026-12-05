@@ -33,7 +33,11 @@ def key(leg):
     ln = spec[6:] if spec.startswith("total=") else None
     ou = {"12": "O", "13": "U"}.get(oid)
     side = "O" if " Over " in f" {leg.get('pick', '')} " else "U" if " Under " in f" {leg.get('pick', '')} " else None
-    simple = {("1", "1"): "S_1X2_1", ("1", "2"): "S_1X2_X", ("1", "3"): "S_1X2_2",
+    simple = _SIMPLE
+    if (mid, oid) in simple: return simple[(mid, oid)]
+    return _key_lines(mid, ln, ou, side)
+
+_SIMPLE = {("1", "1"): "S_1X2_1", ("1", "2"): "S_1X2_X", ("1", "3"): "S_1X2_2",
               ("10", "9"): "S_DC_1X", ("10", "10"): "S_DC_12", ("10", "11"): "S_DC_X2",
               ("29", "74"): "S_GGNG_Y", ("29", "76"): "S_GGNG_N",
               ("60", "1"): "S_1X21T_1", ("60", "2"): "S_1X21T_X", ("60", "3"): "S_1X21T_2",
@@ -42,7 +46,8 @@ def key(leg):
               ("860", "74"): "S_CHANCEMIX_1orGG",
               ("60200", "1"): "S_1X21_11", ("60200", "3"): "S_1X21_21",
               ("105", "2"): "S_1X21ST10MIN_X", ("900069", "2"): "S_1X21ST5MIN_X"}
-    if (mid, oid) in simple: return simple[(mid, oid)]
+
+def _key_lines(mid, ln, ou, side):
     if ln and ou:
         if mid == "18": return f"S_OU@{ln}_{ou}"
         if mid == "68": return f"S_OU1T@{ln}_{ou}"
@@ -109,10 +114,23 @@ def games(lo, hi):
         print(f"bet9ja: {len(out)} games read ({len(E)} listed)", flush=True)
     return [g for g in _GL["list"] if lo <= g["ts"] <= hi]
 
-def event_odds(b9id):
-    """every Bet9ja price of one game {selection key: odds}"""
+def event_full(b9id):
+    """(every Bet9ja price of one game {selection key: odds}, its Sportradar match number)"""
     d = req(f"/PalimpsestAjax/GetEvent?EVENTID={b9id}") or {}
-    return {k: float(v) for k, v in (d.get("O") or {}).items()}
+    return {k: float(v) for k, v in (d.get("O") or {}).items()}, str(d.get("EXTID") or "")
+def event_odds(b9id): return event_full(b9id)[0]
+
+def rev(k):
+    """a Bet9ja selection key back to the builder's market (mid, spec, oid) so live scores can settle it; None if unknown"""
+    for (mid, oid), v in _SIMPLE.items():
+        if v == k: return mid, "", oid
+    m = re.fullmatch(r"(S_OU|S_OU1T|S_OU2T|S_OUCORNERS|S_C1HTOU)@([\d.]+)_([OU])", k)
+    if m: return {"S_OU": "18", "S_OU1T": "68", "S_OU2T": "90", "S_OUCORNERS": "166", "S_C1HTOU": "177"}[m.group(1)], f"total={m.group(2)}", "12" if m.group(3) == "O" else "13"
+    m = re.fullmatch(r"S_HAOU@([\d.]+)_([OU])([HA])", k)
+    if m: return ("19" if m.group(3) == "H" else "20"), f"total={m.group(1)}", "12" if m.group(2) == "O" else "13"
+    m = re.fullmatch(r"S_CORNERS(HOME|AWAY)OU@([\d.]+)_[HA]C([OU])", k)
+    if m: return ("900300" if m.group(1) == "HOME" else "900301"), f"total={m.group(2)}", "12" if m.group(3) == "O" else "13"
+    return None
 
 # ---------- booking ----------
 def book(legs):
@@ -170,11 +188,92 @@ def finish(T, kind, names, note, req_):
     return dict(ok=bool(res), kind=names.get(kind, kind) + " (Bet9ja)", req=req_, tickets=res, note=note,
                 first=min((l["ts"] for r_ in res for l in r_["legs"]), default=None))
 
-NOT_HERE = ("rebuild", "combine", "live", "bball", "bblive", "fbmix", "livemix", "pattern")
+def _leg(p, ext):
+    """a combined leg in the builder's shape: Sportradar match number and builder market when known (live scores and results
+    use them), otherwise marked as Bet9ja-only so nothing is looked up against the wrong match"""
+    m = rev(p["key"]) if ext else None
+    eid = f"sr:match:{ext}" if ext else f"b9:{p['e']['ID']}"
+    mid, spec, oid = m or ("b9", "", p["key"])
+    d = dict(t=P.hm(p["ts"]), game=p["game"], lg=p["lg"], pick=p["pick"], odds=p["odds"], why=f"from {p['src']}", ts=p["ts"], eid=eid, mid=mid, spec=spec, oid=oid)
+    if m: d["k"] = f"{ext}|{mid}|{spec}|{oid}"                         # only settleable legs get a key (scores.py settles by it)
+    return d
+
+def combine(req_):
+    """Bet9ja codes combined into the tickets asked for – same rules as the SportyBet combine (started games out, a game on two
+    codes keeps the first code's pick, legs by kick-off, staggered shares when tickets x legs is more than there are); every leg
+    re-priced from Bet9ja, booked and reloaded"""
+    codes = []
+    for c in re.split(r"[^A-Za-z0-9]+", " ".join(req_.get("codes") or [])):
+        c = c.upper()
+        if len(c) >= 5 and c not in codes: codes.append(c)
+    with ThreadPoolExecutor(4) as ex: L = list(ex.map(lambda c: (req(f"/CouponAjax/GetBookABetCoupon?couponCode={c}") or {}).get("O") or {}, codes))
+    now = time.time(); legs, seen, note, started, clash, bad = [], set(), [], 0, 0, []
+    for code, O in zip(codes, L):
+        if not O: bad.append(code); continue
+        for sid, v in O.items():
+            ts = calendar.timegm(time.strptime(v["STARTDATEUTC"], "%Y-%m-%dT%H:%M:%SZ"))
+            if ts <= now + 60: started += 1; continue
+            if v["E_ID"] in seen: clash += 1; continue
+            seen.add(v["E_ID"])
+            legs.append(dict(e=dict(ID=v["E_ID"], C=v.get("E_C"), DS=v["E_NAME"], GN=v.get("GN"), SG="", STARTDATE=v["STARTDATE"]), key=sid.split("$", 1)[1],
+                             ts=ts, game=v["E_NAME"].replace(" - ", " vs "), lg=v.get("GN") or "", pick=f"{v.get('M_NAME', '')} – {str(v.get('SGN', '')).strip()}" + (f" {sid.split('@', 1)[1].split('_')[0]}" if "@" in sid else ""), src=code))
+    if bad: note.append("Could not load: " + ", ".join(bad) + " (check they are Bet9ja codes).")
+    if started: note.append(f"{started} leg(s) had already started and were left out.")
+    if clash: note.append(f"{clash} game(s) were on more than one code with different picks; the first pick was kept (one game can only be once on a slip).")
+    if not legs: return dict(ok=False, msg=" ".join(note) or "No legs left to combine.")
+    legs.sort(key=lambda p: p["ts"]); n = len(legs)
+    try: L_ = max(0, min(int(req_.get("legs") or 0), 100))
+    except Exception: L_ = 0
+    try: N_ = max(0, min(int(req_.get("tickets") or 0), 20))
+    except Exception: N_ = 0
+    if not L_ and not N_: T = [legs]
+    else:
+        if L_ and L_ > n: note.append(f"Only {n} legs were available, so each ticket has {n} legs instead of {L_}."); L_ = n
+        both = bool(L_ and N_)
+        if not L_: L_ = max(1, -(-n // N_))
+        if not N_: N_ = -(-n // L_)
+        if not both or N_ * L_ <= n:
+            T = [[] for _ in range(N_)]; k = 0
+            for p in legs:
+                while len(T[k % N_]) >= L_: k += 1
+                T[k % N_].append(p); k += 1
+                if all(len(t) >= L_ for t in T): break
+            left = n - sum(len(t) for t in T)
+            if left: note.append(f"{left} leg(s) were not needed for {N_} tickets of {L_} and were left out.")
+        else:
+            T = [[legs[(round(i * n / N_) + j) % n] for j in range(L_)] for i in range(N_)]
+            note.append(f"{N_} tickets × {L_} legs needs {N_ * L_} legs but the codes have {n}, so some games are on more than one ticket.")
+        T = [t for t in T if t]
+    ids = list(dict.fromkeys(p["e"]["ID"] for p in legs))
+    with ThreadPoolExecutor(6) as ex: FULL = dict(zip(ids, ex.map(event_full, ids)))
+    OD = {i: f[0] for i, f in FULL.items()}; EXT = {i: f[1] for i, f in FULL.items()}
+    res, gone = [], 0
+    for t in T:
+        bl, keep = [], []
+        for p in t:
+            od = OD.get(p["e"]["ID"], {}).get(p["key"])
+            if not od: gone += 1; continue
+            bl.append((p["e"], p["key"], od)); keep.append(dict(p, odds=od))
+        if not bl: continue
+        code = book(bl); got = load(code) if code else {}
+        if not code or len(got) != len(bl): note.append("Bet9ja refused one booking."); continue
+        res.append(dict(code=code, book="Bet9ja", odds=round(math.prod(got.values()), 2),
+                        legs=[_leg(p, EXT.get(p["e"]["ID"])) for p in keep]))
+    if gone: note.append(f"{gone} leg(s) left out: Bet9ja no longer offers that pick.")
+    if res: note.insert(0, "Booked on Bet9ja – every leg at Bet9ja's current price; load the code(s) on bet9ja.com or the Bet9ja app.")
+    for r_ in res:
+        ch = 1.0
+        for l in r_["legs"]: ch *= min(.97, 1 / (l["odds"] * 1.05))
+        r_["chance"] = round(ch, 4)
+    return dict(ok=bool(res), kind="combined " + " + ".join(codes) + " (Bet9ja)", req=req_, tickets=res, note=note,
+                first=min((l["ts"] for r_ in res for l in r_["legs"]), default=None))
+
+NOT_HERE = ("rebuild", "live", "bball", "bblive", "fbmix", "livemix", "pattern")
 def build(req_):
     """a normal build on Bet9ja's own games – the builder's list and booking step point at Bet9ja for this one request only"""
+    if req_.get("type") == "combine": return combine(req_)
     if req_.get("type") in NOT_HERE:
-        return dict(ok=False, msg="Bet9ja works with the normal ticket types for now (not rebuild, combine, live, basketball or pattern tickets).")
+        return dict(ok=False, msg="Bet9ja works with the normal ticket types and Combine for now (not rebuild, live, basketball or pattern tickets).")
     G = games(time.time(), time.time() + 7 * 86400)
     if not G: return dict(ok=False, msg="Couldn't read Bet9ja's games just now – try again in a minute.")
     saved = (dict(P._GAMES), P.finish)
