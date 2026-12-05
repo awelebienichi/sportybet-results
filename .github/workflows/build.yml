@@ -25,6 +25,7 @@ jobs:
       - name: Listen and build
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          B9_TOPIC: ${{ secrets.B9_TOPIC }}
           ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
           GH_TOKEN: ${{ github.token }}
           TZ: Africa/Lagos

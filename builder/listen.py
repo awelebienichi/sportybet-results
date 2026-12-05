@@ -31,8 +31,6 @@ def warm():
             print("warm: basketball injuries / ratings / flashscore", bbsources.warm(), flush=True)
             import corners                                                                       # last, and gently (3 at a time): never in the way of a build
             print("warm: corner histories (next 2 days)", corners.warm([g for g in G if g["ts"] < time.time() + 2 * 86400]), flush=True)
-            import bet9ja                                                                        # Bet9ja's own game list (calls Bet9ja only)
-            print("warm: bet9ja games", bet9ja.warm(), flush=True)
             print(f"warm: {len(G)} games, team form ready in {time.time()-t0:.0f}s", flush=True)
         except Exception: traceback.print_exc()
         time.sleep(90 * 60)

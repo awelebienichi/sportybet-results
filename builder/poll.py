@@ -7,6 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import phonebuild
 REQ = os.environ.get("REQ_TOPIC", "sportyreq-8b4fc11513"); OUT = os.environ.get("NTFY_TOPIC", "")
+B9 = os.environ.get("B9_TOPIC", "")      # the owner's Mac listens here for Bet9ja requests (private, a GitHub secret)
 STATE = os.path.join(HERE, "state.json"); BUILDS = os.path.join(HERE, "builds.json")
 LAGOS = dt.timezone(dt.timedelta(hours=1))
 
@@ -55,6 +56,14 @@ def handle(msgs, state):
             continue
         users.remember(uid, req.get("name"))
         if req.get("type") == "hello": continue                                 # first visit: just registers the name
+        if req.get("book") == "bet9ja":
+            # 5 Dec: Bet9ja refuses the cloud (US servers), so Bet9ja tickets are built on the owner's Mac (builder/b9mac.py).
+            # The request has passed every check above; it is only handed to the Mac's private channel – nothing is built here.
+            fwd = {k: v for k, v in req.items() if k not in ("key", "sig", "ts")}
+            if B9 and subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(fwd), f"https://ntfy.sh/{B9}"], capture_output=True).returncode == 0:
+                print("bet9ja request passed to the Mac", uid, flush=True)
+            else: say("Bet9ja not available", "Bet9ja tickets are built on the owner's Mac and it isn't set up right now – use SportyBet.", "default", "warning")
+            continue
         if req.get("type") == "reset_results":                                  # "Reset" on Results: this person's results start again from now
             import results; results.reset(uid); continue
         if req.get("type") == "clear_builds":                                   # "Clear" on Recent tickets: empty this person's list
@@ -80,10 +89,7 @@ def handle(msgs, state):
             last = next((b for b in builds if b.get("ok") and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")), None)
             phonebuild.AVOID["eids"] = {l.get("eid") for t in ((last or {}).get("tickets") or []) for l in t.get("legs") or []
                                         if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
-        try:
-            if req.get("book") == "bet9ja":                                     # Bet9ja's own games, booked on Bet9ja (bet9ja.py); nothing else changes
-                import bet9ja; res = bet9ja.build(req)
-            else: res = phonebuild.main(req)
+        try: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
         when = dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M")
