@@ -1,1036 +1,316 @@
 [
 {
-"when": "Thu 03 Dec 22:49",
-"at": 1796334555,
+"when": "Sat 05 Dec 10:09",
+"at": 1796461751,
 "req": {
 "u": "elizabethbieni-b8lo",
 "name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"o25",
-"h2"
-],
+"type": "o15",
 "legs": 20,
 "tickets": 1,
 "days": [
-"2026-12-04",
 "2026-12-05",
-"2026-12-06"
+"2026-12-06",
+"2026-12-07"
 ],
 "strict": "normal",
 "from": "00:00",
-"to": "19:00",
-"rid": "mx82wa5qvcrs"
+"to": "23:59",
+"rid": "mxa66q3mvmko"
 },
 "ok": true,
-"kind": "your chosen markets",
+"kind": "Over 1.5",
 "note": [
-"Chance all 20 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+"Chance all 20 legs win: about 4% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
 ],
 "tickets": [
 {
-"code": "V3Q8JD",
-"odds": 64.96,
+"code": "XPMR5S",
+"odds": 8.54,
 "legs": [
 {
-"t": "Fri 15:20",
-"game": "Al-Nasr SC vs Al-Sulaibikhat SC",
-"lg": "Kuwait - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796394000.0,
-"eid": "sr:match:75953968",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75953968|90|total=0.5|12"
-},
-{
-"t": "Fri 19:00",
-"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
-"lg": "Germany - 3. Liga",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796407200.0,
-"eid": "sr:match:72680328",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72680328|90|total=0.5|12"
-},
-{
-"t": "Fri 19:00",
-"game": "Molde vs Viking FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, footybets 92%, season: 4.1 goals a game",
-"ts": 1796407200.0,
-"eid": "sr:match:67015504",
+"t": "Sat 13:30",
+"game": "Chelsea vs Liverpool",
+"lg": "England - Premier League",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 88% of 8 meetings, league avg 3.1 goals; Flashscore home/away form 95%, Vitibet tip 1-2, season: 3.1 goals a game",
+"ts": 1796473800.0,
+"eid": "sr:match:72221462",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "67015504|18|total=2.5|12"
-},
-{
-"t": "Sat 06:00",
-"game": "Ventforet Kofu vs Sagan Tosu",
-"lg": "Japan - J2 League",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796446800.0,
-"eid": "sr:match:72151436",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72151436|90|total=0.5|12"
-},
-{
-"t": "Sat 07:00",
-"game": "Cerezo Osaka vs Mito Hollyhock",
-"lg": "Japan - J1 League",
-"pick": "2nd half Over 0.5",
-"odds": 1.22,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796450400.0,
-"eid": "sr:match:72149948",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72149948|90|total=0.5|12"
-},
-{
-"t": "Sat 15:00",
-"game": "Jong Sparta Rotterdam vs VV Kloetinge",
-"lg": "Netherlands - Tweede Divisie",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 95%, Vitibet tip 3-2, season: 4.6 goals a game",
-"ts": 1796479200.0,
-"eid": "sr:match:72594712",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72594712|18|total=2.5|12"
+"k": "72221462|18|total=1.5|12"
 },
 {
 "t": "Sat 15:00",
 "game": "Jong Almere City FC vs GVVV Veenendaal",
 "lg": "Netherlands - Tweede Divisie",
-"pick": "Over 2.5",
-"odds": 1.37,
-"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, season: 4.1 goals a game",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.9 goals; Flashscore home/away form 100%, Vitibet tip 2-1, season: 4.1 goals a game",
 "ts": 1796479200.0,
 "eid": "sr:match:72594722",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "72594722|18|total=2.5|12"
+"k": "72594722|18|total=1.5|12"
+},
+{
+"t": "Sat 15:20",
+"game": "Al Shabab Kuwait vs Kuwait SC",
+"lg": "Kuwait - Premier League",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 75%, Vitibet tip 1-3, season: 3.9 goals a game",
+"ts": 1796480400.0,
+"eid": "sr:match:75953972",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "75953972|18|total=1.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Augsburg vs Cologne",
+"lg": "Germany - Bundesliga",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "TOP TIER: Over 1.5 in 100% / 80% of the teams' last 10, 100% of 8 meetings, league avg 3.4 goals; Flashscore home/away form 95%, footybets 90%, Vitibet tip 2-1, season: 3.6 goals a game",
+"ts": 1796481000.0,
+"eid": "sr:match:72513356",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72513356|18|total=1.5|12"
 },
 {
 "t": "Sat 15:30",
 "game": "RB Leipzig vs Mainz",
 "lg": "Germany - Bundesliga",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 75% of 8 meetings, league avg 3.4 goals; Flashscore home/away form 90%, Vitibet tip 2-1, season: 4.3 goals a game",
 "ts": 1796481000.0,
 "eid": "sr:match:72513348",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72513348|90|total=0.5|12"
-},
-{
-"t": "Sat 15:30",
-"game": "Unia Skierniewice vs LKS Lodz",
-"lg": "Poland - 1. Liga",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796481000.0,
-"eid": "sr:match:72230920",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72230920|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Man Utd vs Coventry City",
-"lg": "England - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796482800.0,
-"eid": "sr:match:72221468",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72221468|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Port Vale vs Leyton Orient London",
-"lg": "England - FA Cup",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796482800.0,
-"eid": "sr:match:76511432",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76511432|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Quorn FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "stats rate 90% from both teams' last 10; season: 4.0 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:73018772",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "73018772|18|total=2.5|12"
+"k": "72513348|18|total=1.5|12"
 },
 {
 "t": "Sat 16:00",
-"game": "Workington AFC vs Avro FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 65%",
+"game": "Ross County FC vs East Fife FC",
+"lg": "Scotland - League 1",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 4 meetings, league avg 3.6 goals; Flashscore home/away form 90%, Vitibet tip 3-1, season: 3.1 goals a game",
 "ts": 1796482800.0,
-"eid": "sr:match:73018780",
+"eid": "sr:match:72204004",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "73018780|18|total=2.5|12"
+"k": "72204004|18|total=1.5|12"
 },
 {
-"t": "Sun 06:00",
-"game": "Renofa Yamaguchi vs Roasso Kumamoto",
-"lg": "Japan - J3 League",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796533200.0,
-"eid": "sr:match:72152276",
-"mid": "90",
-"spec": "total=0.5",
+"t": "Sat 18:00",
+"game": "FC Thun vs FC Luzern",
+"lg": "Switzerland - Super League",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 88% of 8 meetings, league avg 4.2 goals; Flashscore home/away form 80%, Vitibet tip 2-1, season: 4.2 goals a game, CompactStats 92% (bookmaker 91%)",
+"ts": 1796490000.0,
+"eid": "sr:match:74379788",
+"mid": "18",
+"spec": "total=1.5",
 "oid": "12",
-"k": "72152276|90|total=0.5|12"
+"k": "74379788|18|total=1.5|12"
 },
 {
-"t": "Sun 12:00",
-"game": "Shanghai Port FC vs Yunnan Yukun",
-"lg": "China - FA Cup",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "stats rate 82% from both teams' last 10 and 4 meetings",
-"ts": 1796554800.0,
-"eid": "sr:match:77006966",
+"t": "Sat 18:00",
+"game": "Frosinone vs Inter",
+"lg": "Italy - Serie A",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 83% of 6 meetings, league avg 3.2 goals; Flashscore home/away form 90%, Vitibet tip 1-2, season: 3.9 goals a game",
+"ts": 1796490000.0,
+"eid": "sr:match:71945450",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "77006966|18|total=2.5|12"
+"k": "71945450|18|total=1.5|12"
+},
+{
+"t": "Sat 19:30",
+"game": "SK Rapid vs LASK Linz",
+"lg": "Austria - Bundesliga",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.7 goals; Flashscore home/away form 85%, Vitibet tip 2-1, season: 3.8 goals a game",
+"ts": 1796495400.0,
+"eid": "sr:match:72345606",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72345606|18|total=1.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "Alkmaar vs PSV Eindhoven",
+"lg": "Netherlands - Eredivisie",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 100% of 8 meetings, league avg 4.1 goals; Flashscore home/away form 85%, Vitibet tip 1-2, season: 4.0 goals a game",
+"ts": 1796497200.0,
+"eid": "sr:match:72041288",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72041288|18|total=1.5|12"
 },
 {
 "t": "Sun 12:15",
 "game": "SC Heerenveen vs SC Cambuur",
 "lg": "Netherlands - Eredivisie",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 88% of 8 meetings, league avg 4.1 goals; Flashscore home/away form 75%, Vitibet tip 2-1, season: 3.9 goals a game",
 "ts": 1796555700.0,
 "eid": "sr:match:72041294",
-"mid": "90",
-"spec": "total=0.5",
+"mid": "18",
+"spec": "total=1.5",
 "oid": "12",
-"k": "72041294|90|total=0.5|12"
+"k": "72041294|18|total=1.5|12"
+},
+{
+"t": "Sun 13:30",
+"game": "Wolfsburg vs 1. FC Magdeburg",
+"lg": "Germany - 2. Bundesliga",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 80% of 5 meetings, league avg 3.1 goals; Flashscore home/away form 75%, Vitibet tip 2-1, season: 3.5 goals a game",
+"ts": 1796560200.0,
+"eid": "sr:match:72514014",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72514014|18|total=1.5|12"
 },
 {
 "t": "Sun 14:30",
 "game": "Sarpsborg 08 vs SK Brann",
 "lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.8 goals; Flashscore home/away form 85%, season: 3.2 goals a game",
 "ts": 1796563800.0,
 "eid": "sr:match:67015506",
-"mid": "90",
-"spec": "total=0.5",
+"mid": "18",
+"spec": "total=1.5",
 "oid": "12",
-"k": "67015506|90|total=0.5|12"
+"k": "67015506|18|total=1.5|12"
+},
+{
+"t": "Sun 14:30",
+"game": "Ajax vs FC Utrecht",
+"lg": "Netherlands - Eredivisie",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 100% of 8 meetings, league avg 4.1 goals; Flashscore home/away form 90%, footybets 99%, Vitibet tip 2-1, season: 4.2 goals a game",
+"ts": 1796563800.0,
+"eid": "sr:match:72041286",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72041286|18|total=1.5|12"
 },
 {
 "t": "Sun 15:00",
 "game": "Lazio vs Atalanta",
 "lg": "Italy - Serie A",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 75% of 8 meetings, league avg 3.2 goals; Flashscore home/away form 85%, footybets 99%, Vitibet tip 2-1, season: 3.4 goals a game",
 "ts": 1796565600.0,
 "eid": "sr:match:71945456",
-"mid": "90",
-"spec": "total=0.5",
+"mid": "18",
+"spec": "total=1.5",
 "oid": "12",
-"k": "71945456|90|total=0.5|12"
+"k": "71945456|18|total=1.5|12"
 },
 {
 "t": "Sun 16:00",
 "game": "FC Victoria Rosport vs Atert Bissen",
 "lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "stats rate 90% from both teams' last 10; Vitibet tip 1-3, season: 4.2 goals a game",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 4.2 goals; Flashscore home/away form 95%, Vitibet tip 1-3, season: 4.2 goals a game",
 "ts": 1796569200.0,
 "eid": "sr:match:72963890",
 "mid": "18",
-"spec": "total=2.5",
+"spec": "total=1.5",
 "oid": "12",
-"k": "72963890|18|total=2.5|12"
+"k": "72963890|18|total=1.5|12"
 },
 {
-"t": "Sun 16:15",
-"game": "Crewe Alexandra vs Plymouth Argyle",
-"lg": "England - FA Cup",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796570100.0,
-"eid": "sr:match:76511420",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76511420|90|total=0.5|12"
-}
-],
-"chance": 0.0058
-}
-]
-},
-{
-"when": "Thu 03 Dec 22:13",
-"at": 1796332401,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "19:00",
-"markets": [
-"o25"
-],
-"rid": "mx81wdjo4q82"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 4 games passed the checks (Fri 04, Sat 05, Sun 06, 00:00\u201319:00, 1025 games on SportyBet), so this ticket has 4 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 4 legs win: about 22%."
-],
-"tickets": [
-{
-"code": "QD6E4F",
-"odds": 3.77,
-"legs": [
-{
-"t": "Sat 16:00",
-"game": "Quorn FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "stats rate 90% from both teams' last 10; season: 4.0 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:73018772",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73018772|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Southend United vs Harrogate Town",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 75%, season: 3.7 goals a game, CompactStats 64% (bookmaker 62%)",
-"ts": 1796482800.0,
-"eid": "sr:match:72740898",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740898|18|total=2.5|12"
-},
-{
-"t": "Sun 08:00",
-"game": "Shanghai Port FC vs Yunnan Yukun",
-"lg": "China - FA Cup",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "stats rate 82% from both teams' last 10 and 4 meetings",
-"ts": 1796540400.0,
-"eid": "sr:match:77006966",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77006966|18|total=2.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Sebat Genclik Spor vs Hatayspor Antakya",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "stats rate 80% from both teams' last 10",
-"ts": 1796551200.0,
-"eid": "sr:match:72837384",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837384|18|total=2.5|12"
-}
-],
-"chance": 0.2181
-}
-]
-},
-{
-"when": "Thu 03 Dec 22:12",
-"at": 1796332370,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"o25",
-"h2"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "19:00",
-"rid": "mx81w404a0ee"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 9 games passed the checks (Fri 04, Sat 05, Sun 06, 00:00\u201319:00, 1025 games on SportyBet), so this ticket has 9 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 9 legs win: about 10%."
-],
-"tickets": [
-{
-"code": "QG8EW7",
-"odds": 6.32,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
-"lg": "Germany - 3. Liga",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796407200.0,
-"eid": "sr:match:72680328",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72680328|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Aston Villa vs Crystal Palace",
-"lg": "England - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796482800.0,
-"eid": "sr:match:72221456",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72221456|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Quorn FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "stats rate 90% from both teams' last 10; season: 4.0 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:73018772",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73018772|18|total=2.5|12"
-},
-{
-"t": "Sun 08:00",
-"game": "Shanghai Port FC vs Yunnan Yukun",
-"lg": "China - FA Cup",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "stats rate 82% from both teams' last 10 and 4 meetings",
-"ts": 1796540400.0,
-"eid": "sr:match:77006966",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77006966|18|total=2.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Sebat Genclik Spor vs Hatayspor Antakya",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "stats rate 80% from both teams' last 10",
-"ts": 1796551200.0,
-"eid": "sr:match:72837384",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837384|18|total=2.5|12"
-},
-{
-"t": "Sun 12:15",
-"game": "SC Heerenveen vs SC Cambuur",
-"lg": "Netherlands - Eredivisie",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796555700.0,
-"eid": "sr:match:72041294",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041294|90|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Sarpsborg 08 vs SK Brann",
-"lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796563800.0,
-"eid": "sr:match:67015506",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015506|90|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Sturm Graz vs FK Austria Wien",
-"lg": "Austria - Bundesliga",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796572800.0,
-"eid": "sr:match:72345604",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72345604|90|total=0.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "Tottenham vs Arsenal",
-"lg": "England - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796574600.0,
-"eid": "sr:match:72221474",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72221474|90|total=0.5|12"
-}
-],
-"chance": 0.102
-}
-]
-},
-{
-"when": "Thu 03 Dec 22:07",
-"at": 1796332038,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"h2",
-"xg1"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "19:00",
-"rid": "mx81dui3ojvg"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 4 games passed the checks (Fri 04, Sat 05, Sun 06, 00:00\u201319:00, 1025 games on SportyBet), so this ticket has 4 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 4 legs win: about 40%."
-],
-"tickets": [
-{
-"code": "UAKVN1",
-"odds": 2.06,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
-"lg": "Germany - 3. Liga",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796407200.0,
-"eid": "sr:match:72680328",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72680328|90|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Aston Villa vs Crystal Palace",
-"lg": "England - Premier League",
-"pick": "1st half excluded goals: 2",
-"odds": 1.26,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796482800.0,
-"eid": "sr:match:72221456",
-"mid": "810002",
-"spec": "",
-"oid": "2",
-"k": "72221456|810002||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Sarpsborg 08 vs SK Brann",
-"lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796563800.0,
-"eid": "sr:match:67015506",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015506|90|total=0.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "Tottenham vs Arsenal",
-"lg": "England - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796574600.0,
-"eid": "sr:match:72221474",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72221474|90|total=0.5|12"
-}
-],
-"chance": 0.3986
-}
-]
-},
-{
-"when": "Thu 03 Dec 22:06",
-"at": 1796332005,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04",
-"2026-12-05",
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "19:00",
-"markets": [
-"gb25"
-],
-"rid": "mx81dphu9qyi"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 5 games passed the checks (Fri 04, Sat 05, Sun 06, 00:00\u201319:00, 1025 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 44%."
-],
-"tickets": [
-{
-"code": "RVCDRX",
-"odds": 1.77,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "MSV Duisburg vs SV Waldhof Mannheim 07",
-"lg": "Germany - 3. Liga",
-"pick": "Goal bounds 2-5+",
-"odds": 1.17,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, Vitibet tip 2-1, CompactStats 87% (bookmaker 84%)",
-"ts": 1796407200.0,
-"eid": "sr:match:72680328",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72680328|450001||25"
-},
-{
-"t": "Sat 15:00",
-"game": "Guilsfield FC vs CPD Y Rhyl 1879",
-"lg": "Wales - Cymru Championship, North",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"why": "stats rate 86% from both teams' last 10 and 8 meetings",
-"ts": 1796479200.0,
-"eid": "sr:match:72546746",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72546746|450001||25"
-},
-{
-"t": "Sat 16:00",
-"game": "Quorn FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1796482800.0,
-"eid": "sr:match:73018772",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73018772|450001||25"
-},
-{
-"t": "Sun 11:00",
-"game": "Sebat Genclik Spor vs Hatayspor Antakya",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796551200.0,
-"eid": "sr:match:72837384",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72837384|450001||25"
-},
-{
-"t": "Sun 14:30",
-"game": "Sarpsborg 08 vs SK Brann",
-"lg": "Norway - Eliteserien",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings",
-"ts": 1796563800.0,
-"eid": "sr:match:67015506",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "67015506|450001||25"
-}
-],
-"chance": 0.4414
-}
-]
-},
-{
-"when": "Thu 03 Dec 21:45",
-"at": 1796330734,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"h2",
-"xg1"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "16:00",
-"rid": "mx80qjezrzua"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 3 games passed the checks (Fri 04, 00:00\u201316:00, 120 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 3 legs win: about 62%."
-],
-"tickets": [
-{
-"code": "RP8BWK",
-"odds": 1.39,
-"legs": [
-{
-"t": "Fri 04:00",
-"game": "CF Monterrey vs CD Guadalajara",
-"lg": "Mexico - Liga MX",
-"pick": "1st half excluded goals: 3+",
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"lg": "Luxembourg - Division Nationale",
+"pick": "Over 1.5",
 "odds": 1.07,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796353200.0,
-"eid": "sr:match:77357948",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "77357948|810002||3"
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 8 meetings, league avg 4.2 goals; Flashscore home/away form 90%, Vitibet tip 3-1, season: 4.3 goals a game",
+"ts": 1796569200.0,
+"eid": "sr:match:72963900",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72963900|18|total=1.5|12"
 },
 {
-"t": "Fri 12:00",
-"game": "Cong an TP Ho Chi Minh vs Nam Dinh FC",
-"lg": "Vietnam - V-League 1",
-"pick": "1st half excluded goals: 2",
-"odds": 1.2,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1796382000.0,
-"eid": "sr:match:74090534",
-"mid": "810002",
-"spec": "",
-"oid": "2",
-"k": "74090534|810002||2"
+"t": "Sun 16:00",
+"game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
+"lg": "Luxembourg - Division Nationale",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, league avg 4.2 goals; Flashscore home/away form 90%, season: 3.9 goals a game",
+"ts": 1796569200.0,
+"eid": "sr:match:72963886",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72963886|18|total=1.5|12"
 },
 {
-"t": "Fri 14:15",
-"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
-"lg": "Bulgaria - Vtora Liga",
-"pick": "1st half excluded goals: 3+",
-"odds": 1.08,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings",
-"ts": 1796390100.0,
-"eid": "sr:match:72466682",
-"mid": "810002",
-"spec": "",
-"oid": "3",
-"k": "72466682|810002||3"
+"t": "Sun 22:00",
+"game": "Cobresal vs Colo-Colo",
+"lg": "Chile - Primera Division",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 8 meetings, league avg 2.7 goals; Flashscore home/away form 75%, Vitibet tip 1-2, season: 3.3 goals a game",
+"ts": 1796590800.0,
+"eid": "sr:match:67682140",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67682140|18|total=1.5|12"
+},
+{
+"t": "Mon 17:00",
+"game": "Al Wasl FC vs Al-Ittihad Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, league avg 3.0 goals",
+"ts": 1796659200.0,
+"eid": "sr:match:73836116",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73836116|18|total=1.5|12"
 }
 ],
-"chance": 0.6229
-}
-]
-},
-{
-"when": "Thu 03 Dec 21:45",
-"at": 1796330719,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "16:00",
-"markets": [
-"gb25"
-],
-"rid": "mx80qhhcog4i"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 3 games passed the checks (Fri 04, 00:00\u201316:00, 120 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 3 legs win: about 46%."
-],
-"tickets": [
-{
-"code": "W35JYN",
-"odds": 1.88,
-"legs": [
-{
-"t": "Fri 09:30",
-"game": "Preston Lions FC vs Sydney United 58 FC",
-"lg": "Australia - Australian Championship",
-"pick": "Goal bounds 2-5+",
-"odds": 1.23,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 80%",
-"ts": 1796373000.0,
-"eid": "sr:match:77321690",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77321690|450001||25"
-},
-{
-"t": "Fri 13:55",
-"game": "Al-Khaleej Club vs Al-Ittihad Club",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.16,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, footybets 99%, Vitibet tip 1-2",
-"ts": 1796388900.0,
-"eid": "sr:match:76638882",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "76638882|450001||25"
-},
-{
-"t": "Fri 14:15",
-"game": "PFK Beroe Stara Zagora vs PFC Chernomorets Burgas",
-"lg": "Bulgaria - Vtora Liga",
-"pick": "Goal bounds 2-5+",
-"odds": 1.32,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
-"ts": 1796390100.0,
-"eid": "sr:match:72466682",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72466682|450001||25"
-}
-],
-"chance": 0.4587
+"chance": 0.0445
 }
 ]
-},
-{
-"when": "Thu 03 Dec 21:36",
-"at": 1796330216,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"h2",
-"xg1"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "06:00",
-"rid": "mx80bh3zuwf5"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Fri 04, 00:00\u201306:00) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Thu 03 Dec 20:59",
-"at": 1796327973,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "06:00",
-"markets": [
-"gb25"
-],
-"rid": "mx7z9wo3187p"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Fri 04, 00:00\u201306:00) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Thu 03 Dec 20:59",
-"at": 1796327958,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"h2",
-"xg1"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "06:00",
-"rid": "mx7z8zcc456c"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Fri 04, 00:00\u201306:00) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Thu 03 Dec 20:59",
-"at": 1796327950,
-"req": {
-"u": "elizabethbieni-b8lo",
-"name": "Elizabeth Bienichi",
-"type": "markets",
-"markets": [
-"h2",
-"m5x",
-"m10x",
-"xg1"
-],
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "06:00",
-"rid": "mx7z3t0puzcl"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Fri 04, 00:00\u201306:00) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
