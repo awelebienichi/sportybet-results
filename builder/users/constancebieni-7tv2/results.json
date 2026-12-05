@@ -158,7 +158,7 @@
 "odds": 1.3,
 "ts": 1796486400.0,
 "r": "W",
-"sc": "2-2",
+"sc": "2-3",
 "ht": "0-2"
 },
 {
@@ -355,7 +355,7 @@
 "odds": 1.09,
 "ts": 1796490000.0,
 "r": "W",
-"sc": "0-2",
+"sc": "0-3",
 "ht": ""
 },
 {
@@ -3362,7 +3362,10 @@
 "game": "Vaalerenga IF vs Rosenborg BK",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.31,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "W",
+"sc": "0-3",
+"ht": ""
 },
 {
 "t": "Sat 18:00",
@@ -3478,7 +3481,7 @@
 "when": "Mon 30 Nov 10:09",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 3.86,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Mon 14:00",
@@ -3525,7 +3528,10 @@
 "game": "Vaalerenga IF vs Rosenborg BK",
 "pick": "Over 2.5",
 "odds": 1.31,
-"ts": 1796490000.0
+"ts": 1796490000.0,
+"r": "W",
+"sc": "0-3",
+"ht": ""
 }
 ]
 },
