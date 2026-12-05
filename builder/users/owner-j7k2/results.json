@@ -2,6 +2,37 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "63SVTGN",
+"at": 1796463493,
+"when": "Sat 05 Dec 10:38",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
+"odds": 1.47,
+"status": "open",
+"legs": [
+{
+"t": "Sat 11:00",
+"game": "Adana Demirspor vs Corluspor 1947",
+"pick": "Over 2.5",
+"odds": 1.14,
+"ts": 1796464800
+},
+{
+"t": "Sat 16:00",
+"game": "Aalesunds vs Bodoe/Glimt",
+"pick": "Over 2.5",
+"odds": 1.14,
+"ts": 1796482800
+},
+{
+"t": "Sat 18:30",
+"game": "England vs Ukraine",
+"pick": "Over 2.5",
+"odds": 1.13,
+"ts": 1796491800
+}
+]
+},
+{
 "code": "63SVD6S",
 "at": 1796463298,
 "when": "Sat 05 Dec 10:34",
@@ -1272,7 +1303,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -1878,7 +1909,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -2027,7 +2058,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -2369,7 +2400,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -3595,7 +3626,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -4071,7 +4102,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -4701,7 +4732,7 @@
 "odds": 1.43,
 "ts": 1796461200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -79102,86 +79133,6 @@
 "t": "Sun 18:00",
 "game": "Roma vs Monza",
 "pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.34,
-"ts": 1795971600.0
-}
-]
-},
-{
-"code": "V272Z9",
-"at": 1795786863,
-"when": "Fri 27 Nov 14:41",
-"kind": "goal-fest teams (season data)",
-"odds": 21.94,
-"status": "open",
-"legs": [
-{
-"t": "Sun 08:00",
-"game": "Kowloon City vs Eastern District",
-"pick": "Over 2.5",
-"odds": 1.52,
-"ts": 1795935600.0
-},
-{
-"t": "Sun 12:00",
-"game": "JKS 1909 Jaroslaw vs KS Wisloka Debica",
-"pick": "Over 2.5",
-"odds": 1.49,
-"ts": 1795950000.0
-},
-{
-"t": "Sun 12:15",
-"game": "FC Volendam vs FC Eindhoven",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795950900.0
-},
-{
-"t": "Sun 12:30",
-"game": "Young Lions FC vs Lion City Sailors FC",
-"pick": "Over 2.5",
-"odds": 1.13,
-"ts": 1795951800.0
-},
-{
-"t": "Sun 16:00",
-"game": "US Rumelange vs Un Kaerjeng 97",
-"pick": "Over 2.5",
-"odds": 1.28,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "Residence Walferdange vs RFC Union Luxembourg",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "Atert Bissen vs FC Differdange 03",
-"pick": "Over 2.5",
-"odds": 1.54,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 17:00",
-"game": "SK Brann vs Kristiansund BK",
-"pick": "Over 2.5",
-"odds": 1.36,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Augsburg",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795969800.0
-},
-{
-"t": "Sun 18:00",
-"game": "Roma vs Monza",
-"pick": "Over 2.5",
 "odds": 1.34,
 "ts": 1795971600.0
 }
