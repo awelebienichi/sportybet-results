@@ -1,5 +1,183 @@
 [
 {
+"when": "Sat 05 Dec 20:23",
+"at": 1796498625,
+"req": {
+"u": "collinsobi-tdaf",
+"name": "Collins Obi",
+"type": "o35all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 10,
+"per_day_map": {
+"2026-12-06": 10
+},
+"rid": "mxaslbddhcut"
+},
+"ok": true,
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"note": [
+"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Games per day as you set them across all 1 ticket(s): Sun 10/10.",
+"Chance all 10 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "JZN1K2",
+"odds": 140.7,
+"legs": [
+{
+"t": "Sun 05:00",
+"game": "V-Varen Nagasaki U21 vs Tokyo Verdy U21",
+"lg": "Japan - U21 J League",
+"pick": "Over 3.5",
+"odds": 1.67,
+"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10)",
+"ts": 1796529600.0,
+"eid": "sr:match:74459158",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "74459158|18|total=3.5|12"
+},
+{
+"t": "Sun 06:30",
+"game": "Resources Capital FC vs Yuen Long FC",
+"lg": "Hong Kong, China - 1. Division",
+"pick": "Over 3.5",
+"odds": 1.66,
+"why": "Over 3.5 lowest prices; expected goals 4.9 (each team's scoring v the other's conceding, last 10); season: 5.0 goals a game",
+"ts": 1796535000.0,
+"eid": "sr:match:77068360",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "77068360|18|total=3.5|12"
+},
+{
+"t": "Sun 13:15",
+"game": "Johor Darul Tazim FC vs Kuala Lumpur City FC",
+"lg": "Malaysia - Super League",
+"pick": "Over 3.5",
+"odds": 1.32,
+"why": "Over 3.5 lowest prices; expected goals 2.9 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%, Vitibet tip 5-1",
+"ts": 1796559300.0,
+"eid": "sr:match:73062458",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "73062458|18|total=3.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "VV Gemert vs EVV Echt",
+"lg": "Netherlands - Derde Divisie",
+"pick": "Over 3.5",
+"odds": 1.75,
+"why": "Over 3.5 lowest prices; expected goals 3.0 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
+"ts": 1796562000.0,
+"eid": "sr:match:72596288",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72596288|18|total=3.5|12"
+},
+{
+"t": "Sun 14:30",
+"game": "VV Goes vs SV Togb",
+"lg": "Netherlands - Derde Divisie",
+"pick": "Over 3.5",
+"odds": 1.58,
+"why": "Over 3.5 lowest prices; expected goals 4.7 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
+"ts": 1796563800.0,
+"eid": "sr:match:72596290",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72596290|18|total=3.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "FC Victoria Rosport vs Atert Bissen",
+"lg": "Luxembourg - Division Nationale",
+"pick": "Over 3.5",
+"odds": 1.73,
+"why": "Over 3.5 lowest prices; expected goals 4.4 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
+"ts": 1796569200.0,
+"eid": "sr:match:72963890",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72963890|18|total=3.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"lg": "Luxembourg - Division Nationale",
+"pick": "Over 3.5",
+"odds": 1.73,
+"why": "Over 3.5 lowest prices; expected goals 4.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 70%",
+"ts": 1796569200.0,
+"eid": "sr:match:72963900",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72963900|18|total=3.5|12"
+},
+{
+"t": "Sun 16:45",
+"game": "NAC Breda vs FC Volendam",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 3.5",
+"odds": 1.76,
+"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, footybets 82%",
+"ts": 1796571900.0,
+"eid": "sr:match:72044886",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72044886|18|total=3.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"lg": "Norway - Eliteserien",
+"pick": "Over 3.5",
+"odds": 1.76,
+"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
+"ts": 1796572800.0,
+"eid": "sr:match:77318020",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "77318020|18|total=3.5|12"
+},
+{
+"t": "Sun 21:00",
+"game": "Always Ready vs GV Club Deportivo San Jose de Oruro",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 3.5",
+"odds": 1.5,
+"why": "Over 3.5 lowest prices; expected goals 3.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%, Vitibet tip 4-1",
+"ts": 1796587200.0,
+"eid": "sr:match:77225178",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "77225178|18|total=3.5|12"
+}
+],
+"chance": 0.0044
+}
+]
+},
+{
 "when": "Sat 05 Dec 19:51",
 "at": 1796496661,
 "req": {
