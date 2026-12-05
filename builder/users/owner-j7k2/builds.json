@@ -1,5 +1,80 @@
 [
 {
+"when": "Sat 05 Dec 07:21",
+"at": 1796451705,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-05"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxa0y3xujkdp"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"Only 3 games passed the checks (Sat 05, 591 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 34%."
+],
+"tickets": [
+{
+"code": "XXL50Y",
+"odds": 2.54,
+"legs": [
+{
+"t": "Sat 15:00",
+"game": "Jong Sparta Rotterdam vs VV Kloetinge",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "goal-fest teams; season: 4.7 and 4.5 goals a game (15/15 games); last 10 rate 85%; Flashscore home/away form 95%, Vitibet tip 3-2, season: 4.6 goals a game",
+"ts": 1796479200.0,
+"eid": "sr:match:72594712",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594712|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Pontardawe Town FC vs Trethomas Bluebirds",
+"lg": "Wales - Cymru Championship South",
+"pick": "Over 2.5",
+"odds": 1.37,
+"why": "goal-fest teams; season: 3.5 and 4.0 goals a game (13/15 games); last 10 rate 85%; Flashscore home/away form 70%, season: 3.8 goals a game",
+"ts": 1796479200.0,
+"eid": "sr:match:72546212",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72546212|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Freiburg vs Hoffenheim",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "goal-fest teams; season: 3.2 and 3.5 goals a game (11/11 games); last 10 rate 70%; Flashscore home/away form 75%, footybets 94%, CompactStats 67% (bookmaker 63%)",
+"ts": 1796481000.0,
+"eid": "sr:match:72513352",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513352|18|total=2.5|12"
+}
+],
+"chance": 0.34
+}
+]
+},
+{
 "when": "Sat 05 Dec 07:18",
 "at": 1796451493,
 "req": {
@@ -20406,141 +20481,6 @@
 }
 ],
 "chance": 0.0005
-}
-]
-},
-{
-"when": "Fri 04 Dec 05:19",
-"at": 1796357954,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"book": "msport",
-"rid": "mx8gvy0wwt7w"
-},
-"ok": true,
-"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest) (MSport)",
-"note": [
-"Booked on MSport \u2013 load the code(s) on msport.com or the MSport app.",
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 7 games passed the checks (Fri 04, 222 games on SportyBet), so this ticket has 7 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 7 legs win: about 2%."
-],
-"tickets": [
-{
-"code": "B2B1NGX",
-"book": "MSport",
-"odds": 34.13,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "Molde vs Viking FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 3.5",
-"odds": 1.53,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 4.2 and 3.9 goals a game (28/28 games); last 10 rate 85%; Flashscore home/away form 60%, footybets 93%",
-"ts": 1796407200.0,
-"eid": "sr:match:67015504",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "67015504|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Norwich City U21 vs Reading U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.61,
-"why": "Over 3.5 lowest prices; expected goals 4.1 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685058",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685058|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Charlton Athletic U21 vs Stoke City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.68,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 3.8 and 3.0 goals a game (5/5 games); last 10 rate 70%; Flashscore home/away form 75%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685112",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685112|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Leicester City U21 vs Cardiff City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.69,
-"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
-"ts": 1796410800.0,
-"eid": "sr:match:73684686",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73684686|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 3.5",
-"odds": 1.54,
-"why": "Over 3.5 lowest prices; expected goals 3.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, footybets 85%, Vitibet tip 4-1",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72513346|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Hzvv Hoogeveen vs VV Eemdijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 3.5",
-"odds": 1.78,
-"why": "Over 3.5 lowest prices; expected goals 4.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 80%",
-"ts": 1796412600.0,
-"eid": "sr:match:72595612",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72595612|18|total=3.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Caerau Ely FC vs Carmarthen Town",
-"lg": "Wales - Cymru Championship South",
-"pick": "Over 3.5",
-"odds": 1.78,
-"why": "Over 3.5 lowest prices; expected goals 3.6 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
-"ts": 1796413500.0,
-"eid": "sr:match:72546202",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72546202|18|total=3.5|12"
-}
-],
-"chance": 0.0208
 }
 ]
 }
