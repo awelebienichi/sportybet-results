@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "GZR6GV",
+"at": 1796561121,
+"when": "Sun 06 Dec 13:45",
+"kind": "your chosen markets",
+"odds": 12994.45,
+"status": "open",
+"legs": [
+{
+"t": "Sun 14:00",
+"game": "Chitipa United vs Red Lions",
+"pick": "Half-time draw",
+"odds": 1.79,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:00",
+"game": "PAE PS Kalamata vs APO Levadiakos FC",
+"pick": "Half-time draw",
+"odds": 2.0,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:00",
+"game": "Silver Strikers vs Civil Service United FC",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:30",
+"game": "TS Galaxy FC vs Richards Bay FC",
+"pick": "Half-time draw",
+"odds": 1.97,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 14:45",
+"game": "Pogon Szczecin vs Gornik Zabrze",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1796564700.0
+},
+{
+"t": "Sun 16:00",
+"game": "SD Ponferradina vs UD Logrones",
+"pick": "Half-time draw",
+"odds": 2.05,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 17:00",
+"game": "OFI Crete vs POT Iraklis",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 18:00",
+"game": "Asante Kotoko vs Hearts of Oak",
+"pick": "Half-time draw",
+"odds": 1.83,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:30",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"pick": "Half-time draw",
+"odds": 2.35,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 19:00",
+"game": "Budapest Honved FC vs Ferencvarosi Budapest",
+"pick": "Half-time draw",
+"odds": 2.55,
+"ts": 1796580000.0
+},
+{
+"t": "Sun 20:00",
+"game": "CD Cuenca vs Delfin SC",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1796583600.0
+},
+{
+"t": "Sun 23:00",
+"game": "CA Atlanta vs Deportivo Madryn",
+"pick": "Half-time draw",
+"odds": 1.87,
+"ts": 1796594400.0
+},
+{
+"t": "Sun 23:00",
+"game": "Sol de America Villa Elisa vs Recoleta FC",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1796594400.0
+}
+]
+},
+{
 "code": "SW9D09",
 "at": 1796556309,
 "when": "Sun 06 Dec 12:25",
@@ -436,7 +537,7 @@
 "odds": 1.18,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -1030,7 +1131,7 @@
 "odds": 1.09,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -1671,7 +1772,7 @@
 "odds": 1.32,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -2050,7 +2151,7 @@
 "odds": 1.32,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -4075,7 +4176,7 @@
 "odds": 1.32,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -6923,7 +7024,7 @@
 "odds": 1.32,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -8793,7 +8894,7 @@
 "odds": 1.32,
 "ts": 1796554800.0,
 "r": "W",
-"sc": "4-1",
+"sc": "5-1",
 "ht": "3-0"
 },
 {
@@ -80977,136 +81078,6 @@
 "r": "W",
 "sc": "2-1",
 "ht": "0-1"
-}
-]
-},
-{
-"code": "RP629U",
-"at": 1795856985,
-"when": "Sat 28 Nov 10:09",
-"kind": "daily rollover \u2013 day 1",
-"odds": 4.16,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 12:00",
-"game": "KS Hetman Zamosc vs MKS Podlasie Biala Podlaska",
-"pick": "1st half double chance KS Hetman Zamosc or draw",
-"odds": 1.17,
-"ts": 1795863600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 12:45",
-"game": "Tractor Tabriz vs Zob Ahan Isfahan FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795866300.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Ethio Electric vs Hadiya Hossana FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:45",
-"game": "Esteghlal FC Tehran vs Sanat Naft Abadan FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795873500.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Epinal vs Amiens",
-"pick": "1st half Under 2.5",
-"odds": 1.08,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:30",
-"game": "FC Admira Wacker Modling vs FC Liefering",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Stevenage FC vs Blackpool FC",
-"pick": "1st half double chance Stevenage FC or draw",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Dorking Wanderers vs Farnborough FC",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Merthyr Town vs Worksop Town",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-6",
-"ht": "0-3"
-},
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"pick": "1st half double chance Newroz SC or draw",
-"odds": 1.16,
-"ts": 1795883400.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 22:15",
-"game": "Guabira Montero vs FC Universitario de Vinto",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795900500.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 22:30",
-"game": "Barcelona SC vs SD Aucas",
-"pick": "1st half Under 2.5",
-"odds": 1.06,
-"ts": 1795901400.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
 }
 ]
 }
