@@ -2,6 +2,107 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "ZJPDQG",
+"at": 1796574549,
+"when": "Sun 06 Dec 17:29",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 103.81,
+"status": "open",
+"legs": [
+{
+"t": "Sun 18:00",
+"game": "GNK Dinamo Zagreb vs NK Osijek",
+"pick": "Over 2.5",
+"odds": 1.36,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "FK Kosice vs FK Zeleziarne Podbrezova",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "Charlotte FC vs FC Cincinnati",
+"pick": "Over 2.5",
+"odds": 1.57,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:15",
+"game": "CD Cieza vs CD Castellon B",
+"pick": "Over 2.5",
+"odds": 1.6,
+"ts": 1796577300.0
+},
+{
+"t": "Sun 18:30",
+"game": "Plymouth Parkway vs Barnet FC",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "PAOK vs Volos NPS",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "Guarani de Paripueira Al vs UDA AL",
+"pick": "Over 2.5",
+"odds": 1.55,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 19:30",
+"game": "Alemannia Aachen vs TSV Havelse",
+"pick": "Over 2.5",
+"odds": 1.34,
+"ts": 1796581800.0
+},
+{
+"t": "Sun 21:00",
+"game": "Montego Bay United vs Treasure Beach FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Guabira Montero vs Academia del Balompie Boliviano",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Club Bolivar vs Club Aurora",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Tru-Juice FC vs Arnett Gardens FC",
+"pick": "Over 2.5",
+"odds": 1.52,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 22:00",
+"game": "Cobresal vs Colo-Colo",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796590800.0
+}
+]
+},
+{
 "code": "HNZTBZ",
 "at": 1796574156,
 "when": "Sun 06 Dec 17:22",
@@ -81173,210 +81274,6 @@
 "ts": 1795901400.0,
 "r": "L",
 "sc": "0-1",
-"ht": "0-1"
-}
-]
-},
-{
-"code": "PJCBFF",
-"at": 1795861424,
-"when": "Sat 28 Nov 11:23",
-"kind": "safest market per game",
-"odds": 16.48,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "Madura United vs Java United FC",
-"pick": "1st half Under 2.5",
-"odds": 1.15,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 13:00",
-"game": "AFC Nera Bogodinti vs CSC Ghiroda SI Giarmata Vii",
-"pick": "Double chance CSC Ghiroda SI Giarmata Vii or draw",
-"odds": 1.06,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "2-2",
-"ht": ""
-},
-{
-"t": "Sat 13:00",
-"game": "Persis Solo vs Deltras FC",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Sopoti Librazhd vs Bylis Ballsh",
-"pick": "Double chance Bylis Ballsh or draw",
-"odds": 1.14,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "2-4",
-"ht": "1-1"
-},
-{
-"t": "Sat 13:30",
-"game": "Peterborough United vs Cambridge United",
-"pick": "2nd half Over 0.5",
-"odds": 1.22,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 14:00",
-"game": "Koninklijke HFC vs Rkav Volendam",
-"pick": "2nd half Over 0.5",
-"odds": 1.15,
-"ts": 1795870800.0
-},
-{
-"t": "Sat 14:00",
-"game": "Asteras Magoulas vs Kyanous Asteras Varis",
-"pick": "Under 3.5",
-"odds": 1.21,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Sat 15:00",
-"game": "Sepahan SC vs Nassaji Mazandaran FC",
-"pick": "1st half double chance Sepahan SC or draw",
-"odds": 1.08,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "5-1",
-"ht": "3-1"
-},
-{
-"t": "Sat 15:15",
-"game": "Al Wasl FC vs Al Dhafra SSC",
-"pick": "2nd half Over 0.5",
-"odds": 1.1,
-"ts": 1795875300.0,
-"r": "W",
-"sc": "4-2",
-"ht": "3-0"
-},
-{
-"t": "Sat 15:30",
-"game": "FK Zeleziarne Podbrezova vs DAC 1904 Dunajska Streda",
-"pick": "2nd half Over 0.5",
-"odds": 1.15,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 15:30",
-"game": "Bruk-Bet Termalica Nieciecza vs ZKS Stal Rzeszow",
-"pick": "Bruk-Bet Termalica Nieciecza or GG",
-"odds": 1.13,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Man Utd vs Brentford",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-4",
-"ht": "0-2"
-},
-{
-"t": "Sat 16:00",
-"game": "Rochdale AFC vs Barnet FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Chichester City FC vs Uxbridge FC",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Harrogate Town vs Yeovil Town",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Redditch United vs Bury Town FC",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:15",
-"game": "CD Roces Youth vs Racing de Santander",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878900.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"pick": "1st half double chance Newroz SC or draw",
-"odds": 1.16,
-"ts": 1795883400.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 18:15",
-"game": "Holywell Town vs Llandudno FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.15,
-"ts": 1795886100.0
-},
-{
-"t": "Sat 18:30",
-"game": "Hartlepool United vs Southend United",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795887000.0,
-"r": "W",
-"sc": "1-2",
 "ht": "0-1"
 }
 ]
