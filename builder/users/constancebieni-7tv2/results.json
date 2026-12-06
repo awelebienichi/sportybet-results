@@ -2,6 +2,30 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "K23D8G",
+"at": 1796541862,
+"when": "Sun 06 Dec 08:24",
+"kind": "draw & low-scoring teams (season data)",
+"odds": 1.59,
+"status": "open",
+"legs": [
+{
+"t": "Sun 12:00",
+"game": "CF Montanesa vs CE L'Hospitalet",
+"pick": "Under 3.5",
+"odds": 1.21,
+"ts": 1796554800.0
+},
+{
+"t": "Sun 14:00",
+"game": "Chirundu United vs Nkwazi",
+"pick": "Under 2.5",
+"odds": 1.31,
+"ts": 1796562000.0
+}
+]
+},
+{
 "code": "MVJS65",
 "at": 1796533800,
 "when": "Sun 06 Dec 06:10",
