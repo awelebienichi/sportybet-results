@@ -2,6 +2,72 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "P4D6LS",
+"at": 1796556033,
+"when": "Sun 06 Dec 12:20",
+"kind": "rebuild of V91MAF \u2013 safest market per game",
+"odds": 4.11,
+"status": "open",
+"legs": [
+{
+"t": "Sun 15:00",
+"game": "Lazio vs Atalanta",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 16:15",
+"game": "Athletic Bilbao vs Real Madrid",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796570100.0
+},
+{
+"t": "Sun 16:45",
+"game": "FC Den Bosch vs Jong Ajax Amsterdam",
+"pick": "1st half double chance FC Den Bosch or draw",
+"odds": 1.33,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 16:45",
+"game": "NAC Breda vs FC Volendam",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Horoya AC vs Pyramids FC",
+"pick": "Pyramids FC to win (1UP)",
+"odds": 1.33,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 17:00",
+"game": "Tromsoe IL vs IK Start",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 18:30",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 19:00",
+"game": "FC Petrolul Ploiesti vs CS Universitatea Craiova",
+"pick": "Double chance CS Universitatea Craiova or draw",
+"odds": 1.2,
+"ts": 1796580000.0
+}
+]
+},
+{
 "code": "SGTM6A",
 "at": 1796548766,
 "when": "Sun 06 Dec 10:19",
@@ -265,7 +331,10 @@
 "game": "Shanghai Port FC vs Yunnan Yukun",
 "pick": "1st half Over 0.5",
 "odds": 1.18,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Sun 12:30",
@@ -850,7 +919,10 @@
 "game": "Shanghai Port FC vs Yunnan Yukun",
 "pick": "Over 1.5",
 "odds": 1.09,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Sun 12:15",
@@ -81028,216 +81100,6 @@
 "r": "W",
 "sc": "2-2",
 "ht": "1-0"
-}
-]
-},
-{
-"code": "H5RNBD",
-"at": 1795839855,
-"when": "Sat 28 Nov 05:24",
-"kind": "your chosen markets",
-"odds": 9.91,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 12:30",
-"game": "Balestier Khalsa FC vs Hougang United FC",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795865400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "Persis Solo vs Deltras FC",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "Bjarg vs Sogndal Fotball",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 14:30",
-"game": "GVVV Veenendaal vs BVV Barendrecht",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:30",
-"game": "Rijnsburgse Boys vs SV Spakenburg",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795872600.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 15:00",
-"game": "VV Kloetinge vs Jong Almere City FC",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-6",
-"ht": "0-3"
-},
-{
-"t": "Sat 15:00",
-"game": "IJsselmeervogels vs Jong Sparta Rotterdam",
-"pick": "Over 1.5",
-"odds": 1.09,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Llantwit Major vs Treowen Stars",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-4"
-},
-{
-"t": "Sat 15:15",
-"game": "Al Wasl FC vs Al Dhafra SSC",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795875300.0,
-"r": "W",
-"sc": "4-2",
-"ht": "3-0"
-},
-{
-"t": "Sat 15:30",
-"game": "Trethomas Bluebirds vs Ynyshir Albions",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "3-3",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Dorking Wanderers vs Farnborough FC",
-"pick": "Over 1.5",
-"odds": 1.09,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Man Utd vs Brentford",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-4",
-"ht": "0-2"
-},
-{
-"t": "Sat 16:00",
-"game": "Harrogate Town vs Yeovil Town",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Chichester City FC vs Uxbridge FC",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Redditch United vs Bury Town FC",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:15",
-"game": "CD Roces Youth vs Racing de Santander",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878900.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Rosenborg BK vs Molde",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 19:00",
-"game": "FC Wiltz 71 vs US Hostert",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795888800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 21:00",
-"game": "SC Cambuur vs Sparta Rotterdam",
-"pick": "Over 1.5",
-"odds": 1.13,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 22:15",
-"game": "Guabira Montero vs FC Universitario de Vinto",
-"pick": "Over 1.5",
-"odds": 1.13,
-"ts": 1795900500.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
 }
 ]
 }
