@@ -190,14 +190,17 @@
 "when": "Sun 06 Dec 08:24",
 "kind": "draw & low-scoring teams (season data)",
 "odds": 1.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "CF Montanesa vs CE L'Hospitalet",
 "pick": "Under 3.5",
 "odds": 1.21,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "L",
+"sc": "3-1",
+"ht": "2-1"
 },
 {
 "t": "Sun 14:00",
