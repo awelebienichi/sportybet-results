@@ -460,7 +460,7 @@
 "when": "Sun 06 Dec 12:25",
 "kind": "rebuild of V91MAF \u2013 safest market per game",
 "odds": 57.31,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 15:00",
@@ -494,7 +494,10 @@
 "game": "FC Den Bosch vs Jong Ajax Amsterdam",
 "pick": "1st half double chance FC Den Bosch or draw",
 "odds": 1.33,
-"ts": 1796571900.0
+"ts": 1796571900.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 16:45",
@@ -560,7 +563,7 @@
 "when": "Sun 06 Dec 12:20",
 "kind": "rebuild of V91MAF \u2013 safest market per game",
 "odds": 4.11,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 15:00",
@@ -584,7 +587,10 @@
 "game": "FC Den Bosch vs Jong Ajax Amsterdam",
 "pick": "1st half double chance FC Den Bosch or draw",
 "odds": 1.33,
-"ts": 1796571900.0
+"ts": 1796571900.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 16:45",
@@ -987,8 +993,8 @@
 "odds": 1.24,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:00",
@@ -1102,8 +1108,8 @@
 "odds": 1.24,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:00",
@@ -1537,7 +1543,10 @@
 "game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:00",
@@ -1688,8 +1697,8 @@
 "odds": 1.14,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:00",
@@ -1969,7 +1978,10 @@
 "game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:30",
@@ -2654,7 +2666,10 @@
 "game": "Universidad de Concepcion vs CD Universidad Catolica",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sun 16:30",
@@ -3574,7 +3589,10 @@
 "game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:15",
@@ -4175,7 +4193,10 @@
 "game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.48,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 16:00",
@@ -4206,7 +4227,10 @@
 "game": "Universidad de Concepcion vs CD Universidad Catolica",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1796569200.0
+"ts": 1796569200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sun 16:00",
