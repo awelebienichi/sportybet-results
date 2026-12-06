@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "L3L5GG",
+"at": 1796564567,
+"when": "Sun 06 Dec 14:42",
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"odds": 2.74,
+"status": "open",
+"legs": [
+{
+"t": "Sun 15:00",
+"game": "Asteras Tripolis vs AE Kifisia FC",
+"pick": "AE Kifisia FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:00",
+"game": "Sumgayit FK vs Turan Tovuz",
+"pick": "Turan Tovuz 3+ goals in a row \u2013 No",
+"odds": 1.16,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 16:15",
+"game": "Crewe Alexandra vs Plymouth Argyle",
+"pick": "Plymouth Argyle 3+ goals in a row \u2013 No",
+"odds": 1.2,
+"ts": 1796570100.0
+},
+{
+"t": "Sun 16:30",
+"game": "Estrela Amadora vs Gil Vicente Barcelos",
+"pick": "Gil Vicente Barcelos 3+ goals in a row \u2013 No",
+"odds": 1.08,
+"ts": 1796571000.0
+},
+{
+"t": "Sun 17:15",
+"game": "Hapoel Azor FC vs Holon Yermiyahu FC",
+"pick": "Holon Yermiyahu FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"ts": 1796573700.0
+},
+{
+"t": "Sun 17:30",
+"game": "Scafatese Calcio 1922 vs S.S.D. Casarano Calcio",
+"pick": "S.S.D. Casarano Calcio 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 17:30",
+"game": "Calcio Lecco 1912 vs ACD Ospitaletto",
+"pick": "ACD Ospitaletto 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 17:30",
+"game": "AS Ostiamare vs ASD Pineto Calcio",
+"pick": "ASD Pineto Calcio 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 17:30",
+"game": "SV 07 Elversberg vs Stuttgart",
+"pick": "Stuttgart 3+ goals in a row \u2013 No",
+"odds": 1.21,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 21:00",
+"game": "Tivoli Gardens vs Waterhouse FC",
+"pick": "Waterhouse FC 3+ goals in a row \u2013 No",
+"odds": 1.16,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "GZR6GV",
 "at": 1796561121,
 "when": "Sun 06 Dec 13:45",
@@ -275,7 +355,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -329,7 +412,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:30",
@@ -560,8 +646,8 @@
 "odds": 1.25,
 "ts": 1796560200.0,
 "r": "W",
-"sc": "0-2",
-"ht": ""
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 14:00",
@@ -577,7 +663,7 @@
 "odds": 1.23,
 "ts": 1796562000.0,
 "r": "W",
-"sc": "0-1",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -985,7 +1071,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -1019,7 +1108,10 @@
 "game": "Wolfsburg vs 1. FC Magdeburg",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796560200.0
+"ts": 1796560200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 14:00",
@@ -1163,8 +1255,8 @@
 "odds": 1.13,
 "ts": 1796560200.0,
 "r": "W",
-"sc": "0-2",
-"ht": ""
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 14:30",
@@ -1384,7 +1476,10 @@
 "game": "Wolfsburg vs 1. FC Magdeburg",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1796560200.0
+"ts": 1796560200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 13:30",
@@ -1547,7 +1642,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -1574,7 +1672,10 @@
 "game": "AL Ittihad Kalba vs Hatta SC U23",
 "pick": "Over 2.5",
 "odds": 1.35,
-"ts": 1796561100.0
+"ts": 1796561100.0,
+"r": "W",
+"sc": "3-0",
+"ht": "3-0"
 },
 {
 "t": "Sun 14:00",
@@ -1804,7 +1905,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.33,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 14:00",
@@ -1973,7 +2077,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.33,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -2000,7 +2107,10 @@
 "game": "Wolfsburg vs 1. FC Magdeburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796560200.0
+"ts": 1796560200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 13:40",
@@ -3244,14 +3354,20 @@
 "game": "AL Ittihad Kalba vs Hatta SC U23",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.37,
-"ts": 1796561100.0
+"ts": 1796561100.0,
+"r": "W",
+"sc": "3-0",
+"ht": "3-0"
 },
 {
 "t": "Sun 14:00",
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.44,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 14:15",
@@ -4241,7 +4357,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.33,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -4424,7 +4543,10 @@
 "game": "Wolfsburg vs 1. FC Magdeburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
-"ts": 1796560200.0
+"ts": 1796560200.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 13:30",
@@ -4480,7 +4602,10 @@
 "game": "AL Ittihad Kalba vs Hatta SC U23",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.37,
-"ts": 1796561100.0
+"ts": 1796561100.0,
+"r": "W",
+"sc": "3-0",
+"ht": "3-0"
 },
 {
 "t": "Sun 13:45",
@@ -4529,7 +4654,10 @@
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.44,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 14:00",
@@ -80745,416 +80873,6 @@
 "ts": 1795900500.0,
 "r": "W",
 "sc": "0-2",
-"ht": "0-1"
-}
-]
-},
-{
-"code": "P2N90M",
-"at": 1795857816,
-"when": "Sat 28 Nov 10:23",
-"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
-"odds": 1134.21,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 11:00",
-"game": "ZP Sport Podbrezova vs Trencin",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795860000.0,
-"r": "W",
-"sc": "4-2",
-"ht": ""
-},
-{
-"t": "Sat 12:00",
-"game": "Vasas Kubala Academy vs Illes Akademia",
-"pick": "Over 2.5",
-"odds": 1.32,
-"ts": 1795863600.0,
-"r": "L",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 12:30",
-"game": "Balestier Khalsa FC vs Hougang United FC",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795865400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "CD Sobradillo vs UD Las Palmas",
-"pick": "Over 2.5",
-"odds": 1.24,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-3",
-"ht": "0-2"
-},
-{
-"t": "Sat 13:00",
-"game": "AGF Aarhus vs Randers Freja",
-"pick": "Over 2.5",
-"odds": 1.35,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "5-1",
-"ht": ""
-},
-{
-"t": "Sat 13:00",
-"game": "Persis Solo vs Deltras FC",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "Sumsel United vs Persiraja Banda",
-"pick": "Over 1.5",
-"odds": 1.19,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "FC 1980 Wien vs FAC Wien Amateure",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "2-1",
-"ht": ""
-},
-{
-"t": "Sat 14:00",
-"game": "AL Wakrah SC vs Al Sadd SC",
-"pick": "Over 2.5",
-"odds": 1.32,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:30",
-"game": "GVVV Veenendaal vs BVV Barendrecht",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Liverpool U21 vs Birmingham City U21",
-"pick": "Over 2.5",
-"odds": 1.2,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "VV Kloetinge vs Jong Almere City FC",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-6",
-"ht": "0-3"
-},
-{
-"t": "Sat 15:00",
-"game": "IJsselmeervogels vs Jong Sparta Rotterdam",
-"pick": "Over 1.5",
-"odds": 1.09,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Llantwit Major vs Treowen Stars",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-4"
-},
-{
-"t": "Sat 15:00",
-"game": "K.v.v. Quick Boys vs De Treffers Groesbeek",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:15",
-"game": "Al Wasl FC vs Al Dhafra SSC",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795875300.0,
-"r": "W",
-"sc": "4-2",
-"ht": "3-0"
-},
-{
-"t": "Sat 15:30",
-"game": "Trethomas Bluebirds vs Ynyshir Albions",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "3-3",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Boreham Wood FC vs Gateshead FC",
-"pick": "Over 2.5",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Taunton Town vs Gosport Borough",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Dorking Wanderers vs Farnborough FC",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Man Utd vs Brentford",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-4",
-"ht": "0-2"
-},
-{
-"t": "Sat 16:00",
-"game": "Chichester City FC vs Uxbridge FC",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Harrogate Town vs Yeovil Town",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Redditch United vs Bury Town FC",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Eastleigh FC vs FC Halifax Town",
-"pick": "Over 1.5",
-"odds": 1.2,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Dartford FC vs Cray Wanderers",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Montpellier HSC vs Olympique Rovenain",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "4-1",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Leicester vs Mansfield Town",
-"pick": "Over 1.5",
-"odds": 1.13,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Musselburgh Athletic FC vs Airdrieonians FC",
-"pick": "Over 1.5",
-"odds": 1.14,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:15",
-"game": "CD Roces Youth vs Racing de Santander",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795878900.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:00",
-"game": "US Feurs vs FC Annecy",
-"pick": "Over 1.5",
-"odds": 1.22,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-3"
-},
-{
-"t": "Sat 17:30",
-"game": "Blau-Weiss Linz vs SK Sturm Graz II",
-"pick": "Over 1.5",
-"odds": 1.14,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 18:00",
-"game": "SC Cambuur vs Feyenoord Rotterdam",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795885200.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 18:00",
-"game": "Rosenborg BK vs Molde",
-"pick": "Over 1.5",
-"odds": 1.08,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Vaduz vs FC Zurich",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-1"
-},
-{
-"t": "Sat 19:00",
-"game": "FC Wiltz 71 vs US Hostert",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795888800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 21:00",
-"game": "SC Cambuur vs Sparta Rotterdam",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 22:15",
-"game": "Guabira Montero vs FC Universitario de Vinto",
-"pick": "Over 1.5",
-"odds": 1.11,
-"ts": 1795900500.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 23:00",
-"game": "Guerreros de Autlan vs Saltillo Soccer FC",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795903200.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Sat 23:00",
-"game": "Cdm FC vs Real Refineros Cds",
-"pick": "Over 2.5",
-"odds": 1.35,
-"ts": 1795903200.0,
-"r": "W",
-"sc": "2-1",
 "ht": "0-1"
 }
 ]

@@ -2,6 +2,121 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "PYJ9CK",
+"at": 1796564252,
+"when": "Sun 06 Dec 14:37",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 14.96,
+"status": "open",
+"legs": [
+{
+"t": "Sun 15:00",
+"game": "Everton vs Fulham",
+"pick": "Everton corners Under 7.5",
+"odds": 1.15,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:00",
+"game": "Viktoria Plzen vs FK Teplice",
+"pick": "Viktoria Plzen corners Under 8.5",
+"odds": 1.33,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:30",
+"game": "Schalke vs Borussia Dortmund",
+"pick": "Schalke corners Over 1.5",
+"odds": 1.1,
+"ts": 1796567400.0
+},
+{
+"t": "Sun 15:30",
+"game": "AFC Fylde vs Luton",
+"pick": "AFC Fylde corners Over 1.5",
+"odds": 1.1,
+"ts": 1796567400.0
+},
+{
+"t": "Sun 16:15",
+"game": "Crewe Alexandra vs Plymouth Argyle",
+"pick": "Crewe Alexandra corners Over 2.5",
+"odds": 1.23,
+"ts": 1796570100.0
+},
+{
+"t": "Sun 16:30",
+"game": "Estrela Amadora vs Gil Vicente Barcelos",
+"pick": "Estrela Amadora corners Over 2.5",
+"odds": 1.22,
+"ts": 1796571000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Trabzonspor vs Corum FK",
+"pick": "Trabzonspor corners Under 8.5",
+"odds": 1.2,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 17:00",
+"game": "Tromsoe IL vs IK Start",
+"pick": "Tromsoe IL corners Under 7.5",
+"odds": 1.31,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Brest",
+"pick": "Rennes corners Under 8.5",
+"odds": 1.23,
+"ts": 1796573700.0
+},
+{
+"t": "Sun 17:30",
+"game": "SV 07 Elversberg vs Stuttgart",
+"pick": "SV 07 Elversberg corners Over 2.5",
+"odds": 1.16,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 17:30",
+"game": "Tottenham vs Arsenal",
+"pick": "Tottenham corners Over 2.5",
+"odds": 1.21,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 18:00",
+"game": "AC Horsens vs Copenhagen",
+"pick": "AC Horsens corners Under 5.5",
+"odds": 1.14,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "Juventus vs Udinese",
+"pick": "Juventus corners Under 9.5",
+"odds": 1.2,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 20:45",
+"game": "Marseille vs Nice",
+"pick": "Marseille corners Under 7.5",
+"odds": 1.23,
+"ts": 1796586300.0
+},
+{
+"t": "Sun 21:00",
+"game": "Atletico Madrid vs Betis",
+"pick": "Atletico Madrid corners Under 8.5",
+"odds": 1.17,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "L9Q6NR",
 "at": 1796564134,
 "when": "Sun 06 Dec 14:35",
@@ -129,7 +244,10 @@
 "game": "Malaga CF vs Arenas Armilla CD U19",
 "pick": "Over 2.5",
 "odds": 1.22,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "W",
+"sc": "2-2",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -288,7 +406,10 @@
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over 2.5",
 "odds": 1.47,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 16:00",
@@ -466,7 +587,10 @@
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over 2.5",
 "odds": 1.44,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 16:00",
@@ -585,7 +709,10 @@
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over 2.5",
 "odds": 1.41,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 16:00",
@@ -1193,7 +1320,10 @@
 "game": "FC Midtjylland vs Silkeborg IF",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "W",
+"sc": "3-1",
+"ht": ""
 },
 {
 "t": "Sun 14:00",
