@@ -1,5 +1,178 @@
 [
 {
+"when": "Sun 06 Dec 14:42",
+"at": 1796564567,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "row3team",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxbvtzavl67s"
+},
+"ok": true,
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"note": [
+"Only 10 games passed the checks (Sun 06, 274 games on SportyBet), so this ticket has 10 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 10 legs win: about 22%."
+],
+"tickets": [
+{
+"code": "L3L5GG",
+"odds": 2.74,
+"legs": [
+{
+"t": "Sun 15:00",
+"game": "Asteras Tripolis vs AE Kifisia FC",
+"lg": "Greece - Super League",
+"pick": "AE Kifisia FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "AE Kifisia FC didn't score 3 in a row in 90% of its last games; Asteras Tripolis didn't concede 3 in a row in 90% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 70%, Vitibet tip 1-1",
+"ts": 1796565600.0,
+"eid": "sr:match:72936162",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "72936162|60022||76"
+},
+{
+"t": "Sun 15:00",
+"game": "Sumgayit FK vs Turan Tovuz",
+"lg": "Azerbaijan - Premier League",
+"pick": "Turan Tovuz 3+ goals in a row \u2013 No",
+"odds": 1.16,
+"why": "Turan Tovuz didn't score 3 in a row in 90% of its last games; Sumgayit FK didn't concede 3 in a row in 90% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 65%, season: 2.6 goals a game",
+"ts": 1796565600.0,
+"eid": "sr:match:73409364",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "73409364|60022||76"
+},
+{
+"t": "Sun 16:15",
+"game": "Crewe Alexandra vs Plymouth Argyle",
+"lg": "England - FA Cup",
+"pick": "Plymouth Argyle 3+ goals in a row \u2013 No",
+"odds": 1.2,
+"why": "Plymouth Argyle didn't score 3 in a row in 90% of its last games; Crewe Alexandra didn't concede 3 in a row in 90% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 55%",
+"ts": 1796570100.0,
+"eid": "sr:match:76511420",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "76511420|60022||76"
+},
+{
+"t": "Sun 16:30",
+"game": "Estrela Amadora vs Gil Vicente Barcelos",
+"lg": "Portugal - Liga Portugal",
+"pick": "Gil Vicente Barcelos 3+ goals in a row \u2013 No",
+"odds": 1.08,
+"why": "Gil Vicente Barcelos didn't score 3 in a row in 100% of its last games; Estrela Amadora didn't concede 3 in a row in 100% of theirs; meetings 1 of 6 with 4+ goals; few-goals check: Flashscore home/away form 65%, season: 2.7 goals a game",
+"ts": 1796571000.0,
+"eid": "sr:match:72531038",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "72531038|60022||76"
+},
+{
+"t": "Sun 17:15",
+"game": "Hapoel Azor FC vs Holon Yermiyahu FC",
+"lg": "Israel - Liga Alef",
+"pick": "Holon Yermiyahu FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "Holon Yermiyahu FC didn't score 3 in a row in 100% of its last games; Hapoel Azor FC didn't concede 3 in a row in 100% of theirs; meetings 1 of 4 with 4+ goals; few-goals check: Flashscore home/away form 85%",
+"ts": 1796573700.0,
+"eid": "sr:match:111111114758386",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "111111114758386|60022||76"
+},
+{
+"t": "Sun 17:30",
+"game": "Scafatese Calcio 1922 vs S.S.D. Casarano Calcio",
+"lg": "Italy - Serie C, Group C",
+"pick": "S.S.D. Casarano Calcio 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "S.S.D. Casarano Calcio didn't score 3 in a row in 100% of its last games; Scafatese Calcio 1922 didn't concede 3 in a row in 90% of theirs; few-goals check: Flashscore home/away form 80%",
+"ts": 1796574600.0,
+"eid": "sr:match:73294900",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "73294900|60022||76"
+},
+{
+"t": "Sun 17:30",
+"game": "Calcio Lecco 1912 vs ACD Ospitaletto",
+"lg": "Italy - Serie C, Group A",
+"pick": "ACD Ospitaletto 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"why": "ACD Ospitaletto didn't score 3 in a row in 100% of its last games; Calcio Lecco 1912 didn't concede 3 in a row in 90% of theirs; meetings 0 of 3 with 4+ goals; few-goals check: Flashscore home/away form 75%, Vitibet tip 1-0, season: 2.2 goals a game",
+"ts": 1796574600.0,
+"eid": "sr:match:73293404",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "73293404|60022||76"
+},
+{
+"t": "Sun 17:30",
+"game": "AS Ostiamare vs ASD Pineto Calcio",
+"lg": "Italy - Serie C, Group B",
+"pick": "ASD Pineto Calcio 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"why": "ASD Pineto Calcio didn't score 3 in a row in 100% of its last games; AS Ostiamare didn't concede 3 in a row in 90% of theirs; few-goals check: Flashscore home/away form 90%, Vitibet tip 1-1, season: 2.1 goals a game",
+"ts": 1796574600.0,
+"eid": "sr:match:73294146",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "73294146|60022||76"
+},
+{
+"t": "Sun 17:30",
+"game": "SV 07 Elversberg vs Stuttgart",
+"lg": "Germany - Bundesliga",
+"pick": "Stuttgart 3+ goals in a row \u2013 No",
+"odds": 1.21,
+"why": "Stuttgart didn't score 3 in a row in 100% of its last games; SV 07 Elversberg didn't concede 3 in a row in 80% of theirs; few-goals check: Flashscore home/away form 70%",
+"ts": 1796574600.0,
+"eid": "sr:match:72513362",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "72513362|60022||76"
+},
+{
+"t": "Sun 21:00",
+"game": "Tivoli Gardens vs Waterhouse FC",
+"lg": "Jamaica - Premier League",
+"pick": "Waterhouse FC 3+ goals in a row \u2013 No",
+"odds": 1.16,
+"why": "Waterhouse FC didn't score 3 in a row in 80% of its last games; Tivoli Gardens didn't concede 3 in a row in 100% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 70%, season: 2.7 goals a game",
+"ts": 1796587200.0,
+"eid": "sr:match:77436086",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "77436086|60022||76"
+}
+],
+"chance": 0.2237
+}
+]
+},
+{
 "when": "Sun 06 Dec 14:00",
 "at": 1796562057,
 "req": {
@@ -14690,126 +14863,5 @@
 },
 "ok": false,
 "msg": "Couldn't read Bet9ja's games just now \u2013 try again in a minute."
-},
-{
-"when": "Sat 05 Dec 06:12",
-"at": 1796447573,
-"req": {
-"type": "rollover",
-"legs": 7,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 1",
-"note": [
-"Stake \u20a61,000 \u2192 returns \u20a66,080 if it wins"
-],
-"tickets": [
-{
-"code": "JRP5PG",
-"odds": 6.08,
-"legs": [
-{
-"t": "Sat 12:00",
-"game": "RC Celta de Vigo vs ED Val Minor Nigran",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 70% / 60% (Over 2.5 rollover)",
-"ts": 1796468400.0,
-"eid": "sr:match:72882666",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72882666|18|total=2.5|12"
-},
-{
-"t": "Sat 12:00",
-"game": "Perugia vs Cosenza Calcio",
-"lg": "Italy - Primavera 2",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 40% / 60%; Flashscore home/away form 70% (Over 2.5 rollover)",
-"ts": 1796468400.0,
-"eid": "sr:match:73712072",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73712072|18|total=2.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "HSC Hannover vs VfB Oldenburg",
-"lg": "Germany Amateur - Regionalliga North",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 65%, Vitibet tip 1-3, season: 3.8 goals a game (Over 2.5 rollover)",
-"ts": 1796475600.0,
-"eid": "sr:match:72674496",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72674496|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "AS Monaco vs Cavigal Nice SF U19",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 3 meetings; teams' last 10 80% / 60% (Over 2.5 rollover)",
-"ts": 1796477400.0,
-"eid": "sr:match:73111952",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111952|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "USL Dunkerque vs Paris Saint-Germain FC",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 60% / 60%; season: 3.9 goals a game (Over 2.5 rollover)",
-"ts": 1796477400.0,
-"eid": "sr:match:73111736",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111736|18|total=2.5|12"
-},
-{
-"t": "Sat 15:30",
-"game": "Bayer Leverkusen vs Borussia M\u00b4gladbach",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 70%, footybets 87%, Vitibet tip 3-1, season: 4.0 goals a game (Over 2.5 rollover)",
-"ts": 1796481000.0,
-"eid": "sr:match:72513350",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513350|18|total=2.5|12"
-},
-{
-"t": "Sat 19:30",
-"game": "Groene Ster vs VV Noordwijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 90% / 70%; Flashscore home/away form 65% (Over 2.5 rollover)",
-"ts": 1796495400.0,
-"eid": "sr:match:72596280",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596280|18|total=2.5|12"
-}
-],
-"chance": 0.1168
-}
-]
 }
 ]
