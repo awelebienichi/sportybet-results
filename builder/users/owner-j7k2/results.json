@@ -2,6 +2,226 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "L1RK85",
+"at": 1796535281,
+"when": "Sun 06 Dec 06:34",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 130.54,
+"status": "open",
+"legs": [
+{
+"t": "Sun 07:00",
+"game": "Gamba Osaka vs Yokohama F Marinos",
+"pick": "Yokohama F Marinos corners Under 6.5",
+"odds": 1.17,
+"ts": 1796536800.0
+},
+{
+"t": "Sun 08:00",
+"game": "Kashiwa Reysol vs Avispa Fukuoka",
+"pick": "Avispa Fukuoka corners Under 5.5",
+"odds": 1.13,
+"ts": 1796540400.0
+},
+{
+"t": "Sun 12:30",
+"game": "Genoa vs Torino",
+"pick": "Torino corners Under 6.5",
+"odds": 1.15,
+"ts": 1796556600.0
+},
+{
+"t": "Sun 13:30",
+"game": "Darmstadt vs Eintracht Braunschweig",
+"pick": "Eintracht Braunschweig corners Over 2.5",
+"odds": 1.17,
+"ts": 1796560200.0
+},
+{
+"t": "Sun 13:30",
+"game": "FC St. Pauli vs Heidenheim",
+"pick": "Heidenheim corners Over 2.5",
+"odds": 1.21,
+"ts": 1796560200.0
+},
+{
+"t": "Sun 13:30",
+"game": "Wolfsburg vs 1. FC Magdeburg",
+"pick": "1. FC Magdeburg corners Over 2.5",
+"odds": 1.22,
+"ts": 1796560200.0
+},
+{
+"t": "Sun 14:00",
+"game": "Genclerbirligi SK vs Eyupspor",
+"pick": "Eyupspor corners Over 1.5",
+"odds": 1.13,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:00",
+"game": "Besiktas Istanbul vs Samsunspor",
+"pick": "Samsunspor corners Over 1.5",
+"odds": 1.2,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:00",
+"game": "Nordsjaelland vs Lyngby BK",
+"pick": "Lyngby BK corners Under 5.5",
+"odds": 1.13,
+"ts": 1796562000.0
+},
+{
+"t": "Sun 14:30",
+"game": "Ajax vs FC Utrecht",
+"pick": "FC Utrecht corners Over 1.5",
+"odds": 1.14,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 14:30",
+"game": "Go Ahead Eagles vs FC Twente Enschede",
+"pick": "FC Twente Enschede corners Under 8.5",
+"odds": 1.21,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 14:30",
+"game": "Sarpsborg 08 vs SK Brann",
+"pick": "SK Brann corners Under 8.5",
+"odds": 1.22,
+"ts": 1796563800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Newcastle vs Sunderland AFC",
+"pick": "Sunderland AFC corners Under 6.5",
+"odds": 1.12,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:00",
+"game": "Everton vs Fulham",
+"pick": "Fulham corners Over 2.5",
+"odds": 1.2,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:00",
+"game": "US Cremonese vs US Catanzaro",
+"pick": "US Catanzaro corners Over 2.5",
+"odds": 1.3,
+"ts": 1796565600.0
+},
+{
+"t": "Sun 15:30",
+"game": "AFC Fylde vs Luton",
+"pick": "Luton corners Under 8.5",
+"odds": 1.18,
+"ts": 1796567400.0
+},
+{
+"t": "Sun 15:30",
+"game": "Schalke vs Borussia Dortmund",
+"pick": "Borussia Dortmund corners Under 7.5",
+"odds": 1.23,
+"ts": 1796567400.0
+},
+{
+"t": "Sun 16:15",
+"game": "Crewe Alexandra vs Plymouth Argyle",
+"pick": "Plymouth Argyle corners Under 7.5",
+"odds": 1.3,
+"ts": 1796570100.0
+},
+{
+"t": "Sun 17:00",
+"game": "Trabzonspor vs Corum FK",
+"pick": "Corum FK corners Over 1.5",
+"odds": 1.14,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 17:00",
+"game": "Tromsoe IL vs IK Start",
+"pick": "IK Start corners Over 1.5",
+"odds": 1.12,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Brest",
+"pick": "Brest corners Under 5.5",
+"odds": 1.17,
+"ts": 1796573700.0
+},
+{
+"t": "Sun 17:30",
+"game": "Tottenham vs Arsenal",
+"pick": "Arsenal corners Under 7.5",
+"odds": 1.15,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 17:30",
+"game": "SV 07 Elversberg vs Stuttgart",
+"pick": "Stuttgart corners Over 3.5",
+"odds": 1.2,
+"ts": 1796574600.0
+},
+{
+"t": "Sun 18:00",
+"game": "AC Horsens vs Copenhagen",
+"pick": "Copenhagen corners Under 8.5",
+"odds": 1.14,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "Juventus vs Udinese",
+"pick": "Udinese corners Over 1.5",
+"odds": 1.17,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "Charlotte FC vs FC Cincinnati",
+"pick": "FC Cincinnati corners Over 2.5",
+"odds": 1.16,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:30",
+"game": "Getafe vs Valencia",
+"pick": "Valencia corners Under 6.5",
+"odds": 1.12,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 19:15",
+"game": "HamKam vs Sandefjord Fotball",
+"pick": "Sandefjord Fotball corners Under 7.5",
+"odds": 1.16,
+"ts": 1796580900.0
+},
+{
+"t": "Sun 20:45",
+"game": "AC Milan vs Parma Calcio",
+"pick": "Parma Calcio corners Over 1.5",
+"odds": 1.26,
+"ts": 1796586300.0
+},
+{
+"t": "Sun 21:00",
+"game": "Atletico Madrid vs Betis",
+"pick": "Betis corners Over 1.5",
+"odds": 1.12,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "JXTR2R",
 "at": 1796534024,
 "when": "Sun 06 Dec 06:13",
@@ -81200,216 +81420,6 @@
 "r": "L",
 "sc": "3-0",
 "ht": "1-0"
-},
-{
-"t": "Sat 17:30",
-"game": "ASC Diambars vs ASC Jaraaf",
-"pick": "Under 2.5",
-"odds": 1.26,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:30",
-"game": "Ajel de Rufisque vs US Ouakam",
-"pick": "Under 2.5",
-"odds": 1.32,
-"ts": 1795883400.0,
-"r": "L",
-"sc": "2-4",
-"ht": "2-3"
-},
-{
-"t": "Sat 18:00",
-"game": "US Goree vs Teungueth FC",
-"pick": "Under 2.5",
-"odds": 1.27,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Dakar Sacre Coeur vs Casa Sport",
-"pick": "Under 2.5",
-"odds": 1.28,
-"ts": 1795885200.0,
-"r": "L",
-"sc": "3-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "AS Pikine vs Stade de Mbour",
-"pick": "Under 2.5",
-"odds": 1.29,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-}
-]
-},
-{
-"code": "Q4JQA0",
-"at": 1795814792,
-"when": "Fri 27 Nov 22:26",
-"kind": "Under 2.5 (low-scoring leagues)",
-"odds": 588.41,
-"status": "lost",
-"legs": [
-{
-"t": "Fri 23:00",
-"game": "CA Atlanta vs Club Ciudad de Bolivar",
-"pick": "Under 2.5",
-"odds": 1.38,
-"ts": 1795816800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 00:00",
-"game": "Vila Nova FC GO vs AC Goianiense GO",
-"pick": "Under 2.5",
-"odds": 1.47,
-"ts": 1795820400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 01:00",
-"game": "CSD Tristan Suarez vs Gimnasia Y Tiro de Salta",
-"pick": "Under 2.5",
-"odds": 1.39,
-"ts": 1795824000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 01:00",
-"game": "Deportivo Moron vs Colon de Santa Fe",
-"pick": "Under 2.5",
-"odds": 1.32,
-"ts": 1795824000.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "A Sakiet Edayer vs Stade Tunisien",
-"pick": "Under 2.5",
-"odds": 1.32,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Ethio Electric vs Hadiya Hossana FC",
-"pick": "Under 2.5",
-"odds": 1.32,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 13:30",
-"game": "Civil Service United FC vs Mitundu Baptist",
-"pick": "Under 2.5",
-"odds": 1.39,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "Roan United vs Nkwazi",
-"pick": "Under 2.5",
-"odds": 1.34,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "CA Bizertin vs ES Zarzis",
-"pick": "Under 2.5",
-"odds": 1.36,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Red Lions vs Karonga United FC",
-"pick": "Under 2.5",
-"odds": 1.42,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "3-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "Musanze FC vs Al-Merrikh SC (SDN)",
-"pick": "Under 2.5",
-"odds": 1.47,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:30",
-"game": "Leicesterford City vs Hope FC",
-"pick": "Under 2.5",
-"odds": 1.53,
-"ts": 1795872600.0,
-"r": "L",
-"sc": "1-3",
-"ht": "1-1"
-},
-{
-"t": "Sat 14:30",
-"game": "Cape Town City FC vs Venda Football Academy",
-"pick": "Under 2.5",
-"odds": 1.53,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Police Xi vs Sua Flamingoes",
-"pick": "Under 2.5",
-"odds": 1.48,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-0",
-"ht": ""
-},
-{
-"t": "Sat 15:30",
-"game": "Petroleos Do Lobito vs CD Sao Salvador",
-"pick": "Under 2.5",
-"odds": 1.42,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
 },
 {
 "t": "Sat 17:30",
