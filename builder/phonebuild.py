@@ -782,6 +782,40 @@ def _event_game(eid):
             if m["id"] == "1": g["x"][o["id"]] = float(o["odds"])
     return g, mk
 
+def outcome_prices(sel):
+    """{(eid, mid, spec, oid): odds} for many selections at once – SportyBet's betslip refresh, 150 per request (6 Dec: opening each
+    game on its own was refused from the cloud for 27 of 31 games; this is a handful of requests for a whole code)"""
+    out = {}
+    def chunk(c):
+        for k in range(4):
+            r = curl(["-X", "POST", "-H", "Content-Type: application/json;charset=UTF-8", "-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/",
+                      "--data", json.dumps(c), "https://www.sportybet.com/api/ng/factsCenter/Outcomes"], 60)
+            if r and r.get("bizCode") == 10000: return r.get("data") or []
+            time.sleep(2 + 3 * k)
+        return []
+    with ThreadPoolExecutor(3) as ex:
+        for D in ex.map(chunk, [sel[i:i + 150] for i in range(0, len(sel), 150)]):
+            for e in D:
+                for m in e.get("markets") or []:
+                    for o in m.get("outcomes") or []:
+                        if o.get("isActive") and o.get("odds"): out[(e["eventId"], m["id"], m.get("specifier") or "", o["id"])] = float(o["odds"])
+    return out
+
+def games_from_code(events, keys):
+    """[(g, mk)] for a loaded code's games without opening each game: names, teams and kick-off from the code itself, every price
+    rebuild may use from outcome_prices; a game with no prices back is opened on its own (event_game) as before"""
+    want = {RB[k][:3] for k in keys if k in RB} | {("1", "", o) for o in ("1", "2", "3")}
+    sel = [dict(eventId=e["eventId"], marketId=m, specifier=sp, outcomeId=o) for e in events for m, sp, o in want]
+    PR = outcome_prices(sel); out = []
+    for e in events:
+        mk = {(m, sp, o): v for (eid, m, sp, o), v in PR.items() if eid == e["eventId"]}
+        if not mk: out.append(event_game(e["eventId"])); continue
+        c = e.get("sport", {}).get("category", {})
+        g = dict(eid=e["eventId"], ts=e["estimateStartTime"] / 1000, h=e["homeTeamName"], a=e["awayTeamName"], lg=f"{c.get('name', '')} - {c.get('tournament', {}).get('name', '')}",
+                 hid=e["homeTeamId"].split(":")[-1], aid=e["awayTeamId"].split(":")[-1], x={o: mk[("1", "", o)] for o in ("1", "2", "3") if ("1", "", o) in mk}, ou={})
+        out.append((g, mk))
+    return out
+
 def rebuild_rates(g, LX, hh):
     """rates() plus the extra markets a rebuild may use; win/double chance for either side, not only clear favourites"""
     R = dict(rates(g, LX, hh))
@@ -870,7 +904,7 @@ def rebuild(req):
     gone = len(old) - len(live)
     # 4 Dec: on GitHub SportyBet stopped answering after the first 16 of 31 games and the other 15 were dropped as "weak stats" –
     # fewer at once, and the games that didn't load are asked again one by one
-    with ThreadPoolExecutor(4) as ex: EG = list(ex.map(lambda e: event_game(e["eventId"]), live))
+    EG = games_from_code(live, keys)
     for i, (g, _) in enumerate(EG):
         if not g: time.sleep(1); EG[i] = event_game(live[i]["eventId"])
     G = [(g, mk) for g, mk in EG if g]
