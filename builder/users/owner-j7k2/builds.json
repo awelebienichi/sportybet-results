@@ -1,5 +1,25 @@
 [
 {
+"when": "Sun 06 Dec 14:00",
+"at": 1796562057,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "htdraw",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxbuhav05l5k"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for half-time draw (Sun 06) out of 367 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sun 06 Dec 13:45",
 "at": 1796561121,
 "req": {
@@ -14791,26 +14811,5 @@
 "chance": 0.1168
 }
 ]
-},
-{
-"when": "Sat 05 Dec 04:40",
-"at": 1796442042,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"book": "bet9ja",
-"rid": "mx9uv2r1e0z5"
-},
-"ok": false,
-"msg": "Couldn't read Bet9ja's games just now \u2013 try again in a minute."
 }
 ]
