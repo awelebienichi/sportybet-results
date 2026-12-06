@@ -268,7 +268,7 @@
 "when": "Sun 06 Dec 10:19",
 "kind": "Over 2.5 (strong teams in youth & women's leagues)",
 "odds": 4.17,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
@@ -302,7 +302,10 @@
 "game": "Elche CF U19 vs FC Cartagena",
 "pick": "Over 2.5",
 "odds": 1.39,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 13:00",
@@ -335,7 +338,7 @@
 "odds": 1.23,
 "ts": 1796556600.0,
 "r": "W",
-"sc": "3-3",
+"sc": "4-3",
 "ht": "2-2"
 },
 {
@@ -1305,7 +1308,7 @@
 "when": "Sun 06 Dec 05:52",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 7594.5,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 10:00",
@@ -1352,7 +1355,10 @@
 "game": "Elche CF U19 vs FC Cartagena",
 "pick": "Over 2.5",
 "odds": 1.39,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 12:15",
@@ -2792,8 +2798,8 @@
 "odds": 1.56,
 "ts": 1796556600.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "3-2",
+"ht": "3-1"
 },
 {
 "t": "Sun 13:00",
@@ -2986,7 +2992,10 @@
 "game": "Elche CF U19 vs FC Cartagena",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.4,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 12:15",
@@ -2995,7 +3004,7 @@
 "odds": 1.55,
 "ts": 1796555700.0,
 "r": "W",
-"sc": "0-4",
+"sc": "0-5",
 "ht": "0-2"
 },
 {
@@ -4237,7 +4246,10 @@
 "game": "Elche CF U19 vs FC Cartagena",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.4,
-"ts": 1796554800.0
+"ts": 1796554800.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 12:00",
@@ -4306,7 +4318,7 @@
 "odds": 1.55,
 "ts": 1796555700.0,
 "r": "W",
-"sc": "0-4",
+"sc": "0-5",
 "ht": "0-2"
 },
 {
@@ -4316,8 +4328,8 @@
 "odds": 1.56,
 "ts": 1796556600.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "3-2",
+"ht": "3-1"
 },
 {
 "t": "Sun 12:30",

@@ -2,6 +2,58 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "NX1L6G",
+"at": 1796562128,
+"when": "Sun 06 Dec 14:02",
+"kind": "daily rollover \u2013 day 1",
+"odds": 5.05,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "FC Victoria Rosport vs Atert Bissen",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:45",
+"game": "NAC Breda vs FC Volendam",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796571900.0
+},
+{
+"t": "Sun 17:00",
+"game": "Kongsvinger IL Toppfotball vs Stabaek IF",
+"pick": "Over 2.5",
+"odds": 1.35,
+"ts": 1796572800.0
+},
+{
+"t": "Sun 19:30",
+"game": "Alemannia Aachen vs TSV Havelse",
+"pick": "Over 2.5",
+"odds": 1.34,
+"ts": 1796581800.0
+},
+{
+"t": "Sun 21:00",
+"game": "Montego Bay United vs Treasure Beach FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796587200.0
+}
+]
+},
+{
 "code": "LXR1RD",
 "at": 1796554642,
 "when": "Sun 06 Dec 11:57",
