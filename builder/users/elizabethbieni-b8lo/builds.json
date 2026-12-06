@@ -1,5 +1,71 @@
 [
 {
+"when": "Sun 06 Dec 14:05",
+"at": 1796562324,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"markets": [
+"h2",
+"htx",
+"m5x"
+],
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "12:00",
+"to": "21:00",
+"rid": "mxbuszxa9tix"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Sun 06, 12:00\u201321:00, 351 games on SportyBet), so this ticket has 2 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 40%."
+],
+"tickets": [
+{
+"code": "U39CEG",
+"odds": 2.29,
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "FC Victoria Rosport vs Atert Bissen",
+"lg": "Luxembourg - Division Nationale",
+"pick": "2nd half Over 0.5",
+"odds": 1.09,
+"why": "stats rate 94% from both teams' last 10",
+"ts": 1796569200.0,
+"eid": "sr:match:72963890",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72963890|90|total=0.5|12"
+},
+{
+"t": "Sun 20:00",
+"game": "CD Cuenca vs Delfin SC",
+"lg": "Ecuador - LigaPro Primera A",
+"pick": "Half-time draw",
+"odds": 2.1,
+"why": "stats rate 65% from both teams' last 10 and 8 meetings",
+"ts": 1796583600.0,
+"eid": "sr:match:74735346",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "74735346|60||2"
+}
+],
+"chance": 0.3963
+}
+]
+},
+{
 "when": "Sun 06 Dec 14:04",
 "at": 1796562288,
 "req": {
