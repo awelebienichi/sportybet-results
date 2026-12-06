@@ -1069,8 +1069,13 @@ def pick_markets(G, LX, groups, want):
         best = max((R.get(k, 0) - bar(k) for k in keys), default=-1)
         if best >= -.1: pre.append((best, g))
     pre.sort(key=lambda x: -x[0]); pre = [g for _, g in pre[:max(200, want * 6)]]
+    # 6 Dec: prices of the ticked markets for every shortlisted game in a few bulk requests (opening up to 200 games one by one was
+    # refused from the cloud – the 1–5 / 1–10 minutes draw found 0 games); one by one only if the bulk request returned nothing at all
+    want = {RB[k][:3] for k in keys}
+    PR = outcome_prices([dict(eventId=g["eid"], marketId=m, specifier=sp, outcomeId=o) for g in pre for m, sp, o in want]) if pre else {}
     def detail(g):
-        _, mk = event_game(g["eid"]); return g, h2h(g["hid"], g["aid"]), mk
+        mk = {(m, sp, o): v for (eid, m, sp, o), v in PR.items() if eid == g["eid"]} if PR else event_game(g["eid"])[1]
+        return g, h2h(g["hid"], g["aid"]) if mk else [], mk
     with ThreadPoolExecutor(8) as ex: D = list(ex.map(detail, pre))
     out = []
     for g, hh, mk in D:
