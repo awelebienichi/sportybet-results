@@ -2,6 +2,51 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "JL6H73",
+"at": 1796541835,
+"when": "Sun 06 Dec 08:23",
+"kind": "1st half Over 0.5",
+"odds": 2.42,
+"status": "open",
+"legs": [
+{
+"t": "Sun 15:30",
+"game": "AFC Fylde vs Luton",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"ts": 1796567400.0
+},
+{
+"t": "Sun 16:00",
+"game": "FC Victoria Rosport vs Atert Bissen",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:00",
+"game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 16:00",
+"game": "Un Kaerjeng 97 vs FC Wiltz 71",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"ts": 1796569200.0
+},
+{
+"t": "Sun 17:00",
+"game": "Trabzonspor vs Corum FK",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1796572800.0
+}
+]
+},
+{
 "code": "LVWJY1",
 "at": 1796539783,
 "when": "Sun 06 Dec 07:49",
@@ -81278,66 +81323,6 @@
 "r": "W",
 "sc": "1-2",
 "ht": ""
-}
-]
-},
-{
-"code": "KLYUBL",
-"at": 1795815309,
-"when": "Fri 27 Nov 22:35",
-"kind": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)",
-"odds": 7.78,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:30",
-"game": "Civil Service United FC vs Mitundu Baptist",
-"pick": "Under 2.5",
-"odds": 1.39,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "Ethnikos Asteras FC vs A.P.O. Thyella Rafina FC",
-"pick": "Under 2.5",
-"odds": 1.51,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "4-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Bugesera FC vs Gicumbi FC",
-"pick": "Under 2.5",
-"odds": 1.5,
-"ts": 1795870800.0,
-"r": "L",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 15:00",
-"game": "Police Xi vs Sua Flamingoes",
-"pick": "Under 2.5",
-"odds": 1.48,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-0",
-"ht": ""
-},
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"pick": "Under 2.5",
-"odds": 1.67,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
 }
 ]
 }
