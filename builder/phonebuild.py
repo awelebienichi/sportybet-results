@@ -247,6 +247,45 @@ def event_markets(eid):
     d = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/", f"https://www.sportybet.com/api/ng/factsCenter/event?eventId={eid}&productId=3"], 180)
     return ((d or {}).get("data") or {}).get("markets", [])
 
+_LP = {}
+def list_prices(mid, hi):
+    """{(eid, spec, oid): odds} for one market on every game up to `hi`, from SportyBet's game list (a page per 100 games, kept 15
+    minutes). 6 Dec: 1st half Over 0.5 asked SportyBet game by game (80 requests); from the cloud SportyBet stopped answering partway
+    and the unanswered games silently dropped out (5 legs on GitHub, 22 for the same games from a Nigerian connection)"""
+    hit = _LP.get(mid)
+    if hit and time.time() - hit[0] < 15 * 60 and hit[1] >= hi: return hit[2]
+    tl = max(24, int((hi - time.time()) / 3600) + 2); out = {}; p, total = 1, None
+    while True:
+        d = None
+        for k in range(5):
+            r = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/",
+                      f"https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId={mid}&pageSize=100&pageNum={p}&timeline={tl}"], 60)
+            d = (r or {}).get("data")
+            if d: break
+            time.sleep(3 + 3 * k)
+        if not d:
+            if total and p * 100 < total: p += 1; continue
+            break
+        total = d.get("totalNum") or total
+        for t in d["tournaments"]:
+            for e in t["events"]:
+                for m in e.get("markets", []):
+                    if m["id"] != mid: continue
+                    for o in m.get("outcomes", []):
+                        if o.get("isActive"): out[(e["eventId"], m.get("specifier") or "", o["id"])] = float(o["odds"])
+        if p * 100 >= (total or 0): break
+        p += 1
+    if out: _LP[mid] = (time.time(), hi, out)
+    return out
+def price_of(eid, mid, spec, oid, LP):
+    """one price: the game list first, that game on its own only if the list didn't have it"""
+    od = LP.get((eid, spec, oid))
+    if od: return od
+    for m in event_markets(eid):
+        if m["id"] == mid and (m.get("specifier") or "") == spec:
+            for o in m["outcomes"]:
+                if o["id"] == oid and o.get("isActive"): return float(o["odds"])
+
 def pick_fav1h(G, LX, half=1):
     """strong side to score in the 1st half (1st half team Over 0.5: market 69 home / 70 away): a clear favourite that scored
     before half-time in 80%+ of its recent games, against a side that concedes before half-time 60%+ of the time"""
@@ -292,12 +331,8 @@ def pick_h1o05(G, LX, half=1):
         if min(hr, ar) < .85 - ST["L"]: continue
         C.append((g, hr, ar, len(H), len(A)))
     C.sort(key=lambda c: -(min(c[1], c[2]) * .6 + (c[1] + c[2]) / 2 * .4)); C = C[:80]
-    def price(c):
-        for m in event_markets(c[0]["eid"]):
-            if m["id"] == {1: "68", 2: "90"}[half] and m.get("specifier") == "total=0.5":
-                for o in m["outcomes"]:
-                    if o["id"] == "12" and o.get("isActive"): return float(o["odds"])
-    with ThreadPoolExecutor(8) as ex: PR = list(ex.map(price, C))
+    mid = {1: "68", 2: "90"}[half]; LP = list_prices(mid, max((c[0]["ts"] for c in C), default=0)) if C else {}
+    with ThreadPoolExecutor(4) as ex: PR = list(ex.map(lambda c: price_of(c[0]["eid"], mid, "total=0.5", "12", LP), C))
     out = []
     for (g, hr, ar, nh, na), odds in zip(C, PR):
         if not odds or (half == 1 and odds > H1O05_MAX): continue
@@ -411,12 +446,8 @@ def pick_h1bounce(G, LX):
             if r < .85 - ST["L"]: continue
             if best is None or r > best[2]: best = (side, run, r, len(rest))
         if best: C.append((g, best))
-    def price(c):
-        for m in event_markets(c[0]["eid"]):
-            if m["id"] == "68" and m.get("specifier") == "total=0.5":
-                for o in m["outcomes"]:
-                    if o["id"] == "12" and o.get("isActive"): return float(o["odds"])
-    with ThreadPoolExecutor(8) as ex: PR = list(ex.map(price, C))
+    LP = list_prices("68", max((c[0]["ts"] for c in C), default=0)) if C else {}
+    with ThreadPoolExecutor(4) as ex: PR = list(ex.map(lambda c: price_of(c[0]["eid"], "68", "total=0.5", "12", LP), C))
     out = []
     mx = SAFE.get(round(ST["L"], 1), SAFE[0.1])[0]
     for (g, (side, run, r, n)), od in zip(C, PR):
