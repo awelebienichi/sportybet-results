@@ -361,7 +361,7 @@
 "when": "Sun 06 Dec 09:14",
 "kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
 "odds": 18.91,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 11:00",
@@ -378,7 +378,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over 2.5",
 "odds": 1.44,
-"ts": 1796558400.0
+"ts": 1796558400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:00",
@@ -559,7 +562,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1796558400.0
+"ts": 1796558400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:00",
@@ -695,7 +701,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1796558400.0
+"ts": 1796558400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:40",
@@ -1330,7 +1339,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over 2.5",
 "odds": 1.52,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 14:00",

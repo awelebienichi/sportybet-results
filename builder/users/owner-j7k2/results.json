@@ -87,7 +87,7 @@
 "when": "Sun 06 Dec 13:45",
 "kind": "your chosen markets",
 "odds": 12994.45,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 14:00",
@@ -101,7 +101,10 @@
 "game": "PAE PS Kalamata vs APO Levadiakos FC",
 "pick": "Half-time draw",
 "odds": 2.0,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Sun 14:00",
@@ -617,7 +620,7 @@
 "when": "Sun 06 Dec 09:13",
 "kind": "1st half Over 0.5",
 "odds": 26.88,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
@@ -654,7 +657,10 @@
 "game": "Nordsjaelland vs Lyngby BK",
 "pick": "1st half Over 0.5",
 "odds": 1.19,
-"ts": 1796562000.0
+"ts": 1796562000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 14:00",
@@ -2306,7 +2312,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796558400.0
+"ts": 1796558400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:15",
@@ -4487,7 +4496,10 @@
 "game": "APS Zakynthos vs Olympiacos Piraeus B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.42,
-"ts": 1796558400.0
+"ts": 1796558400.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:00",
