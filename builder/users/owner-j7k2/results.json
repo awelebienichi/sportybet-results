@@ -7,7 +7,7 @@
 "when": "Sun 06 Dec 17:37",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 2029.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 18:00",
@@ -44,7 +44,10 @@
 "game": "CD Cieza vs CD Castellon B",
 "pick": "Over 2.5",
 "odds": 1.6,
-"ts": 1796577300.0
+"ts": 1796577300.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 18:30",
@@ -162,7 +165,7 @@
 "when": "Sun 06 Dec 17:29",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 103.81,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 18:00",
@@ -199,7 +202,10 @@
 "game": "CD Cieza vs CD Castellon B",
 "pick": "Over 2.5",
 "odds": 1.6,
-"ts": 1796577300.0
+"ts": 1796577300.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 18:30",
@@ -608,7 +614,7 @@
 "odds": 1.83,
 "ts": 1796576400.0,
 "r": "L",
-"sc": "1-0",
+"sc": "2-0",
 "ht": "1-0"
 },
 {
@@ -3025,7 +3031,10 @@
 "game": "CD Cieza vs CD Castellon B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.56,
-"ts": 1796577300.0
+"ts": 1796577300.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 20:00",
@@ -4856,7 +4865,10 @@
 "game": "CD Cieza vs CD Castellon B",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.56,
-"ts": 1796577300.0
+"ts": 1796577300.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Sun 18:30",
