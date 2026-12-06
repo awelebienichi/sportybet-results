@@ -2,6 +2,30 @@
 "from": 1796301372,
 "tickets": [
 {
+"code": "XTY029",
+"at": 1796562288,
+"when": "Sun 06 Dec 14:04",
+"kind": "half-time draw",
+"odds": 3.87,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:30",
+"game": "Rio Ave FC vs Casa Pia Lisbon",
+"pick": "Half-time draw",
+"odds": 2.15,
+"ts": 1796571000.0
+},
+{
+"t": "Sun 19:00",
+"game": "Moghreb Athletic de Tetouan vs Union Touarga",
+"pick": "Half-time draw",
+"odds": 1.8,
+"ts": 1796580000.0
+}
+]
+},
+{
 "code": "NX1L6G",
 "at": 1796562128,
 "when": "Sun 06 Dec 14:02",
