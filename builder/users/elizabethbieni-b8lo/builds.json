@@ -1,5 +1,66 @@
 [
 {
+"when": "Sun 06 Dec 14:04",
+"at": 1796562288,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "htdraw",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "12:00",
+"to": "21:00",
+"rid": "mxbusgd04vp4"
+},
+"ok": true,
+"kind": "half-time draw",
+"note": [
+"Only 2 games passed the checks (Sun 06, 12:00\u201321:00, 351 games on SportyBet), so this ticket has 2 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 23%."
+],
+"tickets": [
+{
+"code": "XTY029",
+"odds": 3.87,
+"legs": [
+{
+"t": "Sun 16:30",
+"game": "Rio Ave FC vs Casa Pia Lisbon",
+"lg": "Portugal - Liga Portugal",
+"pick": "Half-time draw",
+"odds": 2.15,
+"why": "quiet first halves: 0.8 goals before half-time on average in the teams' last games; level at half-time in 60% of Rio Ave FC's last 10 and 50% of Casa Pia Lisbon's last 10 (40% were 0-0); league 52% half-time draws; 50% of 10 meetings level at half-time",
+"ts": 1796571000.0,
+"eid": "sr:match:72531048",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "72531048|60||2"
+},
+{
+"t": "Sun 19:00",
+"game": "Moghreb Athletic de Tetouan vs Union Touarga",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Half-time draw",
+"odds": 1.8,
+"why": "quiet first halves: 0.6 goals before half-time on average in the teams' last games; level at half-time in 75% of Moghreb Athletic de Tetouan's last 8 and 40% of Union Touarga's last 10 (50% were 0-0); league 49% half-time draws; 67% of 6 meetings level at half-time",
+"ts": 1796580000.0,
+"eid": "sr:match:77114606",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "77114606|60||2"
+}
+],
+"chance": 0.2344
+}
+]
+},
+{
 "when": "Sun 06 Dec 14:02",
 "at": 1796562128,
 "req": {
