@@ -1,5 +1,26 @@
 [
 {
+"when": "Sun 06 Dec 21:36",
+"at": 1796589369,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1bounce",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-06",
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxcawptup3b6"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 bounce-back (after 3 half-time 0-0s) (Sun 06, Mon 07) out of 118 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sun 06 Dec 21:27",
 "at": 1796588866,
 "req": {
@@ -15089,82 +15110,6 @@
 }
 ],
 "chance": 0.0004
-}
-]
-},
-{
-"when": "Sat 05 Dec 10:38",
-"at": 1796463493,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"book": "bet9ja"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
-"note": [
-"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app.",
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."
-],
-"tickets": [
-{
-"code": "63SVTGN",
-"book": "Bet9ja",
-"odds": 1.47,
-"legs": [
-{
-"t": "Sat 11:00",
-"game": "Adana Demirspor vs Corluspor 1947",
-"lg": "Turkey - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.14,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%; teams' last 10 80% / 60%; Flashscore home/away form 65%",
-"ts": 1796464800,
-"eid": "sr:match:72837394",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837394|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Aalesunds vs Bodoe/Glimt",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.14,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.14: SportyBet's own price gives 83%, 50% of 8 meetings; teams' last 10 90% / 40%; Flashscore home/away form 80%, Vitibet tip 1-3, season: 3.8 goals a game",
-"ts": 1796482800,
-"eid": "sr:match:67015512",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015512|18|total=2.5|12"
-},
-{
-"t": "Sat 18:30",
-"game": "England vs Ukraine",
-"lg": "International - World Cup Qualification, Women, UEFA Playoffs",
-"pick": "Over 2.5",
-"odds": 1.13,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.15: SportyBet's own price gives 82%, 100% of 5 meetings; teams' last 10 60% / 70%; Flashscore home/away form 70%",
-"ts": 1796491800,
-"eid": "sr:match:75811930",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75811930|18|total=2.5|12"
-}
-],
-"chance": 0.5882
 }
 ]
 }
