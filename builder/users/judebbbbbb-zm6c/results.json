@@ -136,14 +136,17 @@
 "when": "Sun 06 Dec 00:33",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 641483.63,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 04:00",
 "game": "CF Cruz Azul vs Deportivo Toluca FC",
 "pick": "Over 2.5",
 "odds": 1.56,
-"ts": 1796526000.0
+"ts": 1796526000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 06:00",
@@ -802,14 +805,17 @@
 "when": "Sat 05 Dec 23:03",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 662310.33,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 04:00",
 "game": "CF Cruz Azul vs Deportivo Toluca FC",
 "pick": "Over 2.5",
 "odds": 1.56,
-"ts": 1796526000.0
+"ts": 1796526000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 06:00",
@@ -1822,14 +1828,17 @@
 "when": "Sat 05 Dec 22:04",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 670773.57,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 04:00",
 "game": "CF Cruz Azul vs Deportivo Toluca FC",
 "pick": "Over 2.5",
 "odds": 1.56,
-"ts": 1796526000.0
+"ts": 1796526000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 06:00",
@@ -3078,7 +3087,10 @@
 "game": "CF Cruz Azul vs Deportivo Toluca FC",
 "pick": "Over 2.5",
 "odds": 1.56,
-"ts": 1796526000.0
+"ts": 1796526000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 05:00",
