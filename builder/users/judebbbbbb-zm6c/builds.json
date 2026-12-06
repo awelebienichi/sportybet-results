@@ -1,5 +1,26 @@
 [
 {
+"when": "Sun 06 Dec 10:33",
+"at": 1796549600,
+"req": {
+"u": "judebbbbbb-zm6c",
+"name": "Jude Bbbbbb",
+"type": "o25all",
+"legs": 30,
+"tickets": 5,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxbn1iubivl4"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sun 06) out of 471 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sun 06 Dec 10:19",
 "at": 1796548749,
 "req": {
@@ -35613,30 +35634,5 @@
 },
 "ok": false,
 "msg": "Could not reach 10 odds with 50 legs or fewer from the 7 games that pass the checks for your chosen markets (Mon 16). Allow more legs or a lower target."
-},
-{
-"when": "Mon 16 Nov 08:03",
-"at": 1794812639,
-"req": {
-"u": "judebbbbbb-zm6c",
-"name": "Jude Bbbbbb",
-"type": "markets",
-"markets": [
-"o15",
-"o25"
-],
-"legs": 50,
-"tickets": 1,
-"days": [
-"2026-11-16"
-],
-"strict": "strict",
-"from": "00:00",
-"to": "23:59",
-"target": 10,
-"rid": "mwir6c8urrmb"
-},
-"ok": false,
-"msg": "Could not reach 10 odds with 50 legs or fewer from the 1 games that pass the checks for your chosen markets (Mon 16). Allow more legs or a lower target."
 }
 ]
