@@ -2,6 +2,149 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "SQSAGK",
+"at": 1796575081,
+"when": "Sun 06 Dec 17:37",
+"kind": "Over 2.5 (lowest prices first)",
+"odds": 2029.0,
+"status": "open",
+"legs": [
+{
+"t": "Sun 18:00",
+"game": "GNK Dinamo Zagreb vs NK Osijek",
+"pick": "Over 2.5",
+"odds": 1.36,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "FK Kosice vs FK Zeleziarne Podbrezova",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:00",
+"game": "Charlotte FC vs FC Cincinnati",
+"pick": "Over 2.5",
+"odds": 1.56,
+"ts": 1796576400.0
+},
+{
+"t": "Sun 18:15",
+"game": "CD Cieza vs CD Castellon B",
+"pick": "Over 2.5",
+"odds": 1.6,
+"ts": 1796577300.0
+},
+{
+"t": "Sun 18:30",
+"game": "Plymouth Parkway vs Barnet FC",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "PAOK vs Volos NPS",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "Guarani de Paripueira Al vs UDA AL",
+"pick": "Over 2.5",
+"odds": 1.55,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "Deportivo Toluca FC vs Puebla",
+"pick": "Over 2.5",
+"odds": 1.64,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 18:30",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"pick": "Over 2.5",
+"odds": 1.67,
+"ts": 1796578200.0
+},
+{
+"t": "Sun 19:15",
+"game": "HamKam vs Sandefjord Fotball",
+"pick": "Over 2.5",
+"odds": 1.69,
+"ts": 1796580900.0
+},
+{
+"t": "Sun 19:30",
+"game": "Alemannia Aachen vs TSV Havelse",
+"pick": "Over 2.5",
+"odds": 1.34,
+"ts": 1796581800.0
+},
+{
+"t": "Sun 20:45",
+"game": "AC Milan vs Parma Calcio",
+"pick": "Over 2.5",
+"odds": 1.62,
+"ts": 1796586300.0
+},
+{
+"t": "Sun 20:45",
+"game": "Marseille vs Nice",
+"pick": "Over 2.5",
+"odds": 1.64,
+"ts": 1796586300.0
+},
+{
+"t": "Sun 21:00",
+"game": "Montego Bay United vs Treasure Beach FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Guabira Montero vs Academia del Balompie Boliviano",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Club Bolivar vs Club Aurora",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 21:00",
+"game": "Tru-Juice FC vs Arnett Gardens FC",
+"pick": "Over 2.5",
+"odds": 1.52,
+"ts": 1796587200.0
+},
+{
+"t": "Sun 22:00",
+"game": "Cobresal vs Colo-Colo",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796590800.0
+},
+{
+"t": "Sun 22:15",
+"game": "Independiente FC vs CD Olimpico Litoral",
+"pick": "Over 2.5",
+"odds": 1.61,
+"ts": 1796591700.0
+}
+]
+},
+{
 "code": "ZJPDQG",
 "at": 1796574549,
 "when": "Sun 06 Dec 17:29",
@@ -580,7 +723,10 @@
 "game": "Athletic Bilbao vs Real Madrid",
 "pick": "Over 1.5",
 "odds": 1.14,
-"ts": 1796570100.0
+"ts": 1796570100.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 16:45",
@@ -993,7 +1139,7 @@
 "odds": 1.24,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -1003,7 +1149,7 @@
 "odds": 1.16,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -1108,7 +1254,7 @@
 "odds": 1.24,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -1118,7 +1264,7 @@
 "odds": 1.16,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -1535,7 +1681,7 @@
 "odds": 1.3,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -1545,7 +1691,7 @@
 "odds": 1.48,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -1687,7 +1833,7 @@
 "odds": 1.08,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -1697,7 +1843,7 @@
 "odds": 1.14,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -1712,7 +1858,10 @@
 "game": "Athletic Bilbao vs Real Madrid",
 "pick": "Over 1.5",
 "odds": 1.14,
-"ts": 1796570100.0
+"ts": 1796570100.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 17:00",
@@ -1772,7 +1921,7 @@
 "odds": 1.3,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -1980,7 +2129,7 @@
 "odds": 1.48,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -2216,7 +2365,7 @@
 "odds": 1.3,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -2442,7 +2591,7 @@
 "odds": 1.29,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -2891,7 +3040,7 @@
 "odds": 1.29,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -3369,7 +3518,10 @@
 "game": "Athletic Bilbao vs Real Madrid",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.14,
-"ts": 1796570100.0
+"ts": 1796570100.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 17:00",
@@ -3591,7 +3743,7 @@
 "odds": 1.48,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -4164,7 +4316,7 @@
 "odds": 1.29,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -4195,7 +4347,7 @@
 "odds": 1.48,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "1-1"
 },
 {
@@ -4264,7 +4416,10 @@
 "game": "Athletic Bilbao vs Real Madrid",
 "pick": "Over/Under \u2013 Over 1.5",
 "odds": 1.14,
-"ts": 1796570100.0
+"ts": 1796570100.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 16:30",
@@ -8104,7 +8259,7 @@
 "odds": 1.26,
 "ts": 1796569200.0,
 "r": "W",
-"sc": "5-0",
+"sc": "6-0",
 "ht": "3-0"
 },
 {
@@ -81089,216 +81244,6 @@
 "r": "W",
 "sc": "1-4",
 "ht": "0-3"
-}
-]
-},
-{
-"code": "GRPADV",
-"at": 1795861424,
-"when": "Sat 28 Nov 11:23",
-"kind": "safest market per game",
-"odds": 24.03,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "Dynamo Dresden vs FC St. Pauli",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "A Sakiet Edayer vs Stade Tunisien",
-"pick": "1st half double chance A Sakiet Edayer or draw",
-"odds": 1.21,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "Persija Jakarta vs Garuda Yaksa",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "5-1",
-"ht": "2-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Woking FC vs Barrow AFC",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 13:30",
-"game": "Preston North End vs Norwich",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Milton Keynes Dons vs Notts County",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"ts": 1795869000.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "SV Waldhof Mannheim 07 vs VfB Stuttgart II",
-"pick": "2nd half Over 0.5",
-"odds": 1.13,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 15:00",
-"game": "GD Chaves vs CD Tondela",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"ts": 1795874400.0,
-"r": "L",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 15:00",
-"game": "Rohda Raalte vs Hoek",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Montpellier HSC vs Olympique Rovenain",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "4-1",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Salford City vs Gillingham FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Dundee United vs St. Johnstone FC",
-"pick": "Dundee United or GG",
-"odds": 1.11,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-7",
-"ht": "1-4"
-},
-{
-"t": "Sat 16:00",
-"game": "Slough Town vs Tonbridge Angels",
-"pick": "Over 1.5",
-"odds": 1.12,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Torino vs Lazio",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 18:00",
-"game": "Football Bourg-En-Bresse Peronnas 01 vs Thionville US Lusitanos",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Neuchatel Xamax vs FC Stade Nyonnais",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Vaduz vs FC Zurich",
-"pick": "FC Vaduz or GG",
-"odds": 1.13,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-1"
-},
-{
-"t": "Sat 19:30",
-"game": "Palermo FC vs Benevento Calcio",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795890600.0,
-"r": "L",
-"sc": "3-0",
-"ht": "3-0"
-},
-{
-"t": "Sat 20:45",
-"game": "Royal Charleroi SC vs KV Waasland-Beveren",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795895100.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 22:30",
-"game": "Deportes Quindio vs Boca Juniors de Cali",
-"pick": "1st half double chance Deportes Quindio or draw",
-"odds": 1.13,
-"ts": 1795901400.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
 }
 ]
 }
