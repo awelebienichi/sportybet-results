@@ -1,5 +1,110 @@
 [
 {
+"when": "Sun 06 Dec 11:57",
+"at": 1796554642,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "o25quiet",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-06"
+],
+"strict": "normal",
+"from": "12:00",
+"to": "18:00",
+"fresh": true,
+"rid": "mxbq67qitxr3"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 5 games passed the checks (Sun 06, 12:00\u201318:00, 451 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 5 legs win: about 10%."
+],
+"tickets": [
+{
+"code": "LXR1RD",
+"odds": 8.13,
+"legs": [
+{
+"t": "Sun 13:00",
+"game": "APS Zakynthos vs Olympiacos Piraeus B",
+"lg": "Greece - Super League 2",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices + high-scoring team; Olympiacos Piraeus B: Over 2.5 in 5/7 games before, then none in its last 3 (0-0 1-1 0-2); Over 2.5 at 1.55: SportyBet's own price gives 61%; teams' last 10 50% / 50%; Flashscore home/away form 55%",
+"ts": 1796558400.0,
+"eid": "sr:match:74172594",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74172594|18|total=2.5|12"
+},
+{
+"t": "Sun 13:40",
+"game": "FC Palm City vs Dibba Al Fujairah",
+"lg": "United Arab Emirates - First Division",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices + high-scoring team; Dibba Al Fujairah: Over 2.5 in 5/7 games before, then none in its last 3 (0-1 0-0 1-1); Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 70% / 50%; Flashscore home/away form 77%",
+"ts": 1796560800.0,
+"eid": "sr:match:75548402",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75548402|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "Eintracht Norderstedt vs FC St. Pauli II",
+"lg": "Germany Amateur - Regionalliga North",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices + high-scoring team; FC St. Pauli II: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-1 1-1); Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 90% / 50%; Flashscore home/away form 70%, season: 4.0 goals a game",
+"ts": 1796562000.0,
+"eid": "sr:match:72674492",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72674492|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "FC Midtjylland vs Silkeborg IF",
+"lg": "Denmark - Superliga",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "Over 2.5 lowest prices + high-scoring team; FC Midtjylland: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-0 2-0); Over 2.5 at 1.47: SportyBet's own price gives 64%, 62% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%, footybets 93%, Vitibet tip 3-1",
+"ts": 1796562000.0,
+"eid": "sr:match:71925124",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "71925124|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "KAS Eupen vs RFC Seraing",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices + high-scoring team; RFC Seraing: Over 2.5 in 6/7 games before, then none in its last 3 (1-1 0-1 1-0); Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%",
+"ts": 1796569200.0,
+"eid": "sr:match:72302250",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302250|18|total=2.5|12"
+}
+],
+"chance": 0.0976
+}
+]
+},
+{
 "when": "Sat 05 Dec 10:46",
 "at": 1796464005,
 "req": {
