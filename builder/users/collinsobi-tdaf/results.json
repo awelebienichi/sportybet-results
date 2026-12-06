@@ -163,14 +163,17 @@
 "when": "Sat 05 Dec 20:23",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 140.7,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 05:00",
 "game": "V-Varen Nagasaki U21 vs Tokyo Verdy U21",
 "pick": "Over 3.5",
 "odds": 1.67,
-"ts": 1796529600.0
+"ts": 1796529600.0,
+"r": "L",
+"sc": "1-2",
+"ht": "1-1"
 },
 {
 "t": "Sun 06:30",
