@@ -248,18 +248,18 @@ def event_markets(eid):
     return ((d or {}).get("data") or {}).get("markets", [])
 
 _LP = {}
-def list_prices(mid, hi):
+def list_prices(mid, hi, sport="1"):
     """{(eid, spec, oid): odds} for one market on every game up to `hi`, from SportyBet's game list (a page per 100 games, kept 15
     minutes). 6 Dec: 1st half Over 0.5 asked SportyBet game by game (80 requests); from the cloud SportyBet stopped answering partway
     and the unanswered games silently dropped out (5 legs on GitHub, 22 for the same games from a Nigerian connection)"""
-    hit = _LP.get(mid)
+    hit = _LP.get((sport, mid))
     if hit and time.time() - hit[0] < 15 * 60 and hit[1] >= hi: return hit[2]
     tl = max(24, int((hi - time.time()) / 3600) + 2); out = {}; p, total = 1, None
     while True:
         d = None
         for k in range(5):
             r = curl(["-H", "Accept: application/json", "-H", "Referer: https://www.sportybet.com/ng/",
-                      f"https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A1&marketId={mid}&pageSize=100&pageNum={p}&timeline={tl}"], 60)
+                      f"https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents?sportId=sr%3Asport%3A{sport}&marketId={mid}&pageSize=100&pageNum={p}&timeline={tl}"], 60)
             d = (r or {}).get("data")
             if d: break
             time.sleep(3 + 3 * k)
@@ -275,7 +275,7 @@ def list_prices(mid, hi):
                         if o.get("isActive"): out[(e["eventId"], m.get("specifier") or "", o["id"])] = float(o["odds"])
         if p * 100 >= (total or 0): break
         p += 1
-    if out: _LP[mid] = (time.time(), hi, out)
+    if out: _LP[(sport, mid)] = (time.time(), hi, out)
     return out
 def price_of(eid, mid, spec, oid, LP):
     """one price: the game list first, that game on its own only if the list didn't have it"""

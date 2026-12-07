@@ -125,7 +125,13 @@ def build(req):
     LX = teams(G, 60)
     G = [g for g in G if len(LX.get(g["hid"], [])) >= 8 and len(LX.get(g["aid"], [])) >= 8]      # strong data only
     if not G: return dict(ok=False, msg=f"None of the basketball games for {span} have enough recent results for both teams.")
-    MK = _within([g["eid"] for g in G], lambda e: P.event_game(e)[1], 45)
+    # every line from SportyBet's game list, a page per 100 games per market (7 Dec: opening each game on its own is refused from
+    # the cloud – 110 games judged, 2 got prices, 2-leg tickets)
+    hi = max(g["ts"] for g in G); MK = {}
+    mids = [m for m in ("219", "223", "225", "227", "228", "236", "756", "757") if not KINDS[kind] or m in KINDS[kind]]
+    with ThreadPoolExecutor(4) as ex:
+        for m, LP in zip(mids, ex.map(lambda m: P.list_prices(m, hi, "2"), mids)):
+            for (eid, spec, oid), od in LP.items(): MK.setdefault(eid, {})[(m, spec, oid)] = od
     want = KINDS[kind]; best = []; cand = []
     for g in G:
         H, A = LX[g["hid"]], LX[g["aid"]]; mh, ma = expect(H, A)
