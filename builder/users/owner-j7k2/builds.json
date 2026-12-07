@@ -1,5 +1,71 @@
 [
 {
+"when": "Tue 08 Dec 00:48",
+"at": 1796687315,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"u35"
+],
+"rid": "mxdx86t9qy4d"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Tue 08, 137 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"23 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 2 legs win: about 68%."
+],
+"tickets": [
+{
+"code": "TRNKYK",
+"odds": 1.33,
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Stade Gabesien vs Olympique Du Kef",
+"lg": "Tunisia - Ligue 2",
+"pick": "Under 3.5",
+"odds": 1.16,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 90%, season: 1.9 goals a game",
+"ts": 1796734800.0,
+"eid": "sr:match:77356176",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77356176|18|total=3.5|13"
+},
+{
+"t": "Tue 16:00",
+"game": "Talaea El Gaish vs Wadi Degla SC",
+"lg": "Egypt - Premier League",
+"pick": "Under 3.5",
+"odds": 1.15,
+"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.1 goals a game",
+"ts": 1796742000.0,
+"eid": "sr:match:73463738",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73463738|18|total=3.5|13"
+}
+],
+"chance": 0.6799
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:47",
 "at": 1796687235,
 "req": {
@@ -3673,26 +3739,6 @@
 "from": "00:00",
 "to": "23:59",
 "rid": "mxdcx45jk3gq"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Mon 07) out of 59 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 15:18",
-"at": 1796653096,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdcuvm1n59m"
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Mon 07) out of 59 on SportyBet. Try 'Relaxed', more days, or another type."
