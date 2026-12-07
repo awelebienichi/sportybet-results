@@ -1,5 +1,80 @@
 [
 {
+"when": "Mon 07 Dec 03:43",
+"at": 1796611393,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "best",
+"legs": 25,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxco0rf3v11o"
+},
+"ok": true,
+"kind": "your tracker's best markets",
+"note": [
+"Only 3 games passed the checks (Mon 07, 98 games on SportyBet), so this ticket has 3 legs instead of 25. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 50%."
+],
+"tickets": [
+{
+"code": "JL6W3V",
+"odds": 1.73,
+"legs": [
+{
+"t": "Mon 16:00",
+"game": "Safa vs Neftchi Baku PFC",
+"lg": "Azerbaijan - Premier League",
+"pick": "Neftchi Baku PFC to win (1UP)",
+"odds": 1.16,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 65%, Vitibet 72%, season: won 69%, rival lost 69%",
+"ts": 1796655600.0,
+"eid": "sr:match:73409358",
+"mid": "60200",
+"spec": "",
+"oid": "3",
+"k": "73409358|60200||3"
+},
+{
+"t": "Mon 17:00",
+"game": "Al Wasl FC vs Al-Ittihad Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "1st half double chance Al Wasl FC or draw",
+"odds": 1.34,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1796659200.0,
+"eid": "sr:match:73836116",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73836116|63||9"
+},
+{
+"t": "Mon 20:45",
+"game": "Chelmsford City vs Hemel Hempstead Town",
+"lg": "England Amateur - National League South",
+"pick": "Chelmsford City or GG",
+"odds": 1.11,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 70%",
+"ts": 1796672700.0,
+"eid": "sr:match:72758410",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "72758410|860||74"
+}
+],
+"chance": 0.5007
+}
+]
+},
+{
 "when": "Mon 07 Dec 03:41",
 "at": 1796611291,
 "req": {
@@ -12852,258 +12927,6 @@
 }
 ],
 "chance": 0.193
-}
-]
-},
-{
-"when": "Sat 05 Dec 15:16",
-"at": 1796480210,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"VQBBLE",
-"GAG9YR"
-],
-"rid": "mxahxecm3j38"
-},
-"ok": true,
-"kind": "combined VQBBLE + GAG9YR",
-"note": [
-"Chance all 16 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "J179H2",
-"odds": 42.45,
-"legs": [
-{
-"t": "Sat 15:30",
-"game": "Bayer Leverkusen vs Borussia M\u00b4gladbach",
-"lg": "Germany - Bundesliga",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.27,
-"why": "from GAG9YR",
-"ts": 1796481000.0,
-"eid": "sr:match:72513350",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513350|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Aalesunds FK vs Bodoe/Glimt",
-"lg": "Norway - Eliteserien",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.17,
-"why": "from VQBBLE",
-"ts": 1796482800.0,
-"eid": "sr:match:67015512",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015512|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Enfield Town vs Maldon & Tiptree FC",
-"lg": "England Amateur - Isthmian League, Pr. Div",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.24,
-"why": "from VQBBLE",
-"ts": 1796482800.0,
-"eid": "sr:match:73026168",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73026168|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Eastbourne Borough vs AFC Whyteleafe",
-"lg": "England Amateur - Isthmian League, Pr. Div",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.29,
-"why": "from VQBBLE",
-"ts": 1796482800.0,
-"eid": "sr:match:73026166",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73026166|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Quorn FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"why": "from VQBBLE",
-"ts": 1796482800.0,
-"eid": "sr:match:73018772",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73018772|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Celtic vs St. Johnstone FC",
-"lg": "Scotland - Premiership",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"why": "from VQBBLE",
-"ts": 1796482800.0,
-"eid": "sr:match:72201756",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72201756|18|total=2.5|12"
-},
-{
-"t": "Sat 17:00",
-"game": "CF Valencia vs Penya Arrabal",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.29,
-"why": "from VQBBLE",
-"ts": 1796486400.0,
-"eid": "sr:match:72885920",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885920|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Netherlands vs Slovenia",
-"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.18,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:75646778",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75646778|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Vaduz vs Young Boys Bern",
-"lg": "Switzerland - Super League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.25,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:74379786",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74379786|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Frosinone vs Inter",
-"lg": "Italy - Serie A",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.27,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:71945450",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71945450|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "SC Cambuur vs GO Ahead Eagles",
-"lg": "Netherlands - U21, Divisie 1",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.28,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:74025212",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74025212|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Dongen vs VVSB Noordwijkerhout",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.32,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:72596286",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596286|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Thun vs FC Luzern",
-"lg": "Switzerland - Super League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"why": "from VQBBLE",
-"ts": 1796490000.0,
-"eid": "sr:match:74379788",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74379788|18|total=2.5|12"
-},
-{
-"t": "Sat 18:15",
-"game": "Dover Athletic FC vs Leicester",
-"lg": "England - FA Cup",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"why": "from VQBBLE",
-"ts": 1796490900.0,
-"eid": "sr:match:76511430",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76511430|18|total=2.5|12"
-},
-{
-"t": "Sat 18:30",
-"game": "England vs Ukraine",
-"lg": "International - FIFA World Cup, Women, Qualification, UEFA",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.1,
-"why": "from VQBBLE",
-"ts": 1796491800.0,
-"eid": "sr:match:75811930",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75811930|18|total=2.5|12"
-},
-{
-"t": "Sat 19:30",
-"game": "Groene Ster vs VV Noordwijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"why": "from VQBBLE",
-"ts": 1796495400.0,
-"eid": "sr:match:72596280",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596280|18|total=2.5|12"
-}
-],
-"chance": 0.0108
 }
 ]
 }
