@@ -1,5 +1,65 @@
 [
 {
+"when": "Mon 07 Dec 15:28",
+"at": 1796653703,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdd6a1d0sy4"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"Chance all 2 legs win: about 69%."
+],
+"tickets": [
+{
+"code": "KW8V0F",
+"odds": 1.32,
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "Bnei Sakhnin FC vs Hapoel Tel Aviv FC",
+"lg": "Israel - Premier League",
+"pick": "1st half Hapoel Tel Aviv FC corners Under 4.5",
+"odds": 1.14,
+"why": "Bnei Sakhnin FC 100% and Hapoel Tel Aviv FC 90% of their last games under 4.5 (averages 1.6 / 2.1)",
+"ts": 1796666400.0,
+"eid": "sr:match:72225462",
+"mid": "900303",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72225462|900303|total=4.5|31"
+},
+{
+"t": "Mon 21:00",
+"game": "Hibernian FC vs Rangers",
+"lg": "Scotland - Premiership",
+"pick": "Hibernian FC corners Under 6.5",
+"odds": 1.16,
+"why": "Hibernian FC 100% and Rangers 90% of their last games under 6.5 (averages 4.4 / 3.4)",
+"ts": 1796673600.0,
+"eid": "sr:match:75574848",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "75574848|900300|total=6.5|31"
+}
+],
+"chance": 0.6859
+}
+]
+},
+{
 "when": "Mon 07 Dec 15:26",
 "at": 1796653572,
 "req": {
@@ -8336,67 +8396,6 @@
 }
 ],
 "chance": 0.1292
-}
-]
-},
-{
-"when": "Mon 07 Dec 04:00",
-"at": 1796612445,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "bball",
-"kind": "total",
-"legs": 15,
-"days": [
-"2026-12-07",
-"2026-12-08"
-],
-"strict": "normal",
-"rid": "mxcono8bad6w"
-},
-"ok": true,
-"kind": "basketball \u2013 total points",
-"note": [
-"Only 2 basketball games passed the checks (Mon 07, Tue 08, 110 judged), so the ticket has 2 legs.",
-"Normal: in testing about 85 in 100 such legs came true.",
-"Chance all 2 legs win: about 58%."
-],
-"tickets": [
-{
-"code": "SKVZP7",
-"odds": 1.57,
-"legs": [
-{
-"t": "Mon 11:05",
-"game": "Shinshu Brave Warriors vs Chiba Jets Funabashi",
-"lg": "Japan - B League Premier",
-"pick": "Under 192.5 total points",
-"odds": 1.25,
-"why": "expected Shinshu Brave Warriors 87 \u2013 Chiba Jets Funabashi 84 (last 10/10 games, home edge included); 89% by the stats, 82% with the price; h2h 100% of 8 meetings, Flashscore home/away form 80%",
-"ts": 1796637900.0,
-"eid": "sr:match:72696398",
-"mid": "225",
-"spec": "total=192.5",
-"oid": "13",
-"k": "72696398|225|total=192.5|13"
-},
-{
-"t": "Mon 12:35",
-"game": "Fujian Sturgeons vs Guangzhou Loong Lions",
-"lg": "China - CBA",
-"pick": "Under 199.5 total points",
-"odds": 1.26,
-"why": "expected Fujian Sturgeons 96 \u2013 Guangzhou Loong Lions 86 (last 10/10 games, home edge included); 84% by the stats, 79% with the price; Flashscore home/away form 95%",
-"ts": 1796643300.0,
-"eid": "sr:match:74785140",
-"mid": "225",
-"spec": "total=199.5",
-"oid": "13",
-"k": "74785140|225|total=199.5|13"
-}
-],
-"chance": 0.5759
 }
 ]
 }
