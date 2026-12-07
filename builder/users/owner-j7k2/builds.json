@@ -1,6 +1,66 @@
 [
 {
 "when": "Mon 07 Dec 15:24",
+"at": 1796653491,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "goalmix",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdd12y9mm9n"
+},
+"ok": true,
+"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
+"note": [
+"Chance all 2 legs win: about 61%."
+],
+"tickets": [
+{
+"code": "QQV78B",
+"odds": 1.49,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Coventry City U21 vs Bromley FC U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.38,
+"why": "season: 3.2 and 4.4 goals a game (5/5 games); last 10 rate 70%; Flashscore home/away form 61%, season: 3.8 goals a game",
+"ts": 1796670000.0,
+"eid": "sr:match:73685084",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73685084|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 90%, footybets 93%, Vitibet tip 1-2, season: 3.7 goals a game",
+"ts": 1796670000.0,
+"eid": "sr:match:77397040",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77397040|18|total=1.5|12"
+}
+],
+"chance": 0.6086
+}
+]
+},
+{
+"when": "Mon 07 Dec 15:24",
 "at": 1796653468,
 "req": {
 "u": "owner-j7k2",
@@ -8363,179 +8423,6 @@
 }
 ],
 "chance": 0.7619
-}
-]
-},
-{
-"when": "Mon 07 Dec 03:58",
-"at": 1796612319,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcoizk32l1y"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Only 10 games passed the checks (Mon 07, 98 games on SportyBet), so this ticket has 10 legs instead of 25. Tick more days or use 'Relaxed' for more.",
-"Chance all 10 legs win: about 8%."
-],
-"tickets": [
-{
-"code": "LJ9NV9",
-"odds": 7.43,
-"legs": [
-{
-"t": "Mon 14:40",
-"game": "Abha Club vs Al-Kholood",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Corners Under 10.5",
-"odds": 1.39,
-"why": "Abha Club 80% and Al-Kholood 80% of their last games under 10.5 (averages 8.3 / 9.0); footybets 85%",
-"ts": 1796650800.0,
-"eid": "sr:match:75755084",
-"mid": "166",
-"spec": "total=10.5",
-"oid": "13",
-"k": "75755084|166|total=10.5|13"
-},
-{
-"t": "Mon 18:30",
-"game": "Venezia FC vs Sassuolo",
-"lg": "Italy - Serie A",
-"pick": "Corners Over 7.5",
-"odds": 1.35,
-"why": "Venezia FC 89% and Sassuolo 90% of their last games over 7.5 (averages 10.2 / 9.1)",
-"ts": 1796664600.0,
-"eid": "sr:match:71945464",
-"mid": "166",
-"spec": "total=7.5",
-"oid": "12",
-"k": "71945464|166|total=7.5|12"
-},
-{
-"t": "Mon 18:30",
-"game": "Cordoba CF vs Las Palmas",
-"lg": "Spain - LaLiga 2",
-"pick": "Corners Over 8.5",
-"odds": 1.42,
-"why": "Cordoba CF 100% and Las Palmas 70% of their last games over 8.5 (averages 12.0 / 9.7)",
-"ts": 1796664600.0,
-"eid": "sr:match:72477658",
-"mid": "166",
-"spec": "total=8.5",
-"oid": "12",
-"k": "72477658|166|total=8.5|12"
-},
-{
-"t": "Mon 18:45",
-"game": "Maccabi Netanya FC vs Maccabi Petah Tikva FC",
-"lg": "Israel - Premier League",
-"pick": "Maccabi Petah Tikva FC corners Under 5.5",
-"odds": 1.2,
-"why": "Maccabi Netanya FC 80% and Maccabi Petah Tikva FC 90% of their last games under 5.5 (averages 4.6 / 2.2)",
-"ts": 1796665500.0,
-"eid": "sr:match:72225460",
-"mid": "900301",
-"spec": "total=5.5",
-"oid": "31",
-"k": "72225460|900301|total=5.5|31"
-},
-{
-"t": "Mon 19:00",
-"game": "Viborg FF vs SonderjyskE",
-"lg": "Denmark - Superliga",
-"pick": "SonderjyskE corners Over 1.5",
-"odds": 1.12,
-"why": "Viborg FF 100% and SonderjyskE 89% of their last games over 1.5 (averages 5.1 / 5.2)",
-"ts": 1796666400.0,
-"eid": "sr:match:71925130",
-"mid": "900301",
-"spec": "total=1.5",
-"oid": "30",
-"k": "71925130|900301|total=1.5|30"
-},
-{
-"t": "Mon 19:00",
-"game": "FC Dinamo Bucuresti 1948 vs ASC Otelul Galati",
-"lg": "Romania - Superliga",
-"pick": "ASC Otelul Galati corners Over 1.5",
-"odds": 1.17,
-"why": "FC Dinamo Bucuresti 1948 80% and ASC Otelul Galati 89% of their last games over 1.5 (averages 3.1 / 5.2)",
-"ts": 1796666400.0,
-"eid": "sr:match:72388138",
-"mid": "900301",
-"spec": "total=1.5",
-"oid": "30",
-"k": "72388138|900301|total=1.5|30"
-},
-{
-"t": "Mon 19:00",
-"game": "Wisla Plock vs WKS Slask Wroclaw",
-"lg": "Poland - Ekstraklasa",
-"pick": "WKS Slask Wroclaw corners Over 2.5",
-"odds": 1.23,
-"why": "Wisla Plock 80% and WKS Slask Wroclaw 78% of their last games over 2.5 (averages 5.0 / 4.0)",
-"ts": 1796666400.0,
-"eid": "sr:match:72043380",
-"mid": "900301",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72043380|900301|total=2.5|30"
-},
-{
-"t": "Mon 20:45",
-"game": "Fiorentina vs Cagliari",
-"lg": "Italy - Serie A",
-"pick": "Cagliari corners Over 1.5",
-"odds": 1.12,
-"why": "Fiorentina 90% and Cagliari 70% of their last games over 1.5 (averages 4.4 / 3.0)",
-"ts": 1796672700.0,
-"eid": "sr:match:71945448",
-"mid": "900301",
-"spec": "total=1.5",
-"oid": "30",
-"k": "71945448|900301|total=1.5|30"
-},
-{
-"t": "Mon 21:00",
-"game": "Sevilla vs Malaga CF",
-"lg": "Spain - LaLiga",
-"pick": "Malaga CF corners Over 1.5",
-"odds": 1.15,
-"why": "Sevilla 90% and Malaga CF 90% of their last games over 1.5 (averages 3.1 / 5.2)",
-"ts": 1796673600.0,
-"eid": "sr:match:72478762",
-"mid": "900301",
-"spec": "total=1.5",
-"oid": "30",
-"k": "72478762|900301|total=1.5|30"
-},
-{
-"t": "Mon 21:15",
-"game": "Alverca Futebol vs Moreirense FC",
-"lg": "Portugal - Liga Portugal",
-"pick": "Moreirense FC corners Over 1.5",
-"odds": 1.12,
-"why": "Alverca Futebol 100% and Moreirense FC 80% of their last games over 1.5 (averages 4.7 / 3.4)",
-"ts": 1796674500.0,
-"eid": "sr:match:72531036",
-"mid": "900301",
-"spec": "total=1.5",
-"oid": "30",
-"k": "72531036|900301|total=1.5|30"
-}
-],
-"chance": 0.0826
 }
 ]
 }
