@@ -1,5 +1,25 @@
 [
 {
+"when": "Mon 07 Dec 03:35",
+"at": 1796610935,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25quiet",
+"legs": 25,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxcnr56qwpjh"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Mon 07) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 07 Dec 03:32",
 "at": 1796610766,
 "req": {
@@ -13544,23 +13564,5 @@
 "chance": 0.0151
 }
 ]
-},
-{
-"when": "Sat 05 Dec 12:31",
-"at": 1796470293,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"63TJSRT",
-"63TFHRJ"
-],
-"legs": 20,
-"tickets": 5,
-"rid": "mxac0mb8g961"
-},
-"ok": false,
-"msg": "Could not load: 63TJSRT, 63TFHRJ."
 }
 ]
