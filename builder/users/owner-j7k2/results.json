@@ -2267,14 +2267,17 @@
 "when": "Mon 07 Dec 08:21",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 507.61,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 12:00",
 "game": "Gil Vicente FC vs Leixoes SC",
 "pick": "Over 2.5",
 "odds": 1.53,
-"ts": 1796641200.0
+"ts": 1796641200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 13:10",
@@ -3785,7 +3788,10 @@
 "game": "Gil Vicente FC vs Leixoes SC",
 "pick": "Over 2.5",
 "odds": 1.51,
-"ts": 1796641200.0
+"ts": 1796641200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 13:10",
@@ -3979,7 +3985,10 @@
 "game": "Gil Vicente FC vs Leixoes SC",
 "pick": "Over 2.5",
 "odds": 1.51,
-"ts": 1796641200.0
+"ts": 1796641200.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 13:10",
