@@ -2,6 +2,58 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "WVHP1J",
+"at": 1796652243,
+"when": "Mon 07 Dec 15:04",
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"odds": 2.15,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:00",
+"game": "ACS Sepsi OSK Sfantu Gheorghe vs FC Corvinul Hunedoara 1921",
+"pick": "FC Corvinul Hunedoara 1921 3+ goals in a row \u2013 No",
+"odds": 1.11,
+"ts": 1796655600.0
+},
+{
+"t": "Mon 17:00",
+"game": "OFK Beograd vs Cukaricki",
+"pick": "OFK Beograd 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"ts": 1796659200.0
+},
+{
+"t": "Mon 17:30",
+"game": "Polonia Bytom vs Bruk-Bet Termalica Nieciecza",
+"pick": "Bruk-Bet Termalica Nieciecza 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"ts": 1796661000.0
+},
+{
+"t": "Mon 19:00",
+"game": "UD Leiria vs GD Chaves",
+"pick": "UD Leiria 3+ goals in a row \u2013 No",
+"odds": 1.17,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 19:15",
+"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
+"pick": "Esteghlal FC Tehran 3+ goals in a row \u2013 No",
+"odds": 1.08,
+"ts": 1796667300.0
+},
+{
+"t": "Mon 20:30",
+"game": "Guiseley FC vs Notts County",
+"pick": "Notts County 3+ goals in a row \u2013 No",
+"odds": 1.29,
+"ts": 1796671800.0
+}
+]
+},
+{
 "code": "HYSW34",
 "at": 1796651115,
 "when": "Mon 07 Dec 14:45",
@@ -77031,145 +77083,6 @@
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.55,
 "ts": 1795986900.0
-}
-]
-},
-{
-"code": "W5JTLM",
-"at": 1795886685,
-"when": "Sat 28 Nov 18:24",
-"kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
-"odds": 264.53,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 21:00",
-"game": "Real Madrid vs Alaves",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 00:30",
-"game": "FC Cincinnati vs Nashville SC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.52,
-"ts": 1795908600.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 02:30",
-"game": "FC Tokyo U21 vs V-Varen Nagasaki U21",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.51,
-"ts": 1795915800.0,
-"r": "L",
-"sc": "2-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 07:00",
-"game": "Shimizu S-Pulse U21 vs Nagoya Grampus U21",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "3-2",
-"ht": "2-1"
-},
-{
-"t": "Sun 11:00",
-"game": "Zemplin Michalovce vs Tatran Presov",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795946400.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-0"
-},
-{
-"t": "Sun 12:00",
-"game": "Widzew Lodz II vs Zabkovia Zabki",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "3-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 13:00",
-"game": "Kendal Tornado FC vs Persiba Balikpapan",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.36,
-"ts": 1795953600.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:00",
-"game": "SV Drochtersen/Assel vs Hamburger SV II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.32,
-"ts": 1795957200.0
-},
-{
-"t": "Sun 14:00",
-"game": "Star City FC vs Kuala Lumpur City FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:30",
-"game": "Versailles 78 FC U19 vs US Quevilly-Rouen Metropole",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.47,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "Malmo vs IF Brommapojkarna",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.51,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 16:00",
-"game": "FC Progres Niederkorn vs FC Victoria Rosport",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 17:00",
-"game": "SK Brann vs Kristiansund BK",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 19:00",
-"game": "CD Fas vs AD Isidro Metapan",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.56,
-"ts": 1795975200.0
-},
-{
-"t": "Sun 22:00",
-"game": "CD Mictlan vs Nueva Santa Rosa Cdf",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"ts": 1795986000.0
 }
 ]
 }
