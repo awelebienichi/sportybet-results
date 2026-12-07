@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "XDVUHD",
+"at": 1796653916,
+"when": "Mon 07 Dec 15:31",
+"kind": "1st half Over 0.5",
+"odds": 1.55,
+"status": "open",
+"legs": [
+{
+"t": "Mon 17:00",
+"game": "Al Wasl FC vs Al-Ittihad Club",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1796659200.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jong AZ Alkmaar vs TOP Oss",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"ts": 1796670000.0
+}
+]
+},
+{
 "code": "KW8V0F",
 "at": 1796653703,
 "when": "Mon 07 Dec 15:28",
@@ -363,7 +387,7 @@
 "odds": 6.61,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "3-2",
+"sc": "4-2",
 "ht": "3-0"
 },
 {
@@ -2007,7 +2031,7 @@
 "odds": 6.61,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "3-2",
+"sc": "4-2",
 "ht": "3-0"
 },
 {
@@ -76008,286 +76032,6 @@
 "pick": "Over 1.5",
 "odds": 1.25,
 "ts": 1795981500.0
-}
-]
-},
-{
-"code": "R47H17",
-"at": 1795898548,
-"when": "Sat 28 Nov 21:42",
-"kind": "safest market per game",
-"odds": 84.87,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 22:00",
-"game": "CR Vasco da Gama RJ vs Botafogo FR RJ",
-"pick": "1st half double chance CR Vasco da Gama RJ or draw",
-"odds": 1.15,
-"ts": 1795899600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 00:00",
-"game": "Sportivo Trinidense vs Recoleta FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sun 02:00",
-"game": "CD Marathon San Pedro Sula vs CD Genesis PN",
-"pick": "1st half double chance CD Marathon San Pedro Sula or draw",
-"odds": 1.16,
-"ts": 1795914000.0,
-"r": "L",
-"sc": "3-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 02:00",
-"game": "Real Esteli FC vs HYH Sebaco FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795914000.0,
-"r": "W",
-"sc": "4-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 02:00",
-"game": "Cashmere Technical vs Auckland United FC",
-"pick": "1st half double chance Cashmere Technical or draw",
-"odds": 1.17,
-"ts": 1795914000.0,
-"r": "W",
-"sc": "2-4",
-"ht": "2-1"
-},
-{
-"t": "Sun 06:00",
-"game": "Shonan Bellmare vs Kataller Toyama",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Blaublitz Akita vs Yokohama FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 12:00",
-"game": "Dos Hermanas CF 1971 vs Chiclana CF",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 12:30",
-"game": "Young Lions FC vs Lion City Sailors FC",
-"pick": "1st half Over 0.5",
-"odds": 1.09,
-"ts": 1795951800.0,
-"r": "L",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:00",
-"game": "Sofapaka FC vs Kibera Black Stars",
-"pick": "Under 3.5",
-"odds": 1.16,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 13:00",
-"game": "Swansea City vs Cardiff City",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 13:30",
-"game": "Leopards SC vs Tusker Football Club",
-"pick": "Under 3.5",
-"odds": 1.11,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 13:30",
-"game": "SFC Etar Veliko Tarnovo vs OFC Nesebar",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795955400.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sun 14:00",
-"game": "Maniema Union vs Singida Black Stars FC",
-"pick": "1st half double chance Maniema Union or draw",
-"odds": 1.13,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Mighty Wanderers FC vs Chitipa United",
-"pick": "1st half double chance Mighty Wanderers FC or draw",
-"odds": 1.09,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Lyngby BK vs Viborg FF",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "2-4",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "Pieta Hotspurs FC vs Gudja United",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:30",
-"game": "LKS Lodz vs KS Lechia Gdansk",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795959000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 15:00",
-"game": "Djurgardens IF vs BK Hacken",
-"pick": "1st half Under 2.5",
-"odds": 1.17,
-"ts": 1795960800.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 15:05",
-"game": "Brighton vs Newcastle",
-"pick": "1st half double chance Brighton or draw",
-"odds": 1.17,
-"ts": 1795961100.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 15:20",
-"game": "Al Sahel vs Al Shabab Kuwait",
-"pick": "2nd half Over 0.5",
-"odds": 1.22,
-"ts": 1795962000.0
-},
-{
-"t": "Sun 16:00",
-"game": "Atromitos Athinon vs Panathinaikos",
-"pick": "Double chance Panathinaikos or draw",
-"odds": 1.11,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "US Mondorf-Les-Bains vs FC Etzella Ettelbruck",
-"pick": "Over 1.5",
-"odds": 1.16,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "Brito SC vs FC Vinhais",
-"pick": "Over 1.5",
-"odds": 1.18,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:30",
-"game": "Stella Club D'Adjame vs Club Omnisports de Korhogo",
-"pick": "Under 3.5",
-"odds": 1.16,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 16:45",
-"game": "Roda JC Kerkrade vs De Graafschap",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795967100.0
-},
-{
-"t": "Sun 17:00",
-"game": "IK Start vs Sarpsborg 08",
-"pick": "2nd half Over 0.5",
-"odds": 1.16,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 18:00",
-"game": "Silkeborg IF vs AGF Aarhus",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795971600.0
-},
-{
-"t": "Sun 19:00",
-"game": "Rapid Bucuresti 1923 vs FC Botosani",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795975200.0
-},
-{
-"t": "Sun 21:00",
-"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
-"pick": "Under 3.5",
-"odds": 1.13,
-"ts": 1795982400.0
 }
 ]
 }
