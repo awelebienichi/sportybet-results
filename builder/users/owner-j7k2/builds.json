@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:47",
+"at": 1796687235,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxdx5u7o23tq"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 39%."
+],
+"tickets": [
+{
+"code": "J00NLT",
+"odds": 2.2,
+"legs": [
+{
+"t": "Tue 15:00",
+"game": "Aston Villa vs Paris Saint-Germain FC",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 60%; Flashscore home/away form 60%, season: 3.9 goals a game",
+"ts": 1796738400.0,
+"eid": "sr:match:75828306",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75828306|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Huddersfield vs Newcastle United U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 60% / 60%; Flashscore home/away form 60%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192586",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192586|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Oxford United vs Brentford U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 50% / 80%; Flashscore home/away form 65%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192594",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192594|18|total=2.5|12"
+}
+],
+"chance": 0.3933
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:42",
 "at": 1796686952,
 "req": {
@@ -3619,66 +3696,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Mon 07) out of 59 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 15:17",
-"at": 1796653069,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdcu1fhp7uf"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 2 legs win: about 53%."
-],
-"tickets": [
-{
-"code": "HVAP53",
-"odds": 1.72,
-"legs": [
-{
-"t": "Mon 20:00",
-"game": "Jong FC Utrecht vs Almere City FC",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 75%, footybets 89%",
-"ts": 1796670000.0,
-"eid": "sr:match:77397040",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77397040|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong PSV Eindhoven vs De Graafschap",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%, 100% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 50%, footybets 95%",
-"ts": 1796670000.0,
-"eid": "sr:match:72044888",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044888|18|total=2.5|12"
-}
-],
-"chance": 0.5287
-}
-]
 }
 ]
