@@ -1,6 +1,81 @@
 [
 {
 "when": "Tue 08 Dec 00:26",
+"at": 1796686019,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "smallfav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdwfvv9r8i8"
+},
+"ok": true,
+"kind": "smallest-odds favourites to win",
+"note": [
+"11 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 3 legs win: about 55%."
+],
+"tickets": [
+{
+"code": "X1MW9H",
+"odds": 1.56,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "Villarreal CF vs Sabah Masazir",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Villarreal CF to win",
+"odds": 1.05,
+"why": "won 60% lost 10% of last 10, rival lost 100%; Flashscore home/away form 85%, season: won 80%, rival lost 100%",
+"ts": 1796727600.0,
+"eid": "sr:match:74560724",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "74560724|1||1"
+},
+{
+"t": "Tue 17:00",
+"game": "Al Gharafa SC vs Al Nassr Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Al Nassr Club to win",
+"odds": 1.28,
+"why": "won 90% lost 10% of last 10, rival lost 50%; Flashscore home/away form 50%",
+"ts": 1796745600.0,
+"eid": "sr:match:73836136",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "73836136|1||3"
+},
+{
+"t": "Tue 19:00",
+"game": "Real Madrid W vs Madrid CFF",
+"lg": "Spain - Primera Division Women",
+"pick": "Real Madrid W to win",
+"odds": 1.16,
+"why": "won 60% lost 10% of last 10, rival lost 50%, won 88% of 8 meetings; Flashscore home/away form 65%, Vitibet 73%",
+"ts": 1796752800.0,
+"eid": "sr:match:72523588",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "72523588|1||1"
+}
+],
+"chance": 0.5541
+}
+]
+},
+{
+"when": "Tue 08 Dec 00:26",
 "at": 1796686003,
 "req": {
 "u": "owner-j7k2",
@@ -3138,86 +3213,6 @@
 }
 ],
 "chance": 0.0024
-}
-]
-},
-{
-"when": "Mon 07 Dec 11:37",
-"at": 1796639852,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxd4o4u4s1bw"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"Chance all 3 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "V2B4BF",
-"odds": 307.44,
-"legs": [
-{
-"t": "Mon 14:00",
-"game": "OC Kerkennah vs AS Soliman",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.46,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 65%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356158",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356158|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "ES Bouchamma vs JS Kairouanaise",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.61,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.61); few-goals check: Flashscore home/away form 60%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356166",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356166|45||274"
-},
-{
-"t": "Thu 16:00",
-"game": "Asyut Petroleum vs Zed FC",
-"lg": "Egypt - Premier League",
-"pick": "Correct score 0:0",
-"odds": 7.2,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 7.2)",
-"ts": 1796914800.0,
-"eid": "sr:match:73463750",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "73463750|45||274"
-}
-],
-"chance": 0.0028
 }
 ]
 }
