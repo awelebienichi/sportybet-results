@@ -2,6 +2,65 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "HYSW34",
+"at": 1796651115,
+"when": "Mon 07 Dec 14:45",
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"odds": 2.26,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:00",
+"game": "ACS Sepsi OSK Sfantu Gheorghe vs FC Corvinul Hunedoara 1921",
+"pick": "FC Corvinul Hunedoara 1921 3+ goals in a row \u2013 No",
+"odds": 1.11,
+"ts": 1796655600.0
+},
+{
+"t": "Mon 17:00",
+"game": "OFK Beograd vs Cukaricki",
+"pick": "OFK Beograd 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"ts": 1796659200.0
+},
+{
+"t": "Mon 17:30",
+"game": "Polonia Bytom vs Bruk-Bet Termalica Nieciecza",
+"pick": "Bruk-Bet Termalica Nieciecza 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"ts": 1796661000.0
+},
+{
+"t": "Mon 18:45",
+"game": "Maccabi Netanya FC vs Maccabi Petah Tikva FC",
+"pick": "Maccabi Petah Tikva FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"ts": 1796665500.0
+},
+{
+"t": "Mon 19:00",
+"game": "UD Leiria vs GD Chaves",
+"pick": "UD Leiria 3+ goals in a row \u2013 No",
+"odds": 1.17,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 19:15",
+"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
+"pick": "Esteghlal FC Tehran 3+ goals in a row \u2013 No",
+"odds": 1.08,
+"ts": 1796667300.0
+},
+{
+"t": "Mon 20:30",
+"game": "Guiseley FC vs Notts County",
+"pick": "Notts County 3+ goals in a row \u2013 No",
+"odds": 1.29,
+"ts": 1796671800.0
+}
+]
+},
+{
 "code": "XSQGUX",
 "at": 1796650949,
 "when": "Mon 07 Dec 14:42",
@@ -77087,148 +77146,6 @@
 {
 "t": "Sun 22:00",
 "game": "CD Mictlan vs Nueva Santa Rosa Cdf",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"ts": 1795986000.0
-}
-]
-},
-{
-"code": "MDJVFL",
-"at": 1795886685,
-"when": "Sat 28 Nov 18:24",
-"kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
-"odds": 173.44,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 20:45",
-"game": "PSG vs Lorient",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795895100.0,
-"r": "L",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 00:30",
-"game": "CA Nacional Potosi vs Oriente Petrolero",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.05,
-"ts": 1795908600.0,
-"r": "W",
-"sc": "5-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 02:00",
-"game": "Real Esteli FC vs HYH Sebaco FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.56,
-"ts": 1795914000.0,
-"r": "W",
-"sc": "4-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Fukushima United FC vs Gainare Tottori",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.56,
-"ts": 1795928400.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 10:30",
-"game": "Central & Western vs Sham Shui Po SA",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.31,
-"ts": 1795944600.0,
-"r": "L",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Sun 12:00",
-"game": "Lechia Tomaszow Mazowiecki vs Wisla Plock II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 13:00",
-"game": "Belediye Derincespor vs Adana Demirspor",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.21,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "7-2",
-"ht": "3-2"
-},
-{
-"t": "Sun 14:00",
-"game": "USV Hercules vs Hzvv Hoogeveen",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.29,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "0-3",
-"ht": ""
-},
-{
-"t": "Sun 14:00",
-"game": "FSV Mainz II vs FC 08 Homburg-Saar",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "0-4",
-"ht": "0-2"
-},
-{
-"t": "Sun 14:30",
-"game": "RC Lens vs USL Dunkerque",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.42,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "Aqvital FC Csakvar vs Diosgyori VTK",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 16:00",
-"game": "Residence Walferdange vs RFC Union Luxembourg",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.38,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:45",
-"game": "PEC Zwolle vs Alkmaar",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795967100.0
-},
-{
-"t": "Sun 18:30",
-"game": "Cadiz vs Cordoba CF",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.51,
-"ts": 1795973400.0
-},
-{
-"t": "Sun 22:00",
-"game": "CD Universidad Catolica vs Huachipato",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.55,
 "ts": 1795986000.0
