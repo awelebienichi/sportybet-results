@@ -1,5 +1,211 @@
 [
 {
+"when": "Mon 07 Dec 08:39",
+"at": 1796629163,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 12,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxcylilwqwa2"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Chance all 12 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "L3LDSC",
+"odds": 778866.06,
+"legs": [
+{
+"t": "Mon 12:00",
+"game": "Veres Rivne vs FC Livyi Bereh Kyiv",
+"lg": "Ukraine - Premier League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 42%), draw price 3.1; Flashscore home/away form 35%",
+"ts": 1796641200.0,
+"eid": "sr:match:72409826",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72409826|1||2"
+},
+{
+"t": "Mon 14:00",
+"game": "OC Kerkennah vs AS Soliman",
+"lg": "Tunisia - Ligue 2",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 37%), draw price 2.85; Flashscore home/away form 40%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356158",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77356158|1||2"
+},
+{
+"t": "Mon 14:00",
+"game": "ES Bouchamma vs JS Kairouanaise",
+"lg": "Tunisia - Ligue 2",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 38%), draw price 2.95; Flashscore home/away form 20%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356166",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77356166|1||2"
+},
+{
+"t": "Mon 14:45",
+"game": "Pakhtakor vs Tractor Tabriz",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 43%), draw price 3.1; Flashscore home/away form 30%",
+"ts": 1796651100.0,
+"eid": "sr:match:73836114",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73836114|1||2"
+},
+{
+"t": "Mon 16:00",
+"game": "Merida AD vs Zamora CF",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 47%), draw price 3.2; Flashscore home/away form 25%",
+"ts": 1796655600.0,
+"eid": "sr:match:72559290",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72559290|1||2"
+},
+{
+"t": "Tue 16:00",
+"game": "Talaea El Gaish vs Wadi Degla SC",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 34%), draw price 2.85; Flashscore home/away form 30%",
+"ts": 1796742000.0,
+"eid": "sr:match:73463738",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463738|1||2"
+},
+{
+"t": "Wed 20:00",
+"game": "Empoli vs FC Sudtirol Bolzano",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
+"ts": 1796842800.0,
+"eid": "sr:match:73093210",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093210|1||2"
+},
+{
+"t": "Wed 20:00",
+"game": "US Catanzaro vs Virtus Entella",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
+"ts": 1796842800.0,
+"eid": "sr:match:73093208",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093208|1||2"
+},
+{
+"t": "Sat 11:30",
+"game": "Erzurumspor FK vs Kasimpasa Istanbul",
+"lg": "Turkiye - Super Lig",
+"pick": "Draw",
+"odds": 3.19,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.19",
+"ts": 1797071400.0,
+"eid": "sr:match:72723392",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72723392|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "Estoril Praia vs Santa Clara Azores",
+"lg": "Portugal - Liga Portugal",
+"pick": "Draw",
+"odds": 3.16,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.16",
+"ts": 1797089400.0,
+"eid": "sr:match:72531058",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531058|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Polisportiva Ossese vs Cynthia",
+"lg": "Italy - Serie D, Group G",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
+"ts": 1797168600.0,
+"eid": "sr:match:73631384",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73631384|1||2"
+},
+{
+"t": "Sun 16:30",
+"game": "Casa Pia Lisbon vs Nacional da Madeira",
+"lg": "Portugal - Liga Portugal",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 45%), draw price 3.2",
+"ts": 1797175800.0,
+"eid": "sr:match:72531056",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531056|1||2"
+}
+],
+"chance": 0.0
+}
+]
+},
+{
 "when": "Mon 07 Dec 08:33",
 "at": 1796628839,
 "req": {
@@ -7581,108 +7787,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) have a strong 1\u20135 / 1\u201310 minutes draw right now (Sun 06). SportyBet opens these markets on only a few games, mostly on match day and mainly in the bigger leagues \u2013 try again closer to kick-off, or tick them together with other markets."
-},
-{
-"when": "Sun 06 Dec 10:19",
-"at": 1796548766,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25yw",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbmpga1x5fd"
-},
-"ok": true,
-"kind": "Over 2.5 (strong teams in youth & women's leagues)",
-"note": [
-"Only 5 games passed the checks (Sun 06, 612 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 19%."
-],
-"tickets": [
-{
-"code": "SGTM6A",
-"odds": 4.17,
-"legs": [
-{
-"t": "Sun 12:00",
-"game": "Malaga CF vs Arenas Armilla CD U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "strong side Malaga CF (win 1.11) scores 2.7 a game, 100% of its games over 2.5; Arenas Armilla CD U19 concedes 3.0 a game; season: 4.0 goals a game",
-"ts": 1796554800.0,
-"eid": "sr:match:72884362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884362|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Sevilla FC vs Tomares UD",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "strong side Sevilla FC (win 1.07) scores 2.8 a game, 70% of its games over 2.5; Tomares UD concedes 2.3 a game",
-"ts": 1796554800.0,
-"eid": "sr:match:72884348",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884348|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Athletic Bilbao vs Danok Bat",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "strong side Athletic Bilbao (win 1.19) scores 3.1 a game, 70% of its games over 2.5; Danok Bat concedes 1.6 a game; season: 3.8 goals a game",
-"ts": 1796554800.0,
-"eid": "sr:match:72883260",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72883260|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Elche CF U19 vs FC Cartagena",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "strong side Elche CF U19 (win 1.29) scores 2.0 a game, 70% of its games over 2.5; FC Cartagena concedes 2.2 a game",
-"ts": 1796554800.0,
-"eid": "sr:match:72885924",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885924|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "CA Penarol Montevideo vs Defensor SC Montevideo",
-"lg": "Uruguay - Primera Division, Women",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "strong side CA Penarol Montevideo (win 1.13) scores 6.1 a game, 80% of its games over 2.5; Defensor SC Montevideo concedes 1.6 a game; 50% of 6 meetings over; season: 4.8 goals a game",
-"ts": 1796558400.0,
-"eid": "sr:match:77529062",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77529062|18|total=2.5|12"
-}
-],
-"chance": 0.1851
-}
-]
 }
 ]
