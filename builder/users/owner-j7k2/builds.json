@@ -1,5 +1,28 @@
 [
 {
+"when": "Mon 07 Dec 15:50",
+"at": 1796655042,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"u35"
+],
+"rid": "mxde0nw1dw0c"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for your chosen markets (Mon 07) out of 52 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 07 Dec 15:48",
 "at": 1796654906,
 "req": {
@@ -5849,254 +5872,6 @@
 }
 ],
 "chance": 0.0051
-}
-]
-},
-{
-"when": "Mon 07 Dec 08:23",
-"at": 1796628194,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 3,
-"per_day_map": {
-"2026-12-07": 3,
-"2026-12-08": 3,
-"2026-12-09": 3,
-"2026-12-10": 3,
-"2026-12-11": 4,
-"2026-12-12": 4,
-"2026-12-13": 4
-},
-"fresh": true,
-"rid": "mxcy09qst2yy"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Games per day as you set them across all 1 ticket(s): Mon 3/3, Tue 3/3, Sat 4/4, Sun 4/4.",
-"165 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 14 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "ZZZP4M",
-"odds": 420.32,
-"legs": [
-{
-"t": "Mon 15:30",
-"game": "AL Fateh vs AL Qadisiya",
-"lg": "Saudi Arabia - U21 Elite League",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%; teams' last 10 70% / 70%",
-"ts": 1796653800.0,
-"eid": "sr:match:73326574",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73326574|18|total=2.5|12"
-},
-{
-"t": "Mon 17:30",
-"game": "Polonia Bytom vs Bruk-Bet Termalica Nieciecza",
-"lg": "Poland - 1. Liga",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 50% of 4 meetings; teams' last 10 60% / 40%",
-"ts": 1796661000.0,
-"eid": "sr:match:72230910",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72230910|18|total=2.5|12"
-},
-{
-"t": "Mon 20:45",
-"game": "Rodez Aveyron Football vs Reims",
-"lg": "France - Ligue 2",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 75% of 4 meetings; teams' last 10 50% / 30%",
-"ts": 1796672700.0,
-"eid": "sr:match:72037484",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72037484|18|total=2.5|12"
-},
-{
-"t": "Tue 13:00",
-"game": "Madura United vs Bali United FC",
-"lg": "Indonesia - Super League",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 60% / 70%; Flashscore home/away form 55%",
-"ts": 1796731200.0,
-"eid": "sr:match:73577204",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73577204|18|total=2.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Macclesfield FC vs Marine FC",
-"lg": "England Amateur - National League North",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 67% of 6 meetings; teams' last 10 70% / 90%; Flashscore home/away form 75%",
-"ts": 1796759100.0,
-"eid": "sr:match:72759576",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72759576|18|total=2.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Spalding United vs Radcliffe FC",
-"lg": "England Amateur - National League North",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%; teams' last 10 70% / 70%; Flashscore home/away form 60%",
-"ts": 1796759100.0,
-"eid": "sr:match:72759582",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72759582|18|total=2.5|12"
-},
-{
-"t": "Sat 13:45",
-"game": "Baniyas Club vs Shabab Al Ahli Dubai",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 30% / 40%",
-"ts": 1797079500.0,
-"eid": "sr:match:75174768",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75174768|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "AFC Totton vs Farnham Town",
-"lg": "England Amateur - National League South",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 60% / 50%",
-"ts": 1797087600.0,
-"eid": "sr:match:72758412",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72758412|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Huddersfield vs Leyton Orient London",
-"lg": "England - League One",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 60% / 80%",
-"ts": 1797087600.0,
-"eid": "sr:match:72341460",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72341460|18|total=2.5|12"
-},
-{
-"t": "Sat 19:30",
-"game": "Vasas FC vs Ujpest FC Budapest",
-"lg": "Hungary - NB I",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 62% of 8 meetings; teams' last 10 50% / 60%",
-"ts": 1797100200.0,
-"eid": "sr:match:72302726",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302726|18|total=2.5|12"
-},
-{
-"t": "Sun 13:30",
-"game": "SG Sonnenhof Grossaspach vs Alemannia Aachen",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.53,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%; teams' last 10 90% / 60%",
-"ts": 1797165000.0,
-"eid": "sr:match:72680366",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680366|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Lillestroem SK vs Tromsoe IL",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 50% / 70%",
-"ts": 1797177600.0,
-"eid": "sr:match:67015520",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015520|18|total=2.5|12"
-},
-{
-"t": "Sun 19:30",
-"game": "Modena FC vs US Catanzaro",
-"lg": "Italy - Serie B",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 88% of 8 meetings; teams' last 10 60% / 60%",
-"ts": 1797186600.0,
-"eid": "sr:match:73093230",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73093230|18|total=2.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "Crystal Palace vs Man Utd",
-"lg": "England - Premier League",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 62% of 8 meetings; teams' last 10 60% / 90%",
-"ts": 1797188400.0,
-"eid": "sr:match:72221482",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72221482|18|total=2.5|12"
-}
-],
-"chance": 0.0012
 }
 ]
 }
