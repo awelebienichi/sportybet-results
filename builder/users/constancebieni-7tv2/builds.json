@@ -1,5 +1,98 @@
 [
 {
+"when": "Mon 07 Dec 06:05",
+"at": 1796619935,
+"req": {
+"type": "rollover",
+"legs": 5,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a66,060 if it wins"
+],
+"tickets": [
+{
+"code": "K6DDMC",
+"odds": 6.06,
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "Als Omonia vs AC Omonia Nicosia",
+"lg": "Cyprus - 1st Division",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 50% / 40%; Flashscore home/away form 55%, Vitibet tip 1-3 (Over 2.5 rollover)",
+"ts": 1796666400.0,
+"eid": "sr:match:73160524",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73160524|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Coventry City U21 vs Bromley FC U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 80%; Flashscore home/away form 61%, season: 3.8 goals a game (Over 2.5 rollover)",
+"ts": 1796670000.0,
+"eid": "sr:match:73685084",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73685084|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Preston North End Reserves vs Burnley Reserves",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 70%; Flashscore home/away form 54% (Over 2.5 rollover)",
+"ts": 1796670000.0,
+"eid": "sr:match:73685008",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73685008|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 70% / 90%; Flashscore home/away form 80% (Over 2.5 rollover)",
+"ts": 1796670000.0,
+"eid": "sr:match:73685034",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73685034|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Jong AZ Alkmaar vs TOP Oss",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.44: SportyBet's own price gives 66%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%, footybets 79% (Over 2.5 rollover)",
+"ts": 1796670000.0,
+"eid": "sr:match:77389538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77389538|18|total=2.5|12"
+}
+],
+"chance": 0.1292
+}
+]
+},
+{
 "when": "Sun 06 Dec 14:37",
 "at": 1796564252,
 "req": {
@@ -3780,221 +3873,6 @@
 "from": "00:00",
 "to": "23:59",
 "rid": "mx61uivn63n1"
-},
-"ok": true,
-"kind": "Over 1.5",
-"note": [
-"Only 13 games passed the checks (Wed 02, 193 games on SportyBet), so this ticket has 13 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 13 legs win: about 15% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "L7TZM3",
-"odds": 3.57,
-"legs": [
-{
-"t": "Wed 14:30",
-"game": "Sampdoria Genoa vs AC Renate",
-"lg": "Italy - Coppa Italia Primavera",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 3 meetings, league avg 3.7 goals; Flashscore home/away form 100%",
-"ts": 1796218200.0,
-"eid": "sr:match:76215768",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76215768|18|total=1.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Bayer Leverkusen vs RB Leipzig",
-"lg": "Germany - DFB Pokal",
-"pick": "Over 1.5",
-"odds": 1.09,
-"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 100% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 95%, footybets 99%",
-"ts": 1796230800.0,
-"eid": "sr:match:76314466",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76314466|18|total=1.5|12"
-},
-{
-"t": "Wed 18:30",
-"game": "Amed Sportif Faaliyetler vs Karsiyaka",
-"lg": "Turkiye - Turkiye Kupasi",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, league avg 3.1 goals; Flashscore home/away form 75%",
-"ts": 1796232600.0,
-"eid": "sr:match:76446724",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76446724|18|total=1.5|12"
-},
-{
-"t": "Wed 18:45",
-"game": "SC Heerenveen vs De Treffers Groesbeek",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, league avg 3.5 goals; Flashscore home/away form 75%",
-"ts": 1796233500.0,
-"eid": "sr:match:76341586",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "76341586|18|total=1.5|12"
-},
-{
-"t": "Wed 19:00",
-"game": "Real Sociedad vs Real Madrid",
-"lg": "Spain - LaLiga",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 75% of 8 meetings, league avg 3.9 goals; Flashscore home/away form 80%, footybets 99%, Vitibet tip 1-2, season: 3.5 goals a game",
-"ts": 1796234400.0,
-"eid": "sr:match:72478922",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72478922|18|total=1.5|12"
-},
-{
-"t": "Wed 19:00",
-"game": "Yverdon-Sport vs FC Thun",
-"lg": "Switzerland - Schweizer Cup",
-"pick": "Over 1.5",
-"odds": 1.15,
-"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, 75% of 8 meetings, league avg 3.7 goals; Flashscore home/away form 85%, footybets 87%",
-"ts": 1796234400.0,
-"eid": "sr:match:75763082",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "75763082|18|total=1.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Tottenham Hotspur U21 vs Borussia Monchengladbach U21",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 3.9 goals; Flashscore home/away form 85%",
-"ts": 1796238000.0,
-"eid": "sr:match:73734954",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "73734954|18|total=1.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Manchester United U21 vs Juventus Next Gen",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 1.5",
-"odds": 1.1,
-"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 3.9 goals; Flashscore home/away form 93%",
-"ts": 1796238000.0,
-"eid": "sr:match:75011974",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "75011974|18|total=1.5|12"
-},
-{
-"t": "Wed 20:30",
-"game": "Brighton & Hove Albion U21 vs PSV Eindhoven U21",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 3.9 goals; Flashscore home/away form 95%",
-"ts": 1796239800.0,
-"eid": "sr:match:73735054",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "73735054|18|total=1.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Rangers vs Dundee United",
-"lg": "Scotland - Premiership",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, 88% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 70%, Vitibet tip 3-1, season: 3.0 goals a game",
-"ts": 1796240700.0,
-"eid": "sr:match:72201750",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72201750|18|total=1.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Dundee FC vs Celtic",
-"lg": "Scotland - Premiership",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 75% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 95%, Vitibet tip 1-2, season: 3.1 goals a game",
-"ts": 1796240700.0,
-"eid": "sr:match:72201742",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72201742|18|total=1.5|12"
-},
-{
-"t": "Wed 21:30",
-"game": "Barcelona vs Atletico Madrid",
-"lg": "Spain - LaLiga",
-"pick": "Over 1.5",
-"odds": 1.1,
-"why": "TOP TIER: Over 1.5 in 100% / 80% of the teams' last 10, 88% of 8 meetings, league avg 3.9 goals; Flashscore home/away form 95%, Vitibet tip 3-1, season: 4.0 goals a game",
-"ts": 1796243400.0,
-"eid": "sr:match:72478918",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72478918|18|total=1.5|12"
-},
-{
-"t": "Wed 23:30",
-"game": "The Strongest vs CA Nacional Potosi",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, 75% of 8 meetings, league avg 3.1 goals; Flashscore home/away form 100%, Vitibet tip 2-1, season: 3.0 goals a game",
-"ts": 1796250600.0,
-"eid": "sr:match:75449130",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "75449130|18|total=1.5|12"
-}
-],
-"chance": 0.1487
-}
-]
-},
-{
-"when": "Wed 02 Dec 12:34",
-"at": 1796211266,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o15",
-"legs": 30,
-"tickets": 1,
-"days": [
-"2026-12-02"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx61rsga83i1"
 },
 "ok": true,
 "kind": "Over 1.5",

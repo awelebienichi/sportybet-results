@@ -2,6 +2,51 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "K6DDMC",
+"at": 1796619935,
+"when": "Mon 07 Dec 06:05",
+"kind": "daily rollover \u2013 day 1",
+"odds": 6.06,
+"status": "open",
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "Als Omonia vs AC Omonia Nicosia",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 20:00",
+"game": "Coventry City U21 vs Bromley FC U21",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Preston North End Reserves vs Burnley Reserves",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jong AZ Alkmaar vs TOP Oss",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+}
+]
+},
+{
 "code": "PYJ9CK",
 "at": 1796564252,
 "when": "Sun 06 Dec 14:37",
