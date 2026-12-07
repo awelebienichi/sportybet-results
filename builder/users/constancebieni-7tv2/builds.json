@@ -1,5 +1,25 @@
 [
 {
+"when": "Mon 07 Dec 18:26",
+"at": 1796664375,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "nil",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdjkmg7xom4"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time 0-0 (most likely, near-fair price \u2013 singles or doubles) (Mon 07) out of 29 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 07 Dec 18:24",
 "at": 1796664282,
 "req": {
@@ -4606,25 +4626,5 @@
 "chance": 0.0036
 }
 ]
-},
-{
-"when": "Thu 03 Dec 13:07",
-"at": 1796299631,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25quiet",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-03"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx7hq0coteob"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Thu 03) out of 81 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
