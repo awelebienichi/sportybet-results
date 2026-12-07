@@ -1,5 +1,68 @@
 [
 {
+"when": "Mon 07 Dec 15:58",
+"at": 1796655519,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"h1ggn"
+],
+"rid": "mxde3ckjl76u"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 2 legs win: about 67%."
+],
+"tickets": [
+{
+"code": "SM3QML",
+"odds": 1.36,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "FK Napredak Krusevac vs FK Javor Ivanjica",
+"lg": "Serbia - Prva Liga",
+"pick": "1st half GG \u2013 No",
+"odds": 1.18,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796662800.0,
+"eid": "sr:match:72121068",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "72121068|75||76"
+},
+{
+"t": "Mon 19:00",
+"game": "FC Dinamo Bucuresti 1948 vs ASC Otelul Galati",
+"lg": "Romania - Superliga",
+"pick": "1st half GG \u2013 No",
+"odds": 1.15,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796666400.0,
+"eid": "sr:match:72388138",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "72388138|75||76"
+}
+],
+"chance": 0.6684
+}
+]
+},
+{
 "when": "Mon 07 Dec 15:50",
 "at": 1796655042,
 "req": {
@@ -5666,212 +5729,6 @@
 }
 ],
 "chance": 0.1013
-}
-]
-},
-{
-"when": "Mon 07 Dec 08:31",
-"at": 1796628710,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 3,
-"per_day_map": {
-"2026-12-07": 3,
-"2026-12-08": 3,
-"2026-12-09": 3,
-"2026-12-10": 3,
-"2026-12-11": 4,
-"2026-12-12": 4,
-"2026-12-13": 4
-},
-"fresh": true,
-"rid": "mxcy424769c6"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Games per day as you set them across all 1 ticket(s): Tue 3/3, Sat 4/4, Sun 4/4.",
-"179 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 11 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "KB9UPK",
-"odds": 115.4,
-"legs": [
-{
-"t": "Tue 19:15",
-"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 83% of 6 meetings; teams' last 10 90% / 40%; Flashscore home/away form 60%, footybets 71%",
-"ts": 1796753700.0,
-"eid": "sr:match:73836142",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73836142|18|total=2.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Leiston FC vs Halesowen Town FC",
-"lg": "England Amateur - Southern League Premier Central",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 90% / 80%; Flashscore home/away form 70%",
-"ts": 1796759100.0,
-"eid": "sr:match:77320682",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77320682|18|total=2.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Hereford FC vs Buxton FC",
-"lg": "England Amateur - National League North",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 65%",
-"ts": 1796759100.0,
-"eid": "sr:match:72759574",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72759574|18|total=2.5|12"
-},
-{
-"t": "Sat 13:30",
-"game": "Preston North End vs Middlesbrough FC",
-"lg": "England - Championship",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 88% of 8 meetings; teams' last 10 40% / 50%",
-"ts": 1797078600.0,
-"eid": "sr:match:72340164",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72340164|18|total=2.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "SV Waldhof Mannheim 07 vs Jahn Regensburg",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 4 meetings; teams' last 10 70% / 60%",
-"ts": 1797080400.0,
-"eid": "sr:match:72680356",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680356|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Oxford United vs Blackpool FC",
-"lg": "England - League One",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 50% / 50%",
-"ts": 1797087600.0,
-"eid": "sr:match:72341472",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72341472|18|total=2.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Ballymena United vs Limavady United FC",
-"lg": "Northern Ireland - Premiership",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 75% of 4 meetings; teams' last 10 80% / 70%",
-"ts": 1797087600.0,
-"eid": "sr:match:72346458",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72346458|18|total=2.5|12"
-},
-{
-"t": "Sun 15:45",
-"game": "MTK Budapest vs Debreceni VSC",
-"lg": "Hungary - NB I",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 90% / 70%",
-"ts": 1797173100.0,
-"eid": "sr:match:72302722",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302722|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FCV Dender EH vs Koninklijke Lierse Sportkring",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 83% of 6 meetings; teams' last 10 40% / 60%",
-"ts": 1797174000.0,
-"eid": "sr:match:72302258",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302258|18|total=2.5|12"
-},
-{
-"t": "Sun 17:15",
-"game": "Rennes vs Monaco",
-"lg": "France - Ligue 1",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 80% / 50%",
-"ts": 1797178500.0,
-"eid": "sr:match:72036362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72036362|18|total=2.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "GKS Katowice vs Wisla Krakow",
-"lg": "Poland - Ekstraklasa",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 40% / 50%",
-"ts": 1797179400.0,
-"eid": "sr:match:72043392",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72043392|18|total=2.5|12"
-}
-],
-"chance": 0.0051
 }
 ]
 }
