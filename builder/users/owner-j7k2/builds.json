@@ -1,5 +1,25 @@
 [
 {
+"when": "Mon 07 Dec 15:26",
+"at": 1796653572,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "gg",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdd549ba8q4"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for GG (both teams score) (Mon 07) out of 58 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 07 Dec 15:24",
 "at": 1796653491,
 "req": {
@@ -8377,52 +8397,6 @@
 }
 ],
 "chance": 0.5759
-}
-]
-},
-{
-"when": "Mon 07 Dec 04:00",
-"at": 1796612423,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "bball",
-"kind": "total_under",
-"legs": 15,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"rid": "mxcon6golais"
-},
-"ok": true,
-"kind": "basketball \u2013 total points, Unders",
-"note": [
-"Only 1 basketball games passed the checks (Mon 07, 43 judged), so the ticket has 1 legs.",
-"Normal: in testing about 85 in 100 such legs came true.",
-"Chance all 1 legs win: about 76%."
-],
-"tickets": [
-{
-"code": "NFRQKS",
-"odds": 1.25,
-"legs": [
-{
-"t": "Mon 11:05",
-"game": "Shinshu Brave Warriors vs Chiba Jets Funabashi",
-"lg": "Japan - B League Premier",
-"pick": "Under 192.5 total points",
-"odds": 1.25,
-"why": "expected Shinshu Brave Warriors 87 \u2013 Chiba Jets Funabashi 84 (last 10/10 games, home edge included); 89% by the stats, 82% with the price; h2h 100% of 8 meetings, Flashscore home/away form 80%",
-"ts": 1796637900.0,
-"eid": "sr:match:72696398",
-"mid": "225",
-"spec": "total=192.5",
-"oid": "13",
-"k": "72696398|225|total=192.5|13"
-}
-],
-"chance": 0.7619
 }
 ]
 }
