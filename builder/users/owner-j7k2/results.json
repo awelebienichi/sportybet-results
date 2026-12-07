@@ -2,6 +2,23 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "NCPTCJ",
+"at": 1796650648,
+"when": "Mon 07 Dec 14:37",
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"odds": 7.0,
+"status": "open",
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Panaitolikos Agrinio vs Atromitos Athinon",
+"pick": "Correct score 0:0",
+"odds": 7.0,
+"ts": 1796662800.0
+}
+]
+},
+{
 "code": "XD8ZAM",
 "at": 1796640859,
 "when": "Mon 07 Dec 11:54",
@@ -77303,145 +77320,6 @@
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.47,
 "ts": 1795979700.0
-}
-]
-},
-{
-"code": "Z11U5H",
-"at": 1795886685,
-"when": "Sat 28 Nov 18:24",
-"kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
-"odds": 167.17,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 19:30",
-"game": "Austria Lustenau vs SK Rapid",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.42,
-"ts": 1795890600.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
-},
-{
-"t": "Sat 23:00",
-"game": "Cdm FC vs Real Refineros Cds",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"ts": 1795903200.0,
-"r": "W",
-"sc": "4-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 02:00",
-"game": "Atlas FC vs Deportivo Toluca FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.5,
-"ts": 1795914000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Suwon FC vs Chungbuk Cheongju FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.52,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "3-3",
-"ht": "2-1"
-},
-{
-"t": "Sun 09:00",
-"game": "Mamelodi Sundowns vs Marumo Gallants",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"ts": 1795939200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 12:00",
-"game": "Zaglebie Lubin II vs KS Polonia Nysa",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.39,
-"ts": 1795950000.0
-},
-{
-"t": "Sun 12:30",
-"game": "Rayo Vallecano vs CF Trival Valderas Alcorcon",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.43,
-"ts": 1795951800.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 14:00",
-"game": "RBC Roosendaal vs VV Una",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.25,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "2-0",
-"ht": ""
-},
-{
-"t": "Sun 14:00",
-"game": "Al-Shamal vs Al Rayyan SC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:30",
-"game": "Feyenoord vs Ajax",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "Manchester United U21 vs Crystal Palace U21",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.29,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 16:00",
-"game": "US Rumelange vs Un Kaerjeng 97",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.23,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:30",
-"game": "Paksi FC vs Puskas Akademia FC Felcsut",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.42,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 18:00",
-"game": "Spartak Trnava vs AS Trencin",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.57,
-"ts": 1795971600.0
-},
-{
-"t": "Sun 20:00",
-"game": "Club Aurora vs The Strongest",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795978800.0
 }
 ]
 }
