@@ -1,5 +1,87 @@
 [
 {
+"when": "Mon 07 Dec 11:41",
+"at": 1796640117,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxd54e30vyfg"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"3 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "ZS18JP",
+"odds": 357.41,
+"legs": [
+{
+"t": "Mon 14:00",
+"game": "Sporting Ben Arous vs Stade Soussienf",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 7.09,
+"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.09); few-goals check: Flashscore home/away form 85%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356148",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356148|45||274"
+},
+{
+"t": "Mon 18:00",
+"game": "Panaitolikos Agrinio vs Atromitos Athinon",
+"lg": "Greece - Super League",
+"pick": "Correct score 0:0",
+"odds": 7.1,
+"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.1); few-goals check: Flashscore home/away form 55%",
+"ts": 1796662800.0,
+"eid": "sr:match:72936174",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "72936174|45||274"
+},
+{
+"t": "Sat 16:15",
+"game": "Cadiz vs CE Sabadell FC",
+"lg": "Spain - LaLiga 2",
+"pick": "Correct score 0:0",
+"odds": 7.1,
+"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.1)",
+"ts": 1797088500.0,
+"eid": "sr:match:72477672",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "72477672|45||274"
+}
+],
+"chance": 0.0024
+}
+]
+},
+{
 "when": "Mon 07 Dec 11:37",
 "at": 1796639852,
 "req": {
@@ -9417,318 +9499,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 bounce-back (after 3 half-time 0-0s) (Sun 06, Mon 07) out of 118 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 06 Dec 21:27",
-"at": 1796588866,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcaf2fpkucl"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "MD1E0L",
-"odds": 821.69,
-"legs": [
-{
-"t": "Mon 09:30",
-"game": "Persiku Kudus vs Sumsel United",
-"lg": "Indonesia - Championship",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 100% / 70%; Flashscore home/away form 60%",
-"ts": 1796632200.0,
-"eid": "sr:match:111111114362690",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "111111114362690|18|total=2.5|12"
-},
-{
-"t": "Mon 10:00",
-"game": "Yangon City FC vs Ispe FC",
-"lg": "Myanmar - National League",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 75% / 100%; Flashscore home/away form 57%, season: 4.1 goals a game",
-"ts": 1796634000.0,
-"eid": "sr:match:73884888",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73884888|18|total=2.5|12"
-},
-{
-"t": "Mon 10:00",
-"game": "Dagon Star United FC vs Chinland FC",
-"lg": "Myanmar - National League",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.27: SportyBet's own price gives 74%, 100% of 4 meetings; teams' last 10 70% / 80%; Flashscore home/away form 60%",
-"ts": 1796634000.0,
-"eid": "sr:match:73884886",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73884886|18|total=2.5|12"
-},
-{
-"t": "Mon 12:00",
-"game": "Gil Vicente FC vs Leixoes SC",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 40% / 80%; Flashscore home/away form 60%",
-"ts": 1796641200.0,
-"eid": "sr:match:72962408",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962408|18|total=2.5|12"
-},
-{
-"t": "Mon 15:00",
-"game": "Sporting Braga vs Academico Viseu",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.48,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.48: SportyBet's own price gives 64%, 62% of 8 meetings; teams' last 10 40% / 70%; Flashscore home/away form 65%",
-"ts": 1796652000.0,
-"eid": "sr:match:72962420",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962420|18|total=2.5|12"
-},
-{
-"t": "Mon 17:00",
-"game": "Al Qadsiah vs Al-Shamal",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%; teams' last 10 50% / 60%; Flashscore home/away form 55%",
-"ts": 1796659200.0,
-"eid": "sr:match:73836118",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73836118|18|total=2.5|12"
-},
-{
-"t": "Mon 17:00",
-"game": "Al Wasl FC vs Al-Ittihad Club",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%; teams' last 10 80% / 60%; Flashscore home/away form 70%, footybets 77%",
-"ts": 1796659200.0,
-"eid": "sr:match:73836116",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73836116|18|total=2.5|12"
-},
-{
-"t": "Mon 18:00",
-"game": "Bnei Yehuda Tel Aviv FC vs Maccabi Kabilio Jaffa",
-"lg": "Israel - National League",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%, 62% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%, Vitibet tip 3-1",
-"ts": 1796662800.0,
-"eid": "sr:match:75661194",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75661194|18|total=2.5|12"
-},
-{
-"t": "Mon 18:30",
-"game": "Cordoba CF vs Las Palmas",
-"lg": "Spain - LaLiga 2",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "goal-fest teams; season: 3.6 and 3.0 goals a game (16/16 games); last 10 rate 70%; Flashscore home/away form 60%, footybets 80%",
-"ts": 1796664600.0,
-"eid": "sr:match:72477658",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72477658|18|total=2.5|12"
-},
-{
-"t": "Mon 19:00",
-"game": "Als Omonia vs AC Omonia Nicosia",
-"lg": "Cyprus - 1st Division",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%; teams' last 10 50% / 40%; Flashscore home/away form 55%, Vitibet tip 1-3",
-"ts": 1796666400.0,
-"eid": "sr:match:73160524",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73160524|18|total=2.5|12"
-},
-{
-"t": "Mon 19:00",
-"game": "Viborg FF vs SonderjyskE",
-"lg": "Denmark - Superliga",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 50% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 50%, footybets 82%",
-"ts": 1796666400.0,
-"eid": "sr:match:71925130",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71925130|18|total=2.5|12"
-},
-{
-"t": "Mon 19:15",
-"game": "Al Sadd SC vs Al Quwa Al Jawiya",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 70% / 30%; Flashscore home/away form 70%, footybets 69%",
-"ts": 1796667300.0,
-"eid": "sr:match:73836128",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73836128|18|total=2.5|12"
-},
-{
-"t": "Mon 19:15",
-"game": "Al Hilal SFC vs Al Ain FC",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 55%, footybets 81%",
-"ts": 1796667300.0,
-"eid": "sr:match:73836124",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73836124|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong PSV Eindhoven vs De Graafschap",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 100% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 50%, footybets 95%",
-"ts": 1796670000.0,
-"eid": "sr:match:72044888",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044888|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong FC Utrecht vs Almere City FC",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.36: SportyBet's own price gives 69%, 62% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 75%, footybets 89%",
-"ts": 1796670000.0,
-"eid": "sr:match:77397040",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77397040|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Preston North End Reserves vs Burnley Reserves",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 60% / 70%; Flashscore home/away form 54%",
-"ts": 1796670000.0,
-"eid": "sr:match:73685008",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73685008|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 70% / 90%; Flashscore home/away form 80%",
-"ts": 1796670000.0,
-"eid": "sr:match:73685034",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73685034|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong AZ Alkmaar vs TOP Oss",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.38: SportyBet's own price gives 68%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%, footybets 79%",
-"ts": 1796670000.0,
-"eid": "sr:match:77389538",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77389538|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Coventry City U21 vs Bromley FC U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 60% / 80%; Flashscore home/away form 61%, season: 3.8 goals a game",
-"ts": 1796670000.0,
-"eid": "sr:match:73685084",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73685084|18|total=2.5|12"
-},
-{
-"t": "Mon 23:05",
-"game": "Molynes vs Humble Lions FC",
-"lg": "Jamaica - Premier League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.45: SportyBet's own price gives 65%, 62% of 8 meetings; teams' last 10 60% / 80%",
-"ts": 1796681100.0,
-"eid": "sr:match:77436088",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77436088|18|total=2.5|12"
-}
-],
-"chance": 0.0005
-}
-]
 }
 ]
