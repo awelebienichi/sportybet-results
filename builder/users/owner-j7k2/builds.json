@@ -1,5 +1,66 @@
 [
 {
+"when": "Mon 07 Dec 15:17",
+"at": 1796653032,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdct5w1a2tj"
+},
+"ok": true,
+"kind": "Over 2.5 (lowest prices first)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 2 legs win: about 53%."
+],
+"tickets": [
+{
+"code": "HVAP53",
+"odds": 1.72,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 75%, footybets 89%",
+"ts": 1796670000.0,
+"eid": "sr:match:77397040",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77397040|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Jong PSV Eindhoven vs De Graafschap",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 at 1.33: SportyBet's own price gives 71%, 100% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 50%, footybets 95%",
+"ts": 1796670000.0,
+"eid": "sr:match:72044888",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044888|18|total=2.5|12"
+}
+],
+"chance": 0.5287
+}
+]
+},
+{
 "when": "Mon 07 Dec 15:16",
 "at": 1796652989,
 "req": {
@@ -8546,25 +8607,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for safest market per game (Mon 07) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 03:39",
-"at": 1796611193,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25quiet2",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcnwplc0ijf"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 2 games without Over 2.5 (Mon 07) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
