@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "Z0Y8S2",
+"at": 1796654078,
+"when": "Mon 07 Dec 15:34",
+"kind": "strong favourites to win",
+"odds": 1.74,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:00",
+"game": "Safa vs Neftchi Baku PFC",
+"pick": "Neftchi Baku PFC to win",
+"odds": 1.27,
+"ts": 1796655600.0
+},
+{
+"t": "Mon 18:00",
+"game": "Bnei Yehuda Tel Aviv FC vs Maccabi Kabilio Jaffa",
+"pick": "Bnei Yehuda Tel Aviv FC to win",
+"odds": 1.33,
+"ts": 1796662800.0
+}
+]
+},
+{
 "code": "RZ2RA0",
 "at": 1796654047,
 "when": "Mon 07 Dec 15:34",
@@ -2151,7 +2175,10 @@
 "game": "Pakhtakor vs Tractor Tabriz",
 "pick": "Half-time draw",
 "odds": 2.05,
-"ts": 1796651100.0
+"ts": 1796651100.0,
+"r": "L",
+"sc": "2-1",
+"ht": "2-1"
 },
 {
 "t": "Mon 16:00",
@@ -2445,7 +2472,10 @@
 "game": "Pakhtakor vs Tractor Tabriz",
 "pick": "Half-time draw",
 "odds": 2.05,
-"ts": 1796651100.0
+"ts": 1796651100.0,
+"r": "L",
+"sc": "2-1",
+"ht": "2-1"
 }
 ]
 },
@@ -75481,295 +75511,6 @@
 "pick": "2nd half Over 0.5",
 "odds": 1.24,
 "ts": 1795987800.0
-}
-]
-},
-{
-"code": "LQADEG",
-"at": 1795898548,
-"when": "Sat 28 Nov 21:42",
-"kind": "safest market per game",
-"odds": 345.62,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 02:30",
-"game": "Los Angeles FC vs Saint Louis City SC",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"ts": 1795915800.0,
-"r": "W",
-"sc": "4-1",
-"ht": "3-0"
-},
-{
-"t": "Sun 04:00",
-"game": "Club Atletico La Paz vs Atletico Morelia",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
-"ts": 1795921200.0,
-"r": "W",
-"sc": "3-1",
-"ht": "3-0"
-},
-{
-"t": "Sun 05:00",
-"game": "Roasso Kumamoto vs FC Osaka",
-"pick": "2nd half Over 0.5",
-"odds": 1.27,
-"ts": 1795924800.0,
-"r": "W",
-"sc": "1-3",
-"ht": "1-1"
-},
-{
-"t": "Sun 05:00",
-"game": "Vanraure Hachinohe FC vs Fujieda MYFC",
-"pick": "2nd half Over 0.5",
-"odds": 1.28,
-"ts": 1795924800.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Jubilo Iwata vs Tochigi City FC",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795928400.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Tegevajaro Miyazaki vs Sagan Tosu",
-"pick": "2nd half Over 0.5",
-"odds": 1.27,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Mito Hollyhock vs V-Varen Nagasaki",
-"pick": "2nd half Over 0.5",
-"odds": 1.28,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 07:00",
-"game": "Iwaki FC vs Hokkaido Consadole Sapporo",
-"pick": "2nd half Over 0.5",
-"odds": 1.23,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "3-1",
-"ht": "3-0"
-},
-{
-"t": "Sun 07:00",
-"game": "Kawasaki Frontale vs Gamba Osaka",
-"pick": "1st half double chance Kawasaki Frontale or draw",
-"odds": 1.27,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 07:00",
-"game": "Nagoya Grampus vs Avispa Fukuoka",
-"pick": "2nd half Over 0.5",
-"odds": 1.28,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 11:00",
-"game": "Adana 1954 FK vs Belediye Kutahyaspor",
-"pick": "Over 1.5",
-"odds": 1.2,
-"ts": 1795946400.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
-},
-{
-"t": "Sun 12:00",
-"game": "AS Saint-Etienne vs GFC Ajaccio",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sun 12:00",
-"game": "KS Hutnik Krakow SSA vs Sandecja Nowy Sacz",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 12:00",
-"game": "CD Lealtad de Villaviciosa vs Condal Club",
-"pick": "Under 3.5",
-"odds": 1.24,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:00",
-"game": "Belediye Derincespor vs Adana Demirspor",
-"pick": "Belediye Derincespor to win",
-"odds": 1.07,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "7-2",
-"ht": "3-2"
-},
-{
-"t": "Sun 13:00",
-"game": "Usakspor vs Karsiyaka",
-"pick": "Double chance Karsiyaka or draw",
-"odds": 1.24,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 13:00",
-"game": "Kendal Tornado FC vs Persiba Balikpapan",
-"pick": "Kendal Tornado FC to win",
-"odds": 1.08,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:30",
-"game": "1. FC Magdeburg vs Energie Cottbus",
-"pick": "1st half Under 2.5",
-"odds": 1.24,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:00",
-"game": "ASC Otelul Galati vs FC Uta Arad",
-"pick": "2nd half Over 0.5",
-"odds": 1.25,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Randers FC vs AC Horsens",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:30",
-"game": "Fortuna Sittard vs SC Heerenveen",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795959000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sun 15:00",
-"game": "IF Elfsborg vs GAIS",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795960800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 15:00",
-"game": "FC Zbrojovka Brno vs Viktoria Plzen",
-"pick": "Over 1.5",
-"odds": 1.24,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 15:00",
-"game": "Modena FC vs Calcio Padova",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"ts": 1795960800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 15:30",
-"game": "PFK Krylia Sovetov Samara vs FK Dinamo Moscow",
-"pick": "Over 1.5",
-"odds": 1.24,
-"ts": 1795962600.0
-},
-{
-"t": "Sun 16:30",
-"game": "Qatar SC vs Al Shahaniya",
-"pick": "1st half double chance Qatar SC or draw",
-"odds": 1.27,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 18:00",
-"game": "HNK Hajduk Split vs NK Rudes Zagreb",
-"pick": "2nd half Over 0.5",
-"odds": 1.17,
-"ts": 1795971600.0
-},
-{
-"t": "Sun 19:00",
-"game": "Gil Vicente Barcelos vs Estoril Praia",
-"pick": "2nd half Over 0.5",
-"odds": 1.26,
-"ts": 1795975200.0
-},
-{
-"t": "Sun 21:30",
-"game": "Cerro Porteno vs Club Guarani Asuncion",
-"pick": "2nd half Over 0.5",
-"odds": 1.23,
-"ts": 1795984200.0
-},
-{
-"t": "Sun 21:30",
-"game": "Porto vs Sporting",
-"pick": "2nd half Over 0.5",
-"odds": 1.24,
-"ts": 1795984200.0
 }
 ]
 }
