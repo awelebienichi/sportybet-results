@@ -861,7 +861,7 @@
 "when": "Mon 07 Dec 06:05",
 "kind": "daily rollover \u2013 day 1",
 "odds": 6.06,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 19:00",
@@ -908,7 +908,10 @@
 "game": "Jong AZ Alkmaar vs TOP Oss",
 "pick": "Over 2.5",
 "odds": 1.44,
-"ts": 1796670000.0
+"ts": 1796670000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 }
 ]
 },
