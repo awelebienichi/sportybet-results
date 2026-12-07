@@ -189,6 +189,8 @@ def settle(l, r):
             if len(Q) < n or n < 1: return "pending"
             return ou({"236": Q[n - 1][0] + Q[n - 1][1], "756": Q[n - 1][0], "757": Q[n - 1][1]}[mid], num(spec, "total"), p)
         if mid == "1": return "won" if res1x2(H, A) == p else "lost"
+        if mid == "45" and re.fullmatch(r"\d+:\d+", p.strip()):                               # correct score (0:0 = outcome 274), full time
+            x, y = map(int, p.strip().split(":")); return "won" if (H, A) == (x, y) else "lost"
         if mid in ("10", "63"):
             sc = ft if mid == "10" else h1
             if sc is None: return "pending"
