@@ -1,5 +1,85 @@
 [
 {
+"when": "Mon 07 Dec 11:37",
+"at": 1796639852,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxd4o4u4s1bw"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Chance all 3 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "V2B4BF",
+"odds": 307.44,
+"legs": [
+{
+"t": "Mon 14:00",
+"game": "OC Kerkennah vs AS Soliman",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.46,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 65%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356158",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356158|45||274"
+},
+{
+"t": "Mon 14:00",
+"game": "ES Bouchamma vs JS Kairouanaise",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.61,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.61); few-goals check: Flashscore home/away form 60%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356166",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356166|45||274"
+},
+{
+"t": "Thu 16:00",
+"game": "Asyut Petroleum vs Zed FC",
+"lg": "Egypt - Premier League",
+"pick": "Correct score 0:0",
+"odds": 7.2,
+"why": "market expects few goals (Over 2.5 40%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 7.2)",
+"ts": 1796914800.0,
+"eid": "sr:match:73463750",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "73463750|45||274"
+}
+],
+"chance": 0.0028
+}
+]
+},
+{
 "when": "Mon 07 Dec 11:25",
 "at": 1796639149,
 "req": {
@@ -9648,306 +9728,6 @@
 }
 ],
 "chance": 0.0005
-}
-]
-},
-{
-"when": "Sun 06 Dec 17:37",
-"at": 1796575081,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxc2ds3gnrtr"
-},
-"ok": true,
-"kind": "Over 2.5 (lowest prices first)",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 19 games passed the checks (Sun 06, 82 games on SportyBet), so this ticket has 19 legs instead of 25. Tick more days or use 'Relaxed' for more.",
-"Chance all 19 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "SQSAGK",
-"odds": 2029.0,
-"legs": [
-{
-"t": "Sun 18:00",
-"game": "GNK Dinamo Zagreb vs NK Osijek",
-"lg": "Croatia - HNL",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 at 1.36: SportyBet's own price gives 69%, 62% of 8 meetings; teams' last 10 70% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1",
-"ts": 1796576400.0,
-"eid": "sr:match:71913156",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71913156|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "FK Kosice vs FK Zeleziarne Podbrezova",
-"lg": "Slovakia - Superliga",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "Over 2.5 at 1.41: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%",
-"ts": 1796576400.0,
-"eid": "sr:match:72042366",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72042366|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Charlotte FC vs FC Cincinnati",
-"lg": "USA - MLS",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 at 1.56: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 90% / 40%; Flashscore home/away form 65%, season: 3.8 goals a game, CompactStats 66% (bookmaker 62%)",
-"ts": 1796576400.0,
-"eid": "sr:match:76760648",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76760648|18|total=2.5|12"
-},
-{
-"t": "Sun 18:15",
-"game": "CD Cieza vs CD Castellon B",
-"lg": "Spain - Segunda Federacion",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 at 1.60: SportyBet's own price gives 59%; teams' last 10 50% / 80%; Flashscore home/away form 50%",
-"ts": 1796577300.0,
-"eid": "sr:match:73760354",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73760354|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Plymouth Parkway vs Barnet FC",
-"lg": "England - FA Cup",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 70%; Flashscore home/away form 60%",
-"ts": 1796578200.0,
-"eid": "sr:match:76511416",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76511416|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "PAOK vs Volos NPS",
-"lg": "Greece - Super League",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 at 1.43: SportyBet's own price gives 66%, 75% of 8 meetings; teams' last 10 90% / 60%; Flashscore home/away form 65%, Vitibet tip 3-1",
-"ts": 1796578200.0,
-"eid": "sr:match:72936170",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72936170|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Guarani de Paripueira Al vs UDA AL",
-"lg": "Brazil - Alagoano, Women",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 at 1.55: SportyBet's own price gives 61%, 75% of 4 meetings; teams' last 10 80% / 60%; Flashscore home/away form 75%, season: 6.9 goals a game",
-"ts": 1796578200.0,
-"eid": "sr:match:77468224",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468224|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Deportivo Toluca FC vs Puebla",
-"lg": "Mexico - U21 Liga MX",
-"pick": "Over 2.5",
-"odds": 1.64,
-"why": "Over 2.5 at 1.64: SportyBet's own price gives 58%, 25% of 4 meetings; teams' last 10 90% / 70%; Flashscore home/away form 70%",
-"ts": 1796578200.0,
-"eid": "sr:match:77383468",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77383468|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
-"lg": "Belgium - Beker van Belgie",
-"pick": "Over 2.5",
-"odds": 1.67,
-"why": "Over 2.5 at 1.67: SportyBet's own price gives 56%, 50% of 8 meetings; teams' last 10 60% / 40%; Flashscore home/away form 55%",
-"ts": 1796578200.0,
-"eid": "sr:match:75797284",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75797284|18|total=2.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "HamKam vs Sandefjord Fotball",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.69,
-"why": "Over 2.5 at 1.69: SportyBet's own price gives 56%, 50% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 55%, CompactStats 61% (bookmaker 56%)",
-"ts": 1796580900.0,
-"eid": "sr:match:67015498",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015498|18|total=2.5|12"
-},
-{
-"t": "Sun 19:30",
-"game": "Alemannia Aachen vs TSV Havelse",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "Over 2.5 at 1.34: SportyBet's own price gives 70%; teams' last 10 50% / 70%; Flashscore home/away form 70%, footybets 82%, Vitibet tip 3-1",
-"ts": 1796581800.0,
-"eid": "sr:match:76776308",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76776308|18|total=2.5|12"
-},
-{
-"t": "Sun 20:45",
-"game": "AC Milan vs Parma Calcio",
-"lg": "Italy - Serie A",
-"pick": "Over 2.5",
-"odds": 1.62,
-"why": "Over 2.5 at 1.62: SportyBet's own price gives 58%, 75% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 60%, footybets 91%, Vitibet tip 3-1",
-"ts": 1796586300.0,
-"eid": "sr:match:71945458",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71945458|18|total=2.5|12"
-},
-{
-"t": "Sun 20:45",
-"game": "Marseille vs Nice",
-"lg": "France - Ligue 1",
-"pick": "Over 2.5",
-"odds": 1.64,
-"why": "Over 2.5 at 1.64: SportyBet's own price gives 58%, 50% of 8 meetings; teams' last 10 40% / 70%; Flashscore home/away form 55%, CompactStats 60% (bookmaker 57%)",
-"ts": 1796586300.0,
-"eid": "sr:match:72036332",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72036332|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Montego Bay United vs Treasure Beach FC",
-"lg": "Jamaica - Premier League",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%, 60% of 5 meetings; teams' last 10 70% / 40%; Flashscore home/away form 50%, Vitibet tip 3-1",
-"ts": 1796587200.0,
-"eid": "sr:match:77436084",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77436084|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Guabira Montero vs Academia del Balompie Boliviano",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 at 1.31: SportyBet's own price gives 72%, 33% of 3 meetings; teams' last 10 70% / 50%; Flashscore home/away form 65%",
-"ts": 1796587200.0,
-"eid": "sr:match:77225182",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77225182|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Club Bolivar vs Club Aurora",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "Over 2.5 at 1.41: SportyBet's own price gives 67%, 50% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 50%, Vitibet tip 3-1",
-"ts": 1796587200.0,
-"eid": "sr:match:77225180",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77225180|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Tru-Juice FC vs Arnett Gardens FC",
-"lg": "Jamaica - Premier League",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 30% / 60%; Flashscore home/away form 65%",
-"ts": 1796587200.0,
-"eid": "sr:match:77436082",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77436082|18|total=2.5|12"
-},
-{
-"t": "Sun 22:00",
-"game": "Cobresal vs Colo-Colo",
-"lg": "Chile - Primera Division",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "Over 2.5 at 1.41: SportyBet's own price gives 67%, 75% of 8 meetings; teams' last 10 60% / 80%; Flashscore home/away form 55%",
-"ts": 1796590800.0,
-"eid": "sr:match:67682140",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67682140|18|total=2.5|12"
-},
-{
-"t": "Sun 22:15",
-"game": "Independiente FC vs CD Olimpico Litoral",
-"lg": "El Salvador - Liga de Ascenso",
-"pick": "Over 2.5",
-"odds": 1.61,
-"why": "Over 2.5 at 1.61: SportyBet's own price gives 59%; teams' last 10 70% / 80%; season: 4.0 goals a game",
-"ts": 1796591700.0,
-"eid": "sr:match:77481546",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77481546|18|total=2.5|12"
-}
-],
-"chance": 0.0002
 }
 ]
 }
