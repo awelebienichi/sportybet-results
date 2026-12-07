@@ -434,7 +434,7 @@
 "when": "Mon 07 Dec 15:04",
 "kind": "3 goals in a row \u2013 No (home / away team)",
 "odds": 2.15,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 16:00",
@@ -451,7 +451,10 @@
 "game": "OFK Beograd vs Cukaricki",
 "pick": "OFK Beograd 3+ goals in a row \u2013 No",
 "odds": 1.09,
-"ts": 1796659200.0
+"ts": 1796659200.0,
+"r": "L",
+"sc": "3-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 17:30",
@@ -813,7 +816,7 @@
 "odds": 1.23,
 "ts": 1796659200.0,
 "r": "W",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "0-0"
 },
 {
@@ -1073,7 +1076,7 @@
 "odds": 1.2,
 "ts": 1796659200.0,
 "r": "W",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "0-0"
 },
 {
