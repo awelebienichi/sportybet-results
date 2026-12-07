@@ -1,5 +1,80 @@
 [
 {
+"when": "Mon 07 Dec 08:33",
+"at": 1796628780,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "htdrawall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxcybpkkdmk4"
+},
+"ok": true,
+"kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
+"note": [
+"Only 3 games passed the checks (Mon 07, 96 games on SportyBet), so this ticket has 3 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 10%."
+],
+"tickets": [
+{
+"code": "WR7YG1",
+"odds": 8.52,
+"legs": [
+{
+"t": "Mon 14:00",
+"game": "Pas Pyrgos vs Kallithea FC",
+"lg": "Greece - Super League 2",
+"pick": "Half-time draw",
+"odds": 1.98,
+"why": "quiet 1st halves (0.7 goals a game), market expects few goals (Over 2.5 40%), win chances 26% apart, HT draw price 1.98",
+"ts": 1796648400.0,
+"eid": "sr:match:74172590",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "74172590|60||2"
+},
+{
+"t": "Mon 14:00",
+"game": "Nestos Chrysoupoli FC vs Apollon Kalamarias",
+"lg": "Greece - Super League 2",
+"pick": "Half-time draw",
+"odds": 2.1,
+"why": "quiet 1st halves (0.8 goals a game), market expects few goals (Over 2.5 44%), win chances 36% apart, HT draw price 2.1",
+"ts": 1796648400.0,
+"eid": "sr:match:74172588",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "74172588|60||2"
+},
+{
+"t": "Mon 14:45",
+"game": "Pakhtakor vs Tractor Tabriz",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Half-time draw",
+"odds": 2.05,
+"why": "quiet 1st halves (0.8 goals a game), market expects few goals (Over 2.5 43%), win chances 9% apart, HT draw price 2.05",
+"ts": 1796651100.0,
+"eid": "sr:match:73836114",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "73836114|60||2"
+}
+],
+"chance": 0.1013
+}
+]
+},
+{
 "when": "Mon 07 Dec 08:31",
 "at": 1796628710,
 "req": {
@@ -8022,291 +8097,6 @@
 }
 ],
 "chance": 0.0001
-}
-]
-},
-{
-"when": "Sun 06 Dec 09:13",
-"at": 1796544819,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 30,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbjtomp260l"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"Only 18 games passed the checks (Sun 06, 533 games on SportyBet), so this ticket has 18 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 18 legs win: about 2% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "SFKZS7",
-"odds": 26.88,
-"legs": [
-{
-"t": "Sun 12:00",
-"game": "Shanghai Port FC vs Yunnan Yukun",
-"lg": "China - FA Cup",
-"pick": "1st half Over 0.5",
-"odds": 1.18,
-"why": "goal in the 1st half in 80% of Shanghai Port FC's last 10 and 90% of Yunnan Yukun's last 10",
-"ts": 1796554800.0,
-"eid": "sr:match:77006966",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77006966|68|total=0.5|12"
-},
-{
-"t": "Sun 12:30",
-"game": "Ratchaburi FC vs Uthai Thani FC",
-"lg": "Thailand - Thai League 1",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "TOP TIER: goal in the 1st half in 90% of Ratchaburi FC's last 10 and 90% of Uthai Thani FC's last 10",
-"ts": 1796556600.0,
-"eid": "sr:match:72942598",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72942598|68|total=0.5|12"
-},
-{
-"t": "Sun 13:30",
-"game": "Wolfsburg vs 1. FC Magdeburg",
-"lg": "Germany - 2. Bundesliga",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "TOP TIER: goal in the 1st half in 80% of Wolfsburg's last 10 and 100% of 1. FC Magdeburg's last 10",
-"ts": 1796560200.0,
-"eid": "sr:match:72514014",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72514014|68|total=0.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Nordsjaelland vs Lyngby BK",
-"lg": "Denmark - Superliga",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"why": "TOP TIER: goal in the 1st half in 100% of Nordsjaelland's last 10 and 80% of Lyngby BK's last 10",
-"ts": 1796562000.0,
-"eid": "sr:match:71925120",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "71925120|68|total=0.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "FC Midtjylland vs Silkeborg IF",
-"lg": "Denmark - Superliga",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"why": "TOP TIER: goal in the 1st half in 80% of FC Midtjylland's last 10 and 90% of Silkeborg IF's last 10",
-"ts": 1796562000.0,
-"eid": "sr:match:71925124",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "71925124|68|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Ajax vs FC Utrecht",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.18,
-"why": "goal in the 1st half in 90% of Ajax's last 10 and 80% of FC Utrecht's last 10",
-"ts": 1796563800.0,
-"eid": "sr:match:72041286",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041286|68|total=0.5|12"
-},
-{
-"t": "Sun 15:30",
-"game": "AFC Fylde vs Luton",
-"lg": "England - FA Cup",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "TOP TIER: goal in the 1st half in 89% of AFC Fylde's last 9 and 100% of Luton's last 10",
-"ts": 1796567400.0,
-"eid": "sr:match:76511422",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76511422|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Victoria Rosport vs Atert Bissen",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"why": "TOP TIER: goal in the 1st half in 100% of FC Victoria Rosport's last 9 and 100% of Atert Bissen's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963890",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963890|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "TOP TIER: goal in the 1st half in 100% of AS La Jeunesse D Esch/Alzette's last 9 and 100% of Residence Walferdange's last 10",
-"ts": 1796569200.0,
-"eid": "sr:match:72963886",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963886|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Un Kaerjeng 97 vs FC Wiltz 71",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.16,
-"why": "goal in the 1st half in 100% of Un Kaerjeng 97's last 9 and 89% of FC Wiltz 71's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963900",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963900|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Swift Hesperange vs US Mondorf-Les-Bains",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.14,
-"why": "goal in the 1st half in 100% of Swift Hesperange's last 10 and 78% of US Mondorf-Les-Bains's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963894",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963894|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Etzella Ettelbruck vs US Rumelange",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 78% of FC Etzella Ettelbruck's last 9 and 100% of US Rumelange's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963896",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963896|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "F91 Dudelange vs FC Progres Niederkorn",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "goal in the 1st half in 78% of F91 Dudelange's last 9 and 78% of FC Progres Niederkorn's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963888",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963888|68|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Trabzonspor vs Corum FK",
-"lg": "Turkiye - Super Lig",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "TOP TIER: goal in the 1st half in 90% of Trabzonspor's last 10 and 90% of Corum FK's last 10",
-"ts": 1796572800.0,
-"eid": "sr:match:72723358",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72723358|68|total=0.5|12"
-},
-{
-"t": "Sun 19:30",
-"game": "Alemannia Aachen vs TSV Havelse",
-"lg": "Germany - 3. Liga",
-"pick": "1st half Over 0.5",
-"odds": 1.18,
-"why": "TOP TIER: goal in the 1st half in 80% of Alemannia Aachen's last 10 and 100% of TSV Havelse's last 10",
-"ts": 1796581800.0,
-"eid": "sr:match:76776308",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76776308|68|total=0.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Guabira Montero vs Academia del Balompie Boliviano",
-"lg": "Bolivia - Division Profesional",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 1st half in 80% of Guabira Montero's last 10 and 90% of Academia del Balompie Boliviano's last 10",
-"ts": 1796587200.0,
-"eid": "sr:match:77225182",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77225182|68|total=0.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Club Bolivar vs Club Aurora",
-"lg": "Bolivia - Division Profesional",
-"pick": "1st half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 1st half in 80% of Club Bolivar's last 10 and 80% of Club Aurora's last 10",
-"ts": 1796587200.0,
-"eid": "sr:match:77225180",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77225180|68|total=0.5|12"
-},
-{
-"t": "Sun 22:00",
-"game": "Cobresal vs Colo-Colo",
-"lg": "Chile - Primera Division",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 80% of Cobresal's last 10 and 90% of Colo-Colo's last 10",
-"ts": 1796590800.0,
-"eid": "sr:match:67682140",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67682140|68|total=0.5|12"
-}
-],
-"chance": 0.0155
 }
 ]
 }
