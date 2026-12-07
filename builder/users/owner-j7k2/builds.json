@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:31",
+"at": 1796686262,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"gb25"
+],
+"rid": "mxdwkxddylu2"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 3 legs win: about 71%."
+],
+"tickets": [
+{
+"code": "RGK5SP",
+"odds": 1.22,
+"legs": [
+{
+"t": "Tue 15:00",
+"game": "Manchester United FC vs RB Leipzig",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.06,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 85%",
+"ts": 1796738400.0,
+"eid": "sr:match:74560730",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74560730|450001||25"
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.08,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1",
+"ts": 1796760000.0,
+"eid": "sr:match:74166064",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74166064|450001||25"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74166060|450001||25"
+}
+],
+"chance": 0.7052
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:28",
 "at": 1796686133,
 "req": {
@@ -3156,53 +3233,6 @@
 }
 ],
 "chance": 0.3471
-}
-]
-},
-{
-"when": "Mon 07 Dec 14:37",
-"at": 1796650648,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdb6pfy8rb1"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"Only 1 games passed the checks (Mon 07, 64 games on SportyBet), so this ticket has 1 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"Chance all 1 legs win: about 14%."
-],
-"tickets": [
-{
-"code": "NCPTCJ",
-"odds": 7.0,
-"legs": [
-{
-"t": "Mon 18:00",
-"game": "Panaitolikos Agrinio vs Atromitos Athinon",
-"lg": "Greece - Super League",
-"pick": "Correct score 0:0",
-"odds": 7.0,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.0); few-goals check: Flashscore home/away form 55%",
-"ts": 1796662800.0,
-"eid": "sr:match:72936174",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72936174|45||274"
-}
-],
-"chance": 0.1361
 }
 ]
 }
