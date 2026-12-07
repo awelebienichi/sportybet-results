@@ -1,5 +1,108 @@
 [
 {
+"when": "Mon 07 Dec 09:20",
+"at": 1796631654,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxd0353c5x9w"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Only 5 games passed the checks (Mon 07, 94 games on SportyBet), so this ticket has 5 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "RSBT96",
+"odds": 15346.11,
+"legs": [
+{
+"t": "Mon 12:00",
+"game": "SHB Da Nang vs The Cong - Viettel FC",
+"lg": "Vietnam - V-League 1",
+"pick": "Correct score 0:0",
+"odds": 7.19,
+"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.19); few-goals check: Flashscore home/away form 55%",
+"ts": 1796641200.0,
+"eid": "sr:match:74090546",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "74090546|45||274"
+},
+{
+"t": "Mon 14:00",
+"game": "OC Kerkennah vs AS Soliman",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.46,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 65%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356158",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356158|45||274"
+},
+{
+"t": "Mon 14:00",
+"game": "ES Bouchamma vs JS Kairouanaise",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.61,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.61); few-goals check: Flashscore home/away form 60%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356166",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356166|45||274"
+},
+{
+"t": "Mon 14:00",
+"game": "Pas Pyrgos vs Kallithea FC",
+"lg": "Greece - Super League 2",
+"pick": "Correct score 0:0",
+"odds": 7.05,
+"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.05); few-goals check: Flashscore home/away form 65%",
+"ts": 1796648400.0,
+"eid": "sr:match:74172590",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "74172590|45||274"
+},
+{
+"t": "Mon 14:00",
+"game": "Sporting Ben Arous vs Stade Soussienf",
+"lg": "Tunisia - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 7.09,
+"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.09); few-goals check: Flashscore home/away form 85%",
+"ts": 1796648400.0,
+"eid": "sr:match:77356148",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77356148|45||274"
+}
+],
+"chance": 0.0001
+}
+]
+},
+{
 "when": "Mon 07 Dec 09:18",
 "at": 1796631481,
 "req": {
@@ -7752,223 +7855,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for half-time draw (Sun 06) out of 367 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 06 Dec 13:45",
-"at": 1796561121,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"htx"
-],
-"rid": "mxbtv8arne6h"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 13 games passed the checks (Sun 06, 437 games on SportyBet), so this ticket has 13 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Chance all 13 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "GZR6GV",
-"odds": 12994.45,
-"legs": [
-{
-"t": "Sun 14:00",
-"game": "Chitipa United vs Red Lions",
-"lg": "Malawi - Super League",
-"pick": "Half-time draw",
-"odds": 1.79,
-"why": "stats rate 75% from both teams' last 10",
-"ts": 1796562000.0,
-"eid": "sr:match:70381774",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "70381774|60||2"
-},
-{
-"t": "Sun 14:00",
-"game": "PAE PS Kalamata vs APO Levadiakos FC",
-"lg": "Greece - Super League",
-"pick": "Half-time draw",
-"odds": 2.0,
-"why": "stats rate 60% from both teams' last 10 and 5 meetings",
-"ts": 1796562000.0,
-"eid": "sr:match:72936164",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "72936164|60||2"
-},
-{
-"t": "Sun 14:00",
-"game": "Silver Strikers vs Civil Service United FC",
-"lg": "Malawi - Super League",
-"pick": "Half-time draw",
-"odds": 2.15,
-"why": "stats rate 60% from both teams' last 10 and 3 meetings",
-"ts": 1796562000.0,
-"eid": "sr:match:70381768",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "70381768|60||2"
-},
-{
-"t": "Sun 14:30",
-"game": "TS Galaxy FC vs Richards Bay FC",
-"lg": "South Africa - Premiership",
-"pick": "Half-time draw",
-"odds": 1.97,
-"why": "stats rate 60% from both teams' last 10 and 8 meetings",
-"ts": 1796563800.0,
-"eid": "sr:match:73258914",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "73258914|60||2"
-},
-{
-"t": "Sun 14:45",
-"game": "Pogon Szczecin vs Gornik Zabrze",
-"lg": "Poland - Ekstraklasa",
-"pick": "Half-time draw",
-"odds": 2.15,
-"why": "stats rate 65% from both teams' last 10 and 8 meetings",
-"ts": 1796564700.0,
-"eid": "sr:match:72043372",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "72043372|60||2"
-},
-{
-"t": "Sun 16:00",
-"game": "SD Ponferradina vs UD Logrones",
-"lg": "Spain - Primera Federacion",
-"pick": "Half-time draw",
-"odds": 2.05,
-"why": "stats rate 65% from both teams' last 10 and 5 meetings",
-"ts": 1796569200.0,
-"eid": "sr:match:72559300",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "72559300|60||2"
-},
-{
-"t": "Sun 17:00",
-"game": "OFI Crete vs POT Iraklis",
-"lg": "Greece - Super League",
-"pick": "Half-time draw",
-"odds": 2.15,
-"why": "stats rate 60% from both teams' last 10",
-"ts": 1796572800.0,
-"eid": "sr:match:72936166",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "72936166|60||2"
-},
-{
-"t": "Sun 18:00",
-"game": "Asante Kotoko vs Hearts of Oak",
-"lg": "Ghana - Premier League",
-"pick": "Half-time draw",
-"odds": 1.83,
-"why": "stats rate 65% from both teams' last 10 and 8 meetings",
-"ts": 1796576400.0,
-"eid": "sr:match:77214510",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "77214510|60||2"
-},
-{
-"t": "Sun 18:30",
-"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
-"lg": "Belgium - Beker van Belgie",
-"pick": "Half-time draw",
-"odds": 2.35,
-"why": "stats rate 60% from both teams' last 10 and 8 meetings",
-"ts": 1796578200.0,
-"eid": "sr:match:75797284",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "75797284|60||2"
-},
-{
-"t": "Sun 19:00",
-"game": "Budapest Honved FC vs Ferencvarosi Budapest",
-"lg": "Hungary - NB I",
-"pick": "Half-time draw",
-"odds": 2.55,
-"why": "stats rate 60% from both teams' last 10 and 8 meetings",
-"ts": 1796580000.0,
-"eid": "sr:match:72302716",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "72302716|60||2"
-},
-{
-"t": "Sun 20:00",
-"game": "CD Cuenca vs Delfin SC",
-"lg": "Ecuador - LigaPro Primera A",
-"pick": "Half-time draw",
-"odds": 2.1,
-"why": "stats rate 65% from both teams' last 10 and 8 meetings",
-"ts": 1796583600.0,
-"eid": "sr:match:74735346",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "74735346|60||2"
-},
-{
-"t": "Sun 23:00",
-"game": "CA Atlanta vs Deportivo Madryn",
-"lg": "Argentina - Primera Nacional",
-"pick": "Half-time draw",
-"odds": 1.87,
-"why": "stats rate 63% from both teams' last 10 and 8 meetings",
-"ts": 1796594400.0,
-"eid": "sr:match:77360264",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "77360264|60||2"
-},
-{
-"t": "Sun 23:00",
-"game": "Sol de America Villa Elisa vs Recoleta FC",
-"lg": "Paraguay - Copa Paraguay",
-"pick": "Half-time draw",
-"odds": 2.1,
-"why": "stats rate 60% from both teams' last 10 and 3 meetings",
-"ts": 1796594400.0,
-"eid": "sr:match:76940260",
-"mid": "60",
-"spec": "",
-"oid": "2",
-"k": "76940260|60||2"
-}
-],
-"chance": 0.0
-}
-]
 }
 ]
