@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "J1V2EM",
+"at": 1796686065,
+"when": "Tue 08 Dec 00:27",
+"kind": "your chosen markets",
+"odds": 1.28,
+"status": "open",
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "Levante UD vs UD Granadilla Tenerife Sur B",
+"pick": "Double chance Levante UD or UD Granadilla Tenerife Sur B",
+"odds": 1.1,
+"ts": 1796727600.0
+},
+{
+"t": "Tue 13:20",
+"game": "Al-Jabalain vs AL Jandal",
+"pick": "Double chance Al-Jabalain or draw",
+"odds": 1.08,
+"ts": 1796732400.0
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"pick": "Double chance Villarreal or Sabah Masazir",
+"odds": 1.08,
+"ts": 1796751900.0
+}
+]
+},
+{
 "code": "X1MW9H",
 "at": 1796685957,
 "when": "Tue 08 Dec 00:25",
