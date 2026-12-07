@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "KW8V0F",
+"at": 1796653703,
+"when": "Mon 07 Dec 15:28",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.32,
+"status": "open",
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "Bnei Sakhnin FC vs Hapoel Tel Aviv FC",
+"pick": "1st half Hapoel Tel Aviv FC corners Under 4.5",
+"odds": 1.14,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 21:00",
+"game": "Hibernian FC vs Rangers",
+"pick": "Hibernian FC corners Under 6.5",
+"odds": 1.16,
+"ts": 1796673600.0
+}
+]
+},
+{
 "code": "QQV78B",
 "at": 1796653491,
 "when": "Mon 07 Dec 15:24",
@@ -76263,274 +76287,6 @@
 "game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
 "pick": "Under 3.5",
 "odds": 1.13,
-"ts": 1795982400.0
-}
-]
-},
-{
-"code": "KLCJTU",
-"at": 1795898548,
-"when": "Sat 28 Nov 21:42",
-"kind": "safest market per game",
-"odds": 107.41,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 22:30",
-"game": "Deportes Quindio vs Boca Juniors de Cali",
-"pick": "1st half double chance Deportes Quindio or draw",
-"odds": 1.13,
-"ts": 1795901400.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 00:00",
-"game": "Auckland FC Reserves vs Auckland City FC",
-"pick": "Auckland City FC to win (1UP)",
-"odds": 1.12,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-2"
-},
-{
-"t": "Sun 00:00",
-"game": "Deportivo Madryn vs Gimnasia y Esgrima de Jujuy",
-"pick": "1st half double chance Deportivo Madryn or draw",
-"odds": 1.12,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 00:00",
-"game": "Unan Managua vs CD Walter Ferretti",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 02:00",
-"game": "Atlas FC vs Deportivo Toluca FC",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795914000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Kagoshima United vs Kamatamare Sanuki",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "4-2",
-"ht": "3-0"
-},
-{
-"t": "Sun 06:00",
-"game": "Albirex Niigata vs Ventforet Kofu",
-"pick": "2nd half Over 0.5",
-"odds": 1.23,
-"ts": 1795928400.0,
-"r": "W",
-"sc": "5-3",
-"ht": "0-1"
-},
-{
-"t": "Sun 08:00",
-"game": "Machida Zelvia vs Tokyo Verdy",
-"pick": "1st half double chance Machida Zelvia or draw",
-"odds": 1.13,
-"ts": 1795935600.0,
-"r": "W",
-"sc": "4-1",
-"ht": "2-0"
-},
-{
-"t": "Sun 08:00",
-"game": "Kowloon City vs Eastern District",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"ts": 1795935600.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-1"
-},
-{
-"t": "Sun 11:00",
-"game": "Slavia Mozyr vs FC Brest",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795946400.0,
-"r": "L",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 12:15",
-"game": "ADO Den Haag vs FC Utrecht",
-"pick": "Over 1.5",
-"odds": 1.19,
-"ts": 1795950900.0,
-"r": "W",
-"sc": "3-4",
-"ht": "1-2"
-},
-{
-"t": "Sun 13:00",
-"game": "Aris vs Olympiacos Piraeus",
-"pick": "Over 1.5",
-"odds": 1.17,
-"ts": 1795953600.0
-},
-{
-"t": "Sun 13:00",
-"game": "Pattaya Dolphins United vs Nongbua Pitchaya FC",
-"pick": "Over 1.5",
-"odds": 1.19,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 13:30",
-"game": "Eintracht Braunschweig vs Wolfsburg",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:30",
-"game": "Moyale Barracks vs Big Bullets",
-"pick": "Under 3.5",
-"odds": 1.19,
-"ts": 1795955400.0
-},
-{
-"t": "Sun 14:00",
-"game": "Shillong Lajong FC vs Rajasthan United",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "Granada vs AD Ceuta",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:30",
-"game": "Juventus Next Gen vs Dolomiti Bellunesi",
-"pick": "2nd half Over 0.5",
-"odds": 1.22,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "Sassuolo vs Napoli",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 16:00",
-"game": "FC Progres Niederkorn vs FC Victoria Rosport",
-"pick": "Over 1.5",
-"odds": 1.11,
-"ts": 1795964400.0,
-"r": "W",
-"sc": "3-0",
-"ht": ""
-},
-{
-"t": "Sun 16:00",
-"game": "Brighton & Hove Albion U21 vs Southampton U21",
-"pick": "Over 1.5",
-"odds": 1.1,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "Atletico Clube de Portugal vs Lusitano GC",
-"pick": "1st half double chance Atletico Clube de Portugal or draw",
-"odds": 1.15,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 17:00",
-"game": "FK Zeleznicar Pancevo vs OFK Beograd",
-"pick": "1st half double chance FK Zeleznicar Pancevo or draw",
-"odds": 1.15,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 17:00",
-"game": "CD Marchamalo vs CD Noblejas",
-"pick": "Over 1.5",
-"odds": 1.23,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 17:30",
-"game": "Legia Warszawa vs Wieczysta Krakow",
-"pick": "Over 1.5",
-"odds": 1.15,
-"ts": 1795969800.0
-},
-{
-"t": "Sun 19:15",
-"game": "Viking FK vs Vaalerenga IF",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"ts": 1795976100.0
-},
-{
-"t": "Sun 20:00",
-"game": "AEK Athens vs PAOK",
-"pick": "2nd half Over 0.5",
-"odds": 1.21,
-"ts": 1795978800.0
-},
-{
-"t": "Sun 21:00",
-"game": "Sport Huancayo vs Universitario de Deportes",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"ts": 1795982400.0
-},
-{
-"t": "Sun 21:00",
-"game": "Club Cipolletti vs CA Sarmiento de la Banda",
-"pick": "1st half double chance Club Cipolletti or draw",
-"odds": 1.12,
-"ts": 1795982400.0
-},
-{
-"t": "Sun 21:00",
-"game": "Almeria vs Sporting Gijon",
-"pick": "2nd half Over 0.5",
-"odds": 1.2,
 "ts": 1795982400.0
 }
 ]
