@@ -1,5 +1,29 @@
 [
 {
+"when": "Tue 08 Dec 00:54",
+"at": 1796687666,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 1,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"h1u25"
+],
+"rid": "mxdxcisxhyah"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 08) out of 136 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Tue 08 Dec 00:50",
 "at": 1796687448,
 "req": {
@@ -3686,65 +3710,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for GG (both teams score) (Mon 07) out of 58 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 15:24",
-"at": 1796653491,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "goalmix",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdd12y9mm9n"
-},
-"ok": true,
-"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
-"note": [
-"Chance all 2 legs win: about 61%."
-],
-"tickets": [
-{
-"code": "QQV78B",
-"odds": 1.49,
-"legs": [
-{
-"t": "Mon 20:00",
-"game": "Coventry City U21 vs Bromley FC U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "season: 3.2 and 4.4 goals a game (5/5 games); last 10 rate 70%; Flashscore home/away form 61%, season: 3.8 goals a game",
-"ts": 1796670000.0,
-"eid": "sr:match:73685084",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73685084|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong FC Utrecht vs Almere City FC",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 90%, footybets 93%, Vitibet tip 1-2, season: 3.7 goals a game",
-"ts": 1796670000.0,
-"eid": "sr:match:77397040",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77397040|18|total=1.5|12"
-}
-],
-"chance": 0.6086
-}
-]
 }
 ]
