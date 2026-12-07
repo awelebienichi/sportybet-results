@@ -1787,7 +1787,7 @@
 "when": "Mon 07 Dec 11:12",
 "kind": "rebuild of NL1DUZ \u2013 tracker's best markets",
 "odds": 3024.68,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:10",
@@ -1844,7 +1844,10 @@
 "game": "Merida AD vs Zamora CF",
 "pick": "Goal bounds 2-5+",
 "odds": 1.31,
-"ts": 1796655600.0
+"ts": 1796655600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Mon 16:00",
@@ -2780,7 +2783,10 @@
 "game": "Merida AD vs Zamora CF",
 "pick": "Draw",
 "odds": 3.2,
-"ts": 1796655600.0
+"ts": 1796655600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 16:00",
