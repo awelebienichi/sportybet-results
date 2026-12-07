@@ -2,6 +2,86 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "LJ9NV9",
+"at": 1796612319,
+"when": "Mon 07 Dec 03:58",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 7.43,
+"status": "open",
+"legs": [
+{
+"t": "Mon 14:40",
+"game": "Abha Club vs Al-Kholood",
+"pick": "Corners Under 10.5",
+"odds": 1.39,
+"ts": 1796650800.0
+},
+{
+"t": "Mon 18:30",
+"game": "Venezia FC vs Sassuolo",
+"pick": "Corners Over 7.5",
+"odds": 1.35,
+"ts": 1796664600.0
+},
+{
+"t": "Mon 18:30",
+"game": "Cordoba CF vs Las Palmas",
+"pick": "Corners Over 8.5",
+"odds": 1.42,
+"ts": 1796664600.0
+},
+{
+"t": "Mon 18:45",
+"game": "Maccabi Netanya FC vs Maccabi Petah Tikva FC",
+"pick": "Maccabi Petah Tikva FC corners Under 5.5",
+"odds": 1.2,
+"ts": 1796665500.0
+},
+{
+"t": "Mon 19:00",
+"game": "Viborg FF vs SonderjyskE",
+"pick": "SonderjyskE corners Over 1.5",
+"odds": 1.12,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 19:00",
+"game": "FC Dinamo Bucuresti 1948 vs ASC Otelul Galati",
+"pick": "ASC Otelul Galati corners Over 1.5",
+"odds": 1.17,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 19:00",
+"game": "Wisla Plock vs WKS Slask Wroclaw",
+"pick": "WKS Slask Wroclaw corners Over 2.5",
+"odds": 1.23,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 20:45",
+"game": "Fiorentina vs Cagliari",
+"pick": "Cagliari corners Over 1.5",
+"odds": 1.12,
+"ts": 1796672700.0
+},
+{
+"t": "Mon 21:00",
+"game": "Sevilla vs Malaga CF",
+"pick": "Malaga CF corners Over 1.5",
+"odds": 1.15,
+"ts": 1796673600.0
+},
+{
+"t": "Mon 21:15",
+"game": "Alverca Futebol vs Moreirense FC",
+"pick": "Moreirense FC corners Over 1.5",
+"odds": 1.12,
+"ts": 1796674500.0
+}
+]
+},
+{
 "code": "V7UANC",
 "at": 1796612169,
 "when": "Mon 07 Dec 03:56",
@@ -81132,216 +81212,6 @@
 "r": "W",
 "sc": "0-0",
 "ht": "0-0"
-}
-]
-},
-{
-"code": "ZDPGYU",
-"at": 1795864715,
-"when": "Sat 28 Nov 12:18",
-"kind": "your chosen markets",
-"odds": 16.91,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 12:45",
-"game": "Tractor Tabriz vs Zob Ahan Isfahan FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795866300.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:00",
-"game": "Kozarmisleny SE vs Bvsc-Zuglo",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Ethio Electric vs Hadiya Hossana FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 13:30",
-"game": "KF Oriku vs Korabi Peshkopi",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "Exeter City vs Crawley Town",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Young Africans SC vs MC Alger",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "ES Metlaoui vs US Ben Guerdane",
-"pick": "1st half GG \u2013 No",
-"odds": 1.09,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-3",
-"ht": "0-2"
-},
-{
-"t": "Sat 14:00",
-"game": "Mashujaa FC vs TRA United Sports Club",
-"pick": "1st half GG \u2013 No",
-"odds": 1.13,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:45",
-"game": "Esteghlal FC Tehran vs Sanat Naft Abadan FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795873500.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Derby County vs Watford",
-"pick": "1st half GG \u2013 No",
-"odds": 1.2,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Wycombe Wanderers vs Bradford City FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-2"
-},
-{
-"t": "Sat 16:00",
-"game": "Fleetwood Town vs Accrington Stanley",
-"pick": "1st half GG \u2013 No",
-"odds": 1.19,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 16:30",
-"game": "Hapoel Ramat Gan Givatayim FC vs Hapoel Ironi Kiryat Shmona FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795879800.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:45",
-"game": "PFC Cherno More Varna vs Botev Plovdiv",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795880700.0,
-"r": "W",
-"sc": "4-2",
-"ht": "3-0"
-},
-{
-"t": "Sat 17:00",
-"game": "FC Baltika Kaliningrad vs RFK Akhmat Grozny",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:00",
-"game": "Gaziantep FK vs Amed Sportif Faaliyetler",
-"pick": "1st half GG \u2013 No",
-"odds": 1.2,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Football Bourg-En-Bresse Peronnas 01 vs Thionville US Lusitanos",
-"pick": "1st half GG \u2013 No",
-"odds": 1.25,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 18:15",
-"game": "FC Pacos Ferreira vs AD Marco 09",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795886100.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 18:45",
-"game": "Zamora CF vs Pontevedra CF",
-"pick": "1st half GG \u2013 No",
-"odds": 1.13,
-"ts": 1795887900.0,
-"r": "W",
-"sc": "2-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 19:00",
-"game": "Academico de Viseu FC vs Alverca Futebol",
-"pick": "1st half GG \u2013 No",
-"odds": 1.2,
-"ts": 1795888800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
 }
 ]
 }
