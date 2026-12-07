@@ -1,5 +1,211 @@
 [
 {
+"when": "Mon 07 Dec 08:31",
+"at": 1796628710,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 3,
+"per_day_map": {
+"2026-12-07": 3,
+"2026-12-08": 3,
+"2026-12-09": 3,
+"2026-12-10": 3,
+"2026-12-11": 4,
+"2026-12-12": 4,
+"2026-12-13": 4
+},
+"fresh": true,
+"rid": "mxcy424769c6"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Games per day as you set them across all 1 ticket(s): Tue 3/3, Sat 4/4, Sun 4/4.",
+"179 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 11 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "KB9UPK",
+"odds": 115.4,
+"legs": [
+{
+"t": "Tue 19:15",
+"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 83% of 6 meetings; teams' last 10 90% / 40%; Flashscore home/away form 60%, footybets 71%",
+"ts": 1796753700.0,
+"eid": "sr:match:73836142",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73836142|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Leiston FC vs Halesowen Town FC",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.51,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 90% / 80%; Flashscore home/away form 70%",
+"ts": 1796759100.0,
+"eid": "sr:match:77320682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77320682|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Hereford FC vs Buxton FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 65%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759574",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759574|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Preston North End vs Middlesbrough FC",
+"lg": "England - Championship",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 88% of 8 meetings; teams' last 10 40% / 50%",
+"ts": 1797078600.0,
+"eid": "sr:match:72340164",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72340164|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "SV Waldhof Mannheim 07 vs Jahn Regensburg",
+"lg": "Germany - 3. Liga",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 4 meetings; teams' last 10 70% / 60%",
+"ts": 1797080400.0,
+"eid": "sr:match:72680356",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72680356|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Oxford United vs Blackpool FC",
+"lg": "England - League One",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 50% / 50%",
+"ts": 1797087600.0,
+"eid": "sr:match:72341472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72341472|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Ballymena United vs Limavady United FC",
+"lg": "Northern Ireland - Premiership",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 75% of 4 meetings; teams' last 10 80% / 70%",
+"ts": 1797087600.0,
+"eid": "sr:match:72346458",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72346458|18|total=2.5|12"
+},
+{
+"t": "Sun 15:45",
+"game": "MTK Budapest vs Debreceni VSC",
+"lg": "Hungary - NB I",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 90% / 70%",
+"ts": 1797173100.0,
+"eid": "sr:match:72302722",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302722|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "FCV Dender EH vs Koninklijke Lierse Sportkring",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 83% of 6 meetings; teams' last 10 40% / 60%",
+"ts": 1797174000.0,
+"eid": "sr:match:72302258",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302258|18|total=2.5|12"
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Monaco",
+"lg": "France - Ligue 1",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 80% / 50%",
+"ts": 1797178500.0,
+"eid": "sr:match:72036362",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72036362|18|total=2.5|12"
+},
+{
+"t": "Sun 17:30",
+"game": "GKS Katowice vs Wisla Krakow",
+"lg": "Poland - Ekstraklasa",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 40% / 50%",
+"ts": 1797179400.0,
+"eid": "sr:match:72043392",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72043392|18|total=2.5|12"
+}
+],
+"chance": 0.0051
+}
+]
+},
+{
 "when": "Mon 07 Dec 08:23",
 "at": 1796628194,
 "req": {
@@ -8101,109 +8307,6 @@
 }
 ],
 "chance": 0.0155
-}
-]
-},
-{
-"when": "Sun 06 Dec 08:23",
-"at": 1796541835,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 30,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbi9dnvt5fi"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"Only 5 games passed the checks (Sun 06, 620 games on SportyBet), so this ticket has 5 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 32%."
-],
-"tickets": [
-{
-"code": "JL6H73",
-"odds": 2.42,
-"legs": [
-{
-"t": "Sun 15:30",
-"game": "AFC Fylde vs Luton",
-"lg": "England - FA Cup",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "TOP TIER: goal in the 1st half in 89% of AFC Fylde's last 9 and 100% of Luton's last 10",
-"ts": 1796567400.0,
-"eid": "sr:match:76511422",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76511422|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Victoria Rosport vs Atert Bissen",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"why": "TOP TIER: goal in the 1st half in 100% of FC Victoria Rosport's last 9 and 100% of Atert Bissen's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963890",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963890|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "AS La Jeunesse D Esch/Alzette vs Residence Walferdange",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "TOP TIER: goal in the 1st half in 100% of AS La Jeunesse D Esch/Alzette's last 9 and 100% of Residence Walferdange's last 10",
-"ts": 1796569200.0,
-"eid": "sr:match:72963886",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963886|68|total=0.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Un Kaerjeng 97 vs FC Wiltz 71",
-"lg": "Luxembourg - Division Nationale",
-"pick": "1st half Over 0.5",
-"odds": 1.16,
-"why": "goal in the 1st half in 100% of Un Kaerjeng 97's last 9 and 89% of FC Wiltz 71's last 9",
-"ts": 1796569200.0,
-"eid": "sr:match:72963900",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72963900|68|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Trabzonspor vs Corum FK",
-"lg": "Turkiye - Super Lig",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "TOP TIER: goal in the 1st half in 90% of Trabzonspor's last 10 and 90% of Corum FK's last 10",
-"ts": 1796572800.0,
-"eid": "sr:match:72723358",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72723358|68|total=0.5|12"
-}
-],
-"chance": 0.3235
 }
 ]
 }
