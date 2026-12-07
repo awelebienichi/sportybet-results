@@ -1,5 +1,52 @@
 [
 {
+"when": "Mon 07 Dec 14:37",
+"at": 1796650648,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdb6pfy8rb1"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Only 1 games passed the checks (Mon 07, 64 games on SportyBet), so this ticket has 1 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"Chance all 1 legs win: about 14%."
+],
+"tickets": [
+{
+"code": "NCPTCJ",
+"odds": 7.0,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Panaitolikos Agrinio vs Atromitos Athinon",
+"lg": "Greece - Super League",
+"pick": "Correct score 0:0",
+"odds": 7.0,
+"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.0); few-goals check: Flashscore home/away form 55%",
+"ts": 1796662800.0,
+"eid": "sr:match:72936174",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "72936174|45||274"
+}
+],
+"chance": 0.1361
+}
+]
+},
+{
 "when": "Mon 07 Dec 11:54",
 "at": 1796640859,
 "req": {
@@ -9407,157 +9454,6 @@
 }
 ],
 "chance": 0.004
-}
-]
-},
-{
-"when": "Sun 06 Dec 21:39",
-"at": 1796589551,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1bounce",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-06",
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcay8bdc93z"
-},
-"ok": true,
-"kind": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)",
-"note": [
-"Only 8 games passed the checks (Sun 06, Mon 07, Tue 08, Wed 09, Thu 10, Fri 11, Sat 12, 555 games on SportyBet), so this ticket has 8 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 8 legs win: about 6%."
-],
-"tickets": [
-{
-"code": "GRSYUQ",
-"odds": 10.48,
-"legs": [
-{
-"t": "Mon 03:07",
-"game": "CD Guadalajara vs CF Monterrey",
-"lg": "Mexico - Liga MX",
-"pick": "1st half Over 0.5",
-"odds": 1.39,
-"why": "CF Monterrey: 1st-half goal in 100% of its 5 games before, then 5 half-times 0-0 in a row (bounce-back)",
-"ts": 1796609220.0,
-"eid": "sr:match:77357952",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77357952|68|total=0.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Bedford Town Football Club vs Oxford City",
-"lg": "England Amateur - National League North",
-"pick": "1st half Over 0.5",
-"odds": 1.28,
-"why": "Oxford City: 1st-half goal in 100% of its 6 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796759100.0,
-"eid": "sr:match:72759564",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72759564|68|total=0.5|12"
-},
-{
-"t": "Thu 16:00",
-"game": "Suez Petrojet vs Pyramids FC",
-"lg": "Egypt - Premier League",
-"pick": "1st half Over 0.5",
-"odds": 1.36,
-"why": "Suez Petrojet: 1st-half goal in 100% of its 5 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796914800.0,
-"eid": "sr:match:73463744",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73463744|68|total=0.5|12"
-},
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Tochigi City FC",
-"lg": "Japan - J2 League",
-"pick": "1st half Over 0.5",
-"odds": 1.32,
-"why": "Tochigi City FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797051600.0,
-"eid": "sr:match:72151460",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72151460|68|total=0.5|12"
-},
-{
-"t": "Sat 06:00",
-"game": "Shimizu S-Pulse vs Vissel Kobe",
-"lg": "Japan - J1 League",
-"pick": "1st half Over 0.5",
-"odds": 1.45,
-"why": "Shimizu S-Pulse: 1st-half goal in 80% of its 5 games before, then 5 half-times 0-0 in a row (bounce-back)",
-"ts": 1797051600.0,
-"eid": "sr:match:72149958",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72149958|68|total=0.5|12"
-},
-{
-"t": "Sat 14:45",
-"game": "AS Cannes vs Football Bourg-En-Bresse Peronnas 01",
-"lg": "France - Ligue 3",
-"pick": "1st half Over 0.5",
-"odds": 1.35,
-"why": "AS Cannes: 1st-half goal in 80% of its 5 games before, then 5 half-times 0-0 in a row (bounce-back)",
-"ts": 1797083100.0,
-"eid": "sr:match:72524068",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72524068|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Dumbarton FC vs Kelty Hearts FC",
-"lg": "Scotland - League 2",
-"pick": "1st half Over 0.5",
-"odds": 1.28,
-"why": "Kelty Hearts FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797087600.0,
-"eid": "sr:match:72204368",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72204368|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Annan Athletic FC vs Edinburgh City FC",
-"lg": "Scotland - League 2",
-"pick": "1st half Over 0.5",
-"odds": 1.31,
-"why": "Annan Athletic FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797087600.0,
-"eid": "sr:match:72204364",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72204364|68|total=0.5|12"
-}
-],
-"chance": 0.0646
 }
 ]
 }
