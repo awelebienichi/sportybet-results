@@ -1,5 +1,178 @@
 [
 {
+"when": "Mon 07 Dec 21:46",
+"at": 1796676412,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdqkajxzkq4"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"Chance all 10 legs win: about 8%."
+],
+"tickets": [
+{
+"code": "MWT0PQ",
+"odds": 7.6,
+"legs": [
+{
+"t": "Tue 00:00",
+"game": "CA Nacional Potosi vs San Antonio Bulo Bulo",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.16,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.16: SportyBet's own price gives 81%, 100% of 5 meetings; teams' last 10 70% / 70%; Flashscore home/away form 60%, footybets 93%, Vitibet tip 3-1",
+"ts": 1796684400.0,
+"eid": "sr:match:77225184",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77225184|18|total=2.5|12"
+},
+{
+"t": "Tue 12:00",
+"game": "Villarreal CF vs Sabah Masazir",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.05,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.05: SportyBet's own price gives 90%; teams' last 10 70% / 89%; Flashscore home/away form 85%, season: 3.8 goals a game",
+"ts": 1796727600.0,
+"eid": "sr:match:74560724",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560724|18|total=2.5|12"
+},
+{
+"t": "Tue 15:00",
+"game": "Manchester United FC vs RB Leipzig",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.26: SportyBet's own price gives 75%; teams' last 10 70% / 100%; Flashscore home/away form 65%, season: 4.1 goals a game",
+"ts": 1796738400.0,
+"eid": "sr:match:74560730",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560730|18|total=2.5|12"
+},
+{
+"t": "Tue 16:00",
+"game": "Bayern Munich vs Slavia Prague",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 80% / 70%; Flashscore home/away form 85%, season: 3.9 goals a game",
+"ts": 1796742000.0,
+"eid": "sr:match:74560736",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560736|18|total=2.5|12"
+},
+{
+"t": "Tue 17:00",
+"game": "Al Gharafa SC vs Al Nassr Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 70% / 70%; Flashscore home/away form 75%, footybets 84%",
+"ts": 1796745600.0,
+"eid": "sr:match:73836136",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73836136|18|total=2.5|12"
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 70% / 70%; Flashscore home/away form 70%, footybets 77%, Vitibet tip 3-1, season: 4.2 goals a game",
+"ts": 1796751900.0,
+"eid": "sr:match:74166052",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166052|18|total=2.5|12"
+},
+{
+"t": "Tue 19:00",
+"game": "Real Madrid W vs Madrid CFF",
+"lg": "Spain - Primera Division Women",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.27: SportyBet's own price gives 74%, 50% of 8 meetings; teams' last 10 90% / 80%; Flashscore home/away form 80%, Vitibet tip 3-1, season: 4.1 goals a game",
+"ts": 1796752800.0,
+"eid": "sr:match:72523588",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72523588|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Huddersfield vs Newcastle United U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 60% / 60%; Flashscore home/away form 60%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192586",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192586|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Bayern Munich vs Slavia Prague",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 60% / 60%; Flashscore home/away form 60%, footybets 71%, Vitibet tip 4-1",
+"ts": 1796760000.0,
+"eid": "sr:match:74166062",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166062|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 100% / 60%; Flashscore home/away form 85%, footybets 86%, season: 4.8 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166060|18|total=2.5|12"
+}
+],
+"chance": 0.0807
+}
+]
+},
+{
 "when": "Mon 07 Dec 15:58",
 "at": 1796655536,
 "req": {
@@ -5920,212 +6093,6 @@
 }
 ],
 "chance": 0.0002
-}
-]
-},
-{
-"when": "Mon 07 Dec 08:39",
-"at": 1796629163,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 12,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcylilwqwa2"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 12 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "L3LDSC",
-"odds": 778866.06,
-"legs": [
-{
-"t": "Mon 12:00",
-"game": "Veres Rivne vs FC Livyi Bereh Kyiv",
-"lg": "Ukraine - Premier League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 42%), draw price 3.1; Flashscore home/away form 35%",
-"ts": 1796641200.0,
-"eid": "sr:match:72409826",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72409826|1||2"
-},
-{
-"t": "Mon 14:00",
-"game": "OC Kerkennah vs AS Soliman",
-"lg": "Tunisia - Ligue 2",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 37%), draw price 2.85; Flashscore home/away form 40%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356158",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77356158|1||2"
-},
-{
-"t": "Mon 14:00",
-"game": "ES Bouchamma vs JS Kairouanaise",
-"lg": "Tunisia - Ligue 2",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 38%), draw price 2.95; Flashscore home/away form 20%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356166",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77356166|1||2"
-},
-{
-"t": "Mon 14:45",
-"game": "Pakhtakor vs Tractor Tabriz",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 43%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796651100.0,
-"eid": "sr:match:73836114",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73836114|1||2"
-},
-{
-"t": "Mon 16:00",
-"game": "Merida AD vs Zamora CF",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 47%), draw price 3.2; Flashscore home/away form 25%",
-"ts": 1796655600.0,
-"eid": "sr:match:72559290",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72559290|1||2"
-},
-{
-"t": "Tue 16:00",
-"game": "Talaea El Gaish vs Wadi Degla SC",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 34%), draw price 2.85; Flashscore home/away form 30%",
-"ts": 1796742000.0,
-"eid": "sr:match:73463738",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463738|1||2"
-},
-{
-"t": "Wed 20:00",
-"game": "Empoli vs FC Sudtirol Bolzano",
-"lg": "Italy - Serie B",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
-"ts": 1796842800.0,
-"eid": "sr:match:73093210",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73093210|1||2"
-},
-{
-"t": "Wed 20:00",
-"game": "US Catanzaro vs Virtus Entella",
-"lg": "Italy - Serie B",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
-"ts": 1796842800.0,
-"eid": "sr:match:73093208",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73093208|1||2"
-},
-{
-"t": "Sat 11:30",
-"game": "Erzurumspor FK vs Kasimpasa Istanbul",
-"lg": "Turkiye - Super Lig",
-"pick": "Draw",
-"odds": 3.19,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.19",
-"ts": 1797071400.0,
-"eid": "sr:match:72723392",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72723392|1||2"
-},
-{
-"t": "Sat 16:30",
-"game": "Estoril Praia vs Santa Clara Azores",
-"lg": "Portugal - Liga Portugal",
-"pick": "Draw",
-"odds": 3.16,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.16",
-"ts": 1797089400.0,
-"eid": "sr:match:72531058",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72531058|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Polisportiva Ossese vs Cynthia",
-"lg": "Italy - Serie D, Group G",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
-"ts": 1797168600.0,
-"eid": "sr:match:73631384",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73631384|1||2"
-},
-{
-"t": "Sun 16:30",
-"game": "Casa Pia Lisbon vs Nacional da Madeira",
-"lg": "Portugal - Liga Portugal",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 45%), draw price 3.2",
-"ts": 1797175800.0,
-"eid": "sr:match:72531056",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72531056|1||2"
-}
-],
-"chance": 0.0
 }
 ]
 }
