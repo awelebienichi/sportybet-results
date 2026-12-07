@@ -1,5 +1,80 @@
 [
 {
+"when": "Mon 07 Dec 03:56",
+"at": 1796612169,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "gg",
+"legs": 25,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxcodcj0ei7m"
+},
+"ok": true,
+"kind": "GG (both teams score)",
+"note": [
+"Only 3 games passed the checks (Mon 07, 98 games on SportyBet), so this ticket has 3 legs instead of 25. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 32%."
+],
+"tickets": [
+{
+"code": "V7UANC",
+"odds": 2.7,
+"legs": [
+{
+"t": "Mon 15:00",
+"game": "Sporting Braga vs Academico Viseu",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "GG (both teams score)",
+"odds": 1.42,
+"why": "stats rate 75% from both teams' last 10 and 8 meetings; Flashscore home/away form 65%",
+"ts": 1796652000.0,
+"eid": "sr:match:72962420",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "72962420|29||74"
+},
+{
+"t": "Mon 17:00",
+"game": "Al Wasl FC vs Al-Ittihad Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "GG (both teams score)",
+"odds": 1.42,
+"why": "stats rate 75% from both teams' last 10; Flashscore home/away form 70%, footybets 83%",
+"ts": 1796659200.0,
+"eid": "sr:match:73836116",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73836116|29||74"
+},
+{
+"t": "Mon 20:00",
+"game": "Jong PSV Eindhoven vs De Graafschap",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "GG (both teams score)",
+"odds": 1.34,
+"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 60%, footybets 93%",
+"ts": 1796670000.0,
+"eid": "sr:match:72044888",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "72044888|29||74"
+}
+],
+"chance": 0.3197
+}
+]
+},
+{
 "when": "Mon 07 Dec 03:43",
 "at": 1796611393,
 "req": {
@@ -12756,178 +12831,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for Over 1.5 (Sat 05) out of 167 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sat 05 Dec 15:48",
-"at": 1796482100,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o15",
-"legs": 30,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxaif0inpft8"
-},
-"ok": true,
-"kind": "Over 1.5",
-"note": [
-"Only 10 games passed the checks (Sat 05, 399 games on SportyBet), so this ticket has 10 legs instead of 30. Tick more days or use 'Relaxed' for more.",
-"Chance all 10 legs win: about 19%."
-],
-"tickets": [
-{
-"code": "K87484",
-"odds": 3.18,
-"legs": [
-{
-"t": "Sat 16:00",
-"game": "Ross County FC vs East Fife FC",
-"lg": "Scotland - League 1",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 4 meetings, league avg 3.6 goals; Flashscore home/away form 90%, Vitibet tip 3-1, season: 3.1 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:72204004",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72204004|18|total=1.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Tonbridge Angels vs Dorking Wanderers",
-"lg": "England Amateur - National League South",
-"pick": "Over 1.5",
-"odds": 1.15,
-"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, 75% of 8 meetings, league avg 3.4 goals; Flashscore home/away form 80%, season: 3.3 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:72758406",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72758406|18|total=1.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Walton and Hersham FC vs Billericay Town",
-"lg": "England Amateur - National League South",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "TOP TIER: Over 1.5 in 80% / 78% of the teams' last 10, league avg 3.4 goals; Flashscore home/away form 80%, Vitibet tip 1-2, season: 3.4 goals a game",
-"ts": 1796482800.0,
-"eid": "sr:match:72758408",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72758408|18|total=1.5|12"
-},
-{
-"t": "Sat 16:30",
-"game": "Willem II Tilburg vs Feyenoord",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 88% of 8 meetings, league avg 4.0 goals; Flashscore home/away form 85%, Vitibet tip 1-3, season: 4.1 goals a game",
-"ts": 1796484600.0,
-"eid": "sr:match:72041300",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72041300|18|total=1.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Thun vs FC Luzern",
-"lg": "Switzerland - Super League",
-"pick": "Over 1.5",
-"odds": 1.09,
-"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 88% of 8 meetings, league avg 4.3 goals; Flashscore home/away form 80%, Vitibet tip 2-1, season: 4.2 goals a game, CompactStats 92% (bookmaker 91%)",
-"ts": 1796490000.0,
-"eid": "sr:match:74379788",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74379788|18|total=1.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Frosinone vs Inter",
-"lg": "Italy - Serie A",
-"pick": "Over 1.5",
-"odds": 1.07,
-"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 83% of 6 meetings, league avg 3.3 goals; Flashscore home/away form 90%, Vitibet tip 1-2, season: 3.9 goals a game",
-"ts": 1796490000.0,
-"eid": "sr:match:71945450",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "71945450|18|total=1.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Vaalerenga IF vs Rosenborg BK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 1.5",
-"odds": 1.1,
-"why": "TOP TIER: Over 1.5 in 80% / 100% of the teams' last 10, 75% of 8 meetings, league avg 3.8 goals; Flashscore home/away form 100%, Vitibet tip 1-2, season: 3.5 goals a game",
-"ts": 1796490000.0,
-"eid": "sr:match:67015510",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "67015510|18|total=1.5|12"
-},
-{
-"t": "Sat 19:30",
-"game": "SK Rapid vs LASK Linz",
-"lg": "Austria - Bundesliga",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.8 goals; Flashscore home/away form 85%, Vitibet tip 2-1, season: 3.8 goals a game",
-"ts": 1796495400.0,
-"eid": "sr:match:72345606",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72345606|18|total=1.5|12"
-},
-{
-"t": "Sat 20:00",
-"game": "Alkmaar vs PSV Eindhoven",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 1.5",
-"odds": 1.12,
-"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 100% of 8 meetings, league avg 4.0 goals; Flashscore home/away form 85%, Vitibet tip 1-2, season: 4.0 goals a game",
-"ts": 1796497200.0,
-"eid": "sr:match:72041288",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72041288|18|total=1.5|12"
-},
-{
-"t": "Sat 20:30",
-"game": "FC Zurich vs Lugano",
-"lg": "Switzerland - Super League",
-"pick": "Over 1.5",
-"odds": 1.15,
-"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 62% of 8 meetings, league avg 4.3 goals; Flashscore home/away form 95%, Vitibet tip 1-2, season: 3.9 goals a game, CompactStats 86% (bookmaker 86%)",
-"ts": 1796499000.0,
-"eid": "sr:match:74379790",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74379790|18|total=1.5|12"
-}
-],
-"chance": 0.193
-}
-]
 }
 ]
