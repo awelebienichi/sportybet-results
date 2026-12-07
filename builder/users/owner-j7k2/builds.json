@@ -1,6 +1,66 @@
 [
 {
 "when": "Mon 07 Dec 15:16",
+"at": 1796652989,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o15",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdcsjcayowt"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Chance all 2 legs win: about 74%."
+],
+"tickets": [
+{
+"code": "SS056Z",
+"odds": 1.22,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.3 goals; Flashscore home/away form 90%, footybets 93%, Vitibet tip 1-2, season: 3.7 goals a game",
+"ts": 1796670000.0,
+"eid": "sr:match:77397040",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77397040|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 95%, season: 3.0 goals a game",
+"ts": 1796670000.0,
+"eid": "sr:match:73685034",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73685034|18|total=1.5|12"
+}
+],
+"chance": 0.7432
+}
+]
+},
+{
+"when": "Mon 07 Dec 15:16",
 "at": 1796652961,
 "req": {
 "u": "owner-j7k2",
@@ -8506,25 +8566,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 2 games without Over 2.5 (Mon 07) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 03:35",
-"at": 1796610935,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25quiet",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxcnr56qwpjh"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Mon 07) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
