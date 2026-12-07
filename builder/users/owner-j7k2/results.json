@@ -89,7 +89,7 @@
 "when": "Mon 07 Dec 11:37",
 "kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
 "odds": 307.44,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 14:00",
@@ -103,7 +103,10 @@
 "game": "ES Bouchamma vs JS Kairouanaise",
 "pick": "Correct score 0:0",
 "odds": 6.61,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Thu 16:00",
@@ -583,7 +586,7 @@
 "odds": 1.16,
 "ts": 1796645400.0,
 "r": "W",
-"sc": "0-2",
+"sc": "3-2",
 "ht": ""
 },
 {
@@ -856,7 +859,10 @@
 "game": "AL Hilal (Ksa) vs AL Ettifaq U21",
 "pick": "AL Hilal (Ksa) or GG",
 "odds": 1.09,
-"ts": 1796645400.0
+"ts": 1796645400.0,
+"r": "W",
+"sc": "3-2",
+"ht": ""
 },
 {
 "t": "Mon 13:15",
@@ -1123,7 +1129,7 @@
 "odds": 1.16,
 "ts": 1796645400.0,
 "r": "W",
-"sc": "0-2",
+"sc": "3-2",
 "ht": ""
 },
 {
@@ -1678,7 +1684,10 @@
 "game": "ES Bouchamma vs JS Kairouanaise",
 "pick": "Correct score 0:0",
 "odds": 6.61,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Mon 14:00",
@@ -1729,7 +1738,10 @@
 "game": "ES Bouchamma vs JS Kairouanaise",
 "pick": "Correct score 0:0",
 "odds": 6.61,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Mon 14:00",
@@ -2325,7 +2337,10 @@
 "game": "AL Hilal (Ksa) vs AL Ettifaq U21",
 "pick": "Over 2.5",
 "odds": 1.58,
-"ts": 1796645400.0
+"ts": 1796645400.0,
+"r": "W",
+"sc": "3-2",
+"ht": ""
 },
 {
 "t": "Mon 20:30",
@@ -3839,7 +3854,10 @@
 "game": "AL Hilal (Ksa) vs AL Ettifaq U21",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796645400.0
+"ts": 1796645400.0,
+"r": "W",
+"sc": "3-2",
+"ht": ""
 },
 {
 "t": "Mon 15:00",
@@ -4036,7 +4054,10 @@
 "game": "AL Hilal (Ksa) vs AL Ettifaq U21",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796645400.0
+"ts": 1796645400.0,
+"r": "W",
+"sc": "3-2",
+"ht": ""
 },
 {
 "t": "Mon 15:00",
