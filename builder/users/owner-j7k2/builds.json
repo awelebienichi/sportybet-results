@@ -1,5 +1,79 @@
 [
 {
+"when": "Tue 08 Dec 00:15",
+"at": 1796685331,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdw0vvytu7x"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"Chance all 3 legs win: about 55%."
+],
+"tickets": [
+{
+"code": "MCEXJ2",
+"odds": 1.56,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "Villarreal CF vs Sabah Masazir",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.05,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.05: SportyBet's own price gives 90%; teams' last 10 70% / 89%; Flashscore home/away form 85%, season: 3.8 goals a game",
+"ts": 1796727600.0,
+"eid": "sr:match:74560724",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560724|18|total=2.5|12"
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 70% / 70%; Flashscore home/away form 70%, footybets 77%, Vitibet tip 3-1, season: 4.2 goals a game",
+"ts": 1796751900.0,
+"eid": "sr:match:74166052",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166052|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Bayern Munich vs Slavia Prague",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 60% / 60%; Flashscore home/away form 60%, footybets 71%, Vitibet tip 4-1",
+"ts": 1796760000.0,
+"eid": "sr:match:74166062",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166062|18|total=2.5|12"
+}
+],
+"chance": 0.5527
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:13",
 "at": 1796685233,
 "req": {
@@ -5945,109 +6019,6 @@
 "spec": "total=0.5",
 "oid": "12",
 "k": "72531036|90|total=0.5|12"
-}
-],
-"chance": 0.0001
-}
-]
-},
-{
-"when": "Mon 07 Dec 09:20",
-"at": 1796631654,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxd0353c5x9w"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"Only 5 games passed the checks (Mon 07, 94 games on SportyBet), so this ticket has 5 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "RSBT96",
-"odds": 15346.11,
-"legs": [
-{
-"t": "Mon 12:00",
-"game": "SHB Da Nang vs The Cong - Viettel FC",
-"lg": "Vietnam - V-League 1",
-"pick": "Correct score 0:0",
-"odds": 7.19,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.19); few-goals check: Flashscore home/away form 55%",
-"ts": 1796641200.0,
-"eid": "sr:match:74090546",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "74090546|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "OC Kerkennah vs AS Soliman",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.46,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 65%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356158",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356158|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "ES Bouchamma vs JS Kairouanaise",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.61,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.61); few-goals check: Flashscore home/away form 60%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356166",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356166|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "Pas Pyrgos vs Kallithea FC",
-"lg": "Greece - Super League 2",
-"pick": "Correct score 0:0",
-"odds": 7.05,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.05); few-goals check: Flashscore home/away form 65%",
-"ts": 1796648400.0,
-"eid": "sr:match:74172590",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "74172590|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "Sporting Ben Arous vs Stade Soussienf",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 7.09,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.09); few-goals check: Flashscore home/away form 85%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356148",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356148|45||274"
 }
 ],
 "chance": 0.0001
