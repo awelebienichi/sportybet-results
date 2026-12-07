@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:41",
+"at": 1796686871,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"h1ggn"
+],
+"rid": "mxdwt7ckzfi4"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 3 legs win: about 53%."
+],
+"tickets": [
+{
+"code": "JN1KHR",
+"odds": 1.64,
+"legs": [
+{
+"t": "Tue 09:30",
+"game": "PSM Makassar vs Persik Kediri",
+"lg": "Indonesia - Super League",
+"pick": "1st half GG \u2013 No",
+"odds": 1.23,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1796718600.0,
+"eid": "sr:match:73577200",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "73577200|75||76"
+},
+{
+"t": "Tue 13:00",
+"game": "FC Badalona Women vs Valencia CF",
+"lg": "Spain - Primera Division Women",
+"pick": "1st half GG \u2013 No",
+"odds": 1.18,
+"why": "stats rate 94% from both teams' last 10 and 8 meetings",
+"ts": 1796731200.0,
+"eid": "sr:match:72523586",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "72523586|75||76"
+},
+{
+"t": "Tue 23:45",
+"game": "Real Cartagena FC vs Envigado FC",
+"lg": "Colombia - Torneo DIMAYOR",
+"pick": "1st half GG \u2013 No",
+"odds": 1.13,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings",
+"ts": 1796769900.0,
+"eid": "sr:match:77371440",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "77371440|75||76"
+}
+],
+"chance": 0.5267
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:32",
 "at": 1796686363,
 "req": {
@@ -3136,66 +3213,6 @@
 }
 ],
 "chance": 0.7432
-}
-]
-},
-{
-"when": "Mon 07 Dec 15:16",
-"at": 1796652961,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "best",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdcrrjo2xqf"
-},
-"ok": true,
-"kind": "your tracker's best markets",
-"note": [
-"Chance all 2 legs win: about 67%."
-],
-"tickets": [
-{
-"code": "Z6FJ9K",
-"odds": 1.35,
-"legs": [
-{
-"t": "Mon 19:15",
-"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "1st half double chance Esteghlal FC Tehran or draw",
-"odds": 1.24,
-"why": "stats rate 95% from both teams' last 10",
-"ts": 1796667300.0,
-"eid": "sr:match:73836120",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "73836120|63||9"
-},
-{
-"t": "Mon 20:45",
-"game": "Chelmsford City vs Hemel Hempstead Town",
-"lg": "England Amateur - National League South",
-"pick": "Chelmsford City or GG",
-"odds": 1.09,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 70%",
-"ts": 1796672700.0,
-"eid": "sr:match:72758410",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "72758410|860||74"
-}
-],
-"chance": 0.6711
 }
 ]
 }
