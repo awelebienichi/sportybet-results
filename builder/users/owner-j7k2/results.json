@@ -569,14 +569,17 @@
 "when": "Mon 07 Dec 14:37",
 "kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
 "odds": 7.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 18:00",
 "game": "Panaitolikos Agrinio vs Atromitos Athinon",
 "pick": "Correct score 0:0",
 "odds": 7.0,
-"ts": 1796662800.0
+"ts": 1796662800.0,
+"r": "L",
+"sc": "0-1",
+"ht": ""
 }
 ]
 },
@@ -634,7 +637,10 @@
 "game": "Panaitolikos Agrinio vs Atromitos Athinon",
 "pick": "Correct score 0:0",
 "odds": 7.1,
-"ts": 1796662800.0
+"ts": 1796662800.0,
+"r": "L",
+"sc": "0-1",
+"ht": ""
 },
 {
 "t": "Sat 16:15",
@@ -1059,7 +1065,10 @@
 "game": "OFK Beograd vs Cukaricki",
 "pick": "2nd half Over 0.5",
 "odds": 1.2,
-"ts": 1796659200.0
+"ts": 1796659200.0,
+"r": "W",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 17:30",
