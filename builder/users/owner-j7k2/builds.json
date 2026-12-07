@@ -1,5 +1,29 @@
 [
 {
+"when": "Tue 08 Dec 00:50",
+"at": 1796687448,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"h1u25"
+],
+"rid": "mxdxb2cmnmeq"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 08) out of 135 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Tue 08 Dec 00:48",
 "at": 1796687315,
 "req": {
@@ -3722,25 +3746,5 @@
 "chance": 0.6086
 }
 ]
-},
-{
-"when": "Mon 07 Dec 15:24",
-"at": 1796653468,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdcx45jk3gq"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Mon 07) out of 59 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
