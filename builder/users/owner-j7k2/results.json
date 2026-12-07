@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "WHWJHL",
+"at": 1796686336,
+"when": "Tue 08 Dec 00:32",
+"kind": "your chosen markets",
+"odds": 1.49,
+"status": "open",
+"legs": [
+{
+"t": "Tue 13:20",
+"game": "Al-Jabalain vs AL Jandal",
+"pick": "1st half double chance Al-Jabalain or draw",
+"odds": 1.1,
+"ts": 1796732400.0
+},
+{
+"t": "Tue 16:00",
+"game": "Atletico Madrid W vs CD Tenerife",
+"pick": "1st half double chance Atletico Madrid W or draw",
+"odds": 1.12,
+"ts": 1796742000.0
+},
+{
+"t": "Tue 16:30",
+"game": "Altamura Societa' Sportiva SRL vs Calcio Desenzano",
+"pick": "1st half double chance Altamura Societa' Sportiva SRL or draw",
+"odds": 1.21,
+"ts": 1796743800.0
+}
+]
+},
+{
 "code": "RGK5SP",
 "at": 1796686262,
 "when": "Tue 08 Dec 00:31",
