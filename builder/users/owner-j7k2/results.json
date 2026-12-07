@@ -1740,14 +1740,17 @@
 "when": "Mon 07 Dec 08:53",
 "kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
 "odds": 33759.85,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:00",
 "game": "GFK Tikvesh 1930 vs FK Sileks Kratovo",
 "pick": "Half-time draw",
 "odds": 2.05,
-"ts": 1796644800.0
+"ts": 1796644800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Mon 14:00",
