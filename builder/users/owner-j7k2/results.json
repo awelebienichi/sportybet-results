@@ -2,6 +2,51 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "K6DDMC",
+"at": 1796619971,
+"when": "Mon 07 Dec 06:06",
+"kind": "daily rollover \u2013 day 1",
+"odds": 6.06,
+"status": "open",
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "Als Omonia vs AC Omonia Nicosia",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796666400.0
+},
+{
+"t": "Mon 20:00",
+"game": "Coventry City U21 vs Bromley FC U21",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Preston North End Reserves vs Burnley Reserves",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jong AZ Alkmaar vs TOP Oss",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796670000.0
+}
+]
+},
+{
 "code": "SKVZP7",
 "at": 1796612445,
 "when": "Mon 07 Dec 04:00",
@@ -80623,216 +80668,6 @@
 "r": "W",
 "sc": "1-4",
 "ht": "0-3"
-}
-]
-},
-{
-"code": "NNCXXD",
-"at": 1795864715,
-"when": "Sat 28 Nov 12:18",
-"kind": "your chosen markets",
-"odds": 33.19,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "Beykoz Anadolu Spor AS vs Galata Spor Kulubu",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "HB Koege vs Aarhus Fremad",
-"pick": "1st half GG \u2013 No",
-"odds": 1.23,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Hellas Kagran vs WAF Vorwarts Brigittenau",
-"pick": "1st half GG \u2013 No",
-"odds": 1.3,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "1-3",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:30",
-"game": "Delfino Pescara vs US Pianese",
-"pick": "1st half GG \u2013 No",
-"odds": 1.22,
-"ts": 1795872600.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 14:30",
-"game": "AS Gubbio vs Vado FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "3-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Carrarese Calcio vs Juve Stabia",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:30",
-"game": "MFk Dukla Banska Bystrica vs MFK Ruzomberok",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795876200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Carlisle United vs Sutton United",
-"pick": "1st half GG \u2013 No",
-"odds": 1.19,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:00",
-"game": "West Ham vs Stoke City",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Vllaznia Shkoder vs KF Laci",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Scarborough Athletic vs Hereford FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-4",
-"ht": "0-2"
-},
-{
-"t": "Sat 16:00",
-"game": "Port Vale vs Newport County",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:15",
-"game": "Club Deportivo Eldense vs Girona",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795878900.0,
-"r": "L",
-"sc": "3-2",
-"ht": "2-1"
-},
-{
-"t": "Sat 17:30",
-"game": "Newroz SC vs Al Kahrabaa SC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 17:30",
-"game": "US Pergolettese Crema vs AS Giana Erminio",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795883400.0,
-"r": "L",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 18:45",
-"game": "Real Union de Irun vs Arenas Club de Getxo",
-"pick": "1st half GG \u2013 No",
-"odds": 1.22,
-"ts": 1795887900.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 19:00",
-"game": "AE Kifisia FC vs PAE PS Kalamata",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795888800.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 20:00",
-"game": "Niteroiense vs Serrano FC RJ",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795892400.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 21:30",
-"game": "Vitoria SC Guimaraes vs Estrela Amadora",
-"pick": "1st half GG \u2013 No",
-"odds": 1.24,
-"ts": 1795897800.0,
-"r": "L",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sat 22:00",
-"game": "Comunicaciones FC  vs CSD Xelaju MC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795899600.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
 }
 ]
 }
