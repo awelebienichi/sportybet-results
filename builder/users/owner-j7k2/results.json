@@ -2,6 +2,47 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "SKVZP7",
+"at": 1796612445,
+"when": "Mon 07 Dec 04:00",
+"kind": "basketball \u2013 total points",
+"odds": 1.57,
+"status": "open",
+"legs": [
+{
+"t": "Mon 11:05",
+"game": "Shinshu Brave Warriors vs Chiba Jets Funabashi",
+"pick": "Under 192.5 total points",
+"odds": 1.25,
+"ts": 1796637900.0
+},
+{
+"t": "Mon 12:35",
+"game": "Fujian Sturgeons vs Guangzhou Loong Lions",
+"pick": "Under 199.5 total points",
+"odds": 1.26,
+"ts": 1796643300.0
+}
+]
+},
+{
+"code": "NFRQKS",
+"at": 1796612423,
+"when": "Mon 07 Dec 04:00",
+"kind": "basketball \u2013 total points, Unders",
+"odds": 1.25,
+"status": "open",
+"legs": [
+{
+"t": "Mon 11:05",
+"game": "Shinshu Brave Warriors vs Chiba Jets Funabashi",
+"pick": "Under 192.5 total points",
+"odds": 1.25,
+"ts": 1796637900.0
+}
+]
+},
+{
 "code": "LJ9NV9",
 "at": 1796612319,
 "when": "Mon 07 Dec 03:58",
@@ -80792,426 +80833,6 @@
 "r": "W",
 "sc": "1-0",
 "ht": "1-0"
-}
-]
-},
-{
-"code": "N2T6MZ",
-"at": 1795864715,
-"when": "Sat 28 Nov 12:18",
-"kind": "your chosen markets",
-"odds": 23.78,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "Varbergs BoIS vs Ostersunds FK",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "4-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Red Lions vs Karonga United FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "Dacia Buiucani vs FC Zimbru Chisinau",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Zebbug Rangers FC vs Santa Lucia FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.19,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-5",
-"ht": "0-2"
-},
-{
-"t": "Sat 14:00",
-"game": "Asteras Tripolis B vs Niki Volou 1924 PAE",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:00",
-"game": "Blue Eagles Malawi vs Creck SC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.11,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "AL Naft vs Al Quwa Al Jawiya",
-"pick": "1st half GG \u2013 No",
-"odds": 1.13,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:00",
-"game": "Epinal vs Amiens",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795874400.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Maidstone United FC vs Chesham United",
-"pick": "1st half GG \u2013 No",
-"odds": 1.23,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "5-1",
-"ht": "2-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Torquay United vs Chelmsford City",
-"pick": "1st half GG \u2013 No",
-"odds": 1.26,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Inverness Caledonian Thistle FC vs Cove Rangers FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.2,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "5-0",
-"ht": "3-0"
-},
-{
-"t": "Sat 16:30",
-"game": "SC Farense vs UD Leiria",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795879800.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 17:00",
-"game": "La Roche Vendee Football vs Voltigeurs de Chateaubriant",
-"pick": "1st half GG \u2013 No",
-"odds": 1.19,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:30",
-"game": "ASD Sorrento 1945 vs Cosenza Calcio",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "2-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 18:00",
-"game": "Nimes vs Grenoble Foot",
-"pick": "1st half GG \u2013 No",
-"odds": 1.17,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Chambly Oise vs US Avranches",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "H2O Purepechas FC vs Irapuato",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "1-7",
-"ht": "0-4"
-},
-{
-"t": "Sat 20:30",
-"game": "VfL 1899 Osnabruck vs Hannover 96",
-"pick": "1st half GG \u2013 No",
-"odds": 1.25,
-"ts": 1795894200.0,
-"r": "W",
-"sc": "0-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 21:00",
-"game": "SE Palmeiras SP vs Estudiantes de La Plata",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 22:30",
-"game": "Zacatepec FC vs Los Cabos United",
-"pick": "1st half GG \u2013 No",
-"odds": 1.19,
-"ts": 1795901400.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-}
-]
-},
-{
-"code": "P4WNJD",
-"at": 1795864715,
-"when": "Sat 28 Nov 12:18",
-"kind": "your chosen markets",
-"odds": 15.0,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "KS Stilon Gorzow Wlkp vs BKS Sparta Katowice",
-"pick": "1st half GG \u2013 No",
-"odds": 1.21,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 13:00",
-"game": "CD Coria vs SD Ponferradina",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795867200.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 13:30",
-"game": "Turan Tovuz vs FK Kapaz",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 13:30",
-"game": "FK Vora vs KF Teuta",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795869000.0,
-"r": "L",
-"sc": "2-3",
-"ht": "1-1"
-},
-{
-"t": "Sat 13:30",
-"game": "Peterborough United vs Cambridge United",
-"pick": "1st half GG \u2013 No",
-"odds": 1.23,
-"ts": 1795869000.0,
-"r": "L",
-"sc": "1-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 13:30",
-"game": "Civil Service United FC vs Mitundu Baptist",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795869000.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sat 14:00",
-"game": "CA Bizertin vs ES Zarzis",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795870800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:30",
-"game": "Chippa United FC vs Kaizer Chiefs",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 14:30",
-"game": "AmaZulu FC vs Milford FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795872600.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 15:00",
-"game": "Sepahan SC vs Nassaji Mazandaran FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.08,
-"ts": 1795874400.0,
-"r": "L",
-"sc": "5-1",
-"ht": "3-1"
-},
-{
-"t": "Sat 16:00",
-"game": "FK Velez Mostar vs FK Zeljeznicar Sarajevo",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Stenhousemuir FC vs East Fife FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "POT Iraklis vs Panaitolikos Agrinio",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:15",
-"game": "Albacete Balompie vs Tenerife CD",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795878900.0,
-"r": "W",
-"sc": "4-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:30",
-"game": "Moreirense FC vs Santa Clara Azores",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795879800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 17:00",
-"game": "Anorthosis Famagusta vs Karmiotissa FC",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 17:30",
-"game": "Ramtha SC vs Al Hussein Irbid",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "1-3",
-"ht": "0-3"
-},
-{
-"t": "Sat 18:45",
-"game": "CD Lugo vs UD Ourense",
-"pick": "1st half GG \u2013 No",
-"odds": 1.16,
-"ts": 1795887900.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 20:00",
-"game": "Ghana vs Ecuador",
-"pick": "1st half GG \u2013 No",
-"odds": 1.14,
-"ts": 1795892400.0,
-"r": "L",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 22:00",
-"game": "CD Malacateco vs CD Marquense",
-"pick": "1st half GG \u2013 No",
-"odds": 1.15,
-"ts": 1795899600.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
 }
 ]
 }
