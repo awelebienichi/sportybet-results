@@ -64,6 +64,8 @@ def handle(msgs, state):
                 print("bet9ja request passed to the Mac", uid, flush=True)
             else: say("Bet9ja not available", "Bet9ja tickets are built on the owner's Mac and it isn't set up right now – use SportyBet.", "default", "warning")
             continue
+        if req.get("type") == "skip_reset":                                     # "Reset" by 'Skip games from my earlier builds': builds from now on start fresh
+            prof = users.profile(uid); prof["skip_from"] = int(time.time()); json.dump(prof, open(P["profile"], "w")); continue
         if req.get("type") == "reset_results":                                  # "Reset" on Results: this person's results start again from now
             import results; results.reset(uid); continue
         if req.get("type") == "clear_builds":                                   # "Clear" on Recent tickets: empty this person's list
@@ -78,16 +80,17 @@ def handle(msgs, state):
         print("building", uid, req, flush=True); t0 = time.time()
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
         if req.get("fresh") and req.get("type") not in ("live", "bblive", "livemix", "rebuild", "combine"):   # OFF unless asked: user, 17 Nov – skipping games cut how many games the builder can use
-            # 30 Nov (user): only the games of the LAST build ("the pull before"), not every ticket – so new pulls still find games.
-            # Automatic rollover tickets and live builds don't count as a pull.
+            # 7 Dec (user): the games of EVERY build since the person's last Reset (up to the last 15 pulls), so pull after pull keeps
+            # giving new games until they press Reset; games that have kicked off no longer count. Rollover and live builds don't count.
             def _rq(b):
                 r = b.get("req") or {}
                 if isinstance(r, str):
                     try: import ast; r = ast.literal_eval(r)
                     except Exception: r = {}
                 return r
-            last = next((b for b in builds if b.get("ok") and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")), None)
-            phonebuild.AVOID["eids"] = {l.get("eid") for t in ((last or {}).get("tickets") or []) for l in t.get("legs") or []
+            since = users.profile(uid).get("skip_from", 0)
+            pulls = [b for b in builds if b.get("ok") and (b.get("at") or 0) >= since and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")][:15]
+            phonebuild.AVOID["eids"] = {l.get("eid") for b in pulls for t in (b.get("tickets") or []) for l in t.get("legs") or []
                                         if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
         try: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
