@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "R4XQQY",
+"at": 1796654835,
+"when": "Mon 07 Dec 15:47",
+"kind": "your chosen markets",
+"odds": 1.24,
+"status": "open",
+"legs": [
+{
+"t": "Mon 17:00",
+"game": "Al Qadsiah vs Al-Shamal",
+"pick": "1st half double chance Al Qadsiah or draw",
+"odds": 1.13,
+"ts": 1796659200.0
+},
+{
+"t": "Mon 20:30",
+"game": "Real Zaragoza vs Aguilas FC",
+"pick": "1st half double chance Real Zaragoza or draw",
+"odds": 1.1,
+"ts": 1796671800.0
+}
+]
+},
+{
 "code": "WAJQVZ",
 "at": 1796654650,
 "when": "Mon 07 Dec 15:44",
@@ -74734,280 +74758,6 @@
 "pick": "Goal bounds 2-5+",
 "odds": 1.16,
 "ts": 1795977000.0
-}
-]
-},
-{
-"code": "Q882FF",
-"at": 1795899191,
-"when": "Sat 28 Nov 21:53",
-"kind": "your tracker's best markets",
-"odds": 34.54,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 22:30",
-"game": "Deportes Quindio vs Boca Juniors de Cali",
-"pick": "1st half double chance Deportes Quindio or draw",
-"odds": 1.13,
-"ts": 1795901400.0,
-"r": "L",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 00:00",
-"game": "Auckland FC Reserves vs Auckland City FC",
-"pick": "Auckland City FC to win (1UP)",
-"odds": 1.12,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "0-2",
-"ht": "0-2"
-},
-{
-"t": "Sun 00:00",
-"game": "Deportivo Madryn vs Gimnasia y Esgrima de Jujuy",
-"pick": "1st half double chance Deportivo Madryn or draw",
-"odds": 1.13,
-"ts": 1795906800.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 07:00",
-"game": "Shimizu S-Pulse U21 vs Nagoya Grampus U21",
-"pick": "Goal bounds 2-5+",
-"odds": 1.14,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "3-2",
-"ht": "2-1"
-},
-{
-"t": "Sun 08:00",
-"game": "Machida Zelvia vs Tokyo Verdy",
-"pick": "1st half double chance Machida Zelvia or draw",
-"odds": 1.13,
-"ts": 1795935600.0,
-"r": "W",
-"sc": "4-1",
-"ht": "2-0"
-},
-{
-"t": "Sun 09:00",
-"game": "Mamelodi Sundowns vs Marumo Gallants",
-"pick": "Goal bounds 2-5+",
-"odds": 1.14,
-"ts": 1795939200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 10:15",
-"game": "SK Slavia Prague B vs FK Arsenal Ceska Lipa",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"ts": 1795943700.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 11:00",
-"game": "Bayern Munich vs TSV 1860 Munich",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"ts": 1795946400.0,
-"r": "W",
-"sc": "4-3",
-"ht": ""
-},
-{
-"t": "Sun 12:00",
-"game": "Zaglebie Lubin II vs KS Polonia Nysa",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"ts": 1795950000.0
-},
-{
-"t": "Sun 12:15",
-"game": "ADO Den Haag vs FC Utrecht",
-"pick": "Goal bounds 2-5+",
-"odds": 1.17,
-"ts": 1795950900.0,
-"r": "W",
-"sc": "3-4",
-"ht": "1-2"
-},
-{
-"t": "Sun 12:30",
-"game": "CD Marina Youth vs Real Aviles CF Sad",
-"pick": "Goal bounds 2-5+",
-"odds": 1.18,
-"ts": 1795951800.0,
-"r": "W",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 12:30",
-"game": "Rayo Vallecano vs CF Trival Valderas Alcorcon",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"ts": 1795951800.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 13:00",
-"game": "Aris vs Olympiacos Piraeus",
-"pick": "Goal bounds 2-5+",
-"odds": 1.18,
-"ts": 1795953600.0
-},
-{
-"t": "Sun 13:30",
-"game": "1. FC Magdeburg vs Energie Cottbus",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sun 13:30",
-"game": "MKE Ankaragucu vs Halide Edip Adivarspor",
-"pick": "Goal bounds 2-5+",
-"odds": 1.28,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "2-5",
-"ht": "1-2"
-},
-{
-"t": "Sun 14:30",
-"game": "Feyenoord vs Ajax",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"ts": 1795959000.0,
-"r": "W",
-"sc": "1-1",
-"ht": ""
-},
-{
-"t": "Sun 14:30",
-"game": "Stabaek IF vs Odds BK",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"ts": 1795959000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
-},
-{
-"t": "Sun 14:30",
-"game": "Juventus Next Gen vs Dolomiti Bellunesi",
-"pick": "Juventus Next Gen or GG",
-"odds": 1.14,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "KVV Zelzate vs KFC Dessel Sport",
-"pick": "Goal bounds 2-5+",
-"odds": 1.12,
-"ts": 1795960800.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sun 15:00",
-"game": "Manchester United U21 vs Crystal Palace U21",
-"pick": "Goal bounds 2-5+",
-"odds": 1.07,
-"ts": 1795960800.0,
-"r": "W",
-"sc": "4-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Progres Niederkorn vs FC Victoria Rosport",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"ts": 1795964400.0,
-"r": "W",
-"sc": "3-0",
-"ht": ""
-},
-{
-"t": "Sun 16:00",
-"game": "Brighton & Hove Albion U21 vs Southampton U21",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:30",
-"game": "FC Thun vs FC St. Gallen 1879",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 16:45",
-"game": "PEC Zwolle vs Alkmaar",
-"pick": "Goal bounds 2-5+",
-"odds": 1.13,
-"ts": 1795967100.0
-},
-{
-"t": "Sun 17:00",
-"game": "Salzburg vs LASK Linz",
-"pick": "Goal bounds 2-5+",
-"odds": 1.12,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 17:30",
-"game": "Arsenal vs Man City",
-"pick": "Arsenal or GG",
-"odds": 1.16,
-"ts": 1795969800.0
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Augsburg",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"ts": 1795969800.0
-},
-{
-"t": "Sun 20:00",
-"game": "NEC Nijmegen vs FC Twente Enschede",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"ts": 1795978800.0
-},
-{
-"t": "Sun 21:00",
-"game": "Almeria vs Sporting Gijon",
-"pick": "Almeria or GG",
-"odds": 1.11,
-"ts": 1795982400.0
-},
-{
-"t": "Sun 21:00",
-"game": "Club Cipolletti vs CA Sarmiento de la Banda",
-"pick": "1st half double chance Club Cipolletti or draw",
-"odds": 1.12,
-"ts": 1795982400.0
 }
 ]
 }
