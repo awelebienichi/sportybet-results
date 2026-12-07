@@ -2,6 +2,37 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "WR7YG1",
+"at": 1796628780,
+"when": "Mon 07 Dec 08:33",
+"kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
+"odds": 8.52,
+"status": "open",
+"legs": [
+{
+"t": "Mon 14:00",
+"game": "Pas Pyrgos vs Kallithea FC",
+"pick": "Half-time draw",
+"odds": 1.98,
+"ts": 1796648400.0
+},
+{
+"t": "Mon 14:00",
+"game": "Nestos Chrysoupoli FC vs Apollon Kalamarias",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1796648400.0
+},
+{
+"t": "Mon 14:45",
+"game": "Pakhtakor vs Tractor Tabriz",
+"pick": "Half-time draw",
+"odds": 2.05,
+"ts": 1796651100.0
+}
+]
+},
+{
 "code": "KB9UPK",
 "at": 1796628710,
 "when": "Mon 07 Dec 08:31",
@@ -79263,216 +79294,6 @@
 "r": "W",
 "sc": "0-2",
 "ht": "0-1"
-}
-]
-},
-{
-"code": "LL0HW4",
-"at": 1795873322,
-"when": "Sat 28 Nov 14:42",
-"kind": "goal-fest teams (season data)",
-"odds": 4417.03,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 15:30",
-"game": "Hamburger SV vs Bayern Munich",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795876200.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 15:30",
-"game": "Aberystwyth Town FC vs Pontypridd Town",
-"pick": "Over 2.5",
-"odds": 1.56,
-"ts": 1795876200.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Welling United vs Enfield Town",
-"pick": "Over 2.5",
-"odds": 1.44,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Redditch United vs Bury Town FC",
-"pick": "Over 2.5",
-"odds": 1.59,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Cleethorpes Town FC vs Quorn FC",
-"pick": "Over 2.5",
-"odds": 1.37,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-3",
-"ht": "2-2"
-},
-{
-"t": "Sat 16:00",
-"game": "FC Cartagena vs Real Murcia",
-"pick": "Over 2.5",
-"odds": 1.51,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-1",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Worcester City vs Leiston FC",
-"pick": "Over 2.5",
-"odds": 1.57,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "Burgess Hill Town vs Eastbourne Borough",
-"pick": "Over 2.5",
-"odds": 1.45,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:00",
-"game": "KS Warta Sieradz vs LKS Lodz II",
-"pick": "Over 2.5",
-"odds": 1.49,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 16:00",
-"game": "Chatham Town vs Carshalton Athletic FC",
-"pick": "Over 2.5",
-"odds": 1.5,
-"ts": 1795878000.0,
-"r": "W",
-"sc": "3-2",
-"ht": "3-1"
-},
-{
-"t": "Sat 16:00",
-"game": "Dulwich Hamlet vs Stanway Rovers",
-"pick": "Over 2.5",
-"odds": 1.55,
-"ts": 1795878000.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 16:15",
-"game": "CD Roces Youth vs Racing de Santander",
-"pick": "Over 2.5",
-"odds": 1.58,
-"ts": 1795878900.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-0"
-},
-{
-"t": "Sat 16:30",
-"game": "SG Sonnenhof Grossaspach vs MSV Duisburg",
-"pick": "Over 2.5",
-"odds": 1.59,
-"ts": 1795879800.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 17:00",
-"game": "APOEL Nikosia vs Krasava ENY Ypsonas FC",
-"pick": "Over 2.5",
-"odds": 1.58,
-"ts": 1795881600.0,
-"r": "L",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Grasshopper Club Zurich vs Basel",
-"pick": "Over 2.5",
-"odds": 1.54,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:30",
-"game": "Hartlepool United vs Southend United",
-"pick": "Over 2.5",
-"odds": 1.58,
-"ts": 1795887000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 19:30",
-"game": "Austria Lustenau vs SK Rapid",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795890600.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
-},
-{
-"t": "Sat 20:00",
-"game": "KSC Lokeren Temse vs K Beerschot VA",
-"pick": "Over 2.5",
-"odds": 1.6,
-"ts": 1795892400.0,
-"r": "W",
-"sc": "2-4",
-"ht": "2-3"
-},
-{
-"t": "Sat 20:30",
-"game": "ASD Gelbison vs Monastir",
-"pick": "Over 2.5",
-"odds": 1.68,
-"ts": 1795894200.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-2"
-},
-{
-"t": "Sat 22:30",
-"game": "Philadelphia Union vs New England Revolution",
-"pick": "Over 2.5",
-"odds": 1.49,
-"ts": 1795901400.0,
-"r": "L",
-"sc": "1-0",
-"ht": "0-0"
 }
 ]
 }
