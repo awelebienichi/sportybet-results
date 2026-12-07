@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:27",
+"at": 1796686065,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"dc"
+],
+"rid": "mxdwhfzbsuqq"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 3 legs win: about 67%."
+],
+"tickets": [
+{
+"code": "J1V2EM",
+"odds": 1.28,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "Levante UD vs UD Granadilla Tenerife Sur B",
+"lg": "Spain - Primera Federacion, Women",
+"pick": "Double chance Levante UD or UD Granadilla Tenerife Sur B",
+"odds": 1.1,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796727600.0,
+"eid": "sr:match:77047486",
+"mid": "10",
+"spec": "",
+"oid": "10",
+"k": "77047486|10||10"
+},
+{
+"t": "Tue 13:20",
+"game": "Al-Jabalain vs AL Jandal",
+"lg": "Saudi Arabia - Division 1",
+"pick": "Double chance Al-Jabalain or draw",
+"odds": 1.08,
+"why": "stats rate 94% from both teams' last 10 and 6 meetings; Flashscore home/away form 80%",
+"ts": 1796732400.0,
+"eid": "sr:match:73206624",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "73206624|10||9"
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Double chance Villarreal or Sabah Masazir",
+"odds": 1.08,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796751900.0,
+"eid": "sr:match:74166052",
+"mid": "10",
+"spec": "",
+"oid": "10",
+"k": "74166052|10||10"
+}
+],
+"chance": 0.6733
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:26",
 "at": 1796686019,
 "req": {
@@ -3131,88 +3208,6 @@
 }
 ],
 "chance": 0.0012
-}
-]
-},
-{
-"when": "Mon 07 Dec 11:41",
-"at": 1796640117,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxd54e30vyfg"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"3 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "ZS18JP",
-"odds": 357.41,
-"legs": [
-{
-"t": "Mon 14:00",
-"game": "Sporting Ben Arous vs Stade Soussienf",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 7.09,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.09); few-goals check: Flashscore home/away form 85%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356148",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356148|45||274"
-},
-{
-"t": "Mon 18:00",
-"game": "Panaitolikos Agrinio vs Atromitos Athinon",
-"lg": "Greece - Super League",
-"pick": "Correct score 0:0",
-"odds": 7.1,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.1); few-goals check: Flashscore home/away form 55%",
-"ts": 1796662800.0,
-"eid": "sr:match:72936174",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72936174|45||274"
-},
-{
-"t": "Sat 16:15",
-"game": "Cadiz vs CE Sabadell FC",
-"lg": "Spain - LaLiga 2",
-"pick": "Correct score 0:0",
-"odds": 7.1,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.1)",
-"ts": 1797088500.0,
-"eid": "sr:match:72477672",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72477672|45||274"
-}
-],
-"chance": 0.0024
 }
 ]
 }
