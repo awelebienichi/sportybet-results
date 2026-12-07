@@ -1,5 +1,74 @@
 [
 {
+"when": "Mon 07 Dec 08:43",
+"at": 1796629435,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-07",
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxcyrkfs5ct4"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 2 games passed the checks (Mon 07, Tue 08, Wed 09, Thu 10, Fri 11, Sat 12, Sun 13, 650 games on SportyBet), so this ticket has 2 legs instead of 7. Tick more days or use 'Relaxed' for more.",
+"21 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 2 legs win: about 8%."
+],
+"tickets": [
+{
+"code": "P6UQV1",
+"odds": 11.05,
+"legs": [
+{
+"t": "Wed 20:45",
+"game": "Lincoln City vs Stoke City",
+"lg": "England - Championship",
+"pick": "Draw",
+"odds": 3.35,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 45%), draw price 3.35",
+"ts": 1796845500.0,
+"eid": "sr:match:72340146",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72340146|1||2"
+},
+{
+"t": "Sat 13:30",
+"game": "Stoke City vs West Bromwich Albion",
+"lg": "England - Championship",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.3",
+"ts": 1797078600.0,
+"eid": "sr:match:72340170",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72340170|1||2"
+}
+],
+"chance": 0.082
+}
+]
+},
+{
 "when": "Mon 07 Dec 08:42",
 "at": 1796629345,
 "req": {
@@ -7735,174 +7804,6 @@
 }
 ],
 "chance": 0.0097
-}
-]
-},
-{
-"when": "Sun 06 Dec 12:20",
-"at": 1796556033,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "rebuild",
-"code": "V91MAF",
-"markets": [
-"o15",
-"o25",
-"gg",
-"win",
-"up",
-"dc",
-"hgg",
-"gb25",
-"h1",
-"h2",
-"h1dc",
-"htx",
-"wu25",
-"h1u25",
-"u35",
-"u45",
-"u55",
-"h1ggy",
-"h1ggn",
-"eh",
-"m5x",
-"m10x",
-"xg",
-"xgt",
-"xg1"
-],
-"strict": "normal",
-"preset": "mix",
-"rid": "mxbqwmaw585w"
-},
-"ok": true,
-"kind": "rebuild of V91MAF \u2013 safest market per game",
-"note": [
-"1 game(s) on V91MAF had already started and were left out.",
-"31 game(s) couldn't be loaded from SportyBet (it may be busy) and were left out \u2013 send the rebuild again in a minute.",
-"Chance all 8 legs win: about 16%."
-],
-"tickets": [
-{
-"code": "P4D6LS",
-"odds": 4.11,
-"legs": [
-{
-"t": "Sun 15:00",
-"game": "Lazio vs Atalanta",
-"lg": "Italy - Serie A",
-"pick": "Over 1.5",
-"odds": 1.13,
-"why": "stats rate 89% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796565600.0,
-"eid": "sr:match:71945456",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "71945456|18|total=1.5|12"
-},
-{
-"t": "Sun 16:15",
-"game": "Athletic Bilbao vs Real Madrid",
-"lg": "Spain - LaLiga",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "stats rate 88% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796570100.0,
-"eid": "sr:match:72478748",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72478748|18|total=1.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "FC Den Bosch vs Jong Ajax Amsterdam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "1st half double chance FC Den Bosch or draw",
-"odds": 1.33,
-"why": "stats rate 70% from both teams' last 10, 70% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796571900.0,
-"eid": "sr:match:72044870",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72044870|63||9"
-},
-{
-"t": "Sun 16:45",
-"game": "NAC Breda vs FC Volendam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 1.5",
-"odds": 1.08,
-"why": "stats rate 74% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796571900.0,
-"eid": "sr:match:72044886",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72044886|18|total=1.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Horoya AC vs Pyramids FC",
-"lg": "International Clubs - CAF Champions League",
-"pick": "Pyramids FC to win (1UP)",
-"odds": 1.33,
-"why": "stats rate 70% from both teams' last 10, 70% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796572800.0,
-"eid": "sr:match:76163380",
-"mid": "60200",
-"spec": "",
-"oid": "3",
-"k": "76163380|60200||3"
-},
-{
-"t": "Sun 17:00",
-"game": "Tromsoe IL vs IK Start",
-"lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"why": "stats rate 95% from both teams' last 10, 87% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796572800.0,
-"eid": "sr:match:67015508",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015508|90|total=0.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
-"lg": "Belgium - Beker van Belgie",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"why": "stats rate 100% from both teams' last 10, 90% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796578200.0,
-"eid": "sr:match:75797284",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75797284|90|total=0.5|12"
-},
-{
-"t": "Sun 19:00",
-"game": "FC Petrolul Ploiesti vs CS Universitatea Craiova",
-"lg": "Romania - Superliga",
-"pick": "Double chance CS Universitatea Craiova or draw",
-"odds": 1.2,
-"why": "stats rate 79% from both teams' last 10, 79% with the bookmaker's price (safest of your markets for this game)",
-"ts": 1796580000.0,
-"eid": "sr:match:72388140",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "72388140|10||11"
-}
-],
-"chance": 0.1646
 }
 ]
 }
