@@ -1,5 +1,79 @@
 [
 {
+"when": "Tue 08 Dec 00:13",
+"at": 1796685233,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o15",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxdvzdju1tjw"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Chance all 3 legs win: about 67%."
+],
+"tickets": [
+{
+"code": "JB13W9",
+"odds": 1.29,
+"legs": [
+{
+"t": "Tue 20:00",
+"game": "Milton Keynes Dons vs Chelsea U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 80% / 100% of the teams' last 10, 100% of 3 meetings, league avg 3.4 goals; Flashscore home/away form 95%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192590",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77192590|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1, season: 4.0 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166064",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166064|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 88% of 8 meetings, league avg 3.7 goals; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1, season: 4.8 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166060|18|total=1.5|12"
+}
+],
+"chance": 0.6671
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:10",
 "at": 1796685055,
 "req": {
@@ -5977,171 +6051,6 @@
 }
 ],
 "chance": 0.0001
-}
-]
-},
-{
-"when": "Mon 07 Dec 09:18",
-"at": 1796631481,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxczw6n8md4n"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"Only 9 games passed the checks (Mon 07, Tue 08, Wed 09, Thu 10, Fri 11, Sat 12, Sun 13, 670 games on SportyBet), so this ticket has 9 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 9 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "L7W1A7",
-"odds": 115617139.93,
-"legs": [
-{
-"t": "Mon 12:00",
-"game": "SHB Da Nang vs The Cong - Viettel FC",
-"lg": "Vietnam - V-League 1",
-"pick": "Correct score 0:0",
-"odds": 7.19,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.19); few-goals check: Flashscore home/away form 55%",
-"ts": 1796641200.0,
-"eid": "sr:match:74090546",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "74090546|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "OC Kerkennah vs AS Soliman",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.46,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 65%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356158",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356158|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "ES Bouchamma vs JS Kairouanaise",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 6.61,
-"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.61); few-goals check: Flashscore home/away form 60%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356166",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356166|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "Pas Pyrgos vs Kallithea FC",
-"lg": "Greece - Super League 2",
-"pick": "Correct score 0:0",
-"odds": 7.05,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.05); few-goals check: Flashscore home/away form 65%",
-"ts": 1796648400.0,
-"eid": "sr:match:74172590",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "74172590|45||274"
-},
-{
-"t": "Mon 14:00",
-"game": "Sporting Ben Arous vs Stade Soussienf",
-"lg": "Tunisia - Ligue 2",
-"pick": "Correct score 0:0",
-"odds": 7.09,
-"why": "market expects few goals (Over 2.5 39%); 0-0 in 12% of 1584 similar matches (fair price 8.52, SportyBet 7.09); few-goals check: Flashscore home/away form 85%",
-"ts": 1796648400.0,
-"eid": "sr:match:77356148",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77356148|45||274"
-},
-{
-"t": "Thu 16:00",
-"game": "Asyut Petroleum vs Zed FC",
-"lg": "Egypt - Premier League",
-"pick": "Correct score 0:0",
-"odds": 7.2,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 7.2)",
-"ts": 1796914800.0,
-"eid": "sr:match:73463750",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "73463750|45||274"
-},
-{
-"t": "Fri 21:15",
-"game": "Academico de Viseu FC vs FC Arouca",
-"lg": "Portugal - Liga Portugal",
-"pick": "Correct score 0:0",
-"odds": 10.0,
-"why": "market expects few goals (Over 2.5 49%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.0)",
-"ts": 1797020100.0,
-"eid": "sr:match:72531054",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72531054|45||274"
-},
-{
-"t": "Sat 10:00",
-"game": "AFC Unirea 04 Slobozia vs Scm Ramnicu Valcea",
-"lg": "Romania - Liga 2",
-"pick": "Correct score 0:0",
-"odds": 10.35,
-"why": "market expects few goals (Over 2.5 50%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.35)",
-"ts": 1797066000.0,
-"eid": "sr:match:73086810",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "73086810|45||274"
-},
-{
-"t": "Sat 15:00",
-"game": "FC Penafiel vs Leixoes SC",
-"lg": "Portugal - Liga Portugal 2",
-"pick": "Correct score 0:0",
-"odds": 10.11,
-"why": "market expects few goals (Over 2.5 49%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.11)",
-"ts": 1797084000.0,
-"eid": "sr:match:72531732",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72531732|45||274"
-}
-],
-"chance": 0.0
 }
 ]
 }
