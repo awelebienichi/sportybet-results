@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:32",
+"at": 1796686336,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"h1dc"
+],
+"rid": "mxdwn519ulqz"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "WHWJHL",
+"odds": 1.49,
+"legs": [
+{
+"t": "Tue 13:20",
+"game": "Al-Jabalain vs AL Jandal",
+"lg": "Saudi Arabia - Division 1",
+"pick": "1st half double chance Al-Jabalain or draw",
+"odds": 1.1,
+"why": "stats rate 90% from both teams' last 10 and 6 meetings",
+"ts": 1796732400.0,
+"eid": "sr:match:73206624",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73206624|63||9"
+},
+{
+"t": "Tue 16:00",
+"game": "Atletico Madrid W vs CD Tenerife",
+"lg": "Spain - Primera Division Women",
+"pick": "1st half double chance Atletico Madrid W or draw",
+"odds": 1.12,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings",
+"ts": 1796742000.0,
+"eid": "sr:match:72523578",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "72523578|63||9"
+},
+{
+"t": "Tue 16:30",
+"game": "Altamura Societa' Sportiva SRL vs Calcio Desenzano",
+"lg": "Italy - Coppa Italia Serie C",
+"pick": "1st half double chance Altamura Societa' Sportiva SRL or draw",
+"odds": 1.21,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796743800.0,
+"eid": "sr:match:76174746",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "76174746|63||9"
+}
+],
+"chance": 0.5795
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:31",
 "at": 1796686262,
 "req": {
@@ -3118,122 +3195,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for safest market per game (Mon 07) out of 59 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 15:04",
-"at": 1796652243,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "row3team",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdbo2t7szxa"
-},
-"ok": true,
-"kind": "3 goals in a row \u2013 No (home / away team)",
-"note": [
-"Only 6 games passed the checks (Mon 07, 61 games on SportyBet), so this ticket has 6 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 6 legs win: about 35%."
-],
-"tickets": [
-{
-"code": "WVHP1J",
-"odds": 2.15,
-"legs": [
-{
-"t": "Mon 16:00",
-"game": "ACS Sepsi OSK Sfantu Gheorghe vs FC Corvinul Hunedoara 1921",
-"lg": "Romania - Superliga",
-"pick": "FC Corvinul Hunedoara 1921 3+ goals in a row \u2013 No",
-"odds": 1.11,
-"why": "FC Corvinul Hunedoara 1921 didn't score 3 in a row in 90% of its last games; ACS Sepsi OSK Sfantu Gheorghe didn't concede 3 in a row in 90% of theirs; meetings 0 of 5 with 4+ goals; few-goals check: Flashscore home/away form 65%, Vitibet tip 1-1, season: 2.2 goals a game",
-"ts": 1796655600.0,
-"eid": "sr:match:72388130",
-"mid": "60022",
-"spec": "",
-"oid": "76",
-"k": "72388130|60022||76"
-},
-{
-"t": "Mon 17:00",
-"game": "OFK Beograd vs Cukaricki",
-"lg": "Serbia - Superliga",
-"pick": "OFK Beograd 3+ goals in a row \u2013 No",
-"odds": 1.09,
-"why": "OFK Beograd didn't score 3 in a row in 90% of its last games; Cukaricki didn't concede 3 in a row in 100% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 65%",
-"ts": 1796659200.0,
-"eid": "sr:match:72083172",
-"mid": "60021",
-"spec": "",
-"oid": "76",
-"k": "72083172|60021||76"
-},
-{
-"t": "Mon 17:30",
-"game": "Polonia Bytom vs Bruk-Bet Termalica Nieciecza",
-"lg": "Poland - 1. Liga",
-"pick": "Bruk-Bet Termalica Nieciecza 3+ goals in a row \u2013 No",
-"odds": 1.09,
-"why": "Bruk-Bet Termalica Nieciecza didn't score 3 in a row in 100% of its last games; Polonia Bytom didn't concede 3 in a row in 90% of theirs; meetings 0 of 4 with 4+ goals; few-goals check: Flashscore home/away form 50%, Vitibet tip 1-1",
-"ts": 1796661000.0,
-"eid": "sr:match:72230910",
-"mid": "60022",
-"spec": "",
-"oid": "76",
-"k": "72230910|60022||76"
-},
-{
-"t": "Mon 19:00",
-"game": "UD Leiria vs GD Chaves",
-"lg": "Portugal - Liga Portugal 2",
-"pick": "UD Leiria 3+ goals in a row \u2013 No",
-"odds": 1.17,
-"why": "UD Leiria didn't score 3 in a row in 90% of its last games; GD Chaves didn't concede 3 in a row in 90% of theirs; meetings 1 of 5 with 4+ goals; few-goals check: Flashscore home/away form 65%",
-"ts": 1796666400.0,
-"eid": "sr:match:72531704",
-"mid": "60021",
-"spec": "",
-"oid": "76",
-"k": "72531704|60021||76"
-},
-{
-"t": "Mon 19:15",
-"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "Esteghlal FC Tehran 3+ goals in a row \u2013 No",
-"odds": 1.08,
-"why": "Esteghlal FC Tehran didn't score 3 in a row in 100% of its last games; FK Neftchi Fargona didn't concede 3 in a row in 80% of theirs; few-goals check: Flashscore home/away form 60%, season: 2.7 goals a game",
-"ts": 1796667300.0,
-"eid": "sr:match:73836120",
-"mid": "60021",
-"spec": "",
-"oid": "76",
-"k": "73836120|60021||76"
-},
-{
-"t": "Mon 20:30",
-"game": "Guiseley FC vs Notts County",
-"lg": "England - FA Cup",
-"pick": "Notts County 3+ goals in a row \u2013 No",
-"odds": 1.29,
-"why": "Notts County didn't score 3 in a row in 80% of its last games; Guiseley FC didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 70%",
-"ts": 1796671800.0,
-"eid": "sr:match:76511410",
-"mid": "60022",
-"spec": "",
-"oid": "76",
-"k": "76511410|60022||76"
-}
-],
-"chance": 0.3471
-}
-]
 }
 ]
