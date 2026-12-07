@@ -7,7 +7,7 @@
 "when": "Mon 07 Dec 15:58",
 "kind": "combined Z0Y8S2 + RZ2RA0 + XDVUHD + KW8V0F + QQV78B + HVAP53 + SS056Z + Z6FJ9K + N12JBK + WAJQVZ + R4XQQY",
 "odds": 14.83,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 16:00",
@@ -71,7 +71,10 @@
 "game": "Jong AZ Alkmaar vs TOP Oss",
 "pick": "1st Half - Over/Under \u2013 Over 0.5",
 "odds": 1.25,
-"ts": 1796670000.0
+"ts": 1796670000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -314,7 +317,7 @@
 "when": "Mon 07 Dec 15:31",
 "kind": "1st half Over 0.5",
 "odds": 1.55,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 17:00",
@@ -331,7 +334,10 @@
 "game": "Jong AZ Alkmaar vs TOP Oss",
 "pick": "1st half Over 0.5",
 "odds": 1.25,
-"ts": 1796670000.0
+"ts": 1796670000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 }
 ]
 },
@@ -1299,7 +1305,10 @@
 "game": "Jong AZ Alkmaar vs TOP Oss",
 "pick": "1st half Over 0.5",
 "odds": 1.23,
-"ts": 1796670000.0
+"ts": 1796670000.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
