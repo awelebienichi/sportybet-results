@@ -2,6 +2,240 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "QGWQ0B",
+"at": 1796642728,
+"when": "Mon 07 Dec 12:25",
+"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
+"odds": 134.85,
+"status": "open",
+"legs": [
+{
+"t": "Mon 17:00",
+"game": "Al Wasl FC vs Al-Ittihad Club",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1796659200.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796670000.0
+},
+{
+"t": "Tue 00:00",
+"game": "CA Nacional Potosi vs San Antonio Bulo Bulo",
+"pick": "Over 1.5",
+"odds": 1.06,
+"ts": 1796684400.0
+},
+{
+"t": "Tue 20:45",
+"game": "Leiston FC vs Halesowen Town FC",
+"pick": "Over 2.5",
+"odds": 1.51,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Worksop Town vs Darlington FC",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Aston Villa vs PSG",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Roma vs Sporting",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796760000.0
+},
+{
+"t": "Wed 20:00",
+"game": "Atert Bissen vs FC Differdange 03",
+"pick": "Over 2.5",
+"odds": 1.59,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:45",
+"game": "Scunthorpe United vs AFC Fylde",
+"pick": "Over 2.5",
+"odds": 1.36,
+"ts": 1796845500.0
+},
+{
+"t": "Wed 20:45",
+"game": "Yeovil Town vs Wealdstone FC",
+"pick": "Over 2.5",
+"odds": 1.54,
+"ts": 1796845500.0
+},
+{
+"t": "Thu 18:45",
+"game": "Hapoel Be`er Sheva FC vs Juventus",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796924700.0
+},
+{
+"t": "Thu 21:00",
+"game": "Bayer Leverkusen vs Besiktas Istanbul",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796932800.0
+},
+{
+"t": "Thu 21:00",
+"game": "Bournemouth vs Viktoria Plzen",
+"pick": "Over 1.5",
+"odds": 1.11,
+"ts": 1796932800.0
+},
+{
+"t": "Fri 20:30",
+"game": "ASK Voitsberg vs Blau-Weiss Linz",
+"pick": "Over 2.5",
+"odds": 1.55,
+"ts": 1797017400.0
+},
+{
+"t": "Sat 02:00",
+"game": "Pumas Unam vs Club America",
+"pick": "Over 1.5",
+"odds": 1.06,
+"ts": 1797037200.0
+},
+{
+"t": "Sat 15:30",
+"game": "Cologne vs RB Leipzig",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797085800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Broendby IF vs Nykoebing FC",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1797087600.0
+},
+{
+"t": "Sat 16:00",
+"game": "Sporting Hasselt vs RSC Anderlecht Futures",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797087600.0
+},
+{
+"t": "Sun 12:30",
+"game": "Lazio vs Roma",
+"pick": "Over 2.5",
+"odds": 1.56,
+"ts": 1797161400.0
+},
+{
+"t": "Sun 14:00",
+"game": "Caykur Rizespor vs Istanbul BB",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1797166800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Inter vs Torino",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1797170400.0
+},
+{
+"t": "Sun 16:45",
+"game": "Alkmaar vs NEC Nijmegen",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1797176700.0
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Aalesunds FK",
+"pick": "Over 1.5",
+"odds": 1.06,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 17:00",
+"game": "Rosenborg BK vs KFUM Oslo",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 17:00",
+"game": "Fredrikstad FK vs Molde",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 17:30",
+"game": "Hoffenheim vs Bayern Munich",
+"pick": "Over 1.5",
+"odds": 1.06,
+"ts": 1797179400.0
+},
+{
+"t": "Sun 19:30",
+"game": "Werder Bremen vs Bayer Leverkusen",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797186600.0
+},
+{
+"t": "Sun 20:00",
+"game": "Ajax vs SC Cambuur",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1797188400.0
+},
+{
+"t": "Sun 21:00",
+"game": "Real Madrid vs Osasuna",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1797192000.0
+}
+]
+},
+{
 "code": "K6DDMC",
 "at": 1796619935,
 "when": "Mon 07 Dec 06:05",
