@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "Z6FJ9K",
+"at": 1796652961,
+"when": "Mon 07 Dec 15:16",
+"kind": "your tracker's best markets",
+"odds": 1.35,
+"status": "open",
+"legs": [
+{
+"t": "Mon 19:15",
+"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
+"pick": "1st half double chance Esteghlal FC Tehran or draw",
+"odds": 1.24,
+"ts": 1796667300.0
+},
+{
+"t": "Mon 20:45",
+"game": "Chelmsford City vs Hemel Hempstead Town",
+"pick": "Chelmsford City or GG",
+"odds": 1.09,
+"ts": 1796672700.0
+}
+]
+},
+{
 "code": "WVHP1J",
 "at": 1796652243,
 "when": "Mon 07 Dec 15:04",
@@ -243,8 +267,8 @@
 "odds": 6.61,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "3-0",
-"ht": ""
+"sc": "3-1",
+"ht": "3-0"
 },
 {
 "t": "Thu 16:00",
@@ -1887,8 +1911,8 @@
 "odds": 6.61,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "3-0",
-"ht": ""
+"sc": "3-1",
+"ht": "3-0"
 },
 {
 "t": "Mon 14:00",
@@ -1975,7 +1999,7 @@
 "odds": 2.05,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "2-0"
 },
 {
@@ -2269,7 +2293,7 @@
 "odds": 2.1,
 "ts": 1796648400.0,
 "r": "L",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "2-0"
 },
 {
@@ -76944,145 +76968,6 @@
 "pick": "Under 2.5",
 "odds": 1.4,
 "ts": 1795982400.0
-}
-]
-},
-{
-"code": "J5060Y",
-"at": 1795886685,
-"when": "Sat 28 Nov 18:24",
-"kind": "combined JYYBH6 + UPZLEC + NBZH0F + TYWL8U + ZYNPTF",
-"odds": 385.05,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 21:00",
-"game": "SC Cambuur vs Sparta Rotterdam",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.4,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 00:30",
-"game": "Colo-Colo vs Deportes La Serena",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"ts": 1795908600.0,
-"r": "W",
-"sc": "2-2",
-"ht": "0-1"
-},
-{
-"t": "Sun 02:30",
-"game": "CD Plaza Amador Panama City vs Tauro FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.56,
-"ts": 1795915800.0,
-"r": "W",
-"sc": "3-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 07:00",
-"game": "Kawasaki Frontale vs Gamba Osaka",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795932000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 11:00",
-"game": "POT Iraklis vs Panaitolikos",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.47,
-"ts": 1795946400.0
-},
-{
-"t": "Sun 12:00",
-"game": "JKS 1909 Jaroslaw vs KS Wisloka Debica",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.49,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 13:00",
-"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Mus 1984 Musspor",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "1-3",
-"ht": ""
-},
-{
-"t": "Sun 14:00",
-"game": "FC St. Pauli II vs Hannover 96 II",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.35,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sun 14:00",
-"game": "Sirens FC vs Victoria Hotspurs FC",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "1-3",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:30",
-"game": "Amiens SC vs US Orleans",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.48,
-"ts": 1795959000.0
-},
-{
-"t": "Sun 15:00",
-"game": "HNK Gorica vs GNK Dinamo Zagreb",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.53,
-"ts": 1795960800.0
-},
-{
-"t": "Sun 16:00",
-"game": "Heart of Midlothian FC vs Celtic",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.5,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 17:00",
-"game": "FC Ordino vs FC Santa Coloma",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.41,
-"ts": 1795968000.0
-},
-{
-"t": "Sun 19:00",
-"game": "Malta vs Kosovo",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.57,
-"ts": 1795975200.0
-},
-{
-"t": "Sun 22:15",
-"game": "Club Bolivar vs Always Ready",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"ts": 1795986900.0
 }
 ]
 }
