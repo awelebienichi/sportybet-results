@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 08 Dec 00:28",
+"at": 1796686133,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"hgg"
+],
+"rid": "mxdwixwmxv0a"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 3 legs win: about 67%."
+],
+"tickets": [
+{
+"code": "QV5049",
+"odds": 1.28,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "FC Barcelona vs Manchester City FC",
+"lg": "International Youth - UEFA Youth League",
+"pick": "FC Barcelona or GG",
+"odds": 1.09,
+"why": "stats rate 93% from both teams' last 10 and 3 meetings; Flashscore home/away form 90%",
+"ts": 1796727600.0,
+"eid": "sr:match:74560738",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "74560738|860||74"
+},
+{
+"t": "Tue 20:45",
+"game": "South Shields vs Scarborough Athletic",
+"lg": "England Amateur - National League North",
+"pick": "South Shields or GG",
+"odds": 1.08,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759578",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "72759578|860||74"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Barcelona or GG",
+"odds": 1.09,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 85%",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "74166060|860||74"
+}
+],
+"chance": 0.6732
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:27",
 "at": 1796686065,
 "req": {
@@ -3126,88 +3203,6 @@
 }
 ],
 "chance": 0.1361
-}
-]
-},
-{
-"when": "Mon 07 Dec 11:54",
-"at": 1796640859,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxd5czq8m87p"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "XD8ZAM",
-"odds": 703.34,
-"legs": [
-{
-"t": "Fri 21:15",
-"game": "Academico de Viseu FC vs FC Arouca",
-"lg": "Portugal - Liga Portugal",
-"pick": "Correct score 0:0",
-"odds": 10.0,
-"why": "market expects few goals (Over 2.5 49%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.0)",
-"ts": 1797020100.0,
-"eid": "sr:match:72531054",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72531054|45||274"
-},
-{
-"t": "Sat 15:00",
-"game": "FC Penafiel vs Leixoes SC",
-"lg": "Portugal - Liga Portugal 2",
-"pick": "Correct score 0:0",
-"odds": 10.12,
-"why": "market expects few goals (Over 2.5 49%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.12)",
-"ts": 1797084000.0,
-"eid": "sr:match:72531732",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "72531732|45||274"
-},
-{
-"t": "Sat 18:00",
-"game": "CA River Plate (ARG) vs CA Rosario Central",
-"lg": "Argentina - Primera LPF",
-"pick": "Correct score 0:0",
-"odds": 6.95,
-"why": "market expects few goals (Over 2.5 40%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.95)",
-"ts": 1797094800.0,
-"eid": "sr:match:77607822",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "77607822|45||274"
-}
-],
-"chance": 0.0012
 }
 ]
 }
