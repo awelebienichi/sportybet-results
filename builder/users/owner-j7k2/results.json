@@ -1911,14 +1911,20 @@
 "game": "Pas Pyrgos vs Kallithea FC",
 "pick": "Half-time draw",
 "odds": 1.98,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Mon 14:00",
 "game": "Nestos Chrysoupoli FC vs Apollon Kalamarias",
 "pick": "Half-time draw",
 "odds": 2.05,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Mon 14:45",
@@ -2192,21 +2198,27 @@
 "when": "Mon 07 Dec 08:33",
 "kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
 "odds": 8.52,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 14:00",
 "game": "Pas Pyrgos vs Kallithea FC",
 "pick": "Half-time draw",
 "odds": 1.98,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Mon 14:00",
 "game": "Nestos Chrysoupoli FC vs Apollon Kalamarias",
 "pick": "Half-time draw",
 "odds": 2.1,
-"ts": 1796648400.0
+"ts": 1796648400.0,
+"r": "L",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Mon 14:45",
