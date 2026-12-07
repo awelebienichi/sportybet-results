@@ -2,6 +2,30 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "TRNKYK",
+"at": 1796687315,
+"when": "Tue 08 Dec 00:48",
+"kind": "your chosen markets",
+"odds": 1.33,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Stade Gabesien vs Olympique Du Kef",
+"pick": "Under 3.5",
+"odds": 1.16,
+"ts": 1796734800.0
+},
+{
+"t": "Tue 16:00",
+"game": "Talaea El Gaish vs Wadi Degla SC",
+"pick": "Under 3.5",
+"odds": 1.15,
+"ts": 1796742000.0
+}
+]
+},
+{
 "code": "J00NLT",
 "at": 1796687235,
 "when": "Tue 08 Dec 00:47",
