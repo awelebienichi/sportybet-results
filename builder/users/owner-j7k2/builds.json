@@ -1,5 +1,68 @@
 [
 {
+"when": "Mon 07 Dec 15:47",
+"at": 1796654835,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-07"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"markets": [
+"h1dc"
+],
+"rid": "mxddw1fuidq5"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Chance all 2 legs win: about 73%."
+],
+"tickets": [
+{
+"code": "R4XQQY",
+"odds": 1.24,
+"legs": [
+{
+"t": "Mon 17:00",
+"game": "Al Qadsiah vs Al-Shamal",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "1st half double chance Al Qadsiah or draw",
+"odds": 1.13,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1796659200.0,
+"eid": "sr:match:73836118",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73836118|63||9"
+},
+{
+"t": "Mon 20:30",
+"game": "Real Zaragoza vs Aguilas FC",
+"lg": "Spain - Primera Federacion",
+"pick": "1st half double chance Real Zaragoza or draw",
+"odds": 1.1,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1796671800.0,
+"eid": "sr:match:73068272",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73068272|63||9"
+}
+],
+"chance": 0.7297
+}
+]
+},
+{
 "when": "Mon 07 Dec 15:46",
 "at": 1796654761,
 "req": {
@@ -6274,325 +6337,6 @@
 }
 ],
 "chance": 0.0009
-}
-]
-},
-{
-"when": "Mon 07 Dec 08:20",
-"at": 1796628026,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-07",
-"2026-12-08",
-"2026-12-09",
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 3,
-"per_day_map": {
-"2026-12-07": 3,
-"2026-12-08": 3,
-"2026-12-09": 3,
-"2026-12-10": 3,
-"2026-12-11": 4,
-"2026-12-12": 4,
-"2026-12-13": 4
-},
-"fresh": true,
-"rid": "mxcxrkihea56"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Games per day as you set them across all 1 ticket(s): Mon 3/3, Tue 3/3, Wed 3/3, Fri 2/4, Sat 4/4, Sun 4/4.",
-"Your day numbers add up to 21 games (you asked for 21 legs in total), so the ticket is shorter. Raise some days or tick more days for more.",
-"131 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 19 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "X4PNMQ",
-"odds": 1306.68,
-"legs": [
-{
-"t": "Mon 11:30",
-"game": "Araz Nakhchivan PFK vs Qarabag",
-"lg": "Azerbaijan - Premier League",
-"pick": "Over 2.5",
-"odds": 1.53,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 70% / 30%",
-"ts": 1796639400.0,
-"eid": "sr:match:73409362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73409362|18|total=2.5|12"
-},
-{
-"t": "Mon 15:00",
-"game": "Sporting Braga vs Academico Viseu",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%, 62% of 8 meetings; teams' last 10 40% / 70%; Flashscore home/away form 65%",
-"ts": 1796652000.0,
-"eid": "sr:match:72962420",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962420|18|total=2.5|12"
-},
-{
-"t": "Mon 15:45",
-"game": "Al Faisaly vs AL Ansar U21",
-"lg": "Saudi Arabia - U21 Elite League",
-"pick": "Over 2.5",
-"odds": 1.51,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%; teams' last 10 70% / 50%",
-"ts": 1796654700.0,
-"eid": "sr:match:73326576",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73326576|18|total=2.5|12"
-},
-{
-"t": "Tue 00:00",
-"game": "Independiente Petrolero vs The Strongest",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 50% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 65%, footybets 80%",
-"ts": 1796684400.0,
-"eid": "sr:match:77225188",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77225188|18|total=2.5|12"
-},
-{
-"t": "Tue 13:00",
-"game": "Adhyaksa Farmel FC vs Persija Jakarta",
-"lg": "Indonesia - Super League",
-"pick": "Over 2.5",
-"odds": 1.48,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.48: SportyBet's own price gives 64%; teams' last 10 40% / 60%; Flashscore home/away form 50%",
-"ts": 1796731200.0,
-"eid": "sr:match:73577202",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73577202|18|total=2.5|12"
-},
-{
-"t": "Tue 15:00",
-"game": "FC Famalicao vs FC Vizela",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 85%",
-"ts": 1796738400.0,
-"eid": "sr:match:72962406",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962406|18|total=2.5|12"
-},
-{
-"t": "Wed 12:00",
-"game": "Estoril Praia vs Estrela Amadora",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 70% / 60%",
-"ts": 1796814000.0,
-"eid": "sr:match:72962410",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962410|18|total=2.5|12"
-},
-{
-"t": "Wed 16:00",
-"game": "Rio Ave vs Maritimo Madeira",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.48,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.48: SportyBet's own price gives 64%, 62% of 8 meetings; teams' last 10 50% / 60%",
-"ts": 1796828400.0,
-"eid": "sr:match:72962416",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962416|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "FC Felgueiras 1932 U23 vs FC Penafiel",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.53,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%; teams' last 10 60% / 50%",
-"ts": 1796842800.0,
-"eid": "sr:match:72962422",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962422|18|total=2.5|12"
-},
-{
-"t": "Fri 06:50",
-"game": "Adelaide United FC vs Sydney FC",
-"lg": "Australia - A-League, Women",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 40% / 80%",
-"ts": 1796968200.0,
-"eid": "sr:match:73928194",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73928194|18|total=2.5|12"
-},
-{
-"t": "Fri 19:00",
-"game": "FC Viktoria Cologne vs Fortuna D",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 80% / 60%",
-"ts": 1797012000.0,
-"eid": "sr:match:72680358",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680358|18|total=2.5|12"
-},
-{
-"t": "Sat 13:45",
-"game": "Chelsea FC W vs London City Lionesses",
-"lg": "England Amateur - Super League Women",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 33% of 3 meetings; teams' last 10 40% / 80%",
-"ts": 1797079500.0,
-"eid": "sr:match:73346148",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73346148|18|total=2.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "TSV Havelse vs TSG Hoffenheim II",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.39,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.39: SportyBet's own price gives 68%; teams' last 10 70% / 60%",
-"ts": 1797080400.0,
-"eid": "sr:match:72680364",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680364|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "Paksi FC vs Nyiregyhaza Spartacus FC",
-"lg": "Hungary - NB I",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%, 50% of 8 meetings; teams' last 10 70% / 70%",
-"ts": 1797082200.0,
-"eid": "sr:match:72302724",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302724|18|total=2.5|12"
-},
-{
-"t": "Sat 18:00",
-"game": "Maccabi Tel Aviv FC vs Hapoel Jerusalem FC",
-"lg": "Israel - Premier League",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 100% of 8 meetings; teams' last 10 70% / 70%; season: 3.7 goals a game",
-"ts": 1797094800.0,
-"eid": "sr:match:72225478",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72225478|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Crystal Palace vs Manchester City WFC",
-"lg": "England Amateur - Super League Women",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 70% / 60%",
-"ts": 1797163200.0,
-"eid": "sr:match:73346146",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73346146|18|total=2.5|12"
-},
-{
-"t": "Sun 13:30",
-"game": "Greuther Furth vs Wolfsburg",
-"lg": "Germany - 2. Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 57% of 7 meetings; teams' last 10 60% / 70%",
-"ts": 1797165000.0,
-"eid": "sr:match:72514046",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72514046|18|total=2.5|12"
-},
-{
-"t": "Sun 15:30",
-"game": "MFk Dukla Banska Bystrica vs FK Kosice",
-"lg": "Slovakia - Superliga",
-"pick": "Over 2.5",
-"odds": 1.48,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.48: SportyBet's own price gives 64%, 75% of 8 meetings; teams' last 10 30% / 60%",
-"ts": 1797172200.0,
-"eid": "sr:match:72042382",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72042382|18|total=2.5|12"
-},
-{
-"t": "Sun 19:30",
-"game": "Hansa Rostock vs SC Verl",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%, 83% of 6 meetings; teams' last 10 30% / 80%",
-"ts": 1797186600.0,
-"eid": "sr:match:72680352",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680352|18|total=2.5|12"
-}
-],
-"chance": 0.0003
 }
 ]
 }
