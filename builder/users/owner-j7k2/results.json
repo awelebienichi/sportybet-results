@@ -2,6 +2,54 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "HVAP53",
+"at": 1796653032,
+"when": "Mon 07 Dec 15:17",
+"kind": "Over 2.5 (lowest prices first)",
+"odds": 1.72,
+"status": "open",
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Jong PSV Eindhoven vs De Graafschap",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796670000.0
+}
+]
+},
+{
+"code": "SS056Z",
+"at": 1796652989,
+"when": "Mon 07 Dec 15:16",
+"kind": "Over 1.5",
+"odds": 1.22,
+"status": "open",
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Jong FC Utrecht vs Almere City FC",
+"pick": "Over 1.5",
+"odds": 1.08,
+"ts": 1796670000.0
+},
+{
+"t": "Mon 20:00",
+"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1796670000.0
+}
+]
+},
+{
 "code": "Z6FJ9K",
 "at": 1796652961,
 "when": "Mon 07 Dec 15:16",
@@ -76716,258 +76764,6 @@
 "pick": "2nd half Over 0.5",
 "odds": 1.15,
 "ts": 1795973400.0
-}
-]
-},
-{
-"code": "NG975G",
-"at": 1795897329,
-"when": "Sat 28 Nov 21:22",
-"kind": "Under 2.5 (low-scoring leagues)",
-"odds": 239.6,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 11:30",
-"game": "Shabana FC vs Ulinzi Stars FC",
-"pick": "Under 2.5",
-"odds": 1.48,
-"ts": 1795948200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:00",
-"game": "Sofapaka FC vs Kibera Black Stars",
-"pick": "Under 2.5",
-"odds": 1.51,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 13:00",
-"game": "Adama City FC vs Hawassa Kenema SC",
-"pick": "Under 2.5",
-"odds": 1.36,
-"ts": 1795953600.0,
-"r": "W",
-"sc": "2-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:00",
-"game": "FK Bor 1919 vs FK Loznica",
-"pick": "Under 2.5",
-"odds": 1.87,
-"ts": 1795953600.0,
-"r": "L",
-"sc": "5-0",
-"ht": "2-0"
-},
-{
-"t": "Sun 13:30",
-"game": "Kamuzu Barracks FC vs Dedza Dynamos FC",
-"pick": "Under 2.5",
-"odds": 1.46,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "2-0",
-"ht": ""
-},
-{
-"t": "Sun 13:30",
-"game": "Leopards SC vs Tusker Football Club",
-"pick": "Under 2.5",
-"odds": 1.36,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "Club S Hammam-Lif vs Olympique de Beja",
-"pick": "Under 2.5",
-"odds": 1.27,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "Malawi Armed Forces College FC vs Silver Strikers",
-"pick": "Under 2.5",
-"odds": 1.52,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Zesco United vs Kabwe Warriors",
-"pick": "Under 2.5",
-"odds": 1.39,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "1-0",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:00",
-"game": "AS Kigali vs Sunrise FC",
-"pick": "Under 2.5",
-"odds": 1.51,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Masters FC vs Ekhaya FC",
-"pick": "Under 2.5",
-"odds": 1.39,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "1-2",
-"ht": "1-2"
-},
-{
-"t": "Sun 16:00",
-"game": "Negelle Arsi vs Sidama Bunna SC",
-"pick": "Under 2.5",
-"odds": 1.29,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:00",
-"game": "Jeunesse Sportive Soualem vs Chabab Mohammedia",
-"pick": "Under 2.5",
-"odds": 1.42,
-"ts": 1795964400.0
-},
-{
-"t": "Sun 16:30",
-"game": "Stella Club D'Adjame vs Club Omnisports de Korhogo",
-"pick": "Under 2.5",
-"odds": 1.47,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 21:00",
-"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
-"pick": "Under 2.5",
-"odds": 1.4,
-"ts": 1795982400.0
-}
-]
-},
-{
-"code": "GWL2GM",
-"at": 1795897120,
-"when": "Sat 28 Nov 21:18",
-"kind": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)",
-"odds": 55.85,
-"status": "lost",
-"legs": [
-{
-"t": "Sun 11:30",
-"game": "Shabana FC vs Ulinzi Stars FC",
-"pick": "Under 2.5",
-"odds": 1.48,
-"ts": 1795948200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 12:00",
-"game": "CD Lealtad de Villaviciosa vs Condal Club",
-"pick": "Under 2.5",
-"odds": 1.67,
-"ts": 1795950000.0,
-"r": "W",
-"sc": "0-0",
-"ht": "0-0"
-},
-{
-"t": "Sun 13:30",
-"game": "Kamuzu Barracks FC vs Dedza Dynamos FC",
-"pick": "Under 2.5",
-"odds": 1.46,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "2-0",
-"ht": ""
-},
-{
-"t": "Sun 13:30",
-"game": "Leopards SC vs Tusker Football Club",
-"pick": "Under 2.5",
-"odds": 1.36,
-"ts": 1795955400.0,
-"r": "W",
-"sc": "1-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "Club S Hammam-Lif vs Olympique de Beja",
-"pick": "Under 2.5",
-"odds": 1.27,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sun 14:00",
-"game": "AS Kigali vs Sunrise FC",
-"pick": "Under 2.5",
-"odds": 1.51,
-"ts": 1795957200.0,
-"r": "W",
-"sc": "1-1",
-"ht": "0-0"
-},
-{
-"t": "Sun 14:00",
-"game": "Malawi Armed Forces College FC vs Silver Strikers",
-"pick": "Under 2.5",
-"odds": 1.52,
-"ts": 1795957200.0,
-"r": "L",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sun 14:30",
-"game": "US Venafro vs Asd Anzio Calcio 1924",
-"pick": "Under 2.5",
-"odds": 1.66,
-"ts": 1795959000.0,
-"r": "L",
-"sc": "3-0",
-"ht": "3-0"
-},
-{
-"t": "Sun 16:30",
-"game": "OFI Crete vs APO Levadiakos FC",
-"pick": "Under 2.5",
-"odds": 1.68,
-"ts": 1795966200.0
-},
-{
-"t": "Sun 21:00",
-"game": "Union Touarga vs Kawkab Athletic Club of Marrakech",
-"pick": "Under 2.5",
-"odds": 1.4,
-"ts": 1795982400.0
 }
 ]
 }
