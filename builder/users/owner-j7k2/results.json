@@ -1136,7 +1136,7 @@
 "odds": 1.16,
 "ts": 1796645400.0,
 "r": "W",
-"sc": "3-2",
+"sc": "3-3",
 "ht": ""
 },
 {
@@ -1411,7 +1411,7 @@
 "odds": 1.09,
 "ts": 1796645400.0,
 "r": "W",
-"sc": "3-2",
+"sc": "3-3",
 "ht": ""
 },
 {
@@ -1682,7 +1682,7 @@
 "odds": 1.16,
 "ts": 1796645400.0,
 "r": "W",
-"sc": "3-2",
+"sc": "3-3",
 "ht": ""
 },
 {
@@ -1948,14 +1948,17 @@
 "when": "Mon 07 Dec 11:06",
 "kind": "rebuild of NL1DUZ \u2013 safest market per game",
 "odds": 3009.56,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:10",
 "game": "AL Hilal (Ksa) vs AL Ettifaq U21",
 "pick": "AL Hilal (Ksa) to win",
 "odds": 1.58,
-"ts": 1796645400.0
+"ts": 1796645400.0,
+"r": "L",
+"sc": "3-3",
+"ht": ""
 },
 {
 "t": "Mon 13:15",
