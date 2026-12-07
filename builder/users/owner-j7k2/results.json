@@ -2,6 +2,30 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "P6UQV1",
+"at": 1796629435,
+"when": "Mon 07 Dec 08:43",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 11.05,
+"status": "open",
+"legs": [
+{
+"t": "Wed 20:45",
+"game": "Lincoln City vs Stoke City",
+"pick": "Draw",
+"odds": 3.35,
+"ts": 1796845500.0
+},
+{
+"t": "Sat 13:30",
+"game": "Stoke City vs West Bromwich Albion",
+"pick": "Draw",
+"odds": 3.3,
+"ts": 1797078600.0
+}
+]
+},
+{
 "code": "MYM7LQ",
 "at": 1796629345,
 "when": "Mon 07 Dec 08:42",
@@ -78957,216 +78981,6 @@
 "pick": "Over 2.5",
 "odds": 1.31,
 "ts": 1795978800.0
-}
-]
-},
-{
-"code": "X5TTVG",
-"at": 1795879305,
-"when": "Sat 28 Nov 16:21",
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"odds": 400.46,
-"status": "lost",
-"legs": [
-{
-"t": "Sat 17:00",
-"game": "FC Noah Yerevan vs FC BKMA Yerevan",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795881600.0,
-"r": "W",
-"sc": "4-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 17:00",
-"game": "CF Damm vs CE Sabadell FC",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795881600.0,
-"r": "L",
-"sc": "1-0",
-"ht": ""
-},
-{
-"t": "Sat 17:30",
-"game": "Uzbekistan vs Papua New Guinea",
-"pick": "Over 2.5",
-"odds": 1.25,
-"ts": 1795883400.0,
-"r": "W",
-"sc": "3-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "SC Cambuur vs Feyenoord Rotterdam",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795885200.0,
-"r": "L",
-"sc": "0-0",
-"ht": ""
-},
-{
-"t": "Sat 18:00",
-"game": "Rosenborg BK vs Molde",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-1"
-},
-{
-"t": "Sat 18:00",
-"game": "Maccabi Tel Aviv FC vs Hapoel Petah Tikva FC",
-"pick": "Over 2.5",
-"odds": 1.34,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "3-1",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "Slovan Bratislava vs FK Kosice",
-"pick": "Over 2.5",
-"odds": 1.38,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "3-0",
-"ht": "0-0"
-},
-{
-"t": "Sat 18:00",
-"game": "FC Vaduz vs FC Zurich",
-"pick": "Over 2.5",
-"odds": 1.39,
-"ts": 1795885200.0,
-"r": "W",
-"sc": "2-2",
-"ht": "2-1"
-},
-{
-"t": "Sat 18:30",
-"game": "Stuttgart vs Eintracht Frankfurt",
-"pick": "Over 2.5",
-"odds": 1.29,
-"ts": 1795887000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-1"
-},
-{
-"t": "Sat 18:30",
-"game": "Charlotte FC vs Chicago Fire",
-"pick": "Over 2.5",
-"odds": 1.4,
-"ts": 1795887000.0,
-"r": "W",
-"sc": "2-1",
-"ht": "1-0"
-},
-{
-"t": "Sat 18:45",
-"game": "PSV Eindhoven vs Go Ahead Eagles",
-"pick": "Over 2.5",
-"odds": 1.25,
-"ts": 1795887900.0,
-"r": "W",
-"sc": "4-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 19:00",
-"game": "Canada vs Panama",
-"pick": "Over 2.5",
-"odds": 1.3,
-"ts": 1795888800.0,
-"r": "W",
-"sc": "4-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 19:00",
-"game": "Fotbal Club FCSB vs AFK Csikszereda Miercurea Ciuc",
-"pick": "Over 2.5",
-"odds": 1.41,
-"ts": 1795888800.0,
-"r": "L",
-"sc": "2-0",
-"ht": "2-0"
-},
-{
-"t": "Sat 19:00",
-"game": "FC Wiltz 71 vs US Hostert",
-"pick": "Over 2.5",
-"odds": 1.43,
-"ts": 1795888800.0,
-"r": "L",
-"sc": "2-0",
-"ht": "1-0"
-},
-{
-"t": "Sat 19:30",
-"game": "Austria Lustenau vs SK Rapid",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795890600.0,
-"r": "W",
-"sc": "2-3",
-"ht": "1-2"
-},
-{
-"t": "Sat 21:00",
-"game": "Real Madrid vs Alaves",
-"pick": "Over 2.5",
-"odds": 1.32,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "1-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 21:00",
-"game": "SC Cambuur vs Sparta Rotterdam",
-"pick": "Over 2.5",
-"odds": 1.42,
-"ts": 1795896000.0,
-"r": "W",
-"sc": "2-2",
-"ht": "1-0"
-},
-{
-"t": "Sat 22:15",
-"game": "Guabira Montero vs FC Universitario de Vinto",
-"pick": "Over 2.5",
-"odds": 1.38,
-"ts": 1795900500.0,
-"r": "L",
-"sc": "0-2",
-"ht": "0-1"
-},
-{
-"t": "Sat 23:00",
-"game": "Guerreros de Autlan vs Saltillo Soccer FC",
-"pick": "Over 2.5",
-"odds": 1.31,
-"ts": 1795903200.0,
-"r": "W",
-"sc": "1-2",
-"ht": ""
-},
-{
-"t": "Sat 23:00",
-"game": "Cdm FC vs Real Refineros Cds",
-"pick": "Over 2.5",
-"odds": 1.33,
-"ts": 1795903200.0,
-"r": "W",
-"sc": "2-1",
-"ht": "0-1"
 }
 ]
 }
