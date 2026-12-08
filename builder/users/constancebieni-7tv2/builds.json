@@ -1,5 +1,28 @@
 [
 {
+"when": "Tue 08 Dec 18:56",
+"at": 1796752608,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 10000,
+"stake": 100,
+"win": 1000000,
+"rid": "mxf03np23263"
+},
+"ok": false,
+"msg": "Could not reach 10000 odds with 40 legs or fewer from the 6 games that pass the checks for Over 1.5 (Wed 09). Allow more legs or a lower target."
+},
+{
 "when": "Tue 08 Dec 18:55",
 "at": 1796752527,
 "req": {
@@ -4516,126 +4539,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Sat 05) out of 657 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sat 05 Dec 07:06",
-"at": 1796450790,
-"req": {
-"type": "rollover",
-"legs": 7,
-"rid": "mx9zjkc21312"
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 1",
-"note": [
-"Stake \u20a61,000 \u2192 returns \u20a66,080 if it wins"
-],
-"tickets": [
-{
-"code": "HCKC11",
-"odds": 6.08,
-"legs": [
-{
-"t": "Sat 10:00",
-"game": "ACSM Resita vs CS Dinamo Bucuresti",
-"lg": "Romania - Liga 2",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 30% / 80%; Flashscore home/away form 65%, Vitibet tip 3-1 (Over 2.5 rollover)",
-"ts": 1796461200.0,
-"eid": "sr:match:73086792",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73086792|18|total=2.5|12"
-},
-{
-"t": "Sat 12:00",
-"game": "Perugia vs Cosenza Calcio",
-"lg": "Italy - Primavera 2",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 40% / 60%; Flashscore home/away form 70% (Over 2.5 rollover)",
-"ts": 1796468400.0,
-"eid": "sr:match:73712072",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73712072|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "AS Monaco vs Cavigal Nice SF U19",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 100% of 3 meetings; teams' last 10 80% / 60% (Over 2.5 rollover)",
-"ts": 1796477400.0,
-"eid": "sr:match:73111952",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111952|18|total=2.5|12"
-},
-{
-"t": "Sat 14:30",
-"game": "USL Dunkerque vs Paris Saint-Germain FC",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 60% / 60%; season: 3.9 goals a game (Over 2.5 rollover)",
-"ts": 1796477400.0,
-"eid": "sr:match:73111736",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111736|18|total=2.5|12"
-},
-{
-"t": "Sat 15:30",
-"game": "Bayer Leverkusen vs Borussia M\u00b4gladbach",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 70%, footybets 87%, Vitibet tip 3-1, season: 4.0 goals a game (Over 2.5 rollover)",
-"ts": 1796481000.0,
-"eid": "sr:match:72513350",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513350|18|total=2.5|12"
-},
-{
-"t": "Sat 17:00",
-"game": "CF Valencia vs Penya Arrabal",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 80% / 50% (Over 2.5 rollover)",
-"ts": 1796486400.0,
-"eid": "sr:match:72885920",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885920|18|total=2.5|12"
-},
-{
-"t": "Sat 19:30",
-"game": "Groene Ster vs VV Noordwijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 90% / 70%; Flashscore home/away form 65% (Over 2.5 rollover)",
-"ts": 1796495400.0,
-"eid": "sr:match:72596280",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596280|18|total=2.5|12"
-}
-],
-"chance": 0.1168
-}
-]
 }
 ]
