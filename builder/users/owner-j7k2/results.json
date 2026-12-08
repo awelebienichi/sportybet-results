@@ -2,6 +2,65 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "RC9W93",
+"at": 1796761968,
+"when": "Tue 08 Dec 21:32",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 2005.53,
+"status": "open",
+"legs": [
+{
+"t": "Tue 23:00",
+"game": "CA Talleres de Cordoba Reserve vs Boca Juniors",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1796767200.0
+},
+{
+"t": "Wed 13:30",
+"game": "El Alameen vs Gomhoryet Shebin",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1796819400.0
+},
+{
+"t": "Wed 14:00",
+"game": "Sunrise FC vs Musanze FC",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1796821200.0
+},
+{
+"t": "Wed 14:00",
+"game": "Mbarara FC vs Express FC",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1796821200.0
+},
+{
+"t": "Wed 14:45",
+"game": "Gol Gohar Sirjan FC vs Al-Muharraq SC",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1796823900.0
+},
+{
+"t": "Wed 18:00",
+"game": "URA FC vs Bul FC",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 21:00",
+"game": "Rs Berkane vs AS Far Rabat",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1796846400.0
+}
+]
+},
+{
 "code": "U9E4EU",
 "at": 1796743959,
 "when": "Tue 08 Dec 16:32",
@@ -624,7 +683,7 @@
 "odds": 1.46,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -794,7 +853,10 @@
 "game": "Huddersfield vs Newcastle United U21",
 "pick": "Goal bounds 2-5+",
 "odds": 1.07,
-"ts": 1796756400.0
+"ts": 1796756400.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 20:00",
@@ -1086,8 +1148,8 @@
 "odds": 1.16,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-0",
-"ht": ""
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 20:00",
@@ -1438,7 +1500,7 @@
 "odds": 1.46,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -1873,7 +1935,7 @@
 "odds": 1.13,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -1905,7 +1967,10 @@
 "game": "Solihull Moors FC vs Worthing FC",
 "pick": "1st half double chance Solihull Moors FC or draw",
 "odds": 1.32,
-"ts": 1796759100.0
+"ts": 1796759100.0,
+"r": "L",
+"sc": "1-2",
+"ht": "1-2"
 },
 {
 "t": "Tue 20:45",
@@ -2199,7 +2264,7 @@
 "odds": 1.14,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -2231,7 +2296,10 @@
 "game": "Solihull Moors FC vs Worthing FC",
 "pick": "1st half double chance Solihull Moors FC or draw",
 "odds": 1.32,
-"ts": 1796759100.0
+"ts": 1796759100.0,
+"r": "L",
+"sc": "1-2",
+"ht": "1-2"
 },
 {
 "t": "Tue 20:45",
@@ -2594,7 +2662,10 @@
 "game": "Huddersfield vs Newcastle United U21",
 "pick": "Goal bounds 2-5+",
 "odds": 1.07,
-"ts": 1796756400.0
+"ts": 1796756400.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 20:00",
@@ -2613,7 +2684,7 @@
 "odds": 1.13,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -2881,8 +2952,8 @@
 "odds": 1.16,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-0",
-"ht": ""
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 20:00",
@@ -2901,7 +2972,7 @@
 "odds": 1.14,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -4827,7 +4898,7 @@
 "odds": 1.45,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
@@ -5056,7 +5127,7 @@
 "odds": 1.32,
 "ts": 1796756400.0,
 "r": "W",
-"sc": "3-3",
+"sc": "3-4",
 "ht": "3-1"
 },
 {
