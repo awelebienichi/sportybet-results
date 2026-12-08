@@ -1,5 +1,139 @@
 [
 {
+"when": "Tue 08 Dec 07:50",
+"at": 1796712620,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxec4f0x2ymr"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 7 games passed the checks (Tue 08, 109 games on SportyBet), so this ticket has 7 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"60 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 3%."
+],
+"tickets": [
+{
+"code": "VYAU4F",
+"odds": 22.78,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "Moreirense FC vs SC Farense",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 50% / 40%; Flashscore home/away form 55%",
+"ts": 1796727600.0,
+"eid": "sr:match:72962412",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72962412|18|total=2.5|12"
+},
+{
+"t": "Tue 13:00",
+"game": "NK Uskok vs NK Jarun Zagreb",
+"lg": "Croatia - Druga NL",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 50% / 60%; Flashscore home/away form 65%",
+"ts": 1796731200.0,
+"eid": "sr:match:77300850",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77300850|18|total=2.5|12"
+},
+{
+"t": "Tue 14:00",
+"game": "SSC Napoli U20 vs Club Brugge",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 60% / 80%; Flashscore home/away form 55%, season: 4.6 goals a game",
+"ts": 1796734800.0,
+"eid": "sr:match:74560732",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560732|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Macclesfield FC vs Marine FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 67% of 6 meetings; teams' last 10 70% / 90%; Flashscore home/away form 75%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759576",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759576|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Bedford Town Football Club vs Oxford City",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 33% of 3 meetings; teams' last 10 70% / 60%; Flashscore home/away form 50%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759564",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759564|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Maidenhead United FC vs Truro City",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 50%",
+"ts": 1796759100.0,
+"eid": "sr:match:72758426",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758426|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "AEK Athens vs Galatasaray Istanbul",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%; teams' last 10 60% / 60%; Flashscore home/away form 75%, footybets 73%",
+"ts": 1796760000.0,
+"eid": "sr:match:74166054",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166054|18|total=2.5|12"
+}
+],
+"chance": 0.0312
+}
+]
+},
+{
 "when": "Tue 08 Dec 07:36",
 "at": 1796711800,
 "req": {
@@ -4510,67 +4644,6 @@
 }
 ],
 "chance": 0.5206
-}
-]
-},
-{
-"when": "Mon 07 Dec 15:34",
-"at": 1796654078,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "fav",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxddf61ly22o"
-},
-"ok": true,
-"kind": "strong favourites to win",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 2 legs win: about 54%."
-],
-"tickets": [
-{
-"code": "Z0Y8S2",
-"odds": 1.74,
-"legs": [
-{
-"t": "Mon 16:00",
-"game": "Safa vs Neftchi Baku PFC",
-"lg": "Azerbaijan - Premier League",
-"pick": "Neftchi Baku PFC to win",
-"odds": 1.27,
-"why": "won 70% lost 0% of last 10, rival lost 60%; Flashscore home/away form 65%, Vitibet 72%, season: won 69%, rival lost 69%",
-"ts": 1796655600.0,
-"eid": "sr:match:73409358",
-"mid": "1",
-"spec": "",
-"oid": "3",
-"k": "73409358|1||3"
-},
-{
-"t": "Mon 18:00",
-"game": "Bnei Yehuda Tel Aviv FC vs Maccabi Kabilio Jaffa",
-"lg": "Israel - National League",
-"pick": "Bnei Yehuda Tel Aviv FC to win",
-"odds": 1.33,
-"why": "won 60% lost 20% of last 10, rival lost 70%, won 62% of 8 meetings; Flashscore home/away form 50%, Vitibet 77%, season: won 64%, rival lost 71%",
-"ts": 1796662800.0,
-"eid": "sr:match:75661194",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "75661194|1||1"
-}
-],
-"chance": 0.537
 }
 ]
 }
