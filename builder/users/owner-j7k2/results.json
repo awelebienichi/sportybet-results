@@ -896,7 +896,10 @@
 "game": "SSC Napoli U20 vs Club Brugge",
 "pick": "Club Brugge to win (1UP)",
 "odds": 1.25,
-"ts": 1796734800.0
+"ts": 1796734800.0,
+"r": "W",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Tue 14:00",
@@ -1191,7 +1194,10 @@
 "game": "SSC Napoli U20 vs Club Brugge",
 "pick": "Club Brugge to win (1UP)",
 "odds": 1.25,
-"ts": 1796734800.0
+"ts": 1796734800.0,
+"r": "W",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Tue 14:00",
@@ -1449,7 +1455,10 @@
 "game": "Kalaa Sport vs AS Kasserine",
 "pick": "Under 3.5",
 "odds": 1.18,
-"ts": 1796734800.0
+"ts": 1796734800.0,
+"r": "L",
+"sc": "2-2",
+"ht": "2-1"
 },
 {
 "t": "Tue 14:00",
@@ -1989,14 +1998,17 @@
 "when": "Tue 08 Dec 10:02",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 5780.04,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 14:00",
 "game": "SSC Napoli U20 vs Club Brugge",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1796734800.0
+"ts": 1796734800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Tue 16:00",
@@ -3362,7 +3374,7 @@
 "when": "Tue 08 Dec 07:50",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 22.78,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
@@ -3389,7 +3401,10 @@
 "game": "SSC Napoli U20 vs Club Brugge",
 "pick": "Over 2.5",
 "odds": 1.41,
-"ts": 1796734800.0
+"ts": 1796734800.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Tue 20:45",
