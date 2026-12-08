@@ -1224,14 +1224,17 @@
 "when": "Tue 08 Dec 14:48",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1109.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 16:00",
 "game": "Atletico Madrid W vs CD Tenerife",
 "pick": "Over 2.5",
 "odds": 1.47,
-"ts": 1796742000.0
+"ts": 1796742000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 18:45",
@@ -1612,7 +1615,10 @@
 "game": "CR Granada vs CD Huetor Vega",
 "pick": "Goal bounds 2-5+",
 "odds": 1.33,
-"ts": 1796742000.0
+"ts": 1796742000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 17:00",
@@ -1905,7 +1911,10 @@
 "game": "CR Granada vs CD Huetor Vega",
 "pick": "Under 3.5",
 "odds": 1.25,
-"ts": 1796742000.0
+"ts": 1796742000.0,
+"r": "W",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 17:00",
@@ -4388,7 +4397,10 @@
 "game": "Atletico Madrid W vs CD Tenerife",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1796742000.0
+"ts": 1796742000.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 18:45",
