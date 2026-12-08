@@ -1264,14 +1264,17 @@
 "when": "Tue 08 Dec 09:59",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 155396.23,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
 "game": "Viking FK vs Feyenoord Rotterdam",
 "pick": "Over 2.5",
 "odds": 1.32,
-"ts": 1796727600.0
+"ts": 1796727600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 12:30",
@@ -2838,7 +2841,7 @@
 "when": "Tue 08 Dec 07:29",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 133.67,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
@@ -2865,7 +2868,10 @@
 "game": "Viking FK vs Feyenoord Rotterdam",
 "pick": "Over 2.5",
 "odds": 1.32,
-"ts": 1796727600.0
+"ts": 1796727600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 12:30",
