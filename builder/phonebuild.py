@@ -1218,6 +1218,12 @@ def finish(T, kind, names, note, req):
         ch = 1.0
         for l in r_["legs"]: ch *= min(.97, 1 / (l["odds"] * 1.05))
         r_["chance"] = round(ch, 4)
+    try: stake = float(req.get("stake") or 0)
+    except (TypeError, ValueError): stake = 0
+    if stake > 0 and res:                                                       # the user's naira target: what each ticket really pays
+        want = float(req.get("win") or 0)
+        note.append(f"Stake ₦{stake:,.0f}" + (f" to win ₦{want:,.0f}" if want else "") + ": " + "; ".join(f"{r_['code']} pays ₦{stake * r_['odds']:,.0f} ({r_['odds']:,} odds)" for r_ in res)
+                    + ". SportyBet's prices can move a little before you place it.")
     if res:
         c = res[0]["chance"]
         note.append(f"Chance all {len(res[0]['legs'])} legs win: about {c:.0%}" + (" – in your results, tickets of 11+ legs have won 0 of 29; 1–3 legs won 64%." if len(res[0]["legs"]) >= 11 else "."))
@@ -1465,10 +1471,20 @@ def main(req):
                         + f" (you asked for {legs * nt} legs in total), so {'the ticket is' if nt == 1 else 'tickets are'} shorter. Raise some days or tick more days for more.")
         return finish(T, kind, names, note, req)
     if target > 1 and kind != "goalmix":   # fill each ticket with the strongest legs until it reaches the target odds (legs = the most allowed); the goal mix keeps its 35/65 split instead
-        T, i = [], 0
+        T, used = [], set()
         for _ in range(nt):
             t, prod = [], 1.0
-            while i < len(P) and prod < target and len(t) < legs: t.append(P[i]); prod *= P[i]["odds"]; i += 1
+            for p in P:
+                if prod >= target or len(t) >= legs: break
+                if id(p) not in used: t.append(p); used.add(id(p)); prod *= p["odds"]
+            if t and prod > target * 1.02:
+                # 8 Dec (user: "I want to win 10,000 naira ... close to the amount or the exact amount"): the ticket overshot, so one of
+                # its legs is swapped for one of the next 40 strongest games – the swap that lands nearest the target (never 2% under it)
+                pool = [p for p in P if id(p) not in used][:40]
+                sw = [(abs(prod / t[j]["odds"] * p["odds"] - target), j, p) for j in range(len(t)) for p in pool if prod / t[j]["odds"] * p["odds"] >= target * .98]
+                if sw:
+                    d, j, c = min(sw, key=lambda x: x[0])
+                    if d < prod - target: used.discard(id(t[j])); used.add(id(c)); prod = prod / t[j]["odds"] * c["odds"]; t[j] = c
             if t and prod >= target * .9: T.append(t)
         if not T:
             return dict(ok=False, msg=f"Could not reach {target:g} odds with {legs} legs or fewer from the {len(P)} games that pass the checks for {names[kind]} ({span}). Allow more legs or a lower target.")
