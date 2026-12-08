@@ -1,5 +1,66 @@
 [
 {
+"when": "Tue 08 Dec 08:09",
+"at": 1796713752,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o25quiet",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxectnab28k9"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
+"note": [
+"Only 2 games passed the checks (Tue 08, 169 games on SportyBet), so this ticket has 2 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 42%."
+],
+"tickets": [
+{
+"code": "ZKAN1E",
+"odds": 2.15,
+"legs": [
+{
+"t": "Tue 20:00",
+"game": "Milton Keynes Dons vs Chelsea U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 lowest prices + high-scoring team; Milton Keynes Dons: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 1-1 0-0); Over 2.5 at 1.35: SportyBet's own price gives 70%, 100% of 3 meetings; teams' last 10 50% / 90%; Flashscore home/away form 85%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192590",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192590|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Bedford Town Football Club vs Oxford City",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices + high-scoring team; Oxford City: Over 2.5 in 6/7 games before, then none in its last 3 (0-0 0-1 0-1); Over 2.5 at 1.59: SportyBet's own price gives 59%, 33% of 3 meetings; teams' last 10 70% / 60%; Flashscore home/away form 50%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759564",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759564|18|total=2.5|12"
+}
+],
+"chance": 0.4226
+}
+]
+},
+{
 "when": "Tue 08 Dec 08:00",
 "at": 1796713231,
 "req": {
@@ -4477,152 +4538,6 @@
 "from": "00:00",
 "to": "23:59",
 "rid": "mx7z0imuo4nr"
-},
-"ok": true,
-"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
-"note": [
-"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 8 games passed the checks (Fri 04, 245 games on SportyBet), so this ticket has 8 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Chance all 8 legs win: about 1%."
-],
-"tickets": [
-{
-"code": "PTLMXW",
-"odds": 66.54,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "Molde vs Viking FK",
-"lg": "Norway - Eliteserien",
-"pick": "Over 3.5",
-"odds": 1.57,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 4.2 and 3.9 goals a game (28/28 games); last 10 rate 85%; Flashscore home/away form 60%, footybets 93%",
-"ts": 1796407200.0,
-"eid": "sr:match:67015504",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "67015504|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Charlton Athletic U21 vs Stoke City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.7,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 3.8 and 3.0 goals a game (5/5 games); last 10 rate 70%; Flashscore home/away form 75%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685112",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685112|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Leicester City U21 vs Cardiff City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.71,
-"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
-"ts": 1796410800.0,
-"eid": "sr:match:73684686",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73684686|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Norwich City U21 vs Reading U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.72,
-"why": "Over 3.5 lowest prices; expected goals 4.1 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%",
-"ts": 1796410800.0,
-"eid": "sr:match:73685058",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73685058|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Nottingham Forest U21 vs Peterborough United U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 3.5",
-"odds": 1.76,
-"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
-"ts": 1796410800.0,
-"eid": "sr:match:73684982",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73684982|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Paderborn",
-"lg": "Germany - Bundesliga",
-"pick": "Over 3.5",
-"odds": 1.52,
-"why": "Over 3.5 lowest prices; expected goals 3.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, footybets 85%, Vitibet tip 4-1",
-"ts": 1796412600.0,
-"eid": "sr:match:72513346",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72513346|18|total=3.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Hzvv Hoogeveen vs VV Eemdijk",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 3.5",
-"odds": 1.77,
-"why": "Over 3.5 lowest prices; expected goals 4.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 80%",
-"ts": 1796412600.0,
-"eid": "sr:match:72595612",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72595612|18|total=3.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Caerau Ely FC vs Carmarthen Town",
-"lg": "Wales - Cymru Championship South",
-"pick": "Over 3.5",
-"odds": 1.79,
-"why": "Over 3.5 lowest prices; expected goals 3.6 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
-"ts": 1796413500.0,
-"eid": "sr:match:72546202",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72546202|18|total=3.5|12"
-}
-],
-"chance": 0.0102
-}
-]
-},
-{
-"when": "Thu 03 Dec 20:58",
-"at": 1796327915,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o35all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-04"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx7ywebm9py7"
 },
 "ok": true,
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
