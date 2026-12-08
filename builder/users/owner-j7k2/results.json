@@ -2,6 +2,142 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "R1W0QE",
+"at": 1796737731,
+"when": "Tue 08 Dec 14:48",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 1109.72,
+"status": "open",
+"legs": [
+{
+"t": "Tue 16:00",
+"game": "Atletico Madrid W vs CD Tenerife",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796742000.0
+},
+{
+"t": "Tue 18:45",
+"game": "VVV Venlo vs RKC Waalwijk",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796751900.0
+},
+{
+"t": "Tue 19:00",
+"game": "Dbk Fortuna Hjoerring vs Asa Aarhus",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796752800.0
+},
+{
+"t": "Tue 19:00",
+"game": "Koldingq vs FC Midtjylland",
+"pick": "Over 2.5",
+"odds": 1.48,
+"ts": 1796752800.0
+},
+{
+"t": "Tue 19:15",
+"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
+"pick": "Over 2.5",
+"odds": 1.49,
+"ts": 1796753700.0
+},
+{
+"t": "Tue 19:30",
+"game": "SV Zulte Waregem vs Raal La Louviere",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796754600.0
+},
+{
+"t": "Tue 20:00",
+"game": "Everton U21 vs FC Nordsjaelland",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Fleetwood Town U21 vs Wolverhampton Wanderers U21",
+"pick": "Over 2.5",
+"odds": 1.46,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:45",
+"game": "Southend United vs Boston United FC",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Walton and Hersham FC vs Folkestone Invicta",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Whitehawk FC vs Wingate & Finchley",
+"pick": "Over 2.5",
+"odds": 1.48,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "St Albans City vs Eastbourne Borough",
+"pick": "Over 2.5",
+"odds": 1.51,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Spalding United vs Radcliffe FC",
+"pick": "Over 2.5",
+"odds": 1.51,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Leiston FC vs Halesowen Town FC",
+"pick": "Over 2.5",
+"odds": 1.51,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Solihull Moors FC vs Worthing FC",
+"pick": "Over 2.5",
+"odds": 1.53,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Hyde United FC vs Workington AFC",
+"pick": "Over 2.5",
+"odds": 1.53,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 21:00",
+"game": "Roma vs Sporting",
+"pick": "Over 2.5",
+"odds": 1.42,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Aston Villa vs PSG",
+"pick": "Over 2.5",
+"odds": 1.47,
+"ts": 1796760000.0
+}
+]
+},
+{
 "code": "XDW502",
 "at": 1796736096,
 "when": "Tue 08 Dec 14:21",
@@ -2623,7 +2759,10 @@
 "game": "NK Uskok vs NK Jarun Zagreb",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1796731200.0
+"ts": 1796731200.0,
+"r": "W",
+"sc": "3-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 14:00",
