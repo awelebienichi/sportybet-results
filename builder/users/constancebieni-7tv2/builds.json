@@ -1,5 +1,192 @@
 [
 {
+"when": "Tue 08 Dec 17:37",
+"at": 1796747839,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 25,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxex98le52sz"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Only 11 games passed the checks (Tue 08, 85 games on SportyBet), so this ticket has 11 legs instead of 25. Tick more days or use 'Relaxed' for more.",
+"Chance all 11 legs win: about 19% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "J32X73",
+"odds": 3.0,
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "AZ Alkmaar vs Rangers",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, league avg 4.3 goals; Flashscore home/away form 90%",
+"ts": 1796749200.0,
+"eid": "sr:match:76573546",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573546|18|total=1.5|12"
+},
+{
+"t": "Tue 19:15",
+"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 100% of 6 meetings, league avg 3.5 goals; Flashscore home/away form 85%, footybets 86%, season: 2.8 goals a game",
+"ts": 1796753700.0,
+"eid": "sr:match:73836142",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73836142|18|total=1.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Milton Keynes Dons vs Chelsea U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 80% / 100% of the teams' last 10, 100% of 3 meetings, league avg 3.4 goals; Flashscore home/away form 95%",
+"ts": 1796756400.0,
+"eid": "sr:match:77192590",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77192590|18|total=1.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Southampton U21 vs Valencia CF Mestalla",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 100% / 80% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 90%",
+"ts": 1796756400.0,
+"eid": "sr:match:73734906",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73734906|18|total=1.5|12"
+},
+{
+"t": "Tue 20:30",
+"game": "Bradford City FC vs Nottingham Forest U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, league avg 3.4 goals; Flashscore home/away form 90%",
+"ts": 1796758200.0,
+"eid": "sr:match:77192578",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77192578|18|total=1.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "South Shields vs Scarborough Athletic",
+"lg": "England Amateur - National League North",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 80% / 100% of the teams' last 10, 62% of 8 meetings, league avg 3.4 goals; Flashscore home/away form 90%, Vitibet tip 2-1, season: 3.2 goals a game",
+"ts": 1796759100.0,
+"eid": "sr:match:72759578",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72759578|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1, season: 4.0 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166064",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166064|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 88% of 8 meetings, league avg 3.7 goals; Flashscore home/away form 95%, footybets 87%, Vitibet tip 2-1, season: 4.8 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166060|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Roma vs Sporting",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.12,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 100% of 4 meetings, league avg 3.7 goals; Flashscore home/away form 95%, footybets 85%, Vitibet tip 2-1, season: 3.8 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166056",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166056|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Aston Villa vs PSG",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, 100% of 3 meetings, league avg 3.7 goals; Flashscore home/away form 85%, footybets 89%, Vitibet tip 1-2, season: 4.8 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166058",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166058|18|total=1.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Bayern Munich vs Slavia Prague",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 3.7 goals; Flashscore home/away form 85%, footybets 88%, Vitibet tip 4-1, season: 3.5 goals a game",
+"ts": 1796760000.0,
+"eid": "sr:match:74166062",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166062|18|total=1.5|12"
+}
+],
+"chance": 0.1929
+}
+]
+},
+{
 "when": "Tue 08 Dec 17:36",
 "at": 1796747793,
 "req": {
@@ -4740,15 +4927,5 @@
 "chance": 0.2914
 }
 ]
-},
-{
-"when": "Fri 04 Dec 22:46",
-"at": 1796420772,
-"req": {
-"type": "rollover",
-"rid": "mx9iewomrphe"
-},
-"ok": false,
-"msg": "No safe rollover ticket today (0.00 odds possible, your minimum 1.8). Your stake waits for tomorrow."
 }
 ]
