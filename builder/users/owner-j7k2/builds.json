@@ -1,5 +1,26 @@
 [
 {
+"when": "Tue 08 Dec 11:45",
+"at": 1796726740,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "mix",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 700,
+"rid": "mxekp5fnjsm9"
+},
+"ok": false,
+"msg": "Could not reach 700 odds with 30 legs or fewer from the 6 games that pass the checks for safest market per game (Tue 08). Allow more legs or a lower target."
+},
+{
 "when": "Tue 08 Dec 11:43",
 "at": 1796726639,
 "req": {
@@ -7770,255 +7791,6 @@
 }
 ],
 "chance": 0.0807
-}
-]
-},
-{
-"when": "Mon 07 Dec 15:58",
-"at": 1796655536,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"Z0Y8S2",
-"RZ2RA0",
-"XDVUHD",
-"KW8V0F",
-"QQV78B",
-"HVAP53",
-"SS056Z",
-"Z6FJ9K",
-"N12JBK",
-"WAJQVZ",
-"XDVUHD",
-"R4XQQY"
-],
-"rid": "mxdea6lq5t0y"
-},
-"ok": true,
-"kind": "combined Z0Y8S2 + RZ2RA0 + XDVUHD + KW8V0F + QQV78B + HVAP53 + SS056Z + Z6FJ9K + N12JBK + WAJQVZ + R4XQQY",
-"note": [
-"6 game(s) were on more than one code with different picks; the first pick was kept (one game can only be once on a slip).",
-"Chance all 15 legs win: about 3% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "Z72C1F",
-"odds": 14.83,
-"legs": [
-{
-"t": "Mon 16:00",
-"game": "Safa vs Neftchi Baku PFC",
-"lg": "Azerbaijan - Premier League",
-"pick": "1X2 \u2013 Away",
-"odds": 1.33,
-"why": "from Z0Y8S2",
-"ts": 1796655600.0,
-"eid": "sr:match:73409358",
-"mid": "1",
-"spec": "",
-"oid": "3",
-"k": "73409358|1||3"
-},
-{
-"t": "Mon 17:00",
-"game": "Al Qadsiah vs Al-Shamal",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "2nd Half - Over/Under \u2013 Over 0.5",
-"odds": 1.14,
-"why": "from RZ2RA0",
-"ts": 1796659200.0,
-"eid": "sr:match:73836118",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73836118|90|total=0.5|12"
-},
-{
-"t": "Mon 17:00",
-"game": "Al Wasl FC vs Al-Ittihad Club",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "1st Half - Over/Under \u2013 Over 0.5",
-"odds": 1.24,
-"why": "from XDVUHD",
-"ts": 1796659200.0,
-"eid": "sr:match:73836116",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73836116|68|total=0.5|12"
-},
-{
-"t": "Mon 18:00",
-"game": "Bnei Yehuda Tel Aviv FC vs Maccabi Kabilio Jaffa",
-"lg": "Israel - National League",
-"pick": "1X2 \u2013 Home",
-"odds": 1.33,
-"why": "from Z0Y8S2",
-"ts": 1796662800.0,
-"eid": "sr:match:75661194",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "75661194|1||1"
-},
-{
-"t": "Mon 19:00",
-"game": "Bnei Sakhnin FC vs Hapoel Tel Aviv FC",
-"lg": "Israel - Premier League",
-"pick": "1st Half Away Team Corners \u2013 Under 4.5",
-"odds": 1.14,
-"why": "from KW8V0F",
-"ts": 1796666400.0,
-"eid": "sr:match:72225462",
-"mid": "900303",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72225462|900303|total=4.5|31"
-},
-{
-"t": "Mon 19:15",
-"game": "Esteghlal FC Tehran vs FK Neftchi Fargona",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.26,
-"why": "from Z6FJ9K",
-"ts": 1796667300.0,
-"eid": "sr:match:73836120",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "73836120|63||9"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong AZ Alkmaar vs TOP Oss",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "1st Half - Over/Under \u2013 Over 0.5",
-"odds": 1.25,
-"why": "from XDVUHD",
-"ts": 1796670000.0,
-"eid": "sr:match:77389538",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77389538|68|total=0.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Coventry City U21 vs Bromley FC U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.38,
-"why": "from QQV78B",
-"ts": 1796670000.0,
-"eid": "sr:match:73685084",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73685084|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong FC Utrecht vs Almere City FC",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over/Under \u2013 Over 1.5",
-"odds": 1.08,
-"why": "from QQV78B",
-"ts": 1796670000.0,
-"eid": "sr:match:77397040",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77397040|18|total=1.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Jong PSV Eindhoven vs De Graafschap",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"why": "from HVAP53",
-"ts": 1796670000.0,
-"eid": "sr:match:72044888",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044888|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Sheffield United U21 vs Brighton & Hove Albion U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over/Under \u2013 Over 1.5",
-"odds": 1.13,
-"why": "from SS056Z",
-"ts": 1796670000.0,
-"eid": "sr:match:73685034",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "73685034|18|total=1.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Stockport County Reserves vs Leeds United U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.07,
-"why": "from WAJQVZ",
-"ts": 1796670000.0,
-"eid": "sr:match:75332240",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "75332240|450001||25"
-},
-{
-"t": "Mon 20:30",
-"game": "Real Zaragoza vs Aguilas FC",
-"lg": "Spain - Primera Federacion",
-"pick": "Double Chance \u2013 Home or Draw",
-"odds": 1.09,
-"why": "from N12JBK",
-"ts": 1796671800.0,
-"eid": "sr:match:73068272",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73068272|10||9"
-},
-{
-"t": "Mon 20:45",
-"game": "Chelmsford City vs Hemel Hempstead Town",
-"lg": "England Amateur - National League South",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.09,
-"why": "from Z6FJ9K",
-"ts": 1796672700.0,
-"eid": "sr:match:72758410",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "72758410|860||74"
-},
-{
-"t": "Mon 21:00",
-"game": "Hibernian FC vs Rangers",
-"lg": "Scotland - Premiership",
-"pick": "Home Team Total Corners \u2013 Under 6.5",
-"odds": 1.16,
-"why": "from KW8V0F",
-"ts": 1796673600.0,
-"eid": "sr:match:75574848",
-"mid": "900300",
-"spec": "total=6.5",
-"oid": "31",
-"k": "75574848|900300|total=6.5|31"
-}
-],
-"chance": 0.0324
 }
 ]
 }
