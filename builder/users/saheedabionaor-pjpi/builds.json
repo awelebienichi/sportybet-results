@@ -1,0 +1,26 @@
+[
+{
+"when": "Tue 08 Dec 01:39",
+"at": 1796690374,
+"req": {
+"u": "saheedabionaor-pjpi",
+"name": "Saheed Abiona Oriole",
+"type": "lowbounce",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 10,
+"per_day_map": {
+"2026-12-08": 10
+},
+"rid": "mxdyukzks7x4"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for low-scoring teams back to low (Under 2.5 after a 3+ goal game) (Tue 08) out of 162 on SportyBet. Try 'Relaxed', more days, or another type."
+}
+]
