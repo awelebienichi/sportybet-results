@@ -1,5 +1,34 @@
 [
 {
+"when": "Tue 08 Dec 19:05",
+"at": 1796753126,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13",
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 6666.67,
+"stake": 150,
+"win": 1000000,
+"rid": "mxf0dzh892an"
+},
+"ok": false,
+"msg": "Could not reach 6666.67 odds with 40 legs or fewer from the 45 games that pass the checks for Over 1.5 (Tue 08, Wed 09, Thu 10, Fri 11, Sat 12, Sun 13, Mon 14). Allow more legs or a lower target."
+},
+{
 "when": "Tue 08 Dec 19:02",
 "at": 1796752978,
 "req": {
@@ -4204,195 +4233,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for draw & low-scoring teams (season data) (Sat 05) out of 22 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sat 05 Dec 20:43",
-"at": 1796499806,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25quiet",
-"legs": 27,
-"tickets": 1,
-"days": [
-"2026-12-06",
-"2026-12-07",
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxatckr9g54x"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 11 games passed the checks (Sun 06, Mon 07, Tue 08, 784 games on SportyBet), so this ticket has 11 legs instead of 27. Tick more days or use 'Relaxed' for more.",
-"Chance all 11 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "VF5G8Q",
-"odds": 60.69,
-"legs": [
-{
-"t": "Sun 06:30",
-"game": "Resources Capital FC vs Yuen Long FC",
-"lg": "Hong Kong, China - 1. Division",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices + high-scoring team; Yuen Long FC: Over 2.5 in 6/7 games before, then none in its last 3 (2-0 2-0 0-2); Over 2.5 at 1.26: SportyBet's own price gives 75%, 50% of 4 meetings; teams' last 10 90% / 60%; season: 5.0 goals a game",
-"ts": 1796535000.0,
-"eid": "sr:match:77068360",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77068360|18|total=2.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Iskenderun FK vs Hekimoglu Trabzon",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "high-scoring team; Hekimoglu Trabzon: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 2-0 0-1); ; Flashscore home/away form 50%",
-"ts": 1796551200.0,
-"eid": "sr:match:72837968",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837968|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "APS Zakynthos vs Olympiacos Piraeus B",
-"lg": "Greece - Super League 2",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices + high-scoring team; Olympiacos Piraeus B: Over 2.5 in 5/7 games before, then none in its last 3 (0-0 1-1 0-2); Over 2.5 at 1.42: SportyBet's own price gives 66%; teams' last 10 50% / 50%; Flashscore home/away form 55%",
-"ts": 1796558400.0,
-"eid": "sr:match:74172594",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74172594|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Buriram United vs Port FC",
-"lg": "Thailand - Thai League 1",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices + high-scoring team; Port FC: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 1-1 0-2); Over 2.5 at 1.59: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 40% / 50%; Flashscore home/away form 55%",
-"ts": 1796558400.0,
-"eid": "sr:match:72942600",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72942600|18|total=2.5|12"
-},
-{
-"t": "Sun 13:40",
-"game": "FC Palm City vs Dibba Al Fujairah",
-"lg": "United Arab Emirates - First Division",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices + high-scoring team; Dibba Al Fujairah: Over 2.5 in 5/7 games before, then none in its last 3 (0-1 0-0 1-1); Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 70% / 50%; Flashscore home/away form 77%",
-"ts": 1796560800.0,
-"eid": "sr:match:75548402",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75548402|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Eintracht Norderstedt vs FC St. Pauli II",
-"lg": "Germany Amateur - Regionalliga North",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices + high-scoring team; FC St. Pauli II: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-1 1-1); Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 90% / 50%; Flashscore home/away form 70%, season: 4.0 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:72674492",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72674492|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "FC Midtjylland vs Silkeborg IF",
-"lg": "Denmark - Superliga",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices + high-scoring team; FC Midtjylland: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-0 2-0); Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%, footybets 93%, Vitibet tip 3-1",
-"ts": 1796562000.0,
-"eid": "sr:match:71925124",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71925124|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "KAS Eupen vs RFC Seraing",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices + high-scoring team; RFC Seraing: Over 2.5 in 6/7 games before, then none in its last 3 (1-1 0-1 1-0); Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%",
-"ts": 1796569200.0,
-"eid": "sr:match:72302250",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302250|18|total=2.5|12"
-},
-{
-"t": "Mon 19:00",
-"game": "Als Omonia vs AC Omonia Nicosia",
-"lg": "Cyprus - 1st Division",
-"pick": "Over 2.5",
-"odds": 1.37,
-"why": "Over 2.5 lowest prices + high-scoring team; Als Omonia: Over 2.5 in 5/7 games before, then none in its last 3 (0-1 1-1 0-1); Over 2.5 at 1.37: SportyBet's own price gives 69%; teams' last 10 50% / 40%; Vitibet tip 1-3",
-"ts": 1796666400.0,
-"eid": "sr:match:73160524",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73160524|18|total=2.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Southend United vs Boston United FC",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices + high-scoring team; Boston United FC: Over 2.5 in 5/7 games before, then none in its last 3 (0-2 0-1 0-1); Over 2.5 at 1.42: SportyBet's own price gives 66%, 50% of 8 meetings; teams' last 10 90% / 50%; Vitibet tip 3-1",
-"ts": 1796759100.0,
-"eid": "sr:match:72740924",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740924|18|total=2.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "West Ham vs Middlesbrough FC",
-"lg": "England - Championship",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "high-scoring team; West Ham: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 1-0 0-1); ",
-"ts": 1796760000.0,
-"eid": "sr:match:72340140",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72340140|18|total=2.5|12"
-}
-],
-"chance": 0.0096
-}
-]
 }
 ]
