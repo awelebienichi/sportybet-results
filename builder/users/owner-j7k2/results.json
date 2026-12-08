@@ -279,14 +279,17 @@
 "when": "Tue 08 Dec 11:55",
 "kind": "rebuild of SNJHH6 \u2013 tracker's best markets",
 "odds": 734.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
 "game": "FK Rudar Pljevlja vs OFK Grbalj",
 "pick": "Goal bounds 2-5+",
 "odds": 1.29,
-"ts": 1796731200.0
+"ts": 1796731200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 14:00",
@@ -562,14 +565,17 @@
 "when": "Tue 08 Dec 11:53",
 "kind": "rebuild of SNJHH6 \u2013 safest market per game",
 "odds": 1316.69,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 13:00",
 "game": "FK Rudar Pljevlja vs OFK Grbalj",
 "pick": "Double chance OFK Grbalj or draw",
 "odds": 1.33,
-"ts": 1796731200.0
+"ts": 1796731200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Tue 14:00",
