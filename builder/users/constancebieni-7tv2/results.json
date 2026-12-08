@@ -2,6 +2,65 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "GXAJFN",
+"at": 1796706386,
+"when": "Tue 08 Dec 06:06",
+"kind": "daily rollover \u2013 day 1",
+"odds": 6.18,
+"status": "open",
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "FC Barcelona vs Manchester City FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796727600.0
+},
+{
+"t": "Tue 17:00",
+"game": "Al Gharafa SC vs Al Nassr Club",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1796745600.0
+},
+{
+"t": "Tue 20:00",
+"game": "Southampton U21 vs Valencia CF Mestalla",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Huddersfield vs Newcastle United U21",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Oxford United vs Brentford U21",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"pick": "Over 2.5",
+"odds": 1.32,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1796760000.0
+}
+]
+},
+{
 "code": "LH29KG",
 "at": 1796672828,
 "when": "Mon 07 Dec 20:47",

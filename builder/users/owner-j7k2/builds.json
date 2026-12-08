@@ -1,5 +1,126 @@
 [
 {
+"when": "Tue 08 Dec 06:07",
+"at": 1796706458,
+"req": {
+"type": "rollover",
+"legs": 7,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a66,180 if it wins"
+],
+"tickets": [
+{
+"code": "GXAJFN",
+"odds": 6.18,
+"legs": [
+{
+"t": "Tue 12:00",
+"game": "FC Barcelona vs Manchester City FC",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%, 33% of 3 meetings; teams' last 10 80% / 80%; Flashscore home/away form 85% (Over 2.5 rollover)",
+"ts": 1796727600.0,
+"eid": "sr:match:74560738",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560738|18|total=2.5|12"
+},
+{
+"t": "Tue 17:00",
+"game": "Al Gharafa SC vs Al Nassr Club",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%; teams' last 10 70% / 70%; Flashscore home/away form 75%, footybets 84% (Over 2.5 rollover)",
+"ts": 1796745600.0,
+"eid": "sr:match:73836136",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73836136|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Southampton U21 vs Valencia CF Mestalla",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 80% / 60%; Flashscore home/away form 55% (Over 2.5 rollover)",
+"ts": 1796756400.0,
+"eid": "sr:match:73734906",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73734906|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Huddersfield vs Newcastle United U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 60% / 60%; Flashscore home/away form 60% (Over 2.5 rollover)",
+"ts": 1796756400.0,
+"eid": "sr:match:77192586",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192586|18|total=2.5|12"
+},
+{
+"t": "Tue 20:00",
+"game": "Oxford United vs Brentford U21",
+"lg": "England - EFL Trophy",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 50% / 80%; Flashscore home/away form 65% (Over 2.5 rollover)",
+"ts": 1796756400.0,
+"eid": "sr:match:77192594",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77192594|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.32: SportyBet's own price gives 71%; teams' last 10 90% / 90%; Flashscore home/away form 80%, footybets 85%, season: 4.0 goals a game (Over 2.5 rollover)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166064",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166064|18|total=2.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.30: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 100% / 60%; Flashscore home/away form 85%, footybets 86%, season: 4.8 goals a game (Over 2.5 rollover)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166060|18|total=2.5|12"
+}
+],
+"chance": 0.1151
+}
+]
+},
+{
 "when": "Tue 08 Dec 00:54",
 "at": 1796687666,
 "req": {
@@ -3690,25 +3811,5 @@
 "chance": 0.6859
 }
 ]
-},
-{
-"when": "Mon 07 Dec 15:26",
-"at": 1796653572,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "gg",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdd549ba8q4"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for GG (both teams score) (Mon 07) out of 58 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
