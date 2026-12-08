@@ -1,5 +1,320 @@
 [
 {
+"when": "Tue 08 Dec 07:36",
+"at": 1796711800,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxebsgf060yj"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"40 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "VYAU1B",
+"odds": 5024.58,
+"legs": [
+{
+"t": "Tue 09:30",
+"game": "Brothers Union vs Abahani Limited Dhaka",
+"lg": "Bangladesh - Federation Cup",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 60% / 50%; Flashscore home/away form 75%",
+"ts": 1796718600.0,
+"eid": "sr:match:111111114467032",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114467032|18|total=2.5|12"
+},
+{
+"t": "Tue 13:00",
+"game": "Adhyaksa Farmel FC vs Persija Jakarta",
+"lg": "Indonesia - Super League",
+"pick": "Over 2.5",
+"odds": 1.49,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.49: SportyBet's own price gives 63%; teams' last 10 40% / 60%; Flashscore home/away form 50%",
+"ts": 1796731200.0,
+"eid": "sr:match:73577202",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73577202|18|total=2.5|12"
+},
+{
+"t": "Tue 13:00",
+"game": "Madura United vs Bali United FC",
+"lg": "Indonesia - Super League",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 60% / 70%; Flashscore home/away form 55%",
+"ts": 1796731200.0,
+"eid": "sr:match:73577204",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73577204|18|total=2.5|12"
+},
+{
+"t": "Tue 15:00",
+"game": "Potenza Calcio vs AC Savoia 1908",
+"lg": "Italy - Coppa Italia Serie C",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 90% / 70%; Flashscore home/away form 75%",
+"ts": 1796738400.0,
+"eid": "sr:match:76174742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76174742|18|total=2.5|12"
+},
+{
+"t": "Tue 15:00",
+"game": "FC Famalicao vs FC Vizela",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 85%",
+"ts": 1796738400.0,
+"eid": "sr:match:72962406",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72962406|18|total=2.5|12"
+},
+{
+"t": "Tue 16:30",
+"game": "Al Shabab vs Al Duhail SC",
+"lg": "International Clubs - Gulf Club Champions League",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 60% / 90%; Flashscore home/away form 80%",
+"ts": 1796743800.0,
+"eid": "sr:match:111111114568702",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114568702|18|total=2.5|12"
+},
+{
+"t": "Tue 16:30",
+"game": "Erbil SC vs Ajman Club",
+"lg": "International Clubs - Gulf Club Champions League",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%; teams' last 10 40% / 50%; Flashscore home/away form 50%",
+"ts": 1796743800.0,
+"eid": "sr:match:111111114568703",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114568703|18|total=2.5|12"
+},
+{
+"t": "Tue 19:15",
+"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
+"lg": "International Clubs - AFC Champions League Elite",
+"pick": "Over 2.5",
+"odds": 1.5,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%, 83% of 6 meetings; teams' last 10 90% / 40%; Flashscore home/away form 60%, footybets 71%",
+"ts": 1796753700.0,
+"eid": "sr:match:73836142",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73836142|18|total=2.5|12"
+},
+{
+"t": "Tue 19:30",
+"game": "SV Zulte Waregem vs Raal La Louviere",
+"lg": "Belgium - Beker van Belgie, Women",
+"pick": "Over 2.5",
+"odds": 1.5,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 70% / 40%; Flashscore home/away form 55%",
+"ts": 1796754600.0,
+"eid": "sr:match:111111114734716",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114734716|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Solihull Moors FC vs Worthing FC",
+"lg": "England - National League",
+"pick": "Over 2.5",
+"odds": 1.51,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%; teams' last 10 60% / 80%; Flashscore home/away form 75%, CompactStats 65% (bookmaker 64%)",
+"ts": 1796759100.0,
+"eid": "sr:match:72740922",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72740922|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Leiston FC vs Halesowen Town FC",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.51,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 90% / 80%; Flashscore home/away form 70%",
+"ts": 1796759100.0,
+"eid": "sr:match:77320682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77320682|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "St Albans City vs Eastbourne Borough",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.51,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.51: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 70%",
+"ts": 1796759100.0,
+"eid": "sr:match:75585196",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75585196|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Spalding United vs Radcliffe FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 70% / 70%; Flashscore home/away form 60%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759582",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759582|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Dagenham and Redbridge FC vs Dorking Wanderers",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 70%",
+"ts": 1796759100.0,
+"eid": "sr:match:72758416",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758416|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Hereford FC vs Buxton FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 75% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 65%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759574",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759574|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Hyde United FC vs Workington AFC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 85%",
+"ts": 1796759100.0,
+"eid": "sr:match:77320688",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77320688|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Malvern Town vs Bath City FC",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 80% / 40%; Flashscore home/away form 60%",
+"ts": 1796759100.0,
+"eid": "sr:match:76125430",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76125430|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Spennymoor Town FC vs Morecambe FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%; teams' last 10 60% / 60%; Flashscore home/away form 55%",
+"ts": 1796759100.0,
+"eid": "sr:match:72759584",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759584|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Aldershot Town FC vs Altrincham FC",
+"lg": "England - National League",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 70%, CompactStats 61% (bookmaker 57%)",
+"ts": 1796759100.0,
+"eid": "sr:match:72740910",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72740910|18|total=2.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Harrogate Town vs Woking FC",
+"lg": "England - National League",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 80% / 90%; Flashscore home/away form 80%, CompactStats 61% (bookmaker 61%)",
+"ts": 1796759100.0,
+"eid": "sr:match:72740914",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72740914|18|total=2.5|12"
+}
+],
+"chance": 0.0001
+}
+]
+},
+{
 "when": "Tue 08 Dec 07:33",
 "at": 1796711582,
 "req": {
@@ -4256,66 +4571,6 @@
 }
 ],
 "chance": 0.537
-}
-]
-},
-{
-"when": "Mon 07 Dec 15:34",
-"at": 1796654047,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h2o05",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxddemea084i"
-},
-"ok": true,
-"kind": "2nd half Over 0.5",
-"note": [
-"Chance all 2 legs win: about 72%."
-],
-"tickets": [
-{
-"code": "RZ2RA0",
-"odds": 1.27,
-"legs": [
-{
-"t": "Mon 17:00",
-"game": "Al Qadsiah vs Al-Shamal",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "2nd half Over 0.5",
-"odds": 1.13,
-"why": "goal in the 2nd half in 100% of Al Qadsiah's last 10 and 90% of Al-Shamal's last 10",
-"ts": 1796659200.0,
-"eid": "sr:match:73836118",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73836118|90|total=0.5|12"
-},
-{
-"t": "Mon 18:00",
-"game": "Bnei Yehuda Tel Aviv FC vs Maccabi Kabilio Jaffa",
-"lg": "Israel - National League",
-"pick": "2nd half Over 0.5",
-"odds": 1.12,
-"why": "goal in the 2nd half in 100% of Bnei Yehuda Tel Aviv FC's last 10 and 100% of Maccabi Kabilio Jaffa's last 10",
-"ts": 1796662800.0,
-"eid": "sr:match:75661194",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75661194|90|total=0.5|12"
-}
-],
-"chance": 0.7167
 }
 ]
 }
