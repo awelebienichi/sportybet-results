@@ -1,5 +1,28 @@
 [
 {
+"when": "Tue 08 Dec 19:01",
+"at": 1796752876,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 2500,
+"stake": 200,
+"win": 500000,
+"rid": "mxf09eml2dm2"
+},
+"ok": false,
+"msg": "Could not reach 2500 odds with 40 legs or fewer from the 6 games that pass the checks for Over 1.5 (Wed 09). Allow more legs or a lower target."
+},
+{
 "when": "Tue 08 Dec 18:58",
 "at": 1796752687,
 "req": {
@@ -4522,25 +4545,5 @@
 "chance": 0.0139
 }
 ]
-},
-{
-"when": "Sat 05 Dec 07:07",
-"at": 1796450820,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25quiet",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxa03vernsqk"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Sat 05) out of 657 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
