@@ -253,7 +253,7 @@
 "when": "Mon 07 Dec 20:47",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 26.91,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
@@ -270,7 +270,10 @@
 "game": "Carrarese Calcio vs SC Pisa",
 "pick": "Draw",
 "odds": 3.2,
-"ts": 1796738400.0
+"ts": 1796738400.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 16:00",
