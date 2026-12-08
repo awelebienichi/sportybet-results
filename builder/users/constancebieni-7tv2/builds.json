@@ -1,6 +1,29 @@
 [
 {
 "when": "Tue 08 Dec 18:55",
+"at": 1796752527,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 10000,
+"stake": 100,
+"win": 1000000,
+"rid": "mxezvxjbpifi"
+},
+"ok": false,
+"msg": "Could not reach 10000 odds with 40 legs or fewer from the 6 games that pass the checks for Over 1.5 (Wed 09). Allow more legs or a lower target."
+},
+{
+"when": "Tue 08 Dec 18:55",
 "at": 1796752506,
 "req": {
 "u": "constancebieni-7tv2",
@@ -4614,15 +4637,5 @@
 "chance": 0.1168
 }
 ]
-},
-{
-"when": "Sat 05 Dec 00:02",
-"at": 1796425329,
-"req": {
-"type": "rollover",
-"rid": "mx9kynglpz6g"
-},
-"ok": false,
-"msg": "No safe rollover ticket today (0.00 odds possible, your minimum 1.8). Your stake waits for tomorrow."
 }
 ]
