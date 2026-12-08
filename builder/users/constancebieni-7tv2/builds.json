@@ -1,5 +1,177 @@
 [
 {
+"when": "Tue 08 Dec 08:00",
+"at": 1796713231,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "corners",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxeclw1lvup0"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"Chance all 10 legs win: about 19%."
+],
+"tickets": [
+{
+"code": "PCC954",
+"odds": 3.19,
+"legs": [
+{
+"t": "Tue 15:00",
+"game": "Carrarese Calcio vs SC Pisa",
+"lg": "Italy - Serie B",
+"pick": "1st half SC Pisa corners Over 0.5",
+"odds": 1.1,
+"why": "Carrarese Calcio 80% and SC Pisa 100% of their last games over 0.5 (averages 1.9 / 3.5)",
+"ts": 1796738400.0,
+"eid": "sr:match:73093206",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "73093206|900303|total=0.5|30"
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Sabah Masazir corners Over 1.5",
+"odds": 1.17,
+"why": "Villarreal 100% and Sabah Masazir 89% of their last games over 1.5 (averages 6.1 / 5.1)",
+"ts": 1796751900.0,
+"eid": "sr:match:74166052",
+"mid": "900301",
+"spec": "total=1.5",
+"oid": "30",
+"k": "74166052|900301|total=1.5|30"
+},
+{
+"t": "Tue 18:45",
+"game": "Viking FK vs Feyenoord",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "1st half Feyenoord corners Under 4.5",
+"odds": 1.12,
+"why": "Viking FK 90% and Feyenoord 90% of their last games under 4.5 (averages 2.7 / 2.6)",
+"ts": 1796751900.0,
+"eid": "sr:match:74166050",
+"mid": "900303",
+"spec": "total=4.5",
+"oid": "31",
+"k": "74166050|900303|total=4.5|31"
+},
+{
+"t": "Tue 20:45",
+"game": "Millwall FC vs Sheffield United",
+"lg": "England - Championship",
+"pick": "1st half Sheffield United corners Under 4.5",
+"odds": 1.11,
+"why": "Millwall FC 80% and Sheffield United 100% of their last games under 4.5 (averages 2.6 / 1.7)",
+"ts": 1796759100.0,
+"eid": "sr:match:72340132",
+"mid": "900303",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72340132|900303|total=4.5|31"
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "1st half RB Leipzig corners Over 0.5",
+"odds": 1.12,
+"why": "Man Utd 100% and RB Leipzig 100% of their last games over 0.5 (averages 2.0 / 2.5)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166064",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "74166064|900303|total=0.5|30"
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "1st half Man City corners Over 0.5",
+"odds": 1.1,
+"why": "Barcelona 90% and Man City 100% of their last games over 0.5 (averages 2.2 / 2.9)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166060",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "74166060|900303|total=0.5|30"
+},
+{
+"t": "Tue 21:00",
+"game": "West Ham vs Middlesbrough FC",
+"lg": "England - Championship",
+"pick": "1st half Middlesbrough FC corners Over 0.5",
+"odds": 1.11,
+"why": "West Ham 90% and Middlesbrough FC 100% of their last games over 0.5 (averages 2.4 / 3.5)",
+"ts": 1796760000.0,
+"eid": "sr:match:72340140",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "72340140|900303|total=0.5|30"
+},
+{
+"t": "Tue 21:00",
+"game": "Napoli vs Club Brugge",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "1st half Club Brugge corners Over 0.5",
+"odds": 1.13,
+"why": "Napoli 90% and Club Brugge 100% of their last games over 0.5 (averages 2.9 / 3.4)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166066",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "74166066|900303|total=0.5|30"
+},
+{
+"t": "Tue 21:00",
+"game": "Birmingham City vs Watford",
+"lg": "England - Championship",
+"pick": "Watford corners Over 1.5",
+"odds": 1.14,
+"why": "Birmingham City 100% and Watford 80% of their last games over 1.5 (averages 4.7 / 4.0); footybets 99%",
+"ts": 1796760000.0,
+"eid": "sr:match:72340128",
+"mid": "900301",
+"spec": "total=1.5",
+"oid": "30",
+"k": "72340128|900301|total=1.5|30"
+},
+{
+"t": "Tue 21:00",
+"game": "AEK Athens vs Galatasaray Istanbul",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "1st half Galatasaray Istanbul corners Over 0.5",
+"odds": 1.13,
+"why": "AEK Athens 100% and Galatasaray Istanbul 80% of their last games over 0.5 (averages 1.9 / 2.5)",
+"ts": 1796760000.0,
+"eid": "sr:match:74166054",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "74166054|900303|total=0.5|30"
+}
+],
+"chance": 0.1927
+}
+]
+},
+{
 "when": "Tue 08 Dec 06:06",
 "at": 1796706386,
 "req": {
@@ -4580,25 +4752,5 @@
 "chance": 0.0102
 }
 ]
-},
-{
-"when": "Thu 03 Dec 20:46",
-"at": 1796327200,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o35all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-03"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mx7ytv8virje"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Thu 03) out of 6 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
