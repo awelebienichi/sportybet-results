@@ -529,7 +529,7 @@
 "when": "Tue 08 Dec 06:06",
 "kind": "daily rollover \u2013 day 1",
 "odds": 6.18,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:00",
@@ -586,7 +586,10 @@
 "game": "Man Utd vs RB Leipzig",
 "pick": "Over 2.5",
 "odds": 1.32,
-"ts": 1796760000.0
+"ts": 1796760000.0,
+"r": "L",
+"sc": "1-1",
+"ht": "1-0"
 },
 {
 "t": "Tue 21:00",
