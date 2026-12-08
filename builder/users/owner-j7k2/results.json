@@ -2,6 +2,233 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "G1Y605",
+"at": 1796726401,
+"when": "Tue 08 Dec 11:40",
+"kind": "rebuild of L47E6S \u2013 tracker's best markets",
+"odds": 113.98,
+"status": "open",
+"legs": [
+{
+"t": "Tue 15:00",
+"game": "Aston Villa vs Paris Saint-Germain FC",
+"pick": "Goal bounds 2-5+",
+"odds": 1.08,
+"ts": 1796738400.0
+},
+{
+"t": "Tue 16:00",
+"game": "Bayern Munich vs Slavia Prague",
+"pick": "Bayern Munich or GG",
+"odds": 1.04,
+"ts": 1796742000.0
+},
+{
+"t": "Tue 16:00",
+"game": "National Bank of Egypt SC vs El Gouna FC",
+"pick": "National Bank of Egypt SC or GG",
+"odds": 1.24,
+"ts": 1796742000.0
+},
+{
+"t": "Tue 16:00",
+"game": "Atletico Madrid W vs CD Tenerife",
+"pick": "1st half double chance Atletico Madrid W or draw",
+"odds": 1.12,
+"ts": 1796742000.0
+},
+{
+"t": "Tue 17:00",
+"game": "Al Gharafa SC vs Al Nassr Club",
+"pick": "Al Nassr Club to win (1UP)",
+"odds": 1.11,
+"ts": 1796745600.0
+},
+{
+"t": "Tue 18:30",
+"game": "Siwelele FC vs Durban City FC",
+"pick": "Goal bounds 2-5+",
+"odds": 1.5,
+"ts": 1796751000.0
+},
+{
+"t": "Tue 18:45",
+"game": "Viking FK vs Feyenoord",
+"pick": "Viking FK or GG",
+"odds": 1.11,
+"ts": 1796751900.0
+},
+{
+"t": "Tue 18:45",
+"game": "Villarreal vs Sabah Masazir",
+"pick": "1st half double chance Villarreal or draw",
+"odds": 1.09,
+"ts": 1796751900.0
+},
+{
+"t": "Tue 19:00",
+"game": "Al Ittihad Alexandria Club vs Al Sharqiya Enppi",
+"pick": "1st half double chance Al Ittihad Alexandria Club or draw",
+"odds": 1.23,
+"ts": 1796752800.0
+},
+{
+"t": "Tue 19:15",
+"game": "Al Ahli Saudi FC vs Shabab Al Ahli Dubai",
+"pick": "Goal bounds 2-5+",
+"odds": 1.14,
+"ts": 1796753700.0
+},
+{
+"t": "Tue 20:00",
+"game": "Accrington Stanley vs Tranmere Rovers FC",
+"pick": "Accrington Stanley or GG",
+"odds": 1.2,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Cambridge United vs Exeter City",
+"pick": "Goal bounds 2-5+",
+"odds": 1.29,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Huddersfield vs Newcastle United U21",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Wigan Athletic vs Doncaster Rovers",
+"pick": "1st half double chance Wigan Athletic or draw",
+"odds": 1.31,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Fleetwood Town U21 vs Wolverhampton Wanderers U21",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:00",
+"game": "Everton U21 vs FC Nordsjaelland",
+"pick": "1st half double chance Everton U21 or draw",
+"odds": 1.34,
+"ts": 1796756400.0
+},
+{
+"t": "Tue 20:30",
+"game": "Bradford City FC vs Nottingham Forest U21",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"ts": 1796758200.0
+},
+{
+"t": "Tue 20:45",
+"game": "Queens Park Rangers vs Wolves",
+"pick": "Goal bounds 2-5+",
+"odds": 1.24,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "West Bromwich Albion vs Cardiff City",
+"pick": "West Bromwich Albion to win (1UP)",
+"odds": 1.29,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Ebbsfleet United FC vs Slough Town",
+"pick": "1st half double chance Ebbsfleet United FC or draw",
+"odds": 1.09,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Larne FC vs Dungannon Swifts",
+"pick": "Larne FC or GG",
+"odds": 1.1,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Kidderminster Harriers FC vs Carlisle United",
+"pick": "Goal bounds 2-5+",
+"odds": 1.22,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 20:45",
+"game": "Wrexham AFC vs Charlton Athletic",
+"pick": "Wrexham AFC or GG",
+"odds": 1.19,
+"ts": 1796759100.0
+},
+{
+"t": "Tue 21:00",
+"game": "AEK Athens vs Galatasaray Istanbul",
+"pick": "AEK Athens or GG",
+"odds": 1.21,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Aston Villa vs PSG",
+"pick": "Goal bounds 2-5+",
+"odds": 1.13,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Barcelona vs Man City",
+"pick": "Barcelona or GG",
+"odds": 1.1,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Bayern Munich vs Slavia Prague",
+"pick": "1st half double chance Bayern Munich or draw",
+"odds": 1.1,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Man Utd vs RB Leipzig",
+"pick": "Goal bounds 2-5+",
+"odds": 1.08,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Napoli vs Club Brugge",
+"pick": "Napoli or GG",
+"odds": 1.08,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "Roma vs Sporting",
+"pick": "Goal bounds 2-5+",
+"odds": 1.11,
+"ts": 1796760000.0
+},
+{
+"t": "Tue 21:00",
+"game": "West Ham vs Middlesbrough FC",
+"pick": "West Ham or GG",
+"odds": 1.2,
+"ts": 1796760000.0
+}
+]
+},
+{
 "code": "KRCPBL",
 "at": 1796726276,
 "when": "Tue 08 Dec 11:37",
