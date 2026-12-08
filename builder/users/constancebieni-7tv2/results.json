@@ -222,7 +222,7 @@
 "when": "Tue 08 Dec 17:36",
 "kind": "Over 1.5",
 "odds": 3.0,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 18:00",
@@ -279,7 +279,10 @@
 "game": "South Shields vs Scarborough Athletic",
 "pick": "Over 1.5",
 "odds": 1.13,
-"ts": 1796759100.0
+"ts": 1796759100.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Tue 21:00",
