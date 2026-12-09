@@ -1,5 +1,66 @@
 [
 {
+"when": "Wed 09 Dec 11:04",
+"at": 1796810670,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 4,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxfyo1r9xypu"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Only 2 games passed the checks (Wed 09, 142 games on SportyBet), so this ticket has 2 legs instead of 4. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 1%."
+],
+"tickets": [
+{
+"code": "M07BSJ",
+"odds": 67.23,
+"legs": [
+{
+"t": "Wed 12:30",
+"game": "Kuching City FC vs Borneo Samarinda",
+"lg": "International Clubs - ASEAN Club Championship",
+"pick": "Correct score 0:0",
+"odds": 10.44,
+"why": "market expects few goals (Over 2.5 49%); 0-0 in 8% of 2306 similar matches (fair price 12.07, SportyBet 10.44); few-goals check: Flashscore home/away form 50%",
+"ts": 1796815800.0,
+"eid": "sr:match:72597058",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "72597058|45||274"
+},
+{
+"t": "Wed 18:00",
+"game": "URA FC vs Bul FC",
+"lg": "Uganda - Premier League",
+"pick": "Correct score 0:0",
+"odds": 6.44,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.44); few-goals check: Flashscore home/away form 80%",
+"ts": 1796835600.0,
+"eid": "sr:match:73961800",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "73961800|45||274"
+}
+],
+"chance": 0.0135
+}
+]
+},
+{
 "when": "Wed 09 Dec 11:01",
 "at": 1796810483,
 "req": {
@@ -11186,28 +11247,5 @@
 "chance": 0.5267
 }
 ]
-},
-{
-"when": "Tue 08 Dec 00:32",
-"at": 1796686363,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"h1u25"
-],
-"rid": "mxdwnvzk6ios"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 08) out of 160 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
