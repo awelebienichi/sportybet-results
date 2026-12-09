@@ -2,6 +2,51 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "P68LXX",
+"at": 1796792684,
+"when": "Wed 09 Dec 06:04",
+"kind": "daily rollover \u2013 day 1",
+"odds": 5.85,
+"status": "open",
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "Slovan Bratislava vs FC Shakhtar Donetsk",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796817600.0
+},
+{
+"t": "Wed 15:00",
+"game": "Gornik Zabrze vs Avia Swidnik",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796824800.0
+},
+{
+"t": "Wed 16:00",
+"game": "Liverpool vs FC Porto",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796828400.0
+},
+{
+"t": "Wed 20:00",
+"game": "FC Felgueiras 1932 U23 vs FC Penafiel",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 21:00",
+"game": "Lens vs Bodoe/Glimt",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796846400.0
+}
+]
+},
+{
 "code": "QGX9LE",
 "at": 1796764227,
 "when": "Tue 08 Dec 22:10",

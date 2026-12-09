@@ -1,5 +1,98 @@
 [
 {
+"when": "Wed 09 Dec 06:04",
+"at": 1796792684,
+"req": {
+"type": "rollover",
+"legs": 5,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a65,850 if it wins"
+],
+"tickets": [
+{
+"code": "P68LXX",
+"odds": 5.85,
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "Slovan Bratislava vs FC Shakhtar Donetsk",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 70% / 60%; Flashscore home/away form 56% (Over 2.5 rollover)",
+"ts": 1796817600.0,
+"eid": "sr:match:74560742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560742|18|total=2.5|12"
+},
+{
+"t": "Wed 15:00",
+"game": "Gornik Zabrze vs Avia Swidnik",
+"lg": "Poland - Puchar Polski",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 40% / 50%; Flashscore home/away form 50% (Over 2.5 rollover)",
+"ts": 1796824800.0,
+"eid": "sr:match:77457324",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77457324|18|total=2.5|12"
+},
+{
+"t": "Wed 16:00",
+"game": "Liverpool vs FC Porto",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%, 67% of 3 meetings; teams' last 10 80% / 70%; Flashscore home/away form 60%, season: 4.3 goals a game (Over 2.5 rollover)",
+"ts": 1796828400.0,
+"eid": "sr:match:74560752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560752|18|total=2.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "FC Felgueiras 1932 U23 vs FC Penafiel",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 50%; Flashscore home/away form 67% (Over 2.5 rollover)",
+"ts": 1796842800.0,
+"eid": "sr:match:72962422",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72962422|18|total=2.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Lens vs Bodoe/Glimt",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 65%, footybets 77%, season: 3.8 goals a game (Over 2.5 rollover)",
+"ts": 1796846400.0,
+"eid": "sr:match:74166082",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166082|18|total=2.5|12"
+}
+],
+"chance": 0.1339
+}
+]
+},
+{
 "when": "Tue 08 Dec 22:10",
 "at": 1796764227,
 "req": {
@@ -4430,25 +4523,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sat 05, 22:00\u201306:00) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sat 05 Dec 22:04",
-"at": 1796504675,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "drawlow",
-"legs": 8,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "22:00",
-"to": "06:00",
-"rid": "mxawe92dwflm"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for draw & low-scoring teams (season data) (Sat 05, 22:00\u201306:00) out of 7 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
