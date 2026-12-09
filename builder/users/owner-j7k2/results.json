@@ -676,7 +676,7 @@
 "when": "Wed 09 Dec 14:48",
 "kind": "Over 1.5",
 "odds": 1.26,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Wed 17:00",
@@ -703,7 +703,10 @@
 "game": "Huddersfield Town (R) vs Birmingham City U21",
 "pick": "Over 1.5",
 "odds": 1.15,
-"ts": 1796842800.0
+"ts": 1796842800.0,
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 }
 ]
 },
