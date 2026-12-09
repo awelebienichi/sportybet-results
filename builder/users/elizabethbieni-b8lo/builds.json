@@ -1,6 +1,184 @@
 [
 {
 "when": "Wed 09 Dec 10:47",
+"at": 1796809679,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "markets",
+"markets": [
+"o15",
+"up",
+"m5x"
+],
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "relaxed",
+"from": "12:00",
+"to": "21:00",
+"rid": "mxfy0xtl369t"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 10 legs win: about 17%."
+],
+"tickets": [
+{
+"code": "KAPSX1",
+"odds": 3.71,
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "FK Crvena Zvezda vs FC RB Salzburg",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "stats rate 80% from both teams' last 10; Flashscore home/away form 90%",
+"ts": 1796817600.0,
+"eid": "sr:match:76573548",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573548|18|total=1.5|12"
+},
+{
+"t": "Wed 14:00",
+"game": "Esperance Sportive de Tunis vs ES Hammam Sousse",
+"lg": "Tunisia - Ligue 1",
+"pick": "Esperance Sportive de Tunis to win (1UP)",
+"odds": 1.11,
+"why": "stats rate 75% from both teams' last 10 and 6 meetings; Flashscore home/away form 55%, Vitibet 78%, season: won 62%, rival lost 78%",
+"ts": 1796821200.0,
+"eid": "sr:match:77107218",
+"mid": "60200",
+"spec": "",
+"oid": "1",
+"k": "77107218|60200||1"
+},
+{
+"t": "Wed 14:00",
+"game": "Arsenal FC vs Real Madrid",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Real Madrid to win (1UP)",
+"odds": 1.24,
+"why": "stats rate 80% from both teams' last 10; Flashscore home/away form 65%",
+"ts": 1796821200.0,
+"eid": "sr:match:75828308",
+"mid": "60200",
+"spec": "",
+"oid": "3",
+"k": "75828308|60200||3"
+},
+{
+"t": "Wed 15:00",
+"game": "ACF Fiorentina vs Dinamo Tbilisi",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 95%",
+"ts": 1796824800.0,
+"eid": "sr:match:76573550",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573550|18|total=1.5|12"
+},
+{
+"t": "Wed 16:00",
+"game": "Rio Ave vs Maritimo Madeira",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Rio Ave to win (1UP)",
+"odds": 1.21,
+"why": "stats rate 85% from both teams' last 10 and 8 meetings; Flashscore home/away form 50%",
+"ts": 1796828400.0,
+"eid": "sr:match:72962416",
+"mid": "60200",
+"spec": "",
+"oid": "1",
+"k": "72962416|60200||1"
+},
+{
+"t": "Wed 16:30",
+"game": "PAOK Thessaloniki vs TSG Hoffenheim",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 85%",
+"ts": 1796830200.0,
+"eid": "sr:match:76573554",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573554|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 85%",
+"ts": 1796842800.0,
+"eid": "sr:match:73734908",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73734908|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "Huddersfield Town (R) vs Birmingham City U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 100%, season: 3.6 goals a game",
+"ts": 1796842800.0,
+"eid": "sr:match:73684708",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73684708|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "LASK Linz vs Fenerbahce Istanbul",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 90%, footybets 92%, season: 3.8 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166076",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166076|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "stats rate 84% from both teams' last 10 and 7 meetings; CompactStats 86% (bookmaker 86%)",
+"ts": 1796846400.0,
+"eid": "sr:match:74166080",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166080|18|total=1.5|12"
+}
+],
+"chance": 0.1656
+}
+]
+},
+{
+"when": "Wed 09 Dec 10:47",
 "at": 1796809647,
 "req": {
 "u": "elizabethbieni-b8lo",
