@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-09",
+"day": 1,
+"code": "P68LXX",
+"stake": 1000.0,
+"odds": 5.85,
+"result": "won",
+"returned": 5850
+},
+{
 "date": "2026-12-08",
 "day": 1,
 "code": "GXAJFN",
@@ -201,17 +210,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 1000.0,
+"stake": 5850,
 "odds": 6.0,
 "hour": 6,
-"day": 1,
+"day": 2,
 "current": {
 "date": "2026-12-09",
 "code": "P68LXX",
 "odds": 5.85,
 "stake": 1000.0,
 "n": 5,
-"result": null
+"result": "won"
 },
 "started": "2026-12-02",
 "short": "lower",
