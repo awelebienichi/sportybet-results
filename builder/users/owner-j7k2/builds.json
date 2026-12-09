@@ -1,5 +1,110 @@
 [
 {
+"when": "Wed 09 Dec 14:46",
+"at": 1796823977,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxg6lcxco416"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 5 games passed the checks (Wed 09, 73 games on SportyBet), so this ticket has 5 legs instead of 6. Tick more days or use 'Relaxed' for more.",
+"5 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "M5QMWX",
+"odds": 345.79,
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "SS Arezzo vs Cesena FC",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 44%), draw price 3.2; Flashscore home/away form 35%",
+"ts": 1796842800.0,
+"eid": "sr:match:73093200",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093200|1||2"
+},
+{
+"t": "Wed 20:45",
+"game": "Preston North End vs Portsmouth FC",
+"lg": "England - Championship",
+"pick": "Draw",
+"odds": 3.27,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 44%), draw price 3.27; Flashscore home/away form 30%",
+"ts": 1796845500.0,
+"eid": "sr:match:72340148",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72340148|1||2"
+},
+{
+"t": "Wed 20:45",
+"game": "Derby County vs Bristol City",
+"lg": "England - Championship",
+"pick": "Draw",
+"odds": 3.28,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 42%), draw price 3.28; Flashscore home/away form 30%",
+"ts": 1796845500.0,
+"eid": "sr:match:72340144",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72340144|1||2"
+},
+{
+"t": "Wed 21:00",
+"game": "Rs Berkane vs AS Far Rabat",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 40%), draw price 3.1; Flashscore home/away form 50%",
+"ts": 1796846400.0,
+"eid": "sr:match:77615754",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77615754|1||2"
+},
+{
+"t": "Wed 21:00",
+"game": "FC Andorra vs Mallorca",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.25; Flashscore home/away form 25%",
+"ts": 1796846400.0,
+"eid": "sr:match:76775200",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76775200|1||2"
+}
+],
+"chance": 0.0023
+}
+]
+},
+{
 "when": "Wed 09 Dec 14:17",
 "at": 1796822245,
 "req": {
@@ -10925,71 +11030,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 08) out of 135 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Tue 08 Dec 00:48",
-"at": 1796687315,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"u35"
-],
-"rid": "mxdx86t9qy4d"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 2 games passed the checks (Tue 08, 137 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"23 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 2 legs win: about 68%."
-],
-"tickets": [
-{
-"code": "TRNKYK",
-"odds": 1.33,
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Stade Gabesien vs Olympique Du Kef",
-"lg": "Tunisia - Ligue 2",
-"pick": "Under 3.5",
-"odds": 1.16,
-"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 90%, season: 1.9 goals a game",
-"ts": 1796734800.0,
-"eid": "sr:match:77356176",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77356176|18|total=3.5|13"
-},
-{
-"t": "Tue 16:00",
-"game": "Talaea El Gaish vs Wadi Degla SC",
-"lg": "Egypt - Premier League",
-"pick": "Under 3.5",
-"odds": 1.15,
-"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.1 goals a game",
-"ts": 1796742000.0,
-"eid": "sr:match:73463738",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73463738|18|total=3.5|13"
-}
-],
-"chance": 0.6799
-}
-]
 }
 ]
