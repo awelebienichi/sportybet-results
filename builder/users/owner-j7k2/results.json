@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "SEDKFU",
+"at": 1796824113,
+"when": "Wed 09 Dec 14:48",
+"kind": "Over 1.5",
+"odds": 1.26,
+"status": "open",
+"legs": [
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"pick": "Over 1.5",
+"odds": 1.02,
+"ts": 1796832000.0
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"pick": "Over 1.5",
+"odds": 1.07,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:00",
+"game": "Huddersfield Town (R) vs Birmingham City U21",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1796842800.0
+}
+]
+},
+{
 "code": "M5QMWX",
 "at": 1796823977,
 "when": "Wed 09 Dec 14:46",
