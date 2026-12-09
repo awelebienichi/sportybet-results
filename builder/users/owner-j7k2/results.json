@@ -2,6 +2,68 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VR6ML9",
+"at": 1796824205,
+"when": "Wed 09 Dec 14:50",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.44,
+"status": "open",
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "SS Arezzo vs Cesena FC",
+"pick": "1st half SS Arezzo corners Under 4.5",
+"odds": 1.13,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:45",
+"game": "Preston North End vs Portsmouth FC",
+"pick": "1st half Preston North End corners Under 4.5",
+"odds": 1.11,
+"ts": 1796845500.0
+},
+{
+"t": "Wed 21:00",
+"game": "Stuttgart vs Lille",
+"pick": "1st half Lille corners Over 0.5",
+"odds": 1.15,
+"ts": 1796846400.0
+}
+]
+},
+{
+"code": "MG4AR0",
+"at": 1796824164,
+"when": "Wed 09 Dec 14:49",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 1.71,
+"status": "open",
+"legs": [
+{
+"t": "Wed 16:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1796828400.0
+},
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"pick": "Over 2.5",
+"odds": 1.12,
+"ts": 1796832000.0
+},
+{
+"t": "Wed 19:00",
+"game": "HB KOEGE W vs FC Copenhagen",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1796839200.0
+}
+]
+},
+{
 "code": "SEDKFU",
 "at": 1796824113,
 "when": "Wed 09 Dec 14:48",
