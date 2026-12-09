@@ -2,6 +2,58 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "R0NSVU",
+"at": 1796822245,
+"when": "Wed 09 Dec 14:17",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 666.78,
+"status": "open",
+"legs": [
+{
+"t": "Wed 15:00",
+"game": "Tafic FC vs Bdf Xi",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1796824800.0
+},
+{
+"t": "Wed 18:00",
+"game": "URA FC vs Bul FC",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 18:00",
+"game": "Deportivo Mixco vs CSD Municipal",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 18:00",
+"game": "Township Rollers vs Sua Flamingoes",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 19:00",
+"game": "Zamalek SC vs Al-Masry",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1796839200.0
+},
+{
+"t": "Wed 20:00",
+"game": "Empoli vs FC Sudtirol Bolzano",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1796842800.0
+}
+]
+},
+{
 "code": "GLXDDR",
 "at": 1796810836,
 "when": "Wed 09 Dec 11:07",
@@ -172,7 +224,7 @@
 "odds": 10.44,
 "ts": 1796815800.0,
 "r": "L",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
