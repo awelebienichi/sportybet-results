@@ -59,14 +59,17 @@
 "when": "Wed 09 Dec 11:07",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 351.37,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:30",
 "game": "Hougang United FC II vs Young Lions Reserve",
 "pick": "Over 2.5",
 "odds": 1.29,
-"ts": 1796815800.0
+"ts": 1796815800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 13:00",
@@ -75,8 +78,8 @@
 "odds": 1.36,
 "ts": 1796817600.0,
 "r": "W",
-"sc": "2-1",
-"ht": ""
+"sc": "3-1",
+"ht": "2-1"
 },
 {
 "t": "Wed 13:00",
