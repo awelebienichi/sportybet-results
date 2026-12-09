@@ -534,7 +534,7 @@
 "when": "Wed 09 Dec 10:50",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 2970.46,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:30",
@@ -551,7 +551,10 @@
 "game": "AL Tadamon Sour vs Al Hikma",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1796818500.0
+"ts": 1796818500.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 13:30",
