@@ -1,5 +1,29 @@
 [
 {
+"when": "Wed 09 Dec 11:21",
+"at": 1796811680,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"target": 300,
+"stake": 100,
+"win": 30000,
+"rid": "mxfz097uco1g"
+},
+"ok": false,
+"msg": "Could not reach 300 odds with 40 legs or fewer from the 13 games that pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 09). Allow more legs or a lower target."
+},
+{
 "when": "Wed 09 Dec 11:07",
 "at": 1796810836,
 "req": {
@@ -11207,284 +11231,6 @@
 }
 ],
 "chance": 0.0246
-}
-]
-},
-{
-"when": "Tue 08 Dec 00:41",
-"at": 1796686884,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"JB13W9",
-"MCEXJ2",
-"YRSCJQ",
-"G99PE3",
-"JCVHVP",
-"JCVHVP",
-"X1MW9H",
-"X1MW9H",
-"X1MW9H",
-"J1V2EM",
-"QV5049",
-"RGK5SP",
-"WHWJHL"
-],
-"rid": "mxdwx9sg095b"
-},
-"ok": true,
-"kind": "combined JB13W9 + MCEXJ2 + YRSCJQ + G99PE3 + JCVHVP + X1MW9H + J1V2EM + QV5049 + RGK5SP + WHWJHL",
-"note": [
-"13 game(s) were on more than one code with different picks; the first pick was kept (one game can only be once on a slip).",
-"Chance all 17 legs win: about 5% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "T62U53",
-"odds": 9.36,
-"legs": [
-{
-"t": "Tue 12:00",
-"game": "Villarreal CF vs Sabah Masazir",
-"lg": "International Youth - UEFA Youth League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.05,
-"why": "from MCEXJ2",
-"ts": 1796727600.0,
-"eid": "sr:match:74560724",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74560724|18|total=2.5|12"
-},
-{
-"t": "Tue 12:00",
-"game": "Levante UD vs UD Granadilla Tenerife Sur B",
-"lg": "Spain - Primera Federacion, Women",
-"pick": "Double Chance \u2013 Home or Away",
-"odds": 1.1,
-"why": "from J1V2EM",
-"ts": 1796727600.0,
-"eid": "sr:match:77047486",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "77047486|10||10"
-},
-{
-"t": "Tue 12:00",
-"game": "FC Barcelona vs Manchester City FC",
-"lg": "International Youth - UEFA Youth League",
-"pick": "Home Team or GG \u2013 Yes",
-"odds": 1.09,
-"why": "from QV5049",
-"ts": 1796727600.0,
-"eid": "sr:match:74560738",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "74560738|860||74"
-},
-{
-"t": "Tue 13:20",
-"game": "Al-Jabalain vs AL Jandal",
-"lg": "Saudi Arabia - Division 1",
-"pick": "Double Chance \u2013 Home or Draw",
-"odds": 1.08,
-"why": "from J1V2EM",
-"ts": 1796732400.0,
-"eid": "sr:match:73206624",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73206624|10||9"
-},
-{
-"t": "Tue 15:00",
-"game": "Manchester United FC vs RB Leipzig",
-"lg": "International Youth - UEFA Youth League",
-"pick": "1st Half - Over/Under \u2013 Over 0.5",
-"odds": 1.14,
-"why": "from G99PE3",
-"ts": 1796738400.0,
-"eid": "sr:match:74560730",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "74560730|68|total=0.5|12"
-},
-{
-"t": "Tue 16:00",
-"game": "Bayern Munich vs Slavia Prague",
-"lg": "International Youth - UEFA Youth League",
-"pick": "1st Half - Over/Under \u2013 Over 0.5",
-"odds": 1.14,
-"why": "from G99PE3",
-"ts": 1796742000.0,
-"eid": "sr:match:74560736",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "74560736|68|total=0.5|12"
-},
-{
-"t": "Tue 16:00",
-"game": "Atletico Madrid W vs CD Tenerife",
-"lg": "Spain - Primera Division Women",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.12,
-"why": "from WHWJHL",
-"ts": 1796742000.0,
-"eid": "sr:match:72523578",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72523578|63||9"
-},
-{
-"t": "Tue 16:30",
-"game": "Altamura Societa' Sportiva SRL vs Calcio Desenzano",
-"lg": "Italy - Coppa Italia Serie C",
-"pick": "1st Half - Double Chance \u2013 Home or Draw",
-"odds": 1.21,
-"why": "from WHWJHL",
-"ts": 1796743800.0,
-"eid": "sr:match:76174746",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "76174746|63||9"
-},
-{
-"t": "Tue 17:00",
-"game": "Al Gharafa SC vs Al Nassr Club",
-"lg": "International Clubs - AFC Champions League Elite",
-"pick": "1X2 \u2013 Away",
-"odds": 1.28,
-"why": "from X1MW9H",
-"ts": 1796745600.0,
-"eid": "sr:match:73836136",
-"mid": "1",
-"spec": "",
-"oid": "3",
-"k": "73836136|1||3"
-},
-{
-"t": "Tue 18:45",
-"game": "Villarreal vs Sabah Masazir",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.22,
-"why": "from MCEXJ2",
-"ts": 1796751900.0,
-"eid": "sr:match:74166052",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166052|18|total=2.5|12"
-},
-{
-"t": "Tue 19:00",
-"game": "Real Madrid W vs Madrid CFF",
-"lg": "Spain - Primera Division Women",
-"pick": "1X2 \u2013 Home",
-"odds": 1.16,
-"why": "from X1MW9H",
-"ts": 1796752800.0,
-"eid": "sr:match:72523588",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72523588|1||1"
-},
-{
-"t": "Tue 20:00",
-"game": "Milton Keynes Dons vs Chelsea U21",
-"lg": "England - EFL Trophy",
-"pick": "Over/Under \u2013 Over 1.5",
-"odds": 1.1,
-"why": "from JB13W9",
-"ts": 1796756400.0,
-"eid": "sr:match:77192590",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "77192590|18|total=1.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Scarborough Athletic",
-"lg": "England Amateur - National League North",
-"pick": "1st Half - Over/Under \u2013 Over 0.5",
-"odds": 1.23,
-"why": "from G99PE3",
-"ts": 1796759100.0,
-"eid": "sr:match:72759578",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72759578|68|total=0.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "Man Utd vs RB Leipzig",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over/Under \u2013 Over 1.5",
-"odds": 1.09,
-"why": "from JB13W9",
-"ts": 1796760000.0,
-"eid": "sr:match:74166064",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74166064|18|total=1.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "Barcelona vs Man City",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over/Under \u2013 Over 1.5",
-"odds": 1.08,
-"why": "from JB13W9",
-"ts": 1796760000.0,
-"eid": "sr:match:74166060",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "74166060|18|total=1.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "Bayern Munich vs Slavia Prague",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.22,
-"why": "from MCEXJ2",
-"ts": 1796760000.0,
-"eid": "sr:match:74166062",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166062|18|total=2.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "West Ham vs Middlesbrough FC",
-"lg": "England - Championship",
-"pick": "1st Half Away Team Corners \u2013 Over 0.5",
-"odds": 1.11,
-"why": "from YRSCJQ",
-"ts": 1796760000.0,
-"eid": "sr:match:72340140",
-"mid": "900303",
-"spec": "total=0.5",
-"oid": "30",
-"k": "72340140|900303|total=0.5|30"
-}
-],
-"chance": 0.0466
 }
 ]
 }
