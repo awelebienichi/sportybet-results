@@ -2,6 +2,121 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "M21UN7",
+"at": 1796828003,
+"when": "Wed 09 Dec 15:53",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 162.59,
+"status": "open",
+"legs": [
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"pick": "Over 2.5",
+"odds": 1.11,
+"ts": 1796832000.0
+},
+{
+"t": "Wed 17:00",
+"game": "SL Benfica vs GNK Dinamo Zagreb",
+"pick": "Over 2.5",
+"odds": 1.49,
+"ts": 1796832000.0
+},
+{
+"t": "Wed 17:00",
+"game": "AL-Khaldiya SC vs Kuwait SC",
+"pick": "Over 2.5",
+"odds": 1.53,
+"ts": 1796832000.0
+},
+{
+"t": "Wed 18:00",
+"game": "Stabaek IF vs HJK Helsinki",
+"pick": "Over 2.5",
+"odds": 1.33,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 18:00",
+"game": "AEL Limassol vs Enosis Neon Paralimni FC",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796835600.0
+},
+{
+"t": "Wed 18:45",
+"game": "Betis vs Como 1907",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796838300.0
+},
+{
+"t": "Wed 19:00",
+"game": "HB KOEGE W vs FC Copenhagen",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1796839200.0
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:00",
+"game": "Huddersfield Town (R) vs Birmingham City U21",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:00",
+"game": "Atert Bissen vs FC Differdange 03",
+"pick": "Over 2.5",
+"odds": 1.54,
+"ts": 1796842800.0
+},
+{
+"t": "Wed 20:45",
+"game": "Scunthorpe United vs AFC Fylde",
+"pick": "Over 2.5",
+"odds": 1.32,
+"ts": 1796845500.0
+},
+{
+"t": "Wed 21:00",
+"game": "Lens vs Bodoe/Glimt",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1796846400.0
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"pick": "Over 2.5",
+"odds": 1.46,
+"ts": 1796846400.0
+},
+{
+"t": "Wed 21:00",
+"game": "Borussia Dortmund vs Inter",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796846400.0
+},
+{
+"t": "Wed 21:00",
+"game": "Liverpool vs Porto",
+"pick": "Over 2.5",
+"odds": 1.5,
+"ts": 1796846400.0
+}
+]
+},
+{
 "code": "MDP3VA",
 "at": 1796826944,
 "when": "Wed 09 Dec 15:35",
@@ -489,7 +604,7 @@
 "odds": 1.3,
 "ts": 1796821200.0,
 "r": "W",
-"sc": "1-2",
+"sc": "2-2",
 "ht": "0-1"
 },
 {
