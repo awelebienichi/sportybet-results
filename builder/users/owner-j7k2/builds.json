@@ -1,5 +1,136 @@
 [
 {
+"when": "Wed 09 Dec 10:44",
+"at": 1796809484,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxfxsjjjzh9v"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "RPAHA7",
+"odds": 1604.75,
+"legs": [
+{
+"t": "Wed 13:30",
+"game": "El Alameen vs Gomhoryet Shebin",
+"lg": "Egypt - Egypt Second Division B",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 38%), draw price 2.8",
+"ts": 1796819400.0,
+"eid": "sr:match:111111114735053",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114735053|1||2"
+},
+{
+"t": "Wed 14:00",
+"game": "Sunrise FC vs Musanze FC",
+"lg": "Rwanda - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 30%",
+"ts": 1796821200.0,
+"eid": "sr:match:73806186",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73806186|1||2"
+},
+{
+"t": "Wed 14:00",
+"game": "Bugesera FC vs Mukura VS",
+"lg": "Rwanda - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 39%), draw price 2.85; Flashscore home/away form 20%",
+"ts": 1796821200.0,
+"eid": "sr:match:73806178",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73806178|1||2"
+},
+{
+"t": "Wed 14:45",
+"game": "Gol Gohar Sirjan FC vs Al-Muharraq SC",
+"lg": "International Clubs - AFC Champions League Two",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 38%), draw price 3.0; Flashscore home/away form 30%",
+"ts": 1796823900.0,
+"eid": "sr:match:73835202",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73835202|1||2"
+},
+{
+"t": "Wed 15:00",
+"game": "Tafic FC vs Bdf Xi",
+"lg": "Botswana - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 25%",
+"ts": 1796824800.0,
+"eid": "sr:match:73959882",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73959882|1||2"
+},
+{
+"t": "Wed 18:00",
+"game": "URA FC vs Bul FC",
+"lg": "Uganda - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 40%",
+"ts": 1796835600.0,
+"eid": "sr:match:73961800",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73961800|1||2"
+},
+{
+"t": "Wed 18:00",
+"game": "Deportivo Mixco vs CSD Municipal",
+"lg": "Guatemala - Liga Nacional",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 45%), draw price 3.0; Flashscore home/away form 25%",
+"ts": 1796835600.0,
+"eid": "sr:match:77600360",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77600360|1||2"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Wed 09 Dec 06:05",
 "at": 1796792726,
 "req": {
@@ -10926,83 +11057,6 @@
 }
 ],
 "chance": 0.6732
-}
-]
-},
-{
-"when": "Tue 08 Dec 00:27",
-"at": 1796686065,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"dc"
-],
-"rid": "mxdwhfzbsuqq"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Chance all 3 legs win: about 67%."
-],
-"tickets": [
-{
-"code": "J1V2EM",
-"odds": 1.28,
-"legs": [
-{
-"t": "Tue 12:00",
-"game": "Levante UD vs UD Granadilla Tenerife Sur B",
-"lg": "Spain - Primera Federacion, Women",
-"pick": "Double chance Levante UD or UD Granadilla Tenerife Sur B",
-"odds": 1.1,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796727600.0,
-"eid": "sr:match:77047486",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "77047486|10||10"
-},
-{
-"t": "Tue 13:20",
-"game": "Al-Jabalain vs AL Jandal",
-"lg": "Saudi Arabia - Division 1",
-"pick": "Double chance Al-Jabalain or draw",
-"odds": 1.08,
-"why": "stats rate 94% from both teams' last 10 and 6 meetings; Flashscore home/away form 80%",
-"ts": 1796732400.0,
-"eid": "sr:match:73206624",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73206624|10||9"
-},
-{
-"t": "Tue 18:45",
-"game": "Villarreal vs Sabah Masazir",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Double chance Villarreal or Sabah Masazir",
-"odds": 1.08,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1796751900.0,
-"eid": "sr:match:74166052",
-"mid": "10",
-"spec": "",
-"oid": "10",
-"k": "74166052|10||10"
-}
-],
-"chance": 0.6733
 }
 ]
 }
