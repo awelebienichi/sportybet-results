@@ -1,5 +1,177 @@
 [
 {
+"when": "Wed 09 Dec 10:47",
+"at": 1796809647,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "row3team",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "relaxed",
+"from": "12:00",
+"to": "21:00",
+"rid": "mxfy04706wgc"
+},
+"ok": true,
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"note": [
+"Chance all 10 legs win: about 32%."
+],
+"tickets": [
+{
+"code": "NDJ4QM",
+"odds": 1.93,
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "Bhayangkara Presisi Indonesia FC vs Garuda Yaksa",
+"lg": "Indonesia - Super League",
+"pick": "Garuda Yaksa 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "Garuda Yaksa didn't score 3 in a row in 90% of its last games; Bhayangkara Presisi Indonesia FC didn't concede 3 in a row in 90% of theirs; few-goals check: Flashscore home/away form 65%",
+"ts": 1796817600.0,
+"eid": "sr:match:73577208",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "73577208|60022||76"
+},
+{
+"t": "Wed 17:00",
+"game": "Al Wahda FC (UAE) vs PFC Nasaf",
+"lg": "International Clubs - AFC Champions League Two",
+"pick": "Al Wahda FC (UAE) 3+ goals in a row \u2013 No",
+"odds": 1.1,
+"why": "Al Wahda FC (UAE) didn't score 3 in a row in 90% of its last games; PFC Nasaf didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 70%, season: 2.7 goals a game",
+"ts": 1796832000.0,
+"eid": "sr:match:73835174",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73835174|60021||76"
+},
+{
+"t": "Wed 17:00",
+"game": "Al Nahda vs AL Faisaly (Jor)",
+"lg": "International Clubs - AFC Champions League Two",
+"pick": "Al Nahda 3+ goals in a row \u2013 No",
+"odds": 1.11,
+"why": "Al Nahda didn't score 3 in a row in 90% of its last games; AL Faisaly (Jor) didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 50%, season: 2.7 goals a game",
+"ts": 1796832000.0,
+"eid": "sr:match:73835228",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73835228|60021||76"
+},
+{
+"t": "Wed 17:30",
+"game": "Hapoel Azor FC vs Hapoel Marmorek FC",
+"lg": "Israel - Liga Alef",
+"pick": "Hapoel Marmorek FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "Hapoel Marmorek FC didn't score 3 in a row in 100% of its last games; Hapoel Azor FC didn't concede 3 in a row in 100% of theirs; meetings 0 of 5 with 4+ goals; few-goals check: Flashscore home/away form 75%",
+"ts": 1796833800.0,
+"eid": "sr:match:111111114287356",
+"mid": "60022",
+"spec": "",
+"oid": "76",
+"k": "111111114287356|60022||76"
+},
+{
+"t": "Wed 18:00",
+"game": "URA FC vs Bul FC",
+"lg": "Uganda - Premier League",
+"pick": "URA FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "URA FC didn't score 3 in a row in 90% of its last games; Bul FC didn't concede 3 in a row in 100% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 80%, season: 2.6 goals a game",
+"ts": 1796835600.0,
+"eid": "sr:match:73961800",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73961800|60021||76"
+},
+{
+"t": "Wed 19:00",
+"game": "Zamalek SC vs Al-Masry",
+"lg": "Egypt - Premier League",
+"pick": "Zamalek SC 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"why": "Zamalek SC didn't score 3 in a row in 100% of its last games; Al-Masry didn't concede 3 in a row in 100% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.1 goals a game",
+"ts": 1796839200.0,
+"eid": "sr:match:73463748",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73463748|60021||76"
+},
+{
+"t": "Wed 19:00",
+"game": "Modern Sport FC vs El Qanah FC",
+"lg": "Egypt - Premier League",
+"pick": "Modern Sport FC 3+ goals in a row \u2013 No",
+"odds": 1.07,
+"why": "Modern Sport FC didn't score 3 in a row in 100% of its last games; El Qanah FC didn't concede 3 in a row in 90% of theirs; meetings 0 of 3 with 4+ goals; few-goals check: Flashscore home/away form 80%, Vitibet tip 1-0, season: 2.6 goals a game",
+"ts": 1796839200.0,
+"eid": "sr:match:73463746",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73463746|60021||76"
+},
+{
+"t": "Wed 20:00",
+"game": "SS Arezzo vs Cesena FC",
+"lg": "Italy - Serie B",
+"pick": "SS Arezzo 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "SS Arezzo didn't score 3 in a row in 100% of its last games; Cesena FC didn't concede 3 in a row in 90% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 80%, Vitibet tip 0-1, season: 2.5 goals a game",
+"ts": 1796842800.0,
+"eid": "sr:match:73093200",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "73093200|60021||76"
+},
+{
+"t": "Wed 20:45",
+"game": "Preston North End vs Portsmouth FC",
+"lg": "England - Championship",
+"pick": "Preston North End 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"why": "Preston North End didn't score 3 in a row in 90% of its last games; Portsmouth FC didn't concede 3 in a row in 100% of theirs; meetings 1 of 8 with 4+ goals; few-goals check: Flashscore home/away form 70%, Vitibet tip 1-1, season: 2.6 goals a game",
+"ts": 1796845500.0,
+"eid": "sr:match:72340148",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "72340148|60021||76"
+},
+{
+"t": "Wed 21:00",
+"game": "FC Andorra vs Mallorca",
+"lg": "Spain - LaLiga 2",
+"pick": "FC Andorra 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"why": "FC Andorra didn't score 3 in a row in 90% of its last games; Mallorca didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 65%, Vitibet tip 1-1, season: 2.5 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:76775200",
+"mid": "60021",
+"spec": "",
+"oid": "76",
+"k": "76775200|60021||76"
+}
+],
+"chance": 0.3187
+}
+]
+},
+{
 "when": "Wed 09 Dec 09:37",
 "at": 1796805458,
 "req": {
