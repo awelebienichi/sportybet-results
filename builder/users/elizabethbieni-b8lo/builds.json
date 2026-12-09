@@ -1,5 +1,192 @@
 [
 {
+"when": "Wed 09 Dec 10:48",
+"at": 1796809733,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "o15",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "relaxed",
+"from": "12:00",
+"to": "21:00",
+"rid": "mxfy3tw92ojz"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Only 11 games passed the checks (Wed 09, 12:00\u201321:00, 141 games on SportyBet), so this ticket has 11 legs instead of 40. Tick more days or use 'Relaxed' for more.",
+"Chance all 11 legs win: about 18% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "LXS4AE",
+"odds": 3.22,
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "FK Crvena Zvezda vs FC RB Salzburg",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 90%",
+"ts": 1796817600.0,
+"eid": "sr:match:76573548",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573548|18|total=1.5|12"
+},
+{
+"t": "Wed 15:00",
+"game": "ACF Fiorentina vs Dinamo Tbilisi",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 95%",
+"ts": 1796824800.0,
+"eid": "sr:match:76573550",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573550|18|total=1.5|12"
+},
+{
+"t": "Wed 16:30",
+"game": "PAOK Thessaloniki vs TSG Hoffenheim",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 85%",
+"ts": 1796830200.0,
+"eid": "sr:match:76573554",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573554|18|total=1.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.02,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 87%",
+"ts": 1796832000.0,
+"eid": "sr:match:76573558",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573558|18|total=1.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Stabaek IF vs HJK Helsinki",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 90% / 70% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 80%",
+"ts": 1796835600.0,
+"eid": "sr:match:76573560",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573560|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 4.5 goals; Flashscore home/away form 85%",
+"ts": 1796842800.0,
+"eid": "sr:match:73734908",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73734908|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "Huddersfield Town (R) vs Birmingham City U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 100% / 80% of the teams' last 10, league avg 3.9 goals; Flashscore home/away form 100%, season: 3.6 goals a game",
+"ts": 1796842800.0,
+"eid": "sr:match:73684708",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73684708|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Borussia Dortmund vs Inter",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 70% / 90% of the teams' last 10, 100% of 3 meetings, league avg 3.2 goals; Flashscore home/away form 90%, footybets 86%, Vitibet tip 2-1, season: 3.0 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166074",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166074|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "LASK Linz vs Fenerbahce Istanbul",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, league avg 3.2 goals; Flashscore home/away form 90%, footybets 92%, season: 3.8 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166076",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166076|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 71% of 7 meetings, league avg 3.2 goals; CompactStats 86% (bookmaker 86%)",
+"ts": 1796846400.0,
+"eid": "sr:match:74166080",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166080|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Lens vs Bodoe/Glimt",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 80% / 70% of the teams' last 10, league avg 3.2 goals; Flashscore home/away form 85%, footybets 84%, season: 3.8 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166082",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166082|18|total=1.5|12"
+}
+],
+"chance": 0.1817
+}
+]
+},
+{
 "when": "Wed 09 Dec 10:47",
 "at": 1796809679,
 "req": {
