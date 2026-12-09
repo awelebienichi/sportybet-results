@@ -1,5 +1,28 @@
 [
 {
+"when": "Wed 09 Dec 10:50",
+"at": 1796809809,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "mix",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 10000,
+"stake": 100,
+"win": 1000000,
+"rid": "mxfy5b6m7gsj"
+},
+"ok": false,
+"msg": "Could not reach 10000 odds with 40 legs or fewer from the 21 games that pass the checks for safest market per game (Wed 09). Allow more legs or a lower target."
+},
+{
 "when": "Wed 09 Dec 07:02",
 "at": 1796796167,
 "req": {
@@ -4670,25 +4693,5 @@
 },
 "ok": false,
 "msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
-},
-{
-"when": "Sat 05 Dec 23:49",
-"at": 1796510972,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "relaxed",
-"from": "22:00",
-"to": "06:00",
-"rid": "mxb08tba9ohn"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sat 05, 22:00\u201306:00) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
