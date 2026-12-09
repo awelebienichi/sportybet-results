@@ -1,5 +1,80 @@
 [
 {
+"when": "Wed 09 Dec 14:49",
+"at": 1796824164,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxg6owjpt33f"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 3 legs win: about 51%."
+],
+"tickets": [
+{
+"code": "MG4AR0",
+"odds": 1.71,
+"legs": [
+{
+"t": "Wed 16:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 33% of 3 meetings; teams' last 10 70% / 60%; season: 4.3 goals a game, CompactStats 68% (bookmaker 65%)",
+"ts": 1796828400.0,
+"eid": "sr:match:74560744",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560744|18|total=2.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.12,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.12: SportyBet's own price gives 84%; teams' last 10 60% / 60%; Flashscore home/away form 68%",
+"ts": 1796832000.0,
+"eid": "sr:match:76573558",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76573558|18|total=2.5|12"
+},
+{
+"t": "Wed 19:00",
+"game": "HB KOEGE W vs FC Copenhagen",
+"lg": "Denmark - A Liga, Women",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.21: SportyBet's own price gives 78%; teams' last 10 80% / 80%; Flashscore home/away form 80%, season: 4.1 goals a game",
+"ts": 1796839200.0,
+"eid": "sr:match:72652520",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72652520|18|total=2.5|12"
+}
+],
+"chance": 0.5059
+}
+]
+},
+{
 "when": "Wed 09 Dec 14:48",
 "at": 1796824113,
 "req": {
@@ -11056,29 +11131,5 @@
 "chance": 0.1151
 }
 ]
-},
-{
-"when": "Tue 08 Dec 00:54",
-"at": 1796687666,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 1,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1u25"
-],
-"rid": "mxdxcisxhyah"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 08) out of 136 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
