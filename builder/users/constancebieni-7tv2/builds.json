@@ -1,5 +1,192 @@
 [
 {
+"when": "Wed 09 Dec 07:02",
+"at": 1796796167,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxfpsa52pc40"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"Only 11 games passed the checks (Wed 09, 156 games on SportyBet), so this ticket has 11 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 11 legs win: about 17% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "YT0E95",
+"odds": 3.52,
+"legs": [
+{
+"t": "Wed 09:30",
+"game": "Arema FC vs Java United FC",
+"lg": "Indonesia - Super League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 100% of 4 meetings, league avg 3.1 goals; Flashscore home/away form 85%, season: 3.3 goals a game",
+"ts": 1796805000.0,
+"eid": "sr:match:73577206",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73577206|18|total=1.5|12"
+},
+{
+"t": "Wed 10:00",
+"game": "Kairat Almaty vs FC Hradec Kralove",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 90%",
+"ts": 1796806800.0,
+"eid": "sr:match:76642942",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76642942|18|total=1.5|12"
+},
+{
+"t": "Wed 13:00",
+"game": "FK Crvena Zvezda vs FC RB Salzburg",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 90%",
+"ts": 1796817600.0,
+"eid": "sr:match:76573548",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573548|18|total=1.5|12"
+},
+{
+"t": "Wed 15:00",
+"game": "ACF Fiorentina vs Dinamo Tbilisi",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.11,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 95%",
+"ts": 1796824800.0,
+"eid": "sr:match:76573550",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573550|18|total=1.5|12"
+},
+{
+"t": "Wed 16:30",
+"game": "PAOK Thessaloniki vs TSG Hoffenheim",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 85%",
+"ts": 1796830200.0,
+"eid": "sr:match:76573554",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573554|18|total=1.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.03,
+"why": "TOP TIER: Over 1.5 in 80% / 80% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 87%",
+"ts": 1796832000.0,
+"eid": "sr:match:76573558",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573558|18|total=1.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "SL Benfica vs GNK Dinamo Zagreb",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, league avg 4.1 goals; Flashscore home/away form 100%",
+"ts": 1796832000.0,
+"eid": "sr:match:76573552",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76573552|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, league avg 4.5 goals; Flashscore home/away form 85%",
+"ts": 1796842800.0,
+"eid": "sr:match:73734908",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73734908|18|total=1.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "Huddersfield Town (R) vs Birmingham City U21",
+"lg": "England Amateur - Premier League Cup",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 100% / 80% of the teams' last 10, league avg 3.9 goals; Flashscore home/away form 100%, season: 3.6 goals a game",
+"ts": 1796842800.0,
+"eid": "sr:match:73684708",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73684708|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "LASK Linz vs Fenerbahce Istanbul",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.13,
+"why": "TOP TIER: Over 1.5 in 80% / 90% of the teams' last 10, league avg 3.2 goals; Flashscore home/away form 90%, footybets 92%, season: 3.8 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166076",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166076|18|total=1.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 1.5",
+"odds": 1.14,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 71% of 7 meetings, league avg 3.2 goals",
+"ts": 1796846400.0,
+"eid": "sr:match:74166080",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74166080|18|total=1.5|12"
+}
+],
+"chance": 0.1661
+}
+]
+},
+{
 "when": "Wed 09 Dec 06:04",
 "at": 1796792684,
 "req": {
@@ -4500,26 +4687,6 @@
 "from": "22:00",
 "to": "06:00",
 "rid": "mxb08tba9ohn"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sat 05, 22:00\u201306:00) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sat 05 Dec 23:48",
-"at": 1796510908,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-05"
-],
-"strict": "normal",
-"from": "22:00",
-"to": "06:00",
-"rid": "mxb07e93yfuv"
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sat 05, 22:00\u201306:00) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
