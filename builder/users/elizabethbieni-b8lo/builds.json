@@ -1,1 +1,25 @@
-[]
+[
+{
+"when": "Wed 09 Dec 09:06",
+"at": 1796803602,
+"req": {
+"u": "elizabethbieni-b8lo",
+"name": "Elizabeth Bienichi",
+"type": "row3team",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "relaxed",
+"from": "12:00",
+"to": "21:00",
+"target": 100,
+"stake": 200,
+"win": 20000,
+"rid": "mxfu80xmkpqx"
+},
+"ok": false,
+"msg": "Could not reach 100 odds with 40 legs or fewer from the 27 games that pass the checks for 3 goals in a row \u2013 No (home / away team) (Wed 09, 12:00\u201321:00). Allow more legs or a lower target."
+}
+]
