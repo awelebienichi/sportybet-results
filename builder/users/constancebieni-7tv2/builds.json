@@ -1,5 +1,82 @@
 [
 {
+"when": "Wed 09 Dec 10:53",
+"at": 1796810008,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "htdrawall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxfy96zbkeo9"
+},
+"ok": true,
+"kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
+"note": [
+"Only 3 games passed the checks (Wed 09, 116 games on SportyBet), so this ticket has 3 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"25 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 11%."
+],
+"tickets": [
+{
+"code": "S71UW2",
+"odds": 8.11,
+"legs": [
+{
+"t": "Wed 13:00",
+"game": "OFK Petrovac vs FK Bokelj Kotor",
+"lg": "Montenegro - 1. CFL",
+"pick": "Half-time draw",
+"odds": 1.93,
+"why": "quiet 1st halves (0.8 goals a game), market expects few goals (Over 2.5 37%), win chances 27% apart, HT draw price 1.93",
+"ts": 1796817600.0,
+"eid": "sr:match:72304394",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "72304394|60||2"
+},
+{
+"t": "Wed 18:00",
+"game": "FK Sutjeska Niksic vs FK Buducnost",
+"lg": "Montenegro - 1. CFL",
+"pick": "Half-time draw",
+"odds": 2.05,
+"why": "quiet 1st halves (0.8 goals a game), market expects few goals (Over 2.5 43%), win chances 13% apart, HT draw price 2.05",
+"ts": 1796835600.0,
+"eid": "sr:match:72304396",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "72304396|60||2"
+},
+{
+"t": "Wed 19:00",
+"game": "Zamalek SC vs Al-Masry",
+"lg": "Egypt - Premier League",
+"pick": "Half-time draw",
+"odds": 2.05,
+"why": "quiet 1st halves (0.9 goals a game), market expects few goals (Over 2.5 42%), win chances 14% apart, HT draw price 2.05",
+"ts": 1796839200.0,
+"eid": "sr:match:73463748",
+"mid": "60",
+"spec": "",
+"oid": "2",
+"k": "73463748|60||2"
+}
+],
+"chance": 0.1065
+}
+]
+},
+{
 "when": "Wed 09 Dec 10:50",
 "at": 1796809809,
 "req": {
@@ -4675,21 +4752,6 @@
 "legs": 10,
 "strict": "strict",
 "rid": "mxb125o6v2o2"
-},
-"ok": false,
-"msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
-},
-{
-"when": "Sun 06 Dec 00:11",
-"at": 1796512312,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "goals",
-"legs": 10,
-"strict": "normal",
-"rid": "mxb11ffa1ixm"
 },
 "ok": false,
 "msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
