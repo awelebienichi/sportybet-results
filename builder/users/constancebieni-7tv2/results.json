@@ -41,7 +41,7 @@
 "when": "Wed 09 Dec 07:02",
 "kind": "Over 1.5",
 "odds": 3.52,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 09:30",
@@ -78,7 +78,10 @@
 "game": "ACF Fiorentina vs Dinamo Tbilisi",
 "pick": "Over 1.5",
 "odds": 1.11,
-"ts": 1796824800.0
+"ts": 1796824800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 16:30",
