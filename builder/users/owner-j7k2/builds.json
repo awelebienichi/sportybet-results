@@ -1,5 +1,322 @@
 [
 {
+"when": "Wed 09 Dec 11:07",
+"at": 1796810836,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 300,
+"stake": 100,
+"win": 30000,
+"rid": "mxfyr0efjt72"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"4 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Stake \u20a6100 to win \u20a630,000: GLXDDR pays \u20a635,137 (351.37 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "GLXDDR",
+"odds": 351.37,
+"legs": [
+{
+"t": "Wed 12:30",
+"game": "Hougang United FC II vs Young Lions Reserve",
+"lg": "Singapore - Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 67% of 3 meetings; teams' last 10 70% / 80%; Flashscore home/away form 70%, season: 4.0 goals a game",
+"ts": 1796815800.0,
+"eid": "sr:match:73737094",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73737094|18|total=2.5|12"
+},
+{
+"t": "Wed 13:00",
+"game": "Real Betis Balompie vs Como 1907",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 80% / 70%; Flashscore home/away form 68%",
+"ts": 1796817600.0,
+"eid": "sr:match:74560740",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560740|18|total=2.5|12"
+},
+{
+"t": "Wed 13:00",
+"game": "FK Crvena Zvezda vs FC RB Salzburg",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.37,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.37: SportyBet's own price gives 69%; teams' last 10 50% / 70%; Flashscore home/away form 60%",
+"ts": 1796817600.0,
+"eid": "sr:match:76573548",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76573548|18|total=2.5|12"
+},
+{
+"t": "Wed 13:00",
+"game": "Slovan Bratislava vs FC Shakhtar Donetsk",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 70% / 60%; Flashscore home/away form 56%",
+"ts": 1796817600.0,
+"eid": "sr:match:74560742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560742|18|total=2.5|12"
+},
+{
+"t": "Wed 14:00",
+"game": "Arsenal FC vs Real Madrid",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 90% / 80%; Flashscore home/away form 60%, season: 4.2 goals a game",
+"ts": 1796821200.0,
+"eid": "sr:match:75828308",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75828308|18|total=2.5|12"
+},
+{
+"t": "Wed 14:00",
+"game": "Borussia Dortmund vs Inter Milano",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 60%; Flashscore home/away form 80%",
+"ts": 1796821200.0,
+"eid": "sr:match:74560754",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560754|18|total=2.5|12"
+},
+{
+"t": "Wed 15:00",
+"game": "VfB Stuttgart vs LOSC Lille",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 90% / 40%; Flashscore home/away form 90%",
+"ts": 1796824800.0,
+"eid": "sr:match:74560748",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560748|18|total=2.5|12"
+},
+{
+"t": "Wed 15:00",
+"game": "ACF Fiorentina vs Dinamo Tbilisi",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.34: SportyBet's own price gives 70%; teams' last 10 80% / 70%; Flashscore home/away form 81%",
+"ts": 1796824800.0,
+"eid": "sr:match:76573550",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76573550|18|total=2.5|12"
+},
+{
+"t": "Wed 16:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 33% of 3 meetings; teams' last 10 70% / 60%; season: 4.3 goals a game, CompactStats 68% (bookmaker 65%)",
+"ts": 1796828400.0,
+"eid": "sr:match:74560744",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560744|18|total=2.5|12"
+},
+{
+"t": "Wed 16:00",
+"game": "Liverpool vs FC Porto",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%, 67% of 3 meetings; teams' last 10 80% / 70%; Flashscore home/away form 60%, season: 4.3 goals a game",
+"ts": 1796828400.0,
+"eid": "sr:match:74560752",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74560752|18|total=2.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "Maccabi Tel Aviv vs Sheriff Tiraspol",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.12,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.12: SportyBet's own price gives 84%; teams' last 10 60% / 60%; Flashscore home/away form 68%",
+"ts": 1796832000.0,
+"eid": "sr:match:76573558",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76573558|18|total=2.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "AEL Limassol vs Enosis Neon Paralimni FC",
+"lg": "Cyprus - Cyprus Cup",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%, 50% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 50%",
+"ts": 1796835600.0,
+"eid": "sr:match:76769898",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76769898|18|total=2.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Stabaek IF vs HJK Helsinki",
+"lg": "International Youth - UEFA Youth League",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%; teams' last 10 90% / 70%; Flashscore home/away form 65%",
+"ts": 1796835600.0,
+"eid": "sr:match:76573560",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76573560|18|total=2.5|12"
+},
+{
+"t": "Wed 19:00",
+"game": "HB KOEGE W vs FC Copenhagen",
+"lg": "Denmark - A Liga, Women",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.21: SportyBet's own price gives 78%; teams' last 10 80% / 80%; Flashscore home/away form 80%, season: 4.1 goals a game",
+"ts": 1796839200.0,
+"eid": "sr:match:72652520",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72652520|18|total=2.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "West Ham U21 vs KRC Genk",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 90% / 70%; Flashscore home/away form 55%",
+"ts": 1796842800.0,
+"eid": "sr:match:73734908",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73734908|18|total=2.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "FC Felgueiras 1932 U23 vs FC Penafiel",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 60% / 50%; Flashscore home/away form 67%",
+"ts": 1796842800.0,
+"eid": "sr:match:72962422",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72962422|18|total=2.5|12"
+},
+{
+"t": "Wed 20:45",
+"game": "Scunthorpe United vs AFC Fylde",
+"lg": "England - National League",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 80% / 80%; Flashscore home/away form 85%",
+"ts": 1796845500.0,
+"eid": "sr:match:72740920",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72740920|18|total=2.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Lens vs Bodoe/Glimt",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 65%, footybets 77%, season: 3.8 goals a game",
+"ts": 1796846400.0,
+"eid": "sr:match:74166082",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166082|18|total=2.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Atletico Madrid",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.46,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%, 57% of 7 meetings; teams' last 10 80% / 50%; CompactStats 68% (bookmaker 65%)",
+"ts": 1796846400.0,
+"eid": "sr:match:74166080",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166080|18|total=2.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Borussia Dortmund vs Inter",
+"lg": "International Clubs - UEFA Champions League",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 33% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 80%, footybets 81%",
+"ts": 1796846400.0,
+"eid": "sr:match:74166074",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74166074|18|total=2.5|12"
+}
+],
+"chance": 0.0011
+}
+]
+},
+{
 "when": "Wed 09 Dec 11:04",
 "at": 1796810670,
 "req": {
@@ -11168,83 +11485,6 @@
 }
 ],
 "chance": 0.0466
-}
-]
-},
-{
-"when": "Tue 08 Dec 00:41",
-"at": 1796686871,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"h1ggn"
-],
-"rid": "mxdwt7ckzfi4"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Chance all 3 legs win: about 53%."
-],
-"tickets": [
-{
-"code": "JN1KHR",
-"odds": 1.64,
-"legs": [
-{
-"t": "Tue 09:30",
-"game": "PSM Makassar vs Persik Kediri",
-"lg": "Indonesia - Super League",
-"pick": "1st half GG \u2013 No",
-"odds": 1.23,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1796718600.0,
-"eid": "sr:match:73577200",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "73577200|75||76"
-},
-{
-"t": "Tue 13:00",
-"game": "FC Badalona Women vs Valencia CF",
-"lg": "Spain - Primera Division Women",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"why": "stats rate 94% from both teams' last 10 and 8 meetings",
-"ts": 1796731200.0,
-"eid": "sr:match:72523586",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "72523586|75||76"
-},
-{
-"t": "Tue 23:45",
-"game": "Real Cartagena FC vs Envigado FC",
-"lg": "Colombia - Torneo DIMAYOR",
-"pick": "1st half GG \u2013 No",
-"odds": 1.13,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1796769900.0,
-"eid": "sr:match:77371440",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "77371440|75||76"
-}
-],
-"chance": 0.5267
 }
 ]
 }
