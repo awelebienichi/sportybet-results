@@ -1,5 +1,137 @@
 [
 {
+"when": "Wed 09 Dec 10:50",
+"at": 1796809838,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-09"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxfy5e74uhac"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "MNV39X",
+"odds": 2970.46,
+"legs": [
+{
+"t": "Wed 12:30",
+"game": "BG Tampines Rovers vs Cong an TP Ho Chi Minh",
+"lg": "International Clubs - ASEAN Club Championship",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.2; Flashscore home/away form 20%",
+"ts": 1796815800.0,
+"eid": "sr:match:73085408",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73085408|1||2"
+},
+{
+"t": "Wed 13:15",
+"game": "AL Tadamon Sour vs Al Hikma",
+"lg": "Lebanon - Premier League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 20%",
+"ts": 1796818500.0,
+"eid": "sr:match:75019760",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "75019760|1||2"
+},
+{
+"t": "Wed 13:30",
+"game": "Mustaqbal Sport vs Diamond FC",
+"lg": "Egypt - Egypt Second Division B",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
+"ts": 1796819400.0,
+"eid": "sr:match:111111114735051",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114735051|1||2"
+},
+{
+"t": "Wed 13:30",
+"game": "Gezira SC vs G FC",
+"lg": "Egypt - Egypt Second Division B",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1796819400.0,
+"eid": "sr:match:111111114735054",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114735054|1||2"
+},
+{
+"t": "Wed 18:00",
+"game": "Township Rollers vs Sua Flamingoes",
+"lg": "Botswana - Premier League",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 42%), draw price 2.95; Flashscore home/away form 20%",
+"ts": 1796835600.0,
+"eid": "sr:match:73959880",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73959880|1||2"
+},
+{
+"t": "Wed 20:00",
+"game": "SS Arezzo vs Cesena FC",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 44%), draw price 3.25; Flashscore home/away form 35%",
+"ts": 1796842800.0,
+"eid": "sr:match:73093200",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093200|1||2"
+},
+{
+"t": "Wed 21:00",
+"game": "FC Andorra vs Mallorca",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.25; Flashscore home/away form 25%",
+"ts": 1796846400.0,
+"eid": "sr:match:76775200",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76775200|1||2"
+}
+],
+"chance": 0.0002
+}
+]
+},
+{
 "when": "Wed 09 Dec 10:44",
 "at": 1796809484,
 "req": {
@@ -10980,83 +11112,6 @@
 }
 ],
 "chance": 0.7052
-}
-]
-},
-{
-"when": "Tue 08 Dec 00:28",
-"at": 1796686133,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-08"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"markets": [
-"hgg"
-],
-"rid": "mxdwixwmxv0a"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Chance all 3 legs win: about 67%."
-],
-"tickets": [
-{
-"code": "QV5049",
-"odds": 1.28,
-"legs": [
-{
-"t": "Tue 12:00",
-"game": "FC Barcelona vs Manchester City FC",
-"lg": "International Youth - UEFA Youth League",
-"pick": "FC Barcelona or GG",
-"odds": 1.09,
-"why": "stats rate 93% from both teams' last 10 and 3 meetings; Flashscore home/away form 90%",
-"ts": 1796727600.0,
-"eid": "sr:match:74560738",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "74560738|860||74"
-},
-{
-"t": "Tue 20:45",
-"game": "South Shields vs Scarborough Athletic",
-"lg": "England Amateur - National League North",
-"pick": "South Shields or GG",
-"odds": 1.08,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
-"ts": 1796759100.0,
-"eid": "sr:match:72759578",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "72759578|860||74"
-},
-{
-"t": "Tue 21:00",
-"game": "Barcelona vs Man City",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Barcelona or GG",
-"odds": 1.09,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 85%",
-"ts": 1796760000.0,
-"eid": "sr:match:74166060",
-"mid": "860",
-"spec": "",
-"oid": "74",
-"k": "74166060|860||74"
-}
-],
-"chance": 0.6732
 }
 ]
 }
