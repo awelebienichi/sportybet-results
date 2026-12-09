@@ -367,14 +367,17 @@
 "when": "Tue 08 Dec 17:40",
 "kind": "full-time draw \u2013 two weak teams",
 "odds": 9.62,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 10:00",
 "game": "Gamba Osaka vs Urawa Red Diamonds",
 "pick": "Draw",
 "odds": 3.5,
-"ts": 1796806800.0
+"ts": 1796806800.0,
+"r": "L",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Wed 14:00",
