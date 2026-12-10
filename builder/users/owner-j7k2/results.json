@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QGAZYE",
+"at": 1796917315,
+"when": "Thu 10 Dec 16:41",
+"kind": "combined KQSP12 + H5WMY9",
+"odds": 27.38,
+"status": "open",
+"legs": [
+{
+"t": "Thu 19:00",
+"game": "Abo Qair Semads vs Smouha SC",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.9,
+"ts": 1796925600.0
+},
+{
+"t": "Fri 02:30",
+"game": "FC Motagua Tegucigalpa vs CD Marathon San Pedro Sula",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.95,
+"ts": 1796952600.0
+},
+{
+"t": "Fri 03:00",
+"game": "CF Cruz Azul vs CD Guadalajara",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.2,
+"ts": 1796954400.0
+}
+]
+},
+{
 "code": "X11W1A",
 "at": 1796915338,
 "when": "Thu 10 Dec 16:08",
