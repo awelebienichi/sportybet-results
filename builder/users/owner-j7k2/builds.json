@@ -1,5 +1,28 @@
 [
 {
+"when": "Thu 10 Dec 18:14",
+"at": 1796922851,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o15",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "04:10",
+"rid": "mxhtgs7l8ovy"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 1.5 (Thu 10, Fri 11, Sat 12, Sun 13, 00:00\u201304:10) out of 10 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Thu 10 Dec 17:04",
 "at": 1796918680,
 "req": {
@@ -7143,138 +7166,6 @@
 }
 ],
 "chance": 0.0001
-}
-]
-},
-{
-"when": "Wed 09 Dec 21:41",
-"at": 1796848862,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-09",
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxgl63mfmpqp"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "M8CWJ0",
-"odds": 2526.75,
-"legs": [
-{
-"t": "Thu 02:30",
-"game": "Real CD Espana San Pedro Sula vs CD Olimpia Tegucigalpa",
-"lg": "Honduras - Liga Nacional",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1796866200.0,
-"eid": "sr:match:77608510",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77608510|1||2"
-},
-{
-"t": "Thu 12:30",
-"game": "Al Akhaa Al Ahli vs Reyady Abaseya",
-"lg": "Lebanon - Premier League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796902200.0,
-"eid": "sr:match:75019758",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "75019758|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "AL Mosul SC vs Ghaz Al-Shamal SC",
-"lg": "Iraq - Stars League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 39%), draw price 3.0; Flashscore home/away form 46%",
-"ts": 1796904000.0,
-"eid": "sr:match:77531726",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77531726|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
-"lg": "Serbia - Prva Liga",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796904000.0,
-"eid": "sr:match:77498862",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77498862|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "Kibera Soccer vs Equity",
-"lg": "Kenya - Super League",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.2",
-"ts": 1796904000.0,
-"eid": "sr:match:111111114783649",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114783649|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "Lugazi Municipal FC vs Updf FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.85; Flashscore home/away form 25%",
-"ts": 1796907600.0,
-"eid": "sr:match:73961804",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961804|1||2"
-},
-{
-"t": "Thu 18:00",
-"game": "Matebele vs Extension Gunners",
-"lg": "Botswana - Premier League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 42%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1796922000.0,
-"eid": "sr:match:73959878",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73959878|1||2"
-}
-],
-"chance": 0.0003
 }
 ]
 }
