@@ -1,5 +1,27 @@
 [
 {
+"when": "Thu 10 Dec 21:15",
+"at": 1796933740,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "h1bounce",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxhzvlfweazc"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 bounce-back (after 3 half-time 0-0s) (Fri 11, Sat 12, Sun 13, 18:00\u201323:59) out of 198 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Thu 10 Dec 21:12",
 "at": 1796933534,
 "req": {
@@ -4763,67 +4785,6 @@
 }
 ],
 "chance": 0.0399
-}
-]
-},
-{
-"when": "Sun 06 Dec 08:24",
-"at": 1796541862,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "drawlow",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbihin1m9lw"
-},
-"ok": true,
-"kind": "draw & low-scoring teams (season data)",
-"note": [
-"Only 2 games passed the checks (Sun 06, 620 games on SportyBet), so this ticket has 2 legs instead of 7. Tick more days or use 'Relaxed' for more.",
-"Chance all 2 legs win: about 57%."
-],
-"tickets": [
-{
-"code": "K23D8G",
-"odds": 1.59,
-"legs": [
-{
-"t": "Sun 12:00",
-"game": "CF Montanesa vs CE L'Hospitalet",
-"lg": "Spain Amateur - Tercera Federacion, Group 5",
-"pick": "Under 3.5",
-"odds": 1.21,
-"why": "season: 1.8 and 2.1 goals a game; last 10 rate 80%; Flashscore home/away form 60%, season: 2.0 goals a game",
-"ts": 1796554800.0,
-"eid": "sr:match:73577798",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73577798|18|total=3.5|13"
-},
-{
-"t": "Sun 14:00",
-"game": "Chirundu United vs Nkwazi",
-"lg": "Zambia - Super League",
-"pick": "Under 2.5",
-"odds": 1.31,
-"why": "season: 1.6 and 1.0 goals a game; last 10 rate 84%; Flashscore home/away form 79%, season: 1.3 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:74201394",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74201394|18|total=2.5|13"
-}
-],
-"chance": 0.5722
 }
 ]
 }
