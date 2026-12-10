@@ -1,5 +1,67 @@
 [
 {
+"when": "Thu 10 Dec 16:08",
+"at": 1796915338,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "04:10",
+"rid": "mxhorzxmwyiq"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 2 games passed the checks (Thu 10, Fri 11, 00:00\u201304:10, 4 games on SportyBet), so this ticket has 2 legs instead of 5. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 9%."
+],
+"tickets": [
+{
+"code": "X11W1A",
+"odds": 9.6,
+"legs": [
+{
+"t": "Fri 02:30",
+"game": "FC Motagua Tegucigalpa vs CD Marathon San Pedro Sula",
+"lg": "Honduras - Liga Nacional",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.0; Flashscore home/away form 20%",
+"ts": 1796952600.0,
+"eid": "sr:match:77608512",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77608512|1||2"
+},
+{
+"t": "Fri 03:00",
+"game": "Sporting FC vs CS Cartagines",
+"lg": "Costa Rica - Primera Division",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 45%), draw price 3.2; Flashscore home/away form 25%",
+"ts": 1796954400.0,
+"eid": "sr:match:77367786",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77367786|1||2"
+}
+],
+"chance": 0.0945
+}
+]
+},
+{
 "when": "Thu 10 Dec 15:58",
 "at": 1796914733,
 "req": {
@@ -7336,26 +7398,5 @@
 "chance": 0.0734
 }
 ]
-},
-{
-"when": "Wed 09 Dec 18:45",
-"at": 1796838314,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxgf4m7uxxa8"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 09) out of 26 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
