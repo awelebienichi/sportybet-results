@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "KKWCSB",
+"at": 1796926406,
+"when": "Thu 10 Dec 19:13",
+"kind": "your chosen markets",
+"odds": 2.06,
+"status": "open",
+"legs": [
+{
+"t": "Fri 14:00",
+"game": "Kenya Police FC vs Tusker Football Club",
+"pick": "Under 3.5",
+"odds": 1.14,
+"ts": 1796994000.0
+},
+{
+"t": "Sat 13:00",
+"game": "Al-Gharraf SC vs Zakho FC",
+"pick": "Under 3.5",
+"odds": 1.18,
+"ts": 1797076800.0
+},
+{
+"t": "Sat 13:30",
+"game": "KS Burreli vs KF Oriku",
+"pick": "Under 3.5",
+"odds": 1.18,
+"ts": 1797078600.0
+},
+{
+"t": "Sat 21:00",
+"game": "CODM Meknes vs Raja Casablanca Athletic",
+"pick": "Under 3.5",
+"odds": 1.14,
+"ts": 1797105600.0
+},
+{
+"t": "Sun 19:00",
+"game": "Wydad AC vs Maghreb AS de Fes",
+"pick": "Under 3.5",
+"odds": 1.14,
+"ts": 1797184800.0
+}
+]
+},
+{
 "code": "SSN46S",
 "at": 1796925908,
 "when": "Thu 10 Dec 19:05",
