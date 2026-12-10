@@ -394,14 +394,17 @@
 "when": "Thu 10 Dec 12:45",
 "kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
 "odds": 6.25,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 13:30",
 "game": "Dayrout vs Pharco FC",
 "pick": "Correct score 0:0",
 "odds": 6.25,
-"ts": 1796905800.0
+"ts": 1796905800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 }
 ]
 },
