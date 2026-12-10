@@ -1,5 +1,112 @@
 [
 {
+"when": "Thu 10 Dec 18:22",
+"at": 1796923345,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxhtk2it6k1u"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 5 legs win: about 46%."
+],
+"tickets": [
+{
+"code": "JFBR8Q",
+"odds": 1.71,
+"legs": [
+{
+"t": "Thu 21:00",
+"game": "Brighton vs Monaco",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "1st half Brighton corners Under 4.5",
+"odds": 1.14,
+"why": "Brighton 100% and Monaco 100% of their last games under 4.5 (averages 1.7 / 1.7)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173370",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "74173370|900302|total=4.5|31"
+},
+{
+"t": "Sat 15:30",
+"game": "Stuttgart vs Union Berlin",
+"lg": "Germany - Bundesliga",
+"pick": "1st half Stuttgart corners Under 5.5",
+"odds": 1.1,
+"why": "Stuttgart 100% and Union Berlin 100% of their last games under 5.5 (averages 2.3 / 2.6)",
+"ts": 1797085800.0,
+"eid": "sr:match:72513366",
+"mid": "900302",
+"spec": "total=5.5",
+"oid": "31",
+"k": "72513366|900302|total=5.5|31"
+},
+{
+"t": "Sun 15:00",
+"game": "Sunderland AFC vs Nottingham Forest",
+"lg": "England - Premier League",
+"pick": "1st half Sunderland AFC corners Under 4.5",
+"odds": 1.1,
+"why": "Sunderland AFC 100% and Nottingham Forest 90% of their last games under 4.5 (averages 0.7 / 2.3)",
+"ts": 1797170400.0,
+"eid": "sr:match:72221494",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72221494|900302|total=4.5|31"
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Monaco",
+"lg": "France - Ligue 1",
+"pick": "1st half Rennes corners Under 4.5",
+"odds": 1.13,
+"why": "Rennes 100% and Monaco 100% of their last games under 4.5 (averages 2.1 / 1.7)",
+"ts": 1797178500.0,
+"eid": "sr:match:72036362",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72036362|900302|total=4.5|31"
+},
+{
+"t": "Sun 17:30",
+"game": "GKS Katowice vs Wisla Krakow",
+"lg": "Poland - Ekstraklasa",
+"pick": "1st half GKS Katowice corners Over 0.5",
+"odds": 1.1,
+"why": "GKS Katowice 100% and Wisla Krakow 100% of their last games over 0.5 (averages 1.7 / 1.8)",
+"ts": 1797179400.0,
+"eid": "sr:match:72043392",
+"mid": "900302",
+"spec": "total=0.5",
+"oid": "30",
+"k": "72043392|900302|total=0.5|30"
+}
+],
+"chance": 0.457
+}
+]
+},
+{
 "when": "Thu 10 Dec 18:16",
 "at": 1796922961,
 "req": {
@@ -7104,113 +7211,6 @@
 }
 ],
 "chance": 0.0096
-}
-]
-},
-{
-"when": "Thu 10 Dec 06:09",
-"at": 1796879378,
-"req": {
-"type": "rollover",
-"legs": 6,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 2",
-"note": [
-"Stake \u20a65,850 \u2192 returns \u20a639,254 if it wins"
-],
-"tickets": [
-{
-"code": "T3NE1Y",
-"odds": 6.71,
-"legs": [
-{
-"t": "Thu 18:45",
-"game": "FC Ararat-Armenia vs NEC Nijmegen",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 80%; Flashscore home/away form 65%, footybets 84%, season: 4.1 goals a game (Over 2.5 rollover)",
-"ts": 1796924700.0,
-"eid": "sr:match:74173098",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173098|18|total=2.5|12"
-},
-{
-"t": "Thu 18:45",
-"game": "Hapoel Be`er Sheva FC vs Juventus",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 70%; Flashscore home/away form 50%, footybets 74%, Vitibet tip 1-3 (Over 2.5 rollover)",
-"ts": 1796924700.0,
-"eid": "sr:match:74173100",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173100|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Benfica vs OFI Crete",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%; teams' last 10 90% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1 (Over 2.5 rollover)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173130",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173130|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Real Sociedad vs SCU Torreense",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1 (Over 2.5 rollover)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173128",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173128|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Bournemouth vs Viktoria Plzen",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 60% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1 (Over 2.5 rollover)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173114",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173114|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Bayer Leverkusen vs Besiktas Istanbul",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.41,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83% (Over 2.5 rollover)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173116",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173116|18|total=2.5|12"
-}
-],
-"chance": 0.1112
 }
 ]
 }
