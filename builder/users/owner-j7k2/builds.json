@@ -1,6 +1,112 @@
 [
 {
 "when": "Thu 10 Dec 18:14",
+"at": 1796922897,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o15",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxhthhsk8jzf"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 5 legs win: about 52%."
+],
+"tickets": [
+{
+"code": "U7LGPC",
+"odds": 1.49,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Broendby IF vs Nykoebing FC",
+"lg": "Denmark - DBU Pokalen",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, league avg 3.1 goals",
+"ts": 1797087600.0,
+"eid": "sr:match:76455604",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76455604|18|total=1.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Worthing FC vs Forest Green Rovers",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 3 meetings, league avg 3.6 goals",
+"ts": 1797087600.0,
+"eid": "sr:match:76889156",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76889156|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Aalesunds FK",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 8 meetings, league avg 3.9 goals; FotMob: 3.9 goals a game, FotMob xG 3.9 a game, Vitibet tip 2-1, season: 3.9 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015516",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015516|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Viking FK vs HamKam",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.9 goals; FotMob: 3.7 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 3.7 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015528",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015528|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Rosenborg BK vs KFUM Oslo",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 80% of 5 meetings, league avg 3.9 goals; FotMob: 3.3 goals a game, FotMob xG 3.5 a game, Vitibet tip 2-1, season: 3.3 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015522",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015522|18|total=1.5|12"
+}
+],
+"chance": 0.5248
+}
+]
+},
+{
+"when": "Thu 10 Dec 18:14",
 "at": 1796922851,
 "req": {
 "u": "owner-j7k2",
@@ -7021,152 +7127,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Wed 09, Thu 10) out of 105 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 09 Dec 21:59",
-"at": 1796849947,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 12,
-"tickets": 1,
-"days": [
-"2026-12-09",
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxglwjzxunrr"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 8 games passed the checks (Wed 09, Thu 10, 113 games on SportyBet), so this ticket has 8 legs instead of 12. Tick more days or use 'Relaxed' for more.",
-"Chance all 8 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "WKRPTR",
-"odds": 8211.95,
-"legs": [
-{
-"t": "Thu 02:30",
-"game": "Real CD Espana San Pedro Sula vs CD Olimpia Tegucigalpa",
-"lg": "Honduras - Liga Nacional",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1796866200.0,
-"eid": "sr:match:77608510",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77608510|1||2"
-},
-{
-"t": "Thu 12:30",
-"game": "Al Akhaa Al Ahli vs Reyady Abaseya",
-"lg": "Lebanon - Premier League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796902200.0,
-"eid": "sr:match:75019758",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "75019758|1||2"
-},
-{
-"t": "Thu 12:55",
-"game": "AL Rawdhah vs AL Nojoom FC",
-"lg": "Saudi Arabia - Second Division",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.25; Flashscore home/away form 25%",
-"ts": 1796903700.0,
-"eid": "sr:match:73775112",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73775112|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "AL Mosul SC vs Ghaz Al-Shamal SC",
-"lg": "Iraq - Stars League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 39%), draw price 3.0; Flashscore home/away form 46%",
-"ts": 1796904000.0,
-"eid": "sr:match:77531726",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77531726|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
-"lg": "Serbia - Prva Liga",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796904000.0,
-"eid": "sr:match:77498862",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77498862|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "Kibera Soccer vs Equity",
-"lg": "Kenya - Super League",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.2",
-"ts": 1796904000.0,
-"eid": "sr:match:111111114783649",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114783649|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "Lugazi Municipal FC vs Updf FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.85; Flashscore home/away form 25%",
-"ts": 1796907600.0,
-"eid": "sr:match:73961804",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961804|1||2"
-},
-{
-"t": "Thu 18:00",
-"game": "Matebele vs Extension Gunners",
-"lg": "Botswana - Premier League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 42%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1796922000.0,
-"eid": "sr:match:73959878",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73959878|1||2"
-}
-],
-"chance": 0.0001
-}
-]
 }
 ]
