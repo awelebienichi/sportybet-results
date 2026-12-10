@@ -81,6 +81,8 @@ def games_cached(lo, hi, fresh=15 * 60):
     if time.time() - _GAMES["at"] > fresh or _GAMES["hi"] < hi:
         far = max(hi, time.time() + 7 * 86400)
         _GAMES.update(at=time.time(), hi=far, list=games(time.time() + 5 * 60, far))
+        try: __import__("moves").record(_GAMES["list"])          # first price of every Over/Under (moves.py: price going out = drop)
+        except Exception as e: print("moves:", e, flush=True)
     out = [g for g in _GAMES["list"] if lo <= g["ts"] <= hi]
     if AVOID["eids"]:
         AVOID["hit"] |= {g["eid"] for g in out if g["eid"] in AVOID["eids"]}

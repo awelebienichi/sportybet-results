@@ -137,6 +137,10 @@ def confirm(P, need):
             import shots
             xs, xb = shots.check(p); more = (more[0] + xs, more[1] + xb)              # shot xG: Over/Under legs whose goals were lucky are dropped
         except Exception: pass
+        try:
+            import moves
+            ms, mb = moves.check(p); more = (more[0] + ms, more[1] + mb)              # Over/Under price gone out 10%+ since first seen: out
+        except Exception: pass
         return p, (fs_rate(p, F) if F else None), fb_verdict(p, fb_for(p)), more
     with ThreadPoolExecutor(8) as ex: R = list(ex.map(one, top))
     out = []; dropped = 0
