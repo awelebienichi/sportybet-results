@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "XTCQ0A",
+"at": 1796926542,
+"when": "Thu 10 Dec 19:15",
+"kind": "your chosen markets",
+"odds": 1.52,
+"status": "open",
+"legs": [
+{
+"t": "Fri 13:00",
+"game": "Hapoel Petah Tikva FC vs Ironi Tiberias",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1796990400.0
+},
+{
+"t": "Fri 14:00",
+"game": "Maccabi Ironi Kiryat Gat vs Hapoel Acre FC",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1796994000.0
+},
+{
+"t": "Sat 06:00",
+"game": "Shimizu S-Pulse vs Vissel Kobe",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1797051600.0
+},
+{
+"t": "Sun 06:00",
+"game": "Jubilo Iwata vs Albirex Niigata",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1797138000.0
+},
+{
+"t": "Sun 16:00",
+"game": "Partizani Tirana vs FK Vora",
+"pick": "1st half Under 2.5",
+"odds": 1.08,
+"ts": 1797174000.0
+}
+]
+},
+{
 "code": "MW79DA",
 "at": 1796926468,
 "when": "Thu 10 Dec 19:14",
