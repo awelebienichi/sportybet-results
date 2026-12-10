@@ -1,5 +1,153 @@
 [
 {
+"when": "Thu 10 Dec 17:20",
+"at": 1796919656,
+"req": {
+"u": "saheedabionaor-pjpi",
+"name": "Saheed Abiona Oriole",
+"type": "goalmix",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-08",
+"2026-12-09",
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13",
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 8,
+"per_day_map": {
+"2026-12-08": 8,
+"2026-12-09": 8,
+"2026-12-10": 8,
+"2026-12-11": 8,
+"2026-12-12": 8,
+"2026-12-13": 8,
+"2026-12-14": 8
+},
+"rid": "mxhrahsb11fu"
+},
+"ok": true,
+"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
+"note": [
+"8 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 1 Over 2.5 and 37 Over 1.5 legs passed (Tue 08, Wed 09, Thu 10, Fri 11, Sat 12, Sun 13, Mon 14); this ticket has 1 + 6 instead of 4 + 6. Tick more days for more.",
+"Chance all 7 legs win: about 28%."
+],
+"tickets": [
+{
+"code": "SD6CNW",
+"odds": 2.5,
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "ASK Voitsberg vs Blau-Weiss Linz",
+"lg": "Austria - 2. Liga",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "season: 3.9 and 3.6 goals a game (15/15 games); last 10 rate 75%",
+"ts": 1797017400.0,
+"eid": "sr:match:72440828",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440828|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Broendby IF vs Nykoebing FC",
+"lg": "Denmark - DBU Pokalen",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, league avg 3.1 goals",
+"ts": 1797087600.0,
+"eid": "sr:match:76455604",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76455604|18|total=1.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Worthing FC vs Forest Green Rovers",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 3 meetings, league avg 3.6 goals",
+"ts": 1797087600.0,
+"eid": "sr:match:76889156",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76889156|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Aalesunds FK",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 8 meetings, league avg 3.9 goals; FotMob: 3.9 goals a game, FotMob xG 3.9 a game, Vitibet tip 2-1, season: 3.9 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015516",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015516|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Viking FK vs HamKam",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, 100% of 8 meetings, league avg 3.9 goals; FotMob: 3.7 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 3.7 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015528",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015528|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Rosenborg BK vs KFUM Oslo",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 80% of 5 meetings, league avg 3.9 goals; FotMob: 3.3 goals a game, FotMob xG 3.5 a game, Vitibet tip 2-1, season: 3.3 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015522",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015522|18|total=1.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Fredrikstad FK vs Molde",
+"lg": "Norway - Eliteserien",
+"pick": "Over 1.5",
+"odds": 1.08,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 88% of 8 meetings, league avg 3.9 goals; FotMob: 3.7 goals a game, FotMob xG 3.5 a game, Vitibet tip 1-2, season: 3.7 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:67015518",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "67015518|18|total=1.5|12"
+}
+],
+"chance": 0.2844
+}
+]
+},
+{
 "when": "Thu 10 Dec 17:04",
 "at": 1796918697,
 "req": {
