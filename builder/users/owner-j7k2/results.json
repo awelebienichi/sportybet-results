@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "MW79DA",
+"at": 1796926468,
+"when": "Thu 10 Dec 19:14",
+"kind": "your chosen markets",
+"odds": 1.99,
+"status": "open",
+"legs": [
+{
+"t": "Thu 20:00",
+"game": "MC Alger vs ES Setif",
+"pick": "1st half double chance MC Alger or draw",
+"odds": 1.08,
+"ts": 1796929200.0
+},
+{
+"t": "Fri 17:00",
+"game": "Al Wehdat vs AL Salt",
+"pick": "1st half double chance Al Wehdat or draw",
+"odds": 1.17,
+"ts": 1797004800.0
+},
+{
+"t": "Fri 19:00",
+"game": "Kawkab Athletic Club of Marrakech vs Moghreb Athletic de Tetouan",
+"pick": "1st half double chance Kawkab Athletic Club of Marrakech or draw",
+"odds": 1.11,
+"ts": 1797012000.0
+},
+{
+"t": "Sat 14:45",
+"game": "Quevilly-Rouen Metropole vs SC Aubagne Air Bel",
+"pick": "1st half double chance Quevilly-Rouen Metropole or draw",
+"odds": 1.2,
+"ts": 1797083100.0
+},
+{
+"t": "Sat 18:30",
+"game": "KF Teuta vs FC Dinamo City",
+"pick": "1st half double chance KF Teuta or draw",
+"odds": 1.18,
+"ts": 1797096600.0
+}
+]
+},
+{
 "code": "KKWCSB",
 "at": 1796926406,
 "when": "Thu 10 Dec 19:13",
