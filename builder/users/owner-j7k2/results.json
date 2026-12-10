@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VAXLX4",
+"at": 1796926609,
+"when": "Thu 10 Dec 19:16",
+"kind": "your chosen markets",
+"odds": 1.62,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Middlesbrough U21 vs Leicester City U21",
+"pick": "Middlesbrough U21 or GG",
+"odds": 1.1,
+"ts": 1797015600.0
+},
+{
+"t": "Sat 17:00",
+"game": "WKW ETO FC Gyor vs Kisvarda FC",
+"pick": "WKW ETO FC Gyor or GG",
+"odds": 1.1,
+"ts": 1797091200.0
+},
+{
+"t": "Sun 14:30",
+"game": "FC Arzignano Valchiampo vs Dolomiti Bellunesi",
+"pick": "FC Arzignano Valchiampo or GG",
+"odds": 1.15,
+"ts": 1797168600.0
+},
+{
+"t": "Sun 16:30",
+"game": "Lugano vs FC Thun",
+"pick": "Lugano or GG",
+"odds": 1.06,
+"ts": 1797175800.0
+},
+{
+"t": "Sun 19:30",
+"game": "Modena FC vs US Catanzaro",
+"pick": "Modena FC or GG",
+"odds": 1.1,
+"ts": 1797186600.0
+}
+]
+},
+{
 "code": "XTCQ0A",
 "at": 1796926542,
 "when": "Thu 10 Dec 19:15",
