@@ -1,5 +1,76 @@
 [
 {
+"when": "Thu 10 Dec 16:41",
+"at": 1796917315,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "combine",
+"codes": [
+"KQSP12",
+"H5WMY9"
+],
+"rid": "mxhq62ccjz6f"
+},
+"ok": true,
+"kind": "combined KQSP12 + H5WMY9",
+"note": [
+"8 leg(s) had already started and were left out.",
+"Chance all 3 legs win: about 3%."
+],
+"tickets": [
+{
+"code": "QGAZYE",
+"odds": 27.38,
+"legs": [
+{
+"t": "Thu 19:00",
+"game": "Abo Qair Semads vs Smouha SC",
+"lg": "Egypt - Premier League",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.9,
+"why": "from KQSP12",
+"ts": 1796925600.0,
+"eid": "sr:match:73463752",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463752|1||2"
+},
+{
+"t": "Fri 02:30",
+"game": "FC Motagua Tegucigalpa vs CD Marathon San Pedro Sula",
+"lg": "Honduras - Liga Nacional",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.95,
+"why": "from KQSP12",
+"ts": 1796952600.0,
+"eid": "sr:match:77608512",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77608512|1||2"
+},
+{
+"t": "Fri 03:00",
+"game": "CF Cruz Azul vs CD Guadalajara",
+"lg": "Mexico - Liga MX",
+"pick": "1X2 \u2013 Draw",
+"odds": 3.2,
+"why": "from KQSP12",
+"ts": 1796954400.0,
+"eid": "sr:match:77575742",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77575742|1||2"
+}
+],
+"chance": 0.0316
+}
+]
+},
+{
 "when": "Thu 10 Dec 16:08",
 "at": 1796915338,
 "req": {
@@ -7290,112 +7361,6 @@
 }
 ],
 "chance": 0.0023
-}
-]
-},
-{
-"when": "Wed 09 Dec 18:52",
-"at": 1796838720,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxgfd72ejhpr"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 5 games passed the checks (Wed 09, 26 games on SportyBet), so this ticket has 5 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 7%."
-],
-"tickets": [
-{
-"code": "XF486M",
-"odds": 10.68,
-"legs": [
-{
-"t": "Wed 20:00",
-"game": "FC Felgueiras 1932 U23 vs FC Penafiel",
-"lg": "Portugal - U23 Liga Next Gen",
-"pick": "Over 2.5",
-"odds": 1.62,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.62: SportyBet's own price gives 58%; teams' last 10 60% / 50%; Flashscore home/away form 67%",
-"ts": 1796842800.0,
-"eid": "sr:match:72962422",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72962422|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Yeovil Town vs Wealdstone FC",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "goal-fest teams; season: 3.5 and 3.3 goals a game (20/21 games); last 10 rate 80%; Flashscore home/away form 70%, CompactStats 64% (bookmaker 62%)",
-"ts": 1796845500.0,
-"eid": "sr:match:72740932",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740932|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Barrow AFC vs Tamworth FC",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.61,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.61: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 44% / 80%; Flashscore home/away form 75%, CompactStats 63% (bookmaker 61%)",
-"ts": 1796845500.0,
-"eid": "sr:match:72740928",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740928|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Racing Club vs San Luis FC",
-"lg": "Argentina - Primera Division, Women",
-"pick": "Over 2.5",
-"odds": 1.62,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.62: SportyBet's own price gives 58%, 50% of 4 meetings; teams' last 10 70% / 30%; Flashscore home/away form 55%",
-"ts": 1796846400.0,
-"eid": "sr:match:77406126",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77406126|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Arsenal vs Real Madrid",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over 2.5",
-"odds": 1.63,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.63: SportyBet's own price gives 58%, 50% of 6 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, footybets 75%, season: 3.9 goals a game",
-"ts": 1796846400.0,
-"eid": "sr:match:74166072",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166072|18|total=2.5|12"
-}
-],
-"chance": 0.0734
 }
 ]
 }
