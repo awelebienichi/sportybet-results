@@ -1,5 +1,106 @@
 [
 {
+"when": "Thu 10 Dec 08:13",
+"at": 1796886835,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 2,
+"per_day_map": {
+"2026-12-10": 2,
+"2026-12-11": 2,
+"2026-12-12": 2,
+"2026-12-13": 2
+},
+"fresh": true,
+"rid": "mxh807u7ndds"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Games per day as you set them across all 1 ticket(s): Sat 2/2, Sun 2/2.",
+"29 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 4 legs win: about 1%."
+],
+"tickets": [
+{
+"code": "T9ZE23",
+"odds": 92.35,
+"legs": [
+{
+"t": "Sat 17:00",
+"game": "FC Jove Espanol San Vicente vs AC Torrellano",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 44%), draw price 3.1",
+"ts": 1797091200.0,
+"eid": "sr:match:73579044",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579044|1||2"
+},
+{
+"t": "Sat 18:45",
+"game": "Unionistas de Salamanca CF vs SD Ponferradina",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 42%), draw price 3.1",
+"ts": 1797097500.0,
+"eid": "sr:match:72559310",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72559310|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "SC Maria da Fonte vs Atletico de Vila Mea",
+"lg": "Portugal - Campeonato de Portugal",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797177600.0,
+"eid": "sr:match:73206950",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73206950|1||2"
+},
+{
+"t": "Sun 20:30",
+"game": "Hercules de Alicante CF vs UD Ibiza",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.1",
+"ts": 1797190200.0,
+"eid": "sr:match:73068280",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73068280|1||2"
+}
+],
+"chance": 0.0089
+}
+]
+},
+{
 "when": "Thu 10 Dec 08:11",
 "at": 1796886714,
 "req": {
@@ -6905,178 +7006,6 @@
 }
 ],
 "chance": 0.0135
-}
-]
-},
-{
-"when": "Wed 09 Dec 11:01",
-"at": 1796810483,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxfycy9i2x77"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 10 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "UXFD6E",
-"odds": 45493.75,
-"legs": [
-{
-"t": "Wed 13:30",
-"game": "El Alameen vs Gomhoryet Shebin",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 38%), draw price 2.8",
-"ts": 1796819400.0,
-"eid": "sr:match:111111114735053",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735053|1||2"
-},
-{
-"t": "Wed 13:30",
-"game": "Mustaqbal Sport vs Diamond FC",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
-"ts": 1796819400.0,
-"eid": "sr:match:111111114735051",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735051|1||2"
-},
-{
-"t": "Wed 14:00",
-"game": "Sunrise FC vs Musanze FC",
-"lg": "Rwanda - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 30%",
-"ts": 1796821200.0,
-"eid": "sr:match:73806186",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73806186|1||2"
-},
-{
-"t": "Wed 14:00",
-"game": "Bugesera FC vs Mukura VS",
-"lg": "Rwanda - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 39%), draw price 2.85; Flashscore home/away form 20%",
-"ts": 1796821200.0,
-"eid": "sr:match:73806178",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73806178|1||2"
-},
-{
-"t": "Wed 14:45",
-"game": "Gol Gohar Sirjan FC vs Al-Muharraq SC",
-"lg": "International Clubs - AFC Champions League Two",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 38%), draw price 3.0; Flashscore home/away form 30%",
-"ts": 1796823900.0,
-"eid": "sr:match:73835202",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73835202|1||2"
-},
-{
-"t": "Wed 15:00",
-"game": "Tafic FC vs Bdf Xi",
-"lg": "Botswana - Premier League",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 25%",
-"ts": 1796824800.0,
-"eid": "sr:match:73959882",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73959882|1||2"
-},
-{
-"t": "Wed 18:00",
-"game": "URA FC vs Bul FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 40%",
-"ts": 1796835600.0,
-"eid": "sr:match:73961800",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961800|1||2"
-},
-{
-"t": "Wed 18:00",
-"game": "Deportivo Mixco vs CSD Municipal",
-"lg": "Guatemala - Liga Nacional",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 45%), draw price 3.0; Flashscore home/away form 25%",
-"ts": 1796835600.0,
-"eid": "sr:match:77600360",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77600360|1||2"
-},
-{
-"t": "Wed 18:00",
-"game": "Township Rollers vs Sua Flamingoes",
-"lg": "Botswana - Premier League",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 42%), draw price 2.95; Flashscore home/away form 20%",
-"ts": 1796835600.0,
-"eid": "sr:match:73959880",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73959880|1||2"
-},
-{
-"t": "Wed 21:00",
-"game": "Rs Berkane vs AS Far Rabat",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 40%), draw price 3.1; Flashscore home/away form 50%",
-"ts": 1796846400.0,
-"eid": "sr:match:77615754",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77615754|1||2"
-}
-],
-"chance": 0.0
 }
 ]
 }
