@@ -133,6 +133,10 @@ def confirm(P, need):
             import cstats
             cs, _ = cstats.check(p); more = (more[0] + cs, more[1])                  # CompactStats: backing only, goal legs
         except Exception: pass
+        try:
+            import shots
+            xs, xb = shots.check(p); more = (more[0] + xs, more[1] + xb)              # shot xG: Over/Under legs whose goals were lucky are dropped
+        except Exception: pass
         return p, (fs_rate(p, F) if F else None), fb_verdict(p, fb_for(p)), more
     with ThreadPoolExecutor(8) as ex: R = list(ex.map(one, top))
     out = []; dropped = 0

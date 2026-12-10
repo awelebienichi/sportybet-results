@@ -64,6 +64,8 @@ def warm():
             print("warm: fotmob / dfp / vitibet per day", sources.warm([x["ts"] for x in G]), flush=True)
             import cstats
             print("warm: compactstats games listed", cstats.warm(), flush=True)
+            import shots
+            print("warm: shot histories", shots.warm([x for x in G if x["ts"] < time.time() + 2 * 86400]), flush=True)
             print(f"warm: {len(G)} Bet9ja games, stats ready in {time.time() - t0:.0f}s", flush=True)
         except Exception: traceback.print_exc()
         time.sleep(90 * 60)
