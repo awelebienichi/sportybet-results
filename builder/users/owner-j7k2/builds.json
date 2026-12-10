@@ -1,5 +1,31 @@
 [
 {
+"when": "Thu 10 Dec 12:47",
+"at": 1796903272,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 1000000,
+"stake": 100,
+"win": 100000000,
+"rid": "mxhhruizotvz"
+},
+"ok": false,
+"msg": "Could not reach 1e+06 odds with 40 legs or fewer from the 262 games that pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 10, Fri 11, Sat 12, Sun 13). Allow more legs or a lower target."
+},
+{
 "when": "Thu 10 Dec 12:46",
 "at": 1796903213,
 "req": {
@@ -7170,25 +7196,5 @@
 "chance": 0.0007
 }
 ]
-},
-{
-"when": "Wed 09 Dec 14:54",
-"at": 1796824468,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxg6vtzmxxk1"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Wed 09) out of 78 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
