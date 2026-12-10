@@ -1,5 +1,21 @@
 [
 {
+"when": "Thu 10 Dec 17:04",
+"at": 1796918680,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "combine",
+"codes": [
+"HQVL9L",
+"HQVL9L"
+],
+"rid": "mxhqzd4bqu8q"
+},
+"ok": false,
+"msg": "Enter at least two booking codes to combine."
+},
+{
 "when": "Thu 10 Dec 16:41",
 "at": 1796917315,
 "req": {
@@ -7259,108 +7275,6 @@
 }
 ],
 "chance": 0.0003
-}
-]
-},
-{
-"when": "Wed 09 Dec 19:55",
-"at": 1796842541,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxghg22rjvnc"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 5 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "GGUN59",
-"odds": 348.83,
-"legs": [
-{
-"t": "Wed 20:45",
-"game": "Derby County vs Bristol City",
-"lg": "England - Championship",
-"pick": "Draw",
-"odds": 3.18,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 42%), draw price 3.18; Flashscore home/away form 30%",
-"ts": 1796845500.0,
-"eid": "sr:match:72340144",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72340144|1||2"
-},
-{
-"t": "Wed 20:45",
-"game": "Preston North End vs Portsmouth FC",
-"lg": "England - Championship",
-"pick": "Draw",
-"odds": 3.27,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 43%), draw price 3.27; Flashscore home/away form 30%",
-"ts": 1796845500.0,
-"eid": "sr:match:72340148",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72340148|1||2"
-},
-{
-"t": "Wed 20:45",
-"game": "Lincoln City vs Stoke City",
-"lg": "England - Championship",
-"pick": "Draw",
-"odds": 3.35,
-"why": "close match (win chances 13% apart), market expects few goals (Over 2.5 45%), draw price 3.35; Flashscore home/away form 20%",
-"ts": 1796845500.0,
-"eid": "sr:match:72340146",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72340146|1||2"
-},
-{
-"t": "Wed 21:00",
-"game": "Rs Berkane vs AS Far Rabat",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 40%), draw price 3.1; Flashscore home/away form 50%",
-"ts": 1796846400.0,
-"eid": "sr:match:77615754",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77615754|1||2"
-},
-{
-"t": "Wed 21:00",
-"game": "FC Andorra vs Mallorca",
-"lg": "Spain - LaLiga 2",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 44%), draw price 3.2; Flashscore home/away form 25%",
-"ts": 1796846400.0,
-"eid": "sr:match:76775200",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76775200|1||2"
-}
-],
-"chance": 0.0023
 }
 ]
 }
