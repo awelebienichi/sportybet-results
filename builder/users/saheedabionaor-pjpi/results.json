@@ -66,7 +66,7 @@
 "when": "Thu 10 Dec 16:56",
 "kind": "Over 1.5",
 "odds": 7.36,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 18:45",
@@ -93,7 +93,10 @@
 "game": "Salzburg vs Sparta Prague",
 "pick": "Over 1.5",
 "odds": 1.15,
-"ts": 1796932800.0
+"ts": 1796932800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Thu 21:00",
