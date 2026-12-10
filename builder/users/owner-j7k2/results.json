@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "JFBR8Q",
+"at": 1796923345,
+"when": "Thu 10 Dec 18:22",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.71,
+"status": "open",
+"legs": [
+{
+"t": "Thu 21:00",
+"game": "Brighton vs Monaco",
+"pick": "1st half Brighton corners Under 4.5",
+"odds": 1.14,
+"ts": 1796932800.0
+},
+{
+"t": "Sat 15:30",
+"game": "Stuttgart vs Union Berlin",
+"pick": "1st half Stuttgart corners Under 5.5",
+"odds": 1.1,
+"ts": 1797085800.0
+},
+{
+"t": "Sun 15:00",
+"game": "Sunderland AFC vs Nottingham Forest",
+"pick": "1st half Sunderland AFC corners Under 4.5",
+"odds": 1.1,
+"ts": 1797170400.0
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Monaco",
+"pick": "1st half Rennes corners Under 4.5",
+"odds": 1.13,
+"ts": 1797178500.0
+},
+{
+"t": "Sun 17:30",
+"game": "GKS Katowice vs Wisla Krakow",
+"pick": "1st half GKS Katowice corners Over 0.5",
+"odds": 1.1,
+"ts": 1797179400.0
+}
+]
+},
+{
 "code": "G5MW84",
 "at": 1796922961,
 "when": "Thu 10 Dec 18:16",
