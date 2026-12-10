@@ -1,5 +1,112 @@
 [
 {
+"when": "Thu 10 Dec 06:09",
+"at": 1796879346,
+"req": {
+"type": "rollover",
+"legs": 6,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 2",
+"note": [
+"Stake \u20a65,850 \u2192 returns \u20a639,254 if it wins"
+],
+"tickets": [
+{
+"code": "T3NE1Y",
+"odds": 6.71,
+"legs": [
+{
+"t": "Thu 18:45",
+"game": "FC Ararat-Armenia vs NEC Nijmegen",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 80%; Flashscore home/away form 65%, footybets 84%, season: 4.1 goals a game (Over 2.5 rollover)",
+"ts": 1796924700.0,
+"eid": "sr:match:74173098",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173098|18|total=2.5|12"
+},
+{
+"t": "Thu 18:45",
+"game": "Hapoel Be`er Sheva FC vs Juventus",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 70%; Flashscore home/away form 50%, footybets 74%, Vitibet tip 1-3 (Over 2.5 rollover)",
+"ts": 1796924700.0,
+"eid": "sr:match:74173100",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173100|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Benfica vs OFI Crete",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%; teams' last 10 90% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1 (Over 2.5 rollover)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173130",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173130|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Sociedad vs SCU Torreense",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1 (Over 2.5 rollover)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173128",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173128|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Bournemouth vs Viktoria Plzen",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 60% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1 (Over 2.5 rollover)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173114",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173114|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Bayer Leverkusen vs Besiktas Istanbul",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83% (Over 2.5 rollover)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173116",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173116|18|total=2.5|12"
+}
+],
+"chance": 0.1112
+}
+]
+},
+{
 "when": "Wed 09 Dec 10:53",
 "at": 1796810008,
 "req": {
@@ -4737,21 +4844,6 @@
 "legs": 10,
 "strict": "strict",
 "rid": "mxb12xnbtvj6"
-},
-"ok": false,
-"msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
-},
-{
-"when": "Sun 06 Dec 00:12",
-"at": 1796512343,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "goals",
-"legs": 10,
-"strict": "strict",
-"rid": "mxb125o6v2o2"
 },
 "ok": false,
 "msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
