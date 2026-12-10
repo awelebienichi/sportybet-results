@@ -2,6 +2,58 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "T3NE1Y",
+"at": 1796879378,
+"when": "Thu 10 Dec 06:09",
+"kind": "daily rollover \u2013 day 2",
+"odds": 6.71,
+"status": "open",
+"legs": [
+{
+"t": "Thu 18:45",
+"game": "FC Ararat-Armenia vs NEC Nijmegen",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1796924700.0
+},
+{
+"t": "Thu 18:45",
+"game": "Hapoel Be`er Sheva FC vs Juventus",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1796924700.0
+},
+{
+"t": "Thu 21:00",
+"game": "Benfica vs OFI Crete",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1796932800.0
+},
+{
+"t": "Thu 21:00",
+"game": "Real Sociedad vs SCU Torreense",
+"pick": "Over 2.5",
+"odds": 1.31,
+"ts": 1796932800.0
+},
+{
+"t": "Thu 21:00",
+"game": "Bournemouth vs Viktoria Plzen",
+"pick": "Over 2.5",
+"odds": 1.4,
+"ts": 1796932800.0
+},
+{
+"t": "Thu 21:00",
+"game": "Bayer Leverkusen vs Besiktas Istanbul",
+"pick": "Over 2.5",
+"odds": 1.41,
+"ts": 1796932800.0
+}
+]
+},
+{
 "code": "WKRPTR",
 "at": 1796849947,
 "when": "Wed 09 Dec 21:59",
