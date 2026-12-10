@@ -1,5 +1,248 @@
 [
 {
+"when": "Thu 10 Dec 11:05",
+"at": 1796897149,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-10"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxhe5ohwliyv"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 15 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "XLMPS6",
+"odds": 187.66,
+"legs": [
+{
+"t": "Thu 13:00",
+"game": "Johor Darul Tazim FC vs Shan United",
+"lg": "International Clubs - ASEAN Club Championship",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 60% / 50%",
+"ts": 1796904000.0,
+"eid": "sr:match:74846744",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74846744|18|total=2.5|12"
+},
+{
+"t": "Thu 13:30",
+"game": "Cong An Ha Noi FC vs PKR Svay Rieng",
+"lg": "International Clubs - ASEAN Club Championship",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%; teams' last 10 50% / 60%; Flashscore home/away form 60%",
+"ts": 1796905800.0,
+"eid": "sr:match:72597096",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72597096|18|total=2.5|12"
+},
+{
+"t": "Thu 14:00",
+"game": "Etihad AL Gharafa vs AL Rayyan Nextgen",
+"lg": "Qatar - 2. Division",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 62% / 50%",
+"ts": 1796907600.0,
+"eid": "sr:match:74289576",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74289576|18|total=2.5|12"
+},
+{
+"t": "Thu 15:30",
+"game": "FC Jerusalem vs Ironi Beit Shemesh",
+"lg": "Israel - Liga Alef",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 50% / 50%; Flashscore home/away form 59%",
+"ts": 1796913000.0,
+"eid": "sr:match:111111114791239",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114791239|18|total=2.5|12"
+},
+{
+"t": "Thu 17:00",
+"game": "Hapoel Nof Hagalil FC vs Hapoel Ironi Arraba",
+"lg": "Israel - Liga Alef",
+"pick": "Over 2.5",
+"odds": 1.16,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.16: SportyBet's own price gives 81%; teams' last 10 70% / 80%; Flashscore home/away form 70%",
+"ts": 1796918400.0,
+"eid": "sr:match:111111114789990",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114789990|18|total=2.5|12"
+},
+{
+"t": "Thu 17:00",
+"game": "Maccabi Tel Aviv WFC vs Hapoel Tel Aviv",
+"lg": "Israel - Liga Al, Women",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 6 meetings; teams' last 10 50% / 50%",
+"ts": 1796918400.0,
+"eid": "sr:match:76511104",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76511104|18|total=2.5|12"
+},
+{
+"t": "Thu 18:45",
+"game": "Hapoel Be`er Sheva FC vs Juventus",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 70%; Flashscore home/away form 50%, footybets 74%, Vitibet tip 1-3",
+"ts": 1796924700.0,
+"eid": "sr:match:74173100",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173100|18|total=2.5|12"
+},
+{
+"t": "Thu 18:45",
+"game": "FC Ararat-Armenia vs NEC Nijmegen",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 80%; Flashscore home/away form 65%, footybets 84%, season: 4.1 goals a game",
+"ts": 1796924700.0,
+"eid": "sr:match:74173098",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173098|18|total=2.5|12"
+},
+{
+"t": "Thu 18:45",
+"game": "Alkmaar vs Sturm Graz",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%; teams' last 10 70% / 60%; Flashscore home/away form 60%, footybets 74%",
+"ts": 1796924700.0,
+"eid": "sr:match:74173096",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173096|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Benfica vs OFI Crete",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%; teams' last 10 90% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1",
+"ts": 1796932800.0,
+"eid": "sr:match:74173130",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173130|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Sociedad vs SCU Torreense",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1",
+"ts": 1796932800.0,
+"eid": "sr:match:74173128",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173128|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Bayer Leverkusen vs Besiktas Istanbul",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%",
+"ts": 1796932800.0,
+"eid": "sr:match:74173116",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173116|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Bournemouth vs Viktoria Plzen",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 60% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1",
+"ts": 1796932800.0,
+"eid": "sr:match:74173114",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173114|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Salzburg vs Sparta Prague",
+"lg": "International Clubs - UEFA Europa League",
+"pick": "Over 2.5",
+"odds": 1.52,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 100% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 81%",
+"ts": 1796932800.0,
+"eid": "sr:match:74173118",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173118|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "St. Truidense VV vs Ajax",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 70% / 70%; Flashscore home/away form 75%, footybets 87%, CompactStats 64% (bookmaker 62%)",
+"ts": 1796932800.0,
+"eid": "sr:match:74173378",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173378|18|total=2.5|12"
+}
+],
+"chance": 0.0026
+}
+]
+},
+{
 "when": "Thu 10 Dec 10:49",
 "at": 1796896181,
 "req": {
@@ -7070,29 +7313,5 @@
 },
 "ok": false,
 "msg": "Could not reach 40000 odds with 40 legs or fewer from the 243 games that pass the checks for Over 2.5 (lowest prices first) (Wed 09, Thu 10, Fri 11, Sat 12, Sun 13). Allow more legs or a lower target."
-},
-{
-"when": "Wed 09 Dec 11:21",
-"at": 1796811680,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"target": 300,
-"stake": 100,
-"win": 30000,
-"rid": "mxfz097uco1g"
-},
-"ok": false,
-"msg": "Could not reach 300 odds with 40 legs or fewer from the 13 games that pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 09). Allow more legs or a lower target."
 }
 ]
