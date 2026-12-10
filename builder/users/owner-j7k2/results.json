@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "SYS5TP",
+"at": 1796925652,
+"when": "Thu 10 Dec 19:00",
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"odds": 1.31,
+"status": "open",
+"legs": [
+{
+"t": "Fri 12:40",
+"game": "Al Qadsiah vs Al-Fateh SC",
+"pick": "Double chance Al Qadsiah or draw",
+"odds": 1.06,
+"ts": 1796989200.0
+},
+{
+"t": "Fri 14:00",
+"game": "Terengganu FC vs Kelantan Red Warrior FC",
+"pick": "Double chance Terengganu FC or draw",
+"odds": 1.05,
+"ts": 1796994000.0
+},
+{
+"t": "Fri 14:00",
+"game": "Al Baqaa vs Al Hussein Irbid",
+"pick": "Double chance Al Hussein Irbid or draw",
+"odds": 1.06,
+"ts": 1796994000.0
+},
+{
+"t": "Sat 10:00",
+"game": "AFC Chindia Targoviste vs CSC Dumbravita",
+"pick": "Double chance AFC Chindia Targoviste or draw",
+"odds": 1.05,
+"ts": 1797066000.0
+},
+{
+"t": "Sun 16:00",
+"game": "Doqarah FC vs AL Faisaly (Jor)",
+"pick": "Double chance AL Faisaly (Jor) or draw",
+"odds": 1.06,
+"ts": 1797174000.0
+}
+]
+},
+{
 "code": "QVSTCV",
 "at": 1796924309,
 "when": "Thu 10 Dec 18:38",
