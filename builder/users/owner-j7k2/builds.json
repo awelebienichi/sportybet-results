@@ -1,5 +1,28 @@
 [
 {
+"when": "Thu 10 Dec 12:46",
+"at": 1796903213,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-10"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 1000000,
+"stake": 100,
+"win": 100000000,
+"rid": "mxhhrp8tk6lf"
+},
+"ok": false,
+"msg": "Could not reach 1e+06 odds with 40 legs or fewer from the 13 games that pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 10). Allow more legs or a lower target."
+},
+{
 "when": "Thu 10 Dec 12:45",
 "at": 1796903133,
 "req": {
@@ -7167,79 +7190,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Wed 09) out of 78 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 09 Dec 14:50",
-"at": 1796824205,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxg6q7d3p99p"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Chance all 3 legs win: about 60%."
-],
-"tickets": [
-{
-"code": "VR6ML9",
-"odds": 1.44,
-"legs": [
-{
-"t": "Wed 20:00",
-"game": "SS Arezzo vs Cesena FC",
-"lg": "Italy - Serie B",
-"pick": "1st half SS Arezzo corners Under 4.5",
-"odds": 1.13,
-"why": "SS Arezzo 100% and Cesena FC 100% of their last games under 4.5 (averages 1.1 / 1.8)",
-"ts": 1796842800.0,
-"eid": "sr:match:73093200",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "73093200|900302|total=4.5|31"
-},
-{
-"t": "Wed 20:45",
-"game": "Preston North End vs Portsmouth FC",
-"lg": "England - Championship",
-"pick": "1st half Preston North End corners Under 4.5",
-"odds": 1.11,
-"why": "Preston North End 100% and Portsmouth FC 100% of their last games under 4.5 (averages 2.0 / 1.6)",
-"ts": 1796845500.0,
-"eid": "sr:match:72340148",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72340148|900302|total=4.5|31"
-},
-{
-"t": "Wed 21:00",
-"game": "Stuttgart vs Lille",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "1st half Lille corners Over 0.5",
-"odds": 1.15,
-"why": "Stuttgart 100% and Lille 100% of their last games over 0.5 (averages 3.8 / 2.0)",
-"ts": 1796846400.0,
-"eid": "sr:match:74166084",
-"mid": "900303",
-"spec": "total=0.5",
-"oid": "30",
-"k": "74166084|900303|total=0.5|30"
-}
-],
-"chance": 0.5989
-}
-]
 }
 ]
