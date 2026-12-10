@@ -1,5 +1,112 @@
 [
 {
+"when": "Thu 10 Dec 18:35",
+"at": 1796924135,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10",
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxhttydqgler"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 5 legs win: about 32%."
+],
+"tickets": [
+{
+"code": "K572H0",
+"odds": 2.48,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Almere City FC vs VVV Venlo",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"why": "TOP TIER: goal in the 1st half in 90% of Almere City FC's last 10 and 100% of VVV Venlo's last 10",
+"ts": 1797015600.0,
+"eid": "sr:match:72044890",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044890|68|total=0.5|12"
+},
+{
+"t": "Sat 02:00",
+"game": "Pumas Unam vs Club America",
+"lg": "Mexico - Liga MX, Women",
+"pick": "1st half Over 0.5",
+"odds": 1.14,
+"why": "TOP TIER: goal in the 1st half in 90% of Pumas Unam's last 10 and 100% of Club America's last 10",
+"ts": 1797037200.0,
+"eid": "sr:match:76914534",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76914534|68|total=0.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "TSV Havelse vs TSG Hoffenheim II",
+"lg": "Germany - 3. Liga",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"why": "TOP TIER: goal in the 1st half in 100% of TSV Havelse's last 10 and 90% of TSG Hoffenheim II's last 10",
+"ts": 1797080400.0,
+"eid": "sr:match:72680364",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72680364|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Peterborough United vs Barnsley FC",
+"lg": "England - League One",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "TOP TIER: goal in the 1st half in 100% of Peterborough United's last 10 and 100% of Barnsley FC's last 10",
+"ts": 1797087600.0,
+"eid": "sr:match:72341474",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72341474|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Farnborough FC vs Maidstone United FC",
+"lg": "England Amateur - National League South",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 100% of Farnborough FC's last 9 and 89% of Maidstone United FC's last 9",
+"ts": 1797087600.0,
+"eid": "sr:match:72758432",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72758432|68|total=0.5|12"
+}
+],
+"chance": 0.3156
+}
+]
+},
+{
 "when": "Thu 10 Dec 18:22",
 "at": 1796923345,
 "req": {
@@ -7122,95 +7229,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Thu 10 Dec 06:21",
-"at": 1796880116,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxh40jaw9mu0"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 4 games passed the checks (Thu 10, 104 games on SportyBet), so this ticket has 4 legs instead of 7. Tick more days or use 'Relaxed' for more.",
-"Chance all 4 legs win: about 1%."
-],
-"tickets": [
-{
-"code": "PDLMX7",
-"odds": 86.11,
-"legs": [
-{
-"t": "Thu 12:55",
-"game": "AL Rawdhah vs AL Nojoom FC",
-"lg": "Saudi Arabia - Second Division",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1796903700.0,
-"eid": "sr:match:73775112",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73775112|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
-"lg": "Serbia - Prva Liga",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 30%",
-"ts": 1796904000.0,
-"eid": "sr:match:77498862",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77498862|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "Kibera Soccer vs Equity",
-"lg": "Kenya - Super League",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.2",
-"ts": 1796904000.0,
-"eid": "sr:match:111111114783649",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114783649|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "Lugazi Municipal FC vs Updf FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 35%), draw price 2.8; Flashscore home/away form 25%",
-"ts": 1796907600.0,
-"eid": "sr:match:73961804",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961804|1||2"
-}
-],
-"chance": 0.0096
 }
 ]
 }
