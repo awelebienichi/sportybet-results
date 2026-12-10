@@ -2,6 +2,44 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "T9ZE23",
+"at": 1796886835,
+"when": "Thu 10 Dec 08:13",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 92.35,
+"status": "open",
+"legs": [
+{
+"t": "Sat 17:00",
+"game": "FC Jove Espanol San Vicente vs AC Torrellano",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797091200.0
+},
+{
+"t": "Sat 18:45",
+"game": "Unionistas de Salamanca CF vs SD Ponferradina",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797097500.0
+},
+{
+"t": "Sun 17:00",
+"game": "SC Maria da Fonte vs Atletico de Vila Mea",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 20:30",
+"game": "Hercules de Alicante CF vs UD Ibiza",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797190200.0
+}
+]
+},
+{
 "code": "N5ZYMF",
 "at": 1796886714,
 "when": "Thu 10 Dec 08:11",
