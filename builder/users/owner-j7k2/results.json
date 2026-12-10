@@ -533,7 +533,7 @@
 "when": "Thu 10 Dec 11:05",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 187.66,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 13:00",
@@ -550,14 +550,20 @@
 "game": "Cong An Ha Noi FC vs PKR Svay Rieng",
 "pick": "Over 2.5",
 "odds": 1.53,
-"ts": 1796905800.0
+"ts": 1796905800.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Thu 14:00",
 "game": "Etihad AL Gharafa vs AL Rayyan Nextgen",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796907600.0
+"ts": 1796907600.0,
+"r": "W",
+"sc": "0-3",
+"ht": ""
 },
 {
 "t": "Thu 15:30",
@@ -651,7 +657,7 @@
 "when": "Thu 10 Dec 10:49",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 296.5,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 13:00",
@@ -668,14 +674,20 @@
 "game": "Cong An Ha Noi FC vs PKR Svay Rieng",
 "pick": "Over 2.5",
 "odds": 1.53,
-"ts": 1796905800.0
+"ts": 1796905800.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Thu 14:00",
 "game": "Etihad AL Gharafa vs AL Rayyan Nextgen",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796907600.0
+"ts": 1796907600.0,
+"r": "W",
+"sc": "0-3",
+"ht": ""
 },
 {
 "t": "Thu 15:30",
@@ -1323,14 +1335,17 @@
 "when": "Thu 10 Dec 07:34",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 14206.82,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Thu 13:30",
 "game": "Cong An Ha Noi FC vs PKR Svay Rieng",
 "pick": "Over 2.5",
 "odds": 1.57,
-"ts": 1796905800.0
+"ts": 1796905800.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Thu 18:45",
@@ -1644,7 +1659,10 @@
 "game": "Etihad AL Gharafa vs AL Rayyan Nextgen",
 "pick": "Over 2.5",
 "odds": 1.55,
-"ts": 1796907600.0
+"ts": 1796907600.0,
+"r": "W",
+"sc": "0-3",
+"ht": ""
 },
 {
 "t": "Thu 17:00",
