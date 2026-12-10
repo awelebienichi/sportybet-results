@@ -1,5 +1,124 @@
 [
 {
+"when": "Thu 10 Dec 07:26",
+"at": 1796884012,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "ftdrawall",
+"legs": 8,
+"tickets": 1,
+"days": [
+"2026-12-10"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxh62t5oxg30"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 6 games passed the checks (Thu 10, 100 games on SportyBet), so this ticket has 6 legs instead of 8. Tick more days or use 'Relaxed' for more.",
+"4 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 6 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "W3UUKL",
+"odds": 747.29,
+"legs": [
+{
+"t": "Thu 12:30",
+"game": "Al Akhaa Al Ahli vs Reyady Abaseya",
+"lg": "Lebanon - Premier League",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 44%), draw price 3.2; Flashscore home/away form 30%",
+"ts": 1796902200.0,
+"eid": "sr:match:75019758",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "75019758|1||2"
+},
+{
+"t": "Thu 12:55",
+"game": "AL Rawdhah vs AL Nojoom FC",
+"lg": "Saudi Arabia - Second Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1796903700.0,
+"eid": "sr:match:73775112",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73775112|1||2"
+},
+{
+"t": "Thu 13:00",
+"game": "FK Metalac Gornji Milanovac vs FK Vozdovac Belgrade",
+"lg": "Serbia - Prva Liga",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 44%), draw price 2.95; Flashscore home/away form 30%",
+"ts": 1796904000.0,
+"eid": "sr:match:77498862",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77498862|1||2"
+},
+{
+"t": "Thu 13:00",
+"game": "Kibera Soccer vs Equity",
+"lg": "Kenya - Super League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.1",
+"ts": 1796904000.0,
+"eid": "sr:match:111111114783649",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114783649|1||2"
+},
+{
+"t": "Thu 14:00",
+"game": "Lugazi Municipal FC vs Updf FC",
+"lg": "Uganda - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 35%), draw price 2.8; Flashscore home/away form 25%",
+"ts": 1796907600.0,
+"eid": "sr:match:73961804",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73961804|1||2"
+},
+{
+"t": "Thu 18:00",
+"game": "Matebele vs Extension Gunners",
+"lg": "Botswana - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 42%), draw price 2.85; Flashscore home/away form 25%",
+"ts": 1796922000.0,
+"eid": "sr:match:73959878",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73959878|1||2"
+}
+],
+"chance": 0.001
+}
+]
+},
+{
 "when": "Thu 10 Dec 06:09",
 "at": 1796879346,
 "req": {
@@ -4832,20 +4951,5 @@
 "chance": 0.8901
 }
 ]
-},
-{
-"when": "Sun 06 Dec 00:13",
-"at": 1796512380,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "live",
-"strategy": "mix",
-"legs": 10,
-"strict": "strict",
-"rid": "mxb12xnbtvj6"
-},
-"ok": false,
-"msg": "10 games are in play, but none fits that strategy right now (7 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
 }
 ]
