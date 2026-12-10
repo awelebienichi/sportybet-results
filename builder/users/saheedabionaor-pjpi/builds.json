@@ -1,5 +1,25 @@
 [
 {
+"when": "Thu 10 Dec 17:03",
+"at": 1796918585,
+"req": {
+"u": "saheedabionaor-pjpi",
+"name": "Saheed Abiona Oriole",
+"type": "gg",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-08"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxhqxfaw5bcp"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for GG (both teams score) (Tue 08) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Thu 10 Dec 16:56",
 "at": 1796918213,
 "req": {
