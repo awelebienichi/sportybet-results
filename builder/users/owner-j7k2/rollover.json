@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-10",
+"day": 2,
+"code": "T3NE1Y",
+"stake": 5850,
+"odds": 6.71,
+"result": "won",
+"returned": 39254
+},
+{
 "date": "2026-12-09",
 "day": 1,
 "code": "P68LXX",
@@ -210,17 +219,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 5850,
+"stake": 39254,
 "odds": 6.0,
 "hour": 6,
-"day": 2,
+"day": 3,
 "current": {
 "date": "2026-12-10",
 "code": "T3NE1Y",
 "odds": 6.71,
 "stake": 5850,
 "n": 6,
-"result": null
+"result": "won"
 },
 "started": "2026-12-02",
 "short": "lower",
