@@ -1,5 +1,67 @@
 [
 {
+"when": "Thu 10 Dec 15:58",
+"at": 1796914733,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-10"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxhomlvqk0q2"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 2 games passed the checks (Thu 10, 62 games on SportyBet), so this ticket has 2 legs instead of 5. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 11%."
+],
+"tickets": [
+{
+"code": "XTCLSZ",
+"odds": 8.55,
+"legs": [
+{
+"t": "Thu 18:00",
+"game": "Matebele vs Extension Gunners",
+"lg": "Botswana - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 41%), draw price 2.85; Flashscore home/away form 25%",
+"ts": 1796922000.0,
+"eid": "sr:match:73959878",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73959878|1||2"
+},
+{
+"t": "Thu 23:00",
+"game": "Sao Paulo FC SP vs SE Palmeiras SP",
+"lg": "Brazil - Paulista, Women",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.0; Flashscore home/away form 25%",
+"ts": 1796940000.0,
+"eid": "sr:match:77371716",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77371716|1||2"
+}
+],
+"chance": 0.1061
+}
+]
+},
+{
 "when": "Thu 10 Dec 13:56",
 "at": 1796907403,
 "req": {
@@ -7295,193 +7357,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 09) out of 26 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 09 Dec 18:44",
-"at": 1796838258,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-09"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxgf34vy7uzz"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 11 games passed the checks (Wed 09, 43 games on SportyBet), so this ticket has 11 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Chance all 11 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "P04SED",
-"odds": 58.51,
-"legs": [
-{
-"t": "Wed 20:00",
-"game": "West Ham U21 vs KRC Genk",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 90% / 70%; Flashscore home/away form 55%",
-"ts": 1796842800.0,
-"eid": "sr:match:73734908",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73734908|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Holzheimer SG vs SV Scherpenberg 1921",
-"lg": "Germany Amateur - Oberliga Niederrhein",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 90% / 70%; Flashscore home/away form 78%, season: 3.8 goals a game",
-"ts": 1796842800.0,
-"eid": "sr:match:77318320",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77318320|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Huddersfield Town (R) vs Birmingham City U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 70% / 80%; Flashscore home/away form 85%",
-"ts": 1796842800.0,
-"eid": "sr:match:73684708",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73684708|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Atert Bissen vs FC Differdange 03",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.54: SportyBet's own price gives 61%, 40% of 5 meetings; teams' last 10 100% / 80%; Flashscore home/away form 85%, season: 4.0 goals a game",
-"ts": 1796842800.0,
-"eid": "sr:match:77398000",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77398000|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Scunthorpe United vs AFC Fylde",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.32: SportyBet's own price gives 71%; teams' last 10 80% / 80%; Flashscore home/away form 85%",
-"ts": 1796845500.0,
-"eid": "sr:match:72740920",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740920|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Gateshead FC vs FC Halifax Town",
-"lg": "England - National League",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 55%, CompactStats 62% (bookmaker 61%)",
-"ts": 1796845500.0,
-"eid": "sr:match:72740930",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72740930|18|total=2.5|12"
-},
-{
-"t": "Wed 20:45",
-"game": "Holywell Town vs Llandudno FC",
-"lg": "Wales - Cymru Premier",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 80% / 50%; Flashscore home/away form 75%, season: 3.8 goals a game",
-"ts": 1796845500.0,
-"eid": "sr:match:77471098",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77471098|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Lens vs Bodoe/Glimt",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 65%, footybets 77%, season: 3.8 goals a game",
-"ts": 1796846400.0,
-"eid": "sr:match:74166082",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166082|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "PSV Eindhoven vs Atletico Madrid",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%, 57% of 7 meetings; teams' last 10 80% / 50%; CompactStats 68% (bookmaker 65%)",
-"ts": 1796846400.0,
-"eid": "sr:match:74166080",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166080|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Borussia Dortmund vs Inter",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over 2.5",
-"odds": 1.49,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.49: SportyBet's own price gives 63%, 33% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 80%, footybets 81%",
-"ts": 1796846400.0,
-"eid": "sr:match:74166074",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166074|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Liverpool vs Porto",
-"lg": "International Clubs - UEFA Champions League",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 50% of 8 meetings; teams' last 10 70% / 50%; Flashscore home/away form 70%, footybets 65%, Vitibet tip 3-1, season: 4.1 goals a game",
-"ts": 1796846400.0,
-"eid": "sr:match:74166078",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74166078|18|total=2.5|12"
-}
-],
-"chance": 0.01
-}
-]
 }
 ]
