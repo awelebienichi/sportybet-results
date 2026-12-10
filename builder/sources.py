@@ -32,46 +32,58 @@ def _days(ts_list):
     return sorted({dt.datetime.fromtimestamp(t, LAGOS).date().isoformat() for t in ts_list})
 
 # ---------------- FotMob ----------------
-def fm_day(day):
-    def get():
-        d = _curl(f"https://www.fotmob.com/api/data/matches?date={day.replace('-', '')}&timezone=Africa%2FLagos&ccode3=NGA")
-        try: d = json.loads(d)
-        except Exception: return []
-        out = []
-        for lg in d.get("leagues", []):
-            for m in lg.get("matches", []):
-                try: t = dt.datetime.fromisoformat(m["status"]["utcTime"].replace("Z", "+00:00")).timestamp()
-                except Exception: continue
-                out.append(dict(id=m["id"], h=m["home"]["name"], a=m["away"]["name"], hid=str(m["home"]["id"]), aid=str(m["away"]["id"]), t=t))
-        return out
-    return _cached(f"fm_day_{day}.json", 3, get) or []
+# 10 Dec: FotMob's data API (api/data/matches, matchDetails) now refuses anything but its own site (401 – 0 games since 7 Dec).
+# Its public league pages still carry everything the checks use – fixtures, the table and, in 39 leagues, an xG table (Opta) –
+# so each league's page is read instead (fotmob_leagues.json: the 224 leagues with fixtures, from a scan of FotMob's league ids).
+# The warm-up reads every league every 6 hours, gently; a build only uses what is saved.
+FM_LEAGUES = json.load(open(os.path.join(HERE, "fotmob_leagues.json"))); _FML = {}
 
-def fm_table(url):
+def fm_league(lid, fetch=True):
+    """fixtures (8 days back to 8 ahead), table and xG table of one FotMob league, from its public page (kept 6 hours)"""
+    f = os.path.join(CACHE, f"fm_lg_{lid}.json")
+    if not fetch:                                                   # during a build: the saved page, held in memory 10 minutes
+        hit = _FML.get(lid)
+        if hit and time.time() - hit[0] < 600: return hit[1]
+        try: v = json.load(open(f))
+        except Exception: v = None
+        _FML[lid] = (time.time(), v); return v
     def get():
-        x = _curl(url)
-        rows = []
-        for i, m in enumerate(re.finditer(r"<t ([^>]*)/>", x)):
-            a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
-            try: rows.append(dict(pos=i + 1, id=a["id"], name=a.get("name", ""), pts=int(a.get("p", 0)), w=int(a.get("w", 0)), d=int(a.get("d", 0)), l=int(a.get("l", 0)),
-                                  gf=int(a.get("g", 0)), ga=int(a.get("c", 0))))
-            except Exception: pass
-        return rows
-    return _cached("fm_tab_" + re.sub(r"[^0-9a-z]", "_", url.split("/")[-1]) + ".json", 6, get) or []
+        x = _curl(f"https://www.fotmob.com/leagues/{lid}/fixtures")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', x, re.S)
+        if not m: return None
+        try: pp = json.loads(m.group(1))["props"]["pageProps"]
+        except Exception: return None
+        now = time.time(); fx = []
+        for g in (pp.get("fixtures") or {}).get("allMatches") or []:
+            try: t = dt.datetime.fromisoformat(g["status"]["utcTime"].replace("Z", "+00:00")).timestamp()
+            except Exception: continue
+            if abs(t - now) <= 8 * 86400 and not g["status"].get("cancelled"):
+                fx.append(dict(id=g["id"], h=g["home"]["name"], a=g["away"]["name"], hid=str(g["home"]["id"]), aid=str(g["away"]["id"]), t=t, lg=lid))
+        tab, xg = {}, {}
+        for tb in pp.get("table") or []:
+            T = (tb.get("data") or {}).get("table") or {}
+            for i, r in enumerate(T.get("all") or []):
+                try:
+                    gf, ga = (int(v) for v in r["scoresStr"].split("-"))
+                    tab[str(r["id"])] = dict(pos=r.get("idx") or i + 1, id=str(r["id"]), name=r["name"], pts=r["pts"], w=r["wins"], d=r["draws"], l=r["losses"], gf=gf, ga=ga)
+                except Exception: pass
+            for r in T.get("xg") or []:
+                try: xg[str(r["id"])] = dict(xg=float(r["xg"]), xga=float(r["xgConceded"]), pl=int(r["played"]), xpts=float(r.get("xPoints") or 0))
+                except Exception: pass
+        return dict(fx=fx, tab=tab, xg=xg, n=len(tab))
+    return _cached(f"fm_lg_{lid}.json", 6, get)
 
-def fm_match(mid):
-    def get():
-        try: d = json.loads(_curl(f"https://www.fotmob.com/api/data/matchDetails?matchId={mid}"))
-        except Exception: return {}
-        c = d.get("content", {}); out = {}
-        tb = (c.get("table") or {}).get("url")
-        if tb: out["table"] = tb
-        h2 = (c.get("h2h") or {}).get("summary")
-        if h2: out["h2h"] = h2                                     # [home wins, draws, away wins]
-        return out
-    return _cached(f"fm_m_{mid}.json", 6, get) or {}
+def fm_day(day, fetch=False):
+    """every FotMob game on a day (Lagos time) from the saved league pages"""
+    out = []
+    for L in FM_LEAGUES:
+        d = fm_league(L["id"], fetch)
+        for r in (d or {}).get("fx", []):
+            if dt.datetime.fromtimestamp(r["t"], LAGOS).date().isoformat() == day: out.append(r)
+    return out
 
 def fm_info(leg):
-    """table positions and goals for this game, from today's home side's point of view"""
+    """table positions, goals and (where FotMob has it) season xG for this game, from today's home side's point of view"""
     h, a = leg["game"].split(" vs ", 1); best = None
     for r in fm_day(dt.datetime.fromtimestamp(leg["ts"], LAGOS).date().isoformat()):
         if abs(r["t"] - leg["ts"]) > 50 * 60: continue
@@ -79,16 +91,23 @@ def fm_info(leg):
         if s < .72 and max(s1, s2) >= .9 and abs(r["t"] - leg["ts"]) <= 600: s = .73
         if s >= .72 and (best is None or s > best[0]): best = (s, r)
     if not best: return None
-    r = best[1]; det = fm_match(r["id"])
-    out = {"h2h": det.get("h2h")}
-    if det.get("table"):
-        T = {x["id"]: x for x in fm_table(det["table"])}
-        th, ta = T.get(r["hid"]), T.get(r["aid"])
-        if th and ta and min(th["w"] + th["d"] + th["l"], ta["w"] + ta["d"] + ta["l"]) >= 4:
-            ph = th["w"] + th["d"] + th["l"]; pa = ta["w"] + ta["d"] + ta["l"]
-            out.update(n=len(T), pos_h=th["pos"], pos_a=ta["pos"], ppg_h=th["pts"] / ph, ppg_a=ta["pts"] / pa,
-                       gpg_h=(th["gf"] + th["ga"]) / ph, gpg_a=(ta["gf"] + ta["ga"]) / pa, gf_h=th["gf"] / ph, gf_a=ta["gf"] / pa)
+    r = best[1]; d = fm_league(r["lg"], False) or {}; out = {}
+    T = d.get("tab") or {}
+    th, ta = T.get(r["hid"]), T.get(r["aid"])
+    if th and ta and min(th["w"] + th["d"] + th["l"], ta["w"] + ta["d"] + ta["l"]) >= 4:
+        ph = th["w"] + th["d"] + th["l"]; pa = ta["w"] + ta["d"] + ta["l"]
+        out.update(n=len(T), pos_h=th["pos"], pos_a=ta["pos"], ppg_h=th["pts"] / ph, ppg_a=ta["pts"] / pa,
+                   gpg_h=(th["gf"] + th["ga"]) / ph, gpg_a=(ta["gf"] + ta["ga"]) / pa, gf_h=th["gf"] / ph, gf_a=ta["gf"] / pa)
+    X = d.get("xg") or {}
+    xh, xa = X.get(r["hid"]), X.get(r["aid"])
+    if xh and xa and min(xh["pl"], xa["pl"]) >= 6:                  # Opta xG a game: for, against
+        out.update(xgf_h=xh["xg"] / xh["pl"], xga_h=xh["xga"] / xh["pl"], xgf_a=xa["xg"] / xa["pl"], xga_a=xa["xga"] / xa["pl"])
     return out
+
+def fm_warm():
+    """read every league page (3 at a time); returns how many leagues answered"""
+    with ThreadPoolExecutor(3) as ex: R = list(ex.map(lambda L: fm_league(L["id"]), FM_LEAGUES))
+    return sum(1 for r in R if r)
 
 # ---------------- dailyfootballpredictions ----------------
 def dfp_day(day):
@@ -152,7 +171,8 @@ def vb_day(day):
 def warm(ts_list):
     days = _days(ts_list)[:4]
     with ThreadPoolExecutor(6) as ex:
-        list(ex.map(fm_day, days)); list(ex.map(dfp_day, days)); list(ex.map(vb_day, days)); list(ex.map(zb_day, days))
+        list(ex.map(dfp_day, days)); list(ex.map(vb_day, days)); list(ex.map(zb_day, days))
+    fm_warm()
     return {d: (len(fm_day(d)), len(dfp_day(d)), len(vb_day(d)), len(zb_day(d))) for d in days}
 
 # ---------------- verdict for one leg ----------------
@@ -187,6 +207,12 @@ def check(leg):
                 if g <= ln - 0.6: sup.append(f"FotMob: {g:.1f} goals a game")
                 elif g >= ln + 0.4: bad.append(f"FotMob: {g:.1f} goals a game")
         if mid == "29" and min(F.get("gf_h", 0), F.get("gf_a", 0)) >= 1.3 and over: sup.append("FotMob: both score 1.3+ a game")
+    if F and "xgf_h" in F and over is not None:                     # FotMob's Opta xG (39 leagues): backing only, like Zulubet
+        xg = (F["xgf_h"] + F["xga_a"] + F["xgf_a"] + F["xga_h"]) / 2      # each side's chances made and allowed, both games' views
+        if mid == "29" and over:
+            if min((F["xgf_h"] + F["xga_a"]) / 2, (F["xgf_a"] + F["xga_h"]) / 2) >= 1.3: sup.append(f"FotMob xG: both sides ~1.3+ a game")
+        elif ln is not None and over and xg >= ln + .6: sup.append(f"FotMob xG {xg:.1f} a game")
+        elif ln is not None and not over and xg <= ln - .6: sup.append(f"FotMob xG {xg:.1f} a game")
     try: D = _match_rows(leg, dfp_day(day))
     except Exception: D = None
     if D:
