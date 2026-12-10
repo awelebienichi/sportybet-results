@@ -1,5 +1,26 @@
 [
 {
+"when": "Fri 11 Dec 00:54",
+"at": 1796946880,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxi7rpm6kmru"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 11) out of 173 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 00:53",
 "at": 1796946789,
 "req": {
@@ -5945,107 +5966,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Thu 10 Dec 08:13",
-"at": 1796886835,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 2,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 2,
-"per_day_map": {
-"2026-12-10": 2,
-"2026-12-11": 2,
-"2026-12-12": 2,
-"2026-12-13": 2
-},
-"fresh": true,
-"rid": "mxh807u7ndds"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Games per day as you set them across all 1 ticket(s): Sat 2/2, Sun 2/2.",
-"29 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 4 legs win: about 1%."
-],
-"tickets": [
-{
-"code": "T9ZE23",
-"odds": 92.35,
-"legs": [
-{
-"t": "Sat 17:00",
-"game": "FC Jove Espanol San Vicente vs AC Torrellano",
-"lg": "Spain Amateur - Tercera Federacion, Group 6",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 44%), draw price 3.1",
-"ts": 1797091200.0,
-"eid": "sr:match:73579044",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73579044|1||2"
-},
-{
-"t": "Sat 18:45",
-"game": "Unionistas de Salamanca CF vs SD Ponferradina",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 42%), draw price 3.1",
-"ts": 1797097500.0,
-"eid": "sr:match:72559310",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72559310|1||2"
-},
-{
-"t": "Sun 17:00",
-"game": "SC Maria da Fonte vs Atletico de Vila Mea",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797177600.0,
-"eid": "sr:match:73206950",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73206950|1||2"
-},
-{
-"t": "Sun 20:30",
-"game": "Hercules de Alicante CF vs UD Ibiza",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.1",
-"ts": 1797190200.0,
-"eid": "sr:match:73068280",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73068280|1||2"
-}
-],
-"chance": 0.0089
 }
 ]
 }
