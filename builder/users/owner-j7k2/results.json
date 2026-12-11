@@ -38,14 +38,17 @@
 "when": "Fri 11 Dec 12:49",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 2699731.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 16:00",
 "game": "Flamurtari Vlore vs KS Pogradeci",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797001200.0
+"ts": 1797001200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 12:30",
@@ -1260,14 +1263,17 @@
 "when": "Fri 11 Dec 10:18",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 3956.71,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 16:00",
 "game": "Flamurtari Vlore vs KS Pogradeci",
 "pick": "Draw",
 "odds": 3.25,
-"ts": 1797001200.0
+"ts": 1797001200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:00",
@@ -2223,7 +2229,10 @@
 "game": "Flamurtari Vlore vs KS Pogradeci",
 "pick": "Draw",
 "odds": 3.25,
-"ts": 1797001200.0
+"ts": 1797001200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:00",
@@ -2421,7 +2430,7 @@
 "when": "Fri 11 Dec 00:58",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 35.26,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 03:00",
@@ -2438,7 +2447,10 @@
 "game": "Flamurtari Vlore vs KS Pogradeci",
 "pick": "Draw",
 "odds": 3.25,
-"ts": 1797001200.0
+"ts": 1797001200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:15",
