@@ -1,5 +1,140 @@
 [
 {
+"when": "Fri 11 Dec 09:57",
+"at": 1796979456,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxir5r8s8tab"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"41 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "XVU3VQ",
+"odds": 2751.26,
+"legs": [
+{
+"t": "Fri 21:15",
+"game": "UE Sant Andreu vs AD Alcorcon",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 40%",
+"ts": 1797020100.0,
+"eid": "sr:match:73068292",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73068292|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "CD Binissalem vs CD Llosetense",
+"lg": "Spain Amateur - Tercera Federacion, Group 11",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 41%), draw price 3.1; Flashscore home/away form 20%",
+"ts": 1797089400.0,
+"eid": "sr:match:73584788",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73584788|1||2"
+},
+{
+"t": "Sat 18:30",
+"game": "CD Lalin vs CD Estradense",
+"lg": "Spain Amateur - Tercera Federacion, Group 1",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1797096600.0,
+"eid": "sr:match:73553902",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73553902|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Club Milano SSD vs Rovato Vertovese",
+"lg": "Italy - Serie D, Group B",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73628840",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73628840|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Polisportiva Pietralunghese vs Lanciano FC",
+"lg": "Italy - Serie D, Group F",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73630774",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73630774|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "ASD Castrumfavara vs Asd Digiesse Praiatortora",
+"lg": "Italy - Serie D, Group I",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73632300",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73632300|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "AC Bra vs Asti Calcio",
+"lg": "Italy - Serie D, Group A",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73627240",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73627240|1||2"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Fri 11 Dec 09:56",
 "at": 1796979362,
 "req": {
@@ -5860,113 +5995,6 @@
 }
 ],
 "chance": 0.3156
-}
-]
-},
-{
-"when": "Thu 10 Dec 18:22",
-"at": 1796923345,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxhtk2it6k1u"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 46%."
-],
-"tickets": [
-{
-"code": "JFBR8Q",
-"odds": 1.71,
-"legs": [
-{
-"t": "Thu 21:00",
-"game": "Brighton vs Monaco",
-"lg": "International Clubs - UEFA Conference League",
-"pick": "1st half Brighton corners Under 4.5",
-"odds": 1.14,
-"why": "Brighton 100% and Monaco 100% of their last games under 4.5 (averages 1.7 / 1.7)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173370",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "74173370|900302|total=4.5|31"
-},
-{
-"t": "Sat 15:30",
-"game": "Stuttgart vs Union Berlin",
-"lg": "Germany - Bundesliga",
-"pick": "1st half Stuttgart corners Under 5.5",
-"odds": 1.1,
-"why": "Stuttgart 100% and Union Berlin 100% of their last games under 5.5 (averages 2.3 / 2.6)",
-"ts": 1797085800.0,
-"eid": "sr:match:72513366",
-"mid": "900302",
-"spec": "total=5.5",
-"oid": "31",
-"k": "72513366|900302|total=5.5|31"
-},
-{
-"t": "Sun 15:00",
-"game": "Sunderland AFC vs Nottingham Forest",
-"lg": "England - Premier League",
-"pick": "1st half Sunderland AFC corners Under 4.5",
-"odds": 1.1,
-"why": "Sunderland AFC 100% and Nottingham Forest 90% of their last games under 4.5 (averages 0.7 / 2.3)",
-"ts": 1797170400.0,
-"eid": "sr:match:72221494",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72221494|900302|total=4.5|31"
-},
-{
-"t": "Sun 17:15",
-"game": "Rennes vs Monaco",
-"lg": "France - Ligue 1",
-"pick": "1st half Rennes corners Under 4.5",
-"odds": 1.13,
-"why": "Rennes 100% and Monaco 100% of their last games under 4.5 (averages 2.1 / 1.7)",
-"ts": 1797178500.0,
-"eid": "sr:match:72036362",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72036362|900302|total=4.5|31"
-},
-{
-"t": "Sun 17:30",
-"game": "GKS Katowice vs Wisla Krakow",
-"lg": "Poland - Ekstraklasa",
-"pick": "1st half GKS Katowice corners Over 0.5",
-"odds": 1.1,
-"why": "GKS Katowice 100% and Wisla Krakow 100% of their last games over 0.5 (averages 1.7 / 1.8)",
-"ts": 1797179400.0,
-"eid": "sr:match:72043392",
-"mid": "900302",
-"spec": "total=0.5",
-"oid": "30",
-"k": "72043392|900302|total=0.5|30"
-}
-],
-"chance": 0.457
 }
 ]
 }
