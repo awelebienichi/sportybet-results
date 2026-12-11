@@ -1,5 +1,135 @@
 [
 {
+"when": "Fri 11 Dec 08:00",
+"at": 1796972443,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "drawweak",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mximzgymoyu0"
+},
+"ok": true,
+"kind": "full-time draw \u2013 two weak teams",
+"note": [
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "SZZYE9",
+"odds": 2408.24,
+"legs": [
+{
+"t": "Fri 12:00",
+"game": "Posta Rangers FC vs Kakamega Homeboyz",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "two weak sides (won 20% / 20% of last 10), draw 30% / 60%, 2.5 goals a game; Flashscore home/away form 40%",
+"ts": 1796986800.0,
+"eid": "sr:match:74057006",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057006|1||2"
+},
+{
+"t": "Fri 13:00",
+"game": "AL Karkh vs AL Minaa",
+"lg": "Iraq - Stars League",
+"pick": "Draw",
+"odds": 2.75,
+"why": "two weak sides (won 30% / 30% of last 10), draw 30% / 40%, 2.3 goals a game; Flashscore home/away form 35%",
+"ts": 1796990400.0,
+"eid": "sr:match:77531730",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77531730|1||2"
+},
+{
+"t": "Fri 13:00",
+"game": "Mombasa United FC vs 3K FC",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "two weak sides (won 0% / 20% of last 10), draw 30% / 50%, 2.1 goals a game; Flashscore home/away form 40%",
+"ts": 1796990400.0,
+"eid": "sr:match:74057014",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057014|1||2"
+},
+{
+"t": "Fri 14:30",
+"game": "Orbit College FC vs Midlands Wanderers FC",
+"lg": "South Africa - Championship",
+"pick": "Draw",
+"odds": 2.85,
+"why": "two weak sides (won 10% / 20% of last 10), draw 40% / 40%, 1.8 goals a game; Flashscore home/away form 35%",
+"ts": 1796995800.0,
+"eid": "sr:match:74058188",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74058188|1||2"
+},
+{
+"t": "Fri 15:35",
+"game": "Hajer FC vs Al-Orobah",
+"lg": "Saudi Arabia - Division 1",
+"pick": "Draw",
+"odds": 3.0,
+"why": "two weak sides (won 10% / 30% of last 10), draw 40% / 50%, 2.3 goals a game; Flashscore home/away form 35%",
+"ts": 1796999700.0,
+"eid": "sr:match:76867422",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76867422|1||2"
+},
+{
+"t": "Fri 18:00",
+"game": "Podbeskidzie Bielsko-Bia\u0142a vs Miedz Legnica",
+"lg": "Poland - 1. Liga",
+"pick": "Draw",
+"odds": 3.5,
+"why": "two weak sides (won 30% / 30% of last 10), draw 50% / 40%, 2.5 goals a game; Flashscore home/away form 35%",
+"ts": 1797008400.0,
+"eid": "sr:match:72230926",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72230926|1||2"
+},
+{
+"t": "Fri 20:45",
+"game": "Birkirkara FC vs Balzan FC",
+"lg": "Malta - Premier League",
+"pick": "Draw",
+"odds": 3.2,
+"why": "two weak sides (won 30% / 20% of last 10), draw 50% / 30%, 2.3 goals a game; Flashscore home/away form 45%",
+"ts": 1797018300.0,
+"eid": "sr:match:77510486",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77510486|1||2"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Fri 11 Dec 07:59",
 "at": 1796972345,
 "req": {
@@ -5570,251 +5700,6 @@
 }
 ],
 "chance": 0.1061
-}
-]
-},
-{
-"when": "Thu 10 Dec 13:56",
-"at": 1796907403,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxhjv05hsqm0"
-},
-"ok": true,
-"kind": "1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite)",
-"note": [
-"Chance all 15 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "ZLK3BU",
-"odds": 67.35,
-"legs": [
-{
-"t": "Thu 22:00",
-"game": "CSD Xelaju MC vs Antigua GFC",
-"lg": "Guatemala - Liga Nacional",
-"pick": "1st half Under 1.5",
-"odds": 1.35,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 80% / 90% of the teams' last games; market expects few goals (Over 2.5 44%); few-goals check: Flashscore home/away form 65%",
-"ts": 1796936400.0,
-"eid": "sr:match:77600362",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "77600362|68|total=1.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "Al Wehdat vs AL Salt",
-"lg": "Jordan - Jordan League",
-"pick": "1st half Under 1.5",
-"odds": 1.29,
-"why": "1st halves: 0.3 goals a game, Under 1.5 in 100% / 100% of the teams' last games; market expects few goals (Over 2.5 40%); few-goals check: Flashscore home/away form 80%, season: 1.4 goals a game",
-"ts": 1797004800.0,
-"eid": "sr:match:76638422",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "76638422|68|total=1.5|13"
-},
-{
-"t": "Fri 19:00",
-"game": "Kawkab Athletic Club of Marrakech vs Moghreb Athletic de Tetouan",
-"lg": "Morocco - Botola Pro D1",
-"pick": "1st half Under 1.5",
-"odds": 1.28,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 70% / 89% of the teams' last games; market expects few goals (Over 2.5 38%); few-goals check: Flashscore home/away form 70%, Vitibet tip 1-0, season: 2.0 goals a game",
-"ts": 1797012000.0,
-"eid": "sr:match:77114610",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "77114610|68|total=1.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Shimizu S-Pulse vs Vissel Kobe",
-"lg": "Japan - J1 League",
-"pick": "1st half Under 1.5",
-"odds": 1.38,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 70% / 90% of the teams' last games; market expects few goals (Over 2.5 45%); few-goals check: season: 2.5 goals a game",
-"ts": 1797051600.0,
-"eid": "sr:match:72149958",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72149958|68|total=1.5|13"
-},
-{
-"t": "Sat 13:30",
-"game": "KF Laci vs KF Tirana",
-"lg": "Albania - Kategoria Superiore",
-"pick": "1st half Under 1.5",
-"odds": 1.27,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 90% / 70% of the teams' last games; market expects few goals (Over 2.5 39%); few-goals check: Vitibet tip 1-1, season: 2.2 goals a game",
-"ts": 1797078600.0,
-"eid": "sr:match:72814344",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72814344|68|total=1.5|13"
-},
-{
-"t": "Sat 14:00",
-"game": "AL Arabi vs Ramtha SC",
-"lg": "Jordan - Jordan League",
-"pick": "1st half Under 1.5",
-"odds": 1.34,
-"why": "1st halves: 0.6 goals a game, Under 1.5 in 89% / 78% of the teams' last games; market expects few goals (Over 2.5 44%); few-goals check: season: 2.2 goals a game",
-"ts": 1797080400.0,
-"eid": "sr:match:76638424",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "76638424|68|total=1.5|13"
-},
-{
-"t": "Sat 14:45",
-"game": "Amiens vs Paris 13 Atletico",
-"lg": "France - Ligue 3",
-"pick": "1st half Under 1.5",
-"odds": 1.31,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 90% of the teams' last games; market expects few goals (Over 2.5 41%); few-goals check: Vitibet tip 1-0, season: 1.9 goals a game",
-"ts": 1797083100.0,
-"eid": "sr:match:72524066",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72524066|68|total=1.5|13"
-},
-{
-"t": "Sat 14:45",
-"game": "Quevilly-Rouen Metropole vs SC Aubagne Air Bel",
-"lg": "France - Ligue 3",
-"pick": "1st half Under 1.5",
-"odds": 1.32,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 43%); few-goals check: Vitibet tip 1-0, season: 2.1 goals a game",
-"ts": 1797083100.0,
-"eid": "sr:match:72524072",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72524072|68|total=1.5|13"
-},
-{
-"t": "Sat 16:00",
-"game": "NK Siroki Brijeg vs FK Velez Mostar",
-"lg": "Bosnia and Herzegovina - Premijer Liga",
-"pick": "1st half Under 1.5",
-"odds": 1.26,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 80% / 70% of the teams' last games; market expects few goals (Over 2.5 37%); few-goals check: Vitibet tip 1-1, season: 2.2 goals a game",
-"ts": 1797087600.0,
-"eid": "sr:match:76161600",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "76161600|68|total=1.5|13"
-},
-{
-"t": "Sat 16:30",
-"game": "Estoril Praia vs Santa Clara Azores",
-"lg": "Portugal - Liga Portugal",
-"pick": "1st half Under 1.5",
-"odds": 1.4,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 90% / 80% of the teams' last games; market expects few goals (Over 2.5 46%); few-goals check: season: 2.4 goals a game",
-"ts": 1797089400.0,
-"eid": "sr:match:72531058",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72531058|68|total=1.5|13"
-},
-{
-"t": "Sat 17:00",
-"game": "Shabab AL Ordun vs AL Jazeera Club Amman",
-"lg": "Jordan - Jordan League",
-"pick": "1st half Under 1.5",
-"odds": 1.36,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 89% / 67% of the teams' last games; market expects few goals (Over 2.5 47%); few-goals check: season: 2.5 goals a game",
-"ts": 1797091200.0,
-"eid": "sr:match:76638426",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "76638426|68|total=1.5|13"
-},
-{
-"t": "Sat 18:30",
-"game": "KF Teuta vs FC Dinamo City",
-"lg": "Albania - Kategoria Superiore",
-"pick": "1st half Under 1.5",
-"odds": 1.32,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 70% of the teams' last games; market expects few goals (Over 2.5 43%); few-goals check: season: 2.3 goals a game",
-"ts": 1797096600.0,
-"eid": "sr:match:72814352",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72814352|68|total=1.5|13"
-},
-{
-"t": "Sun 15:00",
-"game": "Lorient vs Lille",
-"lg": "France - Ligue 1",
-"pick": "1st half Under 1.5",
-"odds": 1.33,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 41%); few-goals check: Vitibet tip 1-1, season: 1.9 goals a game",
-"ts": 1797170400.0,
-"eid": "sr:match:72036354",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72036354|68|total=1.5|13"
-},
-{
-"t": "Sun 16:00",
-"game": "Partizani Tirana vs FK Vora",
-"lg": "Albania - Kategoria Superiore",
-"pick": "1st half Under 1.5",
-"odds": 1.38,
-"why": "1st halves: 1.0 goals a game, Under 1.5 in 90% / 60% of the teams' last games; market expects few goals (Over 2.5 48%); few-goals check: Vitibet tip 1-1",
-"ts": 1797174000.0,
-"eid": "sr:match:72814340",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72814340|68|total=1.5|13"
-},
-{
-"t": "Sun 17:00",
-"game": "Ittihad Tanger vs Rs Berkane",
-"lg": "Morocco - Botola Pro D1",
-"pick": "1st half Under 1.5",
-"odds": 1.28,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 70% / 75% of the teams' last games; market expects few goals (Over 2.5 38%); few-goals check: Vitibet tip 1-1, season: 1.8 goals a game",
-"ts": 1797177600.0,
-"eid": "sr:match:77114620",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "77114620|68|total=1.5|13"
-}
-],
-"chance": 0.0071
 }
 ]
 }
