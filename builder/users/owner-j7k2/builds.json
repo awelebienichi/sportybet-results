@@ -1,5 +1,182 @@
 [
 {
+"when": "Fri 11 Dec 23:30",
+"at": 1797028243,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxjjz1s8haj4"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"40 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 10 games passed the checks (Fri 11, Sat 12, 489 games on SportyBet), so this ticket has 10 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"157 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 10 legs win: about 1%."
+],
+"tickets": [
+{
+"code": "KFM6K8",
+"odds": 100.04,
+"legs": [
+{
+"t": "Sat 12:00",
+"game": "CD Manacor vs PE Sant Jordi",
+"lg": "Spain Amateur - Tercera Federacion, Group 11",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 50% of 6 meetings; teams' last 10 30% / 50%",
+"ts": 1797073200.0,
+"eid": "sr:match:73584790",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73584790|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Nakhon Ratchasima FC vs Kasetsart FC",
+"lg": "Thailand - Thai League 2",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 33% of 3 meetings; teams' last 10 50% / 50%",
+"ts": 1797078600.0,
+"eid": "sr:match:73075988",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73075988|18|total=2.5|12"
+},
+{
+"t": "Sat 13:45",
+"game": "AL Ittifaq vs Forte Virtus FC",
+"lg": "United Arab Emirates - First Division",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 50% / 40%",
+"ts": 1797079500.0,
+"eid": "sr:match:75548414",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75548414|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "AS Roma W vs Inter Milano",
+"lg": "Italy - Serie A, Women",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.57: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 80% / 80%",
+"ts": 1797084000.0,
+"eid": "sr:match:73095082",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73095082|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "SK Sturm Graz II vs Austria Salzburg",
+"lg": "Austria - 2. Liga",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 67% of 3 meetings; teams' last 10 60% / 70%",
+"ts": 1797085800.0,
+"eid": "sr:match:72440824",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440824|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Bracknell Town FC vs Bath City FC",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 70% / 40%",
+"ts": 1797087600.0,
+"eid": "sr:match:73025248",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73025248|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Plymouth Parkway vs Berkhamsted FC",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 67% of 3 meetings; teams' last 10 60% / 80%",
+"ts": 1797087600.0,
+"eid": "sr:match:73025262",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73025262|18|total=2.5|12"
+},
+{
+"t": "Sat 16:30",
+"game": "Muaither SC vs AL Markhiya",
+"lg": "Qatar - 2. Division",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 50% / 60%",
+"ts": 1797089400.0,
+"eid": "sr:match:74289586",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74289586|18|total=2.5|12"
+},
+{
+"t": "Sat 16:30",
+"game": "S.C. Rio Tinto vs SC Braga B",
+"lg": "Portugal - II Divisao, Women",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 25% of 4 meetings; teams' last 10 60% / 70%",
+"ts": 1797089400.0,
+"eid": "sr:match:77507638",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77507638|18|total=2.5|12"
+},
+{
+"t": "Sat 19:00",
+"game": "Glentoran FC vs Portadown FC",
+"lg": "Northern Ireland - Premiership",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 30% / 30%",
+"ts": 1797098400.0,
+"eid": "sr:match:72346466",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72346466|18|total=2.5|12"
+}
+],
+"chance": 0.0061
+}
+]
+},
+{
 "when": "Fri 11 Dec 23:14",
 "at": 1797027248,
 "req": {
@@ -7327,26 +7504,5 @@
 "chance": 0.0004
 }
 ]
-},
-{
-"when": "Fri 11 Dec 07:56",
-"at": 1796972199,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mximmdvtu5gq"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 (lowest prices first) (Fri 11) out of 162 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
