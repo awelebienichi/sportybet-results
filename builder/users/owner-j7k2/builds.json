@@ -1,5 +1,138 @@
 [
 {
+"when": "Fri 11 Dec 01:05",
+"at": 1796947522,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxi7xi89xp2q"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"10 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "LLSAW7",
+"odds": 2009.57,
+"legs": [
+{
+"t": "Fri 11:00",
+"game": "DH van Hien vs Quang Ninh FC",
+"lg": "Vietnam - V-League 2",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 13% apart), market expects few goals (Over 2.5 40%), draw price 3.0; Flashscore home/away form 40%",
+"ts": 1796983200.0,
+"eid": "sr:match:74672956",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74672956|1||2"
+},
+{
+"t": "Fri 14:00",
+"game": "Kenya Police FC vs Tusker Football Club",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 14% apart), market expects few goals (Over 2.5 35%), draw price 2.95; Flashscore home/away form 25%",
+"ts": 1796994000.0,
+"eid": "sr:match:74056998",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74056998|1||2"
+},
+{
+"t": "Fri 15:30",
+"game": "Stade Renard vs Canon Sportif Yaounde",
+"lg": "Cameroon - Elite One",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 42%), draw price 3.0; Flashscore home/away form 35%",
+"ts": 1796999400.0,
+"eid": "sr:match:77531558",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77531558|1||2"
+},
+{
+"t": "Fri 18:00",
+"game": "Entebbe UPPC FC vs Kitara FC",
+"lg": "Uganda - Premier League",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 12% apart), market expects few goals (Over 2.5 34%), draw price 2.9; Flashscore home/away form 35%",
+"ts": 1797008400.0,
+"eid": "sr:match:73961794",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73961794|1||2"
+},
+{
+"t": "Fri 19:00",
+"game": "CF Rayo Majadahonda vs SD Huesca",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 42%), draw price 3.0; Flashscore home/away form 40%",
+"ts": 1797012000.0,
+"eid": "sr:match:73068284",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73068284|1||2"
+},
+{
+"t": "Fri 21:00",
+"game": "Wydad Temara vs FUS Rabat",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 33%), draw price 2.9; Flashscore home/away form 30%",
+"ts": 1797019200.0,
+"eid": "sr:match:77114612",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77114612|1||2"
+},
+{
+"t": "Fri 23:00",
+"game": "CA Talleres de Cordoba vs Boca Juniors",
+"lg": "Argentina - Primera Division, Women",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 40%), draw price 3.0; Flashscore home/away form 35%",
+"ts": 1797026400.0,
+"eid": "sr:match:77474910",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77474910|1||2"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Fri 11 Dec 00:58",
 "at": 1796947120,
 "req": {
@@ -5466,249 +5599,6 @@
 }
 ],
 "chance": 0.0462
-}
-]
-},
-{
-"when": "Thu 10 Dec 11:05",
-"at": 1796897149,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxhe5ohwliyv"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 15 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "XLMPS6",
-"odds": 187.66,
-"legs": [
-{
-"t": "Thu 13:00",
-"game": "Johor Darul Tazim FC vs Shan United",
-"lg": "International Clubs - ASEAN Club Championship",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 60% / 50%",
-"ts": 1796904000.0,
-"eid": "sr:match:74846744",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74846744|18|total=2.5|12"
-},
-{
-"t": "Thu 13:30",
-"game": "Cong An Ha Noi FC vs PKR Svay Rieng",
-"lg": "International Clubs - ASEAN Club Championship",
-"pick": "Over 2.5",
-"odds": 1.53,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%; teams' last 10 50% / 60%; Flashscore home/away form 60%",
-"ts": 1796905800.0,
-"eid": "sr:match:72597096",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72597096|18|total=2.5|12"
-},
-{
-"t": "Thu 14:00",
-"game": "Etihad AL Gharafa vs AL Rayyan Nextgen",
-"lg": "Qatar - 2. Division",
-"pick": "Over 2.5",
-"odds": 1.54,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 62% / 50%",
-"ts": 1796907600.0,
-"eid": "sr:match:74289576",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74289576|18|total=2.5|12"
-},
-{
-"t": "Thu 15:30",
-"game": "FC Jerusalem vs Ironi Beit Shemesh",
-"lg": "Israel - Liga Alef",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%; teams' last 10 50% / 50%; Flashscore home/away form 59%",
-"ts": 1796913000.0,
-"eid": "sr:match:111111114791239",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "111111114791239|18|total=2.5|12"
-},
-{
-"t": "Thu 17:00",
-"game": "Hapoel Nof Hagalil FC vs Hapoel Ironi Arraba",
-"lg": "Israel - Liga Alef",
-"pick": "Over 2.5",
-"odds": 1.16,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.16: SportyBet's own price gives 81%; teams' last 10 70% / 80%; Flashscore home/away form 70%",
-"ts": 1796918400.0,
-"eid": "sr:match:111111114789990",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "111111114789990|18|total=2.5|12"
-},
-{
-"t": "Thu 17:00",
-"game": "Maccabi Tel Aviv WFC vs Hapoel Tel Aviv",
-"lg": "Israel - Liga Al, Women",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 6 meetings; teams' last 10 50% / 50%",
-"ts": 1796918400.0,
-"eid": "sr:match:76511104",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76511104|18|total=2.5|12"
-},
-{
-"t": "Thu 18:45",
-"game": "Hapoel Be`er Sheva FC vs Juventus",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 70%; Flashscore home/away form 50%, footybets 74%, Vitibet tip 1-3",
-"ts": 1796924700.0,
-"eid": "sr:match:74173100",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173100|18|total=2.5|12"
-},
-{
-"t": "Thu 18:45",
-"game": "FC Ararat-Armenia vs NEC Nijmegen",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 80%; Flashscore home/away form 65%, footybets 84%, season: 4.1 goals a game",
-"ts": 1796924700.0,
-"eid": "sr:match:74173098",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173098|18|total=2.5|12"
-},
-{
-"t": "Thu 18:45",
-"game": "Alkmaar vs Sturm Graz",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%; teams' last 10 70% / 60%; Flashscore home/away form 60%, footybets 74%",
-"ts": 1796924700.0,
-"eid": "sr:match:74173096",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173096|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Benfica vs OFI Crete",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.25,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%; teams' last 10 90% / 30%; Flashscore home/away form 60%, Vitibet tip 3-1",
-"ts": 1796932800.0,
-"eid": "sr:match:74173130",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173130|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Real Sociedad vs SCU Torreense",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1",
-"ts": 1796932800.0,
-"eid": "sr:match:74173128",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173128|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Bayer Leverkusen vs Besiktas Istanbul",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%",
-"ts": 1796932800.0,
-"eid": "sr:match:74173116",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173116|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Bournemouth vs Viktoria Plzen",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 60% / 70%; Flashscore home/away form 55%, footybets 83%, Vitibet tip 3-1",
-"ts": 1796932800.0,
-"eid": "sr:match:74173114",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173114|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "Salzburg vs Sparta Prague",
-"lg": "International Clubs - UEFA Europa League",
-"pick": "Over 2.5",
-"odds": 1.52,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.52: SportyBet's own price gives 62%, 100% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 81%",
-"ts": 1796932800.0,
-"eid": "sr:match:74173118",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173118|18|total=2.5|12"
-},
-{
-"t": "Thu 21:00",
-"game": "St. Truidense VV vs Ajax",
-"lg": "International Clubs - UEFA Conference League",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 70% / 70%; Flashscore home/away form 75%, footybets 87%, CompactStats 64% (bookmaker 62%)",
-"ts": 1796932800.0,
-"eid": "sr:match:74173378",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74173378|18|total=2.5|12"
-}
-],
-"chance": 0.0026
 }
 ]
 }
