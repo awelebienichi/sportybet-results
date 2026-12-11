@@ -1,5 +1,319 @@
 [
 {
+"when": "Fri 11 Dec 22:08",
+"at": 1797023336,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxjh9m696xjv"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"13 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "V1RYBN",
+"odds": 110.4,
+"legs": [
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468472|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "Club Aurora vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 50% / 40%; Flashscore home/away form 65%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468474",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468474|18|total=2.5|12"
+},
+{
+"t": "Sat 01:30",
+"game": "Oriente Petrolero vs Cdt Real Oruro",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 67% of 3 meetings; teams' last 10 60% / 70%; Flashscore home/away form 65%, FotMob: 3.4 goals a game, shots back it (chances worth 3.9 goals a game)",
+"ts": 1797035400.0,
+"eid": "sr:match:77468476",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468476|18|total=2.5|12"
+},
+{
+"t": "Sat 08:30",
+"game": "Taichung Blue Whale vs Taichung Cherry Blossoms",
+"lg": "Chinese Taipei - Mulan Football League, Women",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.29: SportyBet's own price gives 73%, 100% of 3 meetings; teams' last 10 70% / 50%; Flashscore home/away form 60%, shots back it (chances worth 5.4 goals a game)",
+"ts": 1797060600.0,
+"eid": "sr:match:111111114476454",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114476454|18|total=2.5|12"
+},
+{
+"t": "Sat 10:00",
+"game": "Yadanarbon vs Mahar Sagaing United FC",
+"lg": "Myanmar - National League",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 70%, shots back it (chances worth 3.1 goals a game)",
+"ts": 1797066000.0,
+"eid": "sr:match:73884890",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73884890|18|total=2.5|12"
+},
+{
+"t": "Sat 11:00",
+"game": "Kastamonuspor vs Belediye Derincespor",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 100% / 80%; Flashscore home/away form 70%, season: 3.8 goals a game",
+"ts": 1797069600.0,
+"eid": "sr:match:72837400",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837400|18|total=2.5|12"
+},
+{
+"t": "Sat 12:30",
+"game": "FC Lahti vs Lahden Reipas",
+"lg": "International Clubs - Club Friendly Games",
+"pick": "Over 2.5",
+"odds": 1.07,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.07: SportyBet's own price gives 88%; teams' last 10 50% / 60%; Flashscore home/away form 60%",
+"ts": 1797075000.0,
+"eid": "sr:match:77699902",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77699902|18|total=2.5|12"
+},
+{
+"t": "Sat 12:30",
+"game": "Geylang International II vs Balestier Khalsa II",
+"lg": "Singapore - Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 75% of 4 meetings; teams' last 10 90% / 60%; Flashscore home/away form 85%",
+"ts": 1797075000.0,
+"eid": "sr:match:73737106",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73737106|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "Southampton U21 vs Stoke City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.28: SportyBet's own price gives 74%, 50% of 8 meetings; teams' last 10 80% / 90%; Flashscore home/away form 90%, Vitibet tip 3-1, season: 3.8 goals a game",
+"ts": 1797076800.0,
+"eid": "sr:match:73603242",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603242|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "Broendby IF vs Koldingq",
+"lg": "Denmark - A Liga, Women",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 50% / 60%; Flashscore home/away form 75%, FotMob: 3.4 goals a game",
+"ts": 1797076800.0,
+"eid": "sr:match:72652530",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72652530|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "Asa Aarhus vs HB KOEGE W",
+"lg": "Denmark - A Liga, Women",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 50% / 70%; Flashscore home/away form 60%, FotMob: 3.5 goals a game",
+"ts": 1797076800.0,
+"eid": "sr:match:72652538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72652538|18|total=2.5|12"
+},
+{
+"t": "Sat 13:45",
+"game": "Al Ain FC vs Hatta SC",
+"lg": "United Arab Emirates - Arabian Gulf League",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 50% of 8 meetings; teams' last 10 60% / 70%; Flashscore home/away form 80%, Vitibet tip 3-1, shots back it (chances worth 3.0 goals a game)",
+"ts": 1797079500.0,
+"eid": "sr:match:75174766",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75174766|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Aston Villa U21 vs Manchester United U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65%, season: 4.0 goals a game",
+"ts": 1797087600.0,
+"eid": "sr:match:73603244",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603244|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Leek Town FC vs Workington AFC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%, 50% of 6 meetings; teams' last 10 70% / 90%; Flashscore home/away form 90%, season: 3.8 goals a game, money coming in: Over 1.49 \u2192 1.31 in 30h",
+"ts": 1797087600.0,
+"eid": "sr:match:73018796",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73018796|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Bridlington Town vs South Shields",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.32: SportyBet's own price gives 71%; teams' last 10 80% / 60%; Flashscore home/away form 60%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889122",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889122|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Whitby Town vs Quorn FC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.32: SportyBet's own price gives 71%; teams' last 10 70% / 90%; Flashscore home/away form 65%, season: 4.1 goals a game",
+"ts": 1797087600.0,
+"eid": "sr:match:73018802",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73018802|18|total=2.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "CE Carroi vs Inter Club de Escaldes",
+"lg": "Andorra - Primera Divisio",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 75% of 8 meetings; teams' last 10 60% / 40%; Flashscore home/away form 65%, Vitibet tip 1-3, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797102000.0,
+"eid": "sr:match:75168796",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75168796|18|total=2.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "Academia del Balompie Boliviano vs CA Nacional Potosi",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 60% of 5 meetings; teams' last 10 50% / 70%; Flashscore home/away form 60%",
+"ts": 1797102000.0,
+"eid": "sr:match:77468480",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468480|18|total=2.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "GV Club Deportivo San Jose de Oruro vs Independiente Petrolero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.31: SportyBet's own price gives 72%, 43% of 7 meetings; teams' last 10 80% / 50%; Flashscore home/away form 65%, shots back it (chances worth 3.9 goals a game)",
+"ts": 1797102000.0,
+"eid": "sr:match:77468478",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468478|18|total=2.5|12"
+},
+{
+"t": "Sat 21:00",
+"game": "Betis vs Racing Santander",
+"lg": "Spain - LaLiga",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 50%, FotMob: 3.6 goals a game, FotMob xG 3.6 a game",
+"ts": 1797105600.0,
+"eid": "sr:match:72478768",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478768|18|total=2.5|12"
+}
+],
+"chance": 0.0034
+}
+]
+},
+{
 "when": "Fri 11 Dec 18:40",
 "at": 1797010814,
 "req": {
@@ -5889,139 +6203,6 @@
 }
 ],
 "chance": 0.0066
-}
-]
-},
-{
-"when": "Fri 11 Dec 01:05",
-"at": 1796947522,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxi7xi89xp2q"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"10 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "LLSAW7",
-"odds": 2009.57,
-"legs": [
-{
-"t": "Fri 11:00",
-"game": "DH van Hien vs Quang Ninh FC",
-"lg": "Vietnam - V-League 2",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 13% apart), market expects few goals (Over 2.5 40%), draw price 3.0; Flashscore home/away form 40%",
-"ts": 1796983200.0,
-"eid": "sr:match:74672956",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74672956|1||2"
-},
-{
-"t": "Fri 14:00",
-"game": "Kenya Police FC vs Tusker Football Club",
-"lg": "Kenya - Premier League",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 14% apart), market expects few goals (Over 2.5 35%), draw price 2.95; Flashscore home/away form 25%",
-"ts": 1796994000.0,
-"eid": "sr:match:74056998",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74056998|1||2"
-},
-{
-"t": "Fri 15:30",
-"game": "Stade Renard vs Canon Sportif Yaounde",
-"lg": "Cameroon - Elite One",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 42%), draw price 3.0; Flashscore home/away form 35%",
-"ts": 1796999400.0,
-"eid": "sr:match:77531558",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77531558|1||2"
-},
-{
-"t": "Fri 18:00",
-"game": "Entebbe UPPC FC vs Kitara FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 12% apart), market expects few goals (Over 2.5 34%), draw price 2.9; Flashscore home/away form 35%",
-"ts": 1797008400.0,
-"eid": "sr:match:73961794",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961794|1||2"
-},
-{
-"t": "Fri 19:00",
-"game": "CF Rayo Majadahonda vs SD Huesca",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 42%), draw price 3.0; Flashscore home/away form 40%",
-"ts": 1797012000.0,
-"eid": "sr:match:73068284",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73068284|1||2"
-},
-{
-"t": "Fri 21:00",
-"game": "Wydad Temara vs FUS Rabat",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 33%), draw price 2.9; Flashscore home/away form 30%",
-"ts": 1797019200.0,
-"eid": "sr:match:77114612",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77114612|1||2"
-},
-{
-"t": "Fri 23:00",
-"game": "CA Talleres de Cordoba vs Boca Juniors",
-"lg": "Argentina - Primera Division, Women",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 40%), draw price 3.0; Flashscore home/away form 35%",
-"ts": 1797026400.0,
-"eid": "sr:match:77474910",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77474910|1||2"
-}
-],
-"chance": 0.0004
 }
 ]
 }
