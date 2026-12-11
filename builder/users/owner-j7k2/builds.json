@@ -1,5 +1,347 @@
 [
 {
+"when": "Fri 11 Dec 07:47",
+"at": 1796971629,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 25,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mximhz89p8zk"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"26 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 22 games passed the checks (Fri 11, 184 games on SportyBet), so this ticket has 22 legs instead of 25. Tick more days or use 'Relaxed' for more.",
+"Chance all 22 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "MVLMRC",
+"odds": 4009.25,
+"legs": [
+{
+"t": "Fri 09:30",
+"game": "Mohammedan SC Dhaka vs City Club",
+"lg": "Bangladesh - Football League",
+"pick": "Over 2.5",
+"odds": 1.5,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 60% / 78%; Flashscore home/away form 75%",
+"ts": 1796977800.0,
+"eid": "sr:match:75395152",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75395152|18|total=2.5|12"
+},
+{
+"t": "Fri 10:00",
+"game": "Sabah FC vs Kuala Lumpur City FC",
+"lg": "Malaysia - Super League",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 60% / 50%; Flashscore home/away form 65%, shots back it (chances worth 2.8 goals a game)",
+"ts": 1796979600.0,
+"eid": "sr:match:73062462",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73062462|18|total=2.5|12"
+},
+{
+"t": "Fri 11:00",
+"game": "FC Vlasim vs Dukla Prague",
+"lg": "International Clubs - Club Friendly Games",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 40% / 40%; Flashscore home/away form 70%",
+"ts": 1796983200.0,
+"eid": "sr:match:77437764",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77437764|18|total=2.5|12"
+},
+{
+"t": "Fri 12:15",
+"game": "Hapoel Umm AL Fahm vs Maccabi Neve Shaanan Eldad",
+"lg": "Israel - Liga Alef",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%; teams' last 10 60% / 80%; Flashscore home/away form 60%",
+"ts": 1796987700.0,
+"eid": "sr:match:111111114287663",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "111111114287663|18|total=2.5|12"
+},
+{
+"t": "Fri 13:00",
+"game": "Csm FC Vaslui vs AFC Viitorul Onesti",
+"lg": "Romania - Liga 3",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 67% of 3 meetings; teams' last 10 60% / 60%; Flashscore home/away form 50%",
+"ts": 1796990400.0,
+"eid": "sr:match:74085860",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74085860|18|total=2.5|12"
+},
+{
+"t": "Fri 14:00",
+"game": "MS Football Hapoel Kiryat Yam vs Maccabi Kabilio Jaffa",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.53,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.53: SportyBet's own price gives 62%, 67% of 3 meetings; teams' last 10 60% / 70%; Flashscore home/away form 50%, FotMob: 3.6 goals a game, Vitibet tip 3-1",
+"ts": 1796994000.0,
+"eid": "sr:match:72284232",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72284232|18|total=2.5|12"
+},
+{
+"t": "Fri 14:00",
+"game": "FC Ashdod vs Hapoel Afula FC",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.54,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.54: SportyBet's own price gives 61%, 80% of 5 meetings; teams' last 10 60% / 60%; Flashscore home/away form 55%",
+"ts": 1796994000.0,
+"eid": "sr:match:72284230",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72284230|18|total=2.5|12"
+},
+{
+"t": "Fri 14:00",
+"game": "Hapoel Kfar Saba FC vs Hapoel Rishon Lezion FC",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 70% / 70%; Flashscore home/away form 60%",
+"ts": 1796994000.0,
+"eid": "sr:match:72284240",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72284240|18|total=2.5|12"
+},
+{
+"t": "Fri 15:00",
+"game": "ES Mostaganem vs Jrb Taghit",
+"lg": "Algeria - Ligue 2",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%; teams' last 10 30% / 70%; Flashscore home/away form 63%",
+"ts": 1796997600.0,
+"eid": "sr:match:77474968",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77474968|18|total=2.5|12"
+},
+{
+"t": "Fri 18:30",
+"game": "SKU Amstetten vs Kapfenberger SV",
+"lg": "Austria - 2. Liga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%, shots back it (chances worth 3.3 goals a game)",
+"ts": 1797010200.0,
+"eid": "sr:match:72440816",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440816|18|total=2.5|12"
+},
+{
+"t": "Fri 19:30",
+"game": "VfL Sportfreunde Lotte 1929 vs Bonner SC",
+"lg": "Germany Amateur - Regionalliga West",
+"pick": "Over 2.5",
+"odds": 1.58,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 40% / 60%; Flashscore home/away form 55%",
+"ts": 1797013800.0,
+"eid": "sr:match:72808184",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72808184|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Middlesbrough U21 vs Leicester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 80% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65%",
+"ts": 1797015600.0,
+"eid": "sr:match:73603238",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603238|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Emmen vs Jong PSV Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 90%, FotMob: 3.5 goals a game, shots back it (chances worth 3.3 goals a game)",
+"ts": 1797015600.0,
+"eid": "sr:match:72044892",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044892|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Jong Ajax Amsterdam vs MVV Maastricht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%, FotMob: 3.6 goals a game",
+"ts": 1797015600.0,
+"eid": "sr:match:72044898",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044898|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "KAS Eupen vs Jeugd KAA Gent B",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 60%, FotMob xG 3.2 a game",
+"ts": 1797015600.0,
+"eid": "sr:match:72302266",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302266|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "TOP Oss vs FC Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.6,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 62% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%",
+"ts": 1797015600.0,
+"eid": "sr:match:72044906",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044906|18|total=2.5|12"
+},
+{
+"t": "Fri 20:15",
+"game": "Etoile Carouge FC vs FC Stade Nyonnais",
+"lg": "Switzerland - Challenge League",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 65%",
+"ts": 1797016500.0,
+"eid": "sr:match:72176678",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176678|18|total=2.5|12"
+},
+{
+"t": "Fri 20:15",
+"game": "Stade Lausanne Ouchy vs FC Aarau",
+"lg": "Switzerland - Challenge League",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 70%, footybets 90%, CompactStats 62% (bookmaker 61%)",
+"ts": 1797016500.0,
+"eid": "sr:match:72176674",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176674|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Motherwell LFC vs Glasgow City LFC",
+"lg": "Scotland - Premier League, Women",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%, 88% of 8 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, season: 3.9 goals a game",
+"ts": 1797018300.0,
+"eid": "sr:match:72406806",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72406806|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Genk vs Oud-Heverlee Leuven",
+"lg": "Belgium - Pro League",
+"pick": "Over 2.5",
+"odds": 1.57,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 70% / 40%; Flashscore home/away form 60%, FotMob xG 3.2 a game",
+"ts": 1797018300.0,
+"eid": "sr:match:72366498",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72366498|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468472|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "Club Aurora vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 75% of 8 meetings; teams' last 10 50% / 40%; Flashscore home/away form 65%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468474",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468474|18|total=2.5|12"
+}
+],
+"chance": 0.0001
+}
+]
+},
+{
 "when": "Fri 11 Dec 07:43",
 "at": 1796971413,
 "req": {
@@ -5627,52 +5969,5 @@
 },
 "ok": false,
 "msg": "Could not reach 1e+06 odds with 40 legs or fewer from the 13 games that pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Thu 10). Allow more legs or a lower target."
-},
-{
-"when": "Thu 10 Dec 12:45",
-"at": 1796903133,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "nil",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxhhd0u4lnja"
-},
-"ok": true,
-"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
-"note": [
-"Only 1 games passed the checks (Thu 10, 103 games on SportyBet), so this ticket has 1 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"Chance all 1 legs win: about 15%."
-],
-"tickets": [
-{
-"code": "WQ1FWU",
-"odds": 6.25,
-"legs": [
-{
-"t": "Thu 13:30",
-"game": "Dayrout vs Pharco FC",
-"lg": "Egypt - 2. Division A",
-"pick": "Correct score 0:0",
-"odds": 6.25,
-"why": "market expects few goals (Over 2.5 37%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 6.25); few-goals check: Flashscore home/away form 55%, shots back it (chances worth 2.0 goals a game)",
-"ts": 1796905800.0,
-"eid": "sr:match:73078912",
-"mid": "45",
-"spec": "",
-"oid": "274",
-"k": "73078912|45||274"
-}
-],
-"chance": 0.1524
-}
-]
 }
 ]
