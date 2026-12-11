@@ -246,7 +246,7 @@
 "when": "Fri 11 Dec 06:06",
 "kind": "daily rollover \u2013 day 3",
 "odds": 6.03,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 11:00",
@@ -263,7 +263,10 @@
 "game": "ES Mostaganem vs Jrb Taghit",
 "pick": "Over 2.5",
 "odds": 1.25,
-"ts": 1796997600.0
+"ts": 1796997600.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
