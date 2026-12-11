@@ -1,5 +1,26 @@
 [
 {
+"when": "Fri 11 Dec 07:43",
+"at": 1796971413,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mximdmwj3zzo"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 11) out of 178 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 07:42",
 "at": 1796971351,
 "req": {
@@ -5653,26 +5674,5 @@
 "chance": 0.1524
 }
 ]
-},
-{
-"when": "Thu 10 Dec 11:30",
-"at": 1796898618,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-10"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxheu3xjvip9"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Thu 10) out of 98 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
