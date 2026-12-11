@@ -2,6 +2,65 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "TKSNWC",
+"at": 1796980374,
+"when": "Fri 11 Dec 10:12",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 2857.76,
+"status": "open",
+"legs": [
+{
+"t": "Sat 15:00",
+"game": "Hamrun Spartans FC vs Valletta FC",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797084000.0
+},
+{
+"t": "Sun 11:30",
+"game": "SC Torrevieja CF vs Atzeneta UE",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797157800.0
+},
+{
+"t": "Sun 12:00",
+"game": "Cerdanyola del Valles vs CF Vilanova I LA Geltru",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797159600.0
+},
+{
+"t": "Sun 14:30",
+"game": "Notaresco Calcio vs Atletico Ascoli",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797168600.0
+},
+{
+"t": "Sun 15:00",
+"game": "Lorient vs Lille",
+"pick": "Draw",
+"odds": 3.22,
+"ts": 1797170400.0
+},
+{
+"t": "Sun 16:00",
+"game": "At Malveira vs Mortagua FC",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797174000.0
+},
+{
+"t": "Sun 17:00",
+"game": "CD Utiel vs CD Eldense B",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797177600.0
+}
+]
+},
+{
 "code": "RPY12B",
 "at": 1796980282,
 "when": "Fri 11 Dec 10:11",
