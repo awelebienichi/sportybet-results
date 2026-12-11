@@ -2,6 +2,65 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "RPY12B",
+"at": 1796980282,
+"when": "Fri 11 Dec 10:11",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 2618.14,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:30",
+"game": "Stade Renard vs Canon Sportif Yaounde",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1796999400.0
+},
+{
+"t": "Sat 05:00",
+"game": "Criacao Shinjuku vs Azul Claro Numazu",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797048000.0
+},
+{
+"t": "Sat 17:00",
+"game": "FC Jove Espanol San Vicente vs AC Torrellano",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797091200.0
+},
+{
+"t": "Sun 12:00",
+"game": "AD San Clemente vs CD Tarancon",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797159600.0
+},
+{
+"t": "Sun 12:00",
+"game": "AD Castro Daire vs AD Machico",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797159600.0
+},
+{
+"t": "Sun 14:30",
+"game": "Paganese Calcio vs Certosa Vigor Campagnano",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797168600.0
+},
+{
+"t": "Sun 17:00",
+"game": "SC Maria da Fonte vs Atletico de Vila Mea",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797177600.0
+}
+]
+},
+{
 "code": "XVU3VQ",
 "at": 1796979456,
 "when": "Fri 11 Dec 09:57",
