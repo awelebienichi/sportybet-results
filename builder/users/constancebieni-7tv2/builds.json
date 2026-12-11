@@ -1,5 +1,25 @@
 [
 {
+"when": "Fri 11 Dec 08:15",
+"at": 1796973344,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "htdraw",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxinixx6g7qn"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for half-time draw (Fri 11, 18:00\u201323:59) out of 84 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 08:13",
 "at": 1796973229,
 "req": {
@@ -4310,248 +4330,6 @@
 }
 ],
 "chance": 0.0324
-}
-]
-},
-{
-"when": "Sun 06 Dec 14:35",
-"at": 1796564134,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "corners",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbv7vki4pxv"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Chance all 15 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "L9Q6NR",
-"odds": 56.99,
-"legs": [
-{
-"t": "Sun 15:00",
-"game": "Newcastle vs Sunderland AFC",
-"lg": "England - Premier League",
-"pick": "1st half corners Under 5.5",
-"odds": 1.37,
-"why": "Newcastle 100% and Sunderland AFC 90% of their last games under 5.5 (averages 2.9 / 3.4)",
-"ts": 1796565600.0,
-"eid": "sr:match:72221470",
-"mid": "177",
-"spec": "total=5.5",
-"oid": "13",
-"k": "72221470|177|total=5.5|13"
-},
-{
-"t": "Sun 15:00",
-"game": "Lazio vs Atalanta",
-"lg": "Italy - Serie A",
-"pick": "Corners Over 7.5",
-"odds": 1.27,
-"why": "Lazio 78% and Atalanta 90% of their last games over 7.5 (averages 9.7 / 11.3)",
-"ts": 1796565600.0,
-"eid": "sr:match:71945456",
-"mid": "166",
-"spec": "total=7.5",
-"oid": "12",
-"k": "71945456|166|total=7.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "FK Spartak Moscow vs FK Dinamo Moscow",
-"lg": "Russia - Premier League",
-"pick": "Corners Over 7.5",
-"odds": 1.3,
-"why": "FK Spartak Moscow 90% and FK Dinamo Moscow 70% of their last games over 7.5 (averages 11.3 / 9.8)",
-"ts": 1796565600.0,
-"eid": "sr:match:72334458",
-"mid": "166",
-"spec": "total=7.5",
-"oid": "12",
-"k": "72334458|166|total=7.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "Estrela Amadora vs Gil Vicente Barcelos",
-"lg": "Portugal - Liga Portugal",
-"pick": "Corners Under 11.5",
-"odds": 1.26,
-"why": "Estrela Amadora 80% and Gil Vicente Barcelos 100% of their last games under 11.5 (averages 10.1 / 8.0)",
-"ts": 1796571000.0,
-"eid": "sr:match:72531038",
-"mid": "166",
-"spec": "total=11.5",
-"oid": "13",
-"k": "72531038|166|total=11.5|13"
-},
-{
-"t": "Sun 16:30",
-"game": "Rio Ave FC vs Casa Pia Lisbon",
-"lg": "Portugal - Liga Portugal",
-"pick": "Corners Over 7.5",
-"odds": 1.25,
-"why": "Rio Ave FC 80% and Casa Pia Lisbon 90% of their last games over 7.5 (averages 9.5 / 11.8)",
-"ts": 1796571000.0,
-"eid": "sr:match:72531048",
-"mid": "166",
-"spec": "total=7.5",
-"oid": "12",
-"k": "72531048|166|total=7.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "FC St. Gallen 1879 vs Grasshopper Club Zurich",
-"lg": "Switzerland - Super League",
-"pick": "1st half corners Under 6.5",
-"odds": 1.34,
-"why": "FC St. Gallen 1879 100% and Grasshopper Club Zurich 75% of their last games under 6.5 (averages 4.1 / 4.5)",
-"ts": 1796571000.0,
-"eid": "sr:match:74379794",
-"mid": "177",
-"spec": "total=6.5",
-"oid": "13",
-"k": "74379794|177|total=6.5|13"
-},
-{
-"t": "Sun 17:00",
-"game": "Tromsoe IL vs IK Start",
-"lg": "Norway - Eliteserien",
-"pick": "Corners Under 11.5",
-"odds": 1.36,
-"why": "Tromsoe IL 100% and IK Start 80% of their last games under 11.5 (averages 6.0 / 10.1)",
-"ts": 1796572800.0,
-"eid": "sr:match:67015508",
-"mid": "166",
-"spec": "total=11.5",
-"oid": "13",
-"k": "67015508|166|total=11.5|13"
-},
-{
-"t": "Sun 17:30",
-"game": "SV 07 Elversberg vs Stuttgart",
-"lg": "Germany - Bundesliga",
-"pick": "Corners Over 8.5",
-"odds": 1.31,
-"why": "SV 07 Elversberg 80% and Stuttgart 90% of their last games over 8.5 (averages 12.7 / 12.3)",
-"ts": 1796574600.0,
-"eid": "sr:match:72513362",
-"mid": "166",
-"spec": "total=8.5",
-"oid": "12",
-"k": "72513362|166|total=8.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "AC Horsens vs Copenhagen",
-"lg": "Denmark - Superliga",
-"pick": "1st half corners Under 5.5",
-"odds": 1.34,
-"why": "AC Horsens 78% and Copenhagen 90% of their last games under 5.5 (averages 4.1 / 3.8)",
-"ts": 1796576400.0,
-"eid": "sr:match:71925126",
-"mid": "177",
-"spec": "total=5.5",
-"oid": "13",
-"k": "71925126|177|total=5.5|13"
-},
-{
-"t": "Sun 18:30",
-"game": "Getafe vs Valencia",
-"lg": "Spain - LaLiga",
-"pick": "Corners Over 6.5",
-"odds": 1.24,
-"why": "Getafe 80% and Valencia 100% of their last games over 6.5 (averages 9.8 / 10.4)",
-"ts": 1796578200.0,
-"eid": "sr:match:72478754",
-"mid": "166",
-"spec": "total=6.5",
-"oid": "12",
-"k": "72478754|166|total=6.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "Sporting Gijon vs Granada",
-"lg": "Spain - LaLiga 2",
-"pick": "1st half corners Under 5.5",
-"odds": 1.37,
-"why": "Sporting Gijon 100% and Granada 90% of their last games under 5.5 (averages 3.9 / 2.9)",
-"ts": 1796578200.0,
-"eid": "sr:match:72477666",
-"mid": "177",
-"spec": "total=5.5",
-"oid": "13",
-"k": "72477666|177|total=5.5|13"
-},
-{
-"t": "Sun 19:15",
-"game": "HamKam vs Sandefjord Fotball",
-"lg": "Norway - Eliteserien",
-"pick": "1st half corners Under 6.5",
-"odds": 1.31,
-"why": "HamKam 90% and Sandefjord Fotball 80% of their last games under 6.5 (averages 4.8 / 3.8)",
-"ts": 1796580900.0,
-"eid": "sr:match:67015498",
-"mid": "177",
-"spec": "total=6.5",
-"oid": "13",
-"k": "67015498|177|total=6.5|13"
-},
-{
-"t": "Sun 20:45",
-"game": "Marseille vs Nice",
-"lg": "France - Ligue 1",
-"pick": "Corners Under 11.5",
-"odds": 1.34,
-"why": "Marseille 90% and Nice 90% of their last games under 11.5 (averages 8.1 / 9.4)",
-"ts": 1796586300.0,
-"eid": "sr:match:72036332",
-"mid": "166",
-"spec": "total=11.5",
-"oid": "13",
-"k": "72036332|166|total=11.5|13"
-},
-{
-"t": "Sun 21:30",
-"game": "FC Famalicao vs Academico de Viseu FC",
-"lg": "Portugal - Liga Portugal",
-"pick": "Corners Under 11.5",
-"odds": 1.31,
-"why": "FC Famalicao 80% and Academico de Viseu FC 80% of their last games under 11.5 (averages 9.5 / 10.0)",
-"ts": 1796589000.0,
-"eid": "sr:match:72531044",
-"mid": "166",
-"spec": "total=11.5",
-"oid": "13",
-"k": "72531044|166|total=11.5|13"
-},
-{
-"t": "Sun 21:45",
-"game": "FC Dallas vs Saint Louis City SC",
-"lg": "USA - MLS",
-"pick": "Corners Under 12.5",
-"odds": 1.28,
-"why": "FC Dallas 80% and Saint Louis City SC 80% of their last games under 12.5 (averages 10.9 / 9.8)",
-"ts": 1796589900.0,
-"eid": "sr:match:76760654",
-"mid": "166",
-"spec": "total=12.5",
-"oid": "13",
-"k": "76760654|166|total=12.5|13"
-}
-],
-"chance": 0.0084
 }
 ]
 }
