@@ -181,14 +181,17 @@
 "when": "Fri 11 Dec 08:21",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 10.38,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 21:00",
 "game": "Bolton Wanderers vs Wrexham AFC",
 "pick": "Draw",
 "odds": 3.35,
-"ts": 1797019200.0
+"ts": 1797019200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:15",
