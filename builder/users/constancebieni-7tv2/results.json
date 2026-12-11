@@ -71,14 +71,17 @@
 "when": "Fri 11 Dec 09:12",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 29.22,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:30",
 "game": "SKU Amstetten vs Kapfenberger SV",
 "pick": "Over 2.5",
 "odds": 1.44,
-"ts": 1797010200.0
+"ts": 1797010200.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
@@ -189,7 +192,10 @@
 "game": "SKU Amstetten vs Kapfenberger SV",
 "pick": "Double chance SKU Amstetten or draw",
 "odds": 1.13,
-"ts": 1797010200.0
+"ts": 1797010200.0,
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 19:00",
