@@ -1,5 +1,177 @@
 [
 {
+"when": "Fri 11 Dec 08:17",
+"at": 1796973479,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "dcall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxinlcytwnll"
+},
+"ok": true,
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"note": [
+"Chance all 10 legs win: about 23%."
+],
+"tickets": [
+{
+"code": "U23F40",
+"odds": 2.66,
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "First Vienna FC 1894 vs Rapid Wien II",
+"lg": "Austria - 2. Liga",
+"pick": "Double chance First Vienna FC 1894 or draw",
+"odds": 1.13,
+"why": "First Vienna FC 1894 the favourite (84% by the prices); last 10: 2.2 vs 0.8 points a game, chances +0.2 vs -0.6 a game (shots on target); Flashscore home/away form 70%",
+"ts": 1797010200.0,
+"eid": "sr:match:72440818",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72440818|10||9"
+},
+{
+"t": "Fri 18:30",
+"game": "SKU Amstetten vs Kapfenberger SV",
+"lg": "Austria - 2. Liga",
+"pick": "Double chance SKU Amstetten or draw",
+"odds": 1.13,
+"why": "SKU Amstetten the favourite (84% by the prices); last 10: 1.5 vs 1.1 points a game, chances +1.0 vs -0.7 a game (shots on target); Flashscore home/away form 65%",
+"ts": 1797010200.0,
+"eid": "sr:match:72440816",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72440816|10||9"
+},
+{
+"t": "Fri 19:00",
+"game": "Kawkab Athletic Club of Marrakech vs Moghreb Athletic de Tetouan",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Double chance Kawkab Athletic Club of Marrakech or draw",
+"odds": 1.12,
+"why": "Kawkab Athletic Club of Marrakech the favourite (86% by the prices); last 10: 1.8 vs 1.0 points a game, chances +0.1 vs -1.2 a game (shots on target); Flashscore home/away form 80%",
+"ts": 1797012000.0,
+"eid": "sr:match:77114610",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "77114610|10||9"
+},
+{
+"t": "Fri 20:00",
+"game": "Heracles Almelo vs FC Volendam",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Double chance Heracles Almelo or draw",
+"odds": 1.07,
+"why": "Heracles Almelo the favourite (89% by the prices); last 10: 2.3 vs 1.3 points a game, chances +1.0 vs -0.6 a game (shots on target); Flashscore home/away form 85%",
+"ts": 1797015600.0,
+"eid": "sr:match:72044896",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72044896|10||9"
+},
+{
+"t": "Fri 20:00",
+"game": "Nancy-Lorraine vs Clermont Foot",
+"lg": "France - Ligue 2",
+"pick": "Double chance Nancy-Lorraine or draw",
+"odds": 1.11,
+"why": "Nancy-Lorraine the favourite (86% by the prices); last 10: 2.5 vs 1.2 points a game, chances +0.4 vs -0.8 a game (shots on target); Flashscore home/away form 70%",
+"ts": 1797015600.0,
+"eid": "sr:match:72037496",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72037496|10||9"
+},
+{
+"t": "Fri 20:00",
+"game": "KAS Eupen vs Jeugd KAA Gent B",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Double chance KAS Eupen or draw",
+"odds": 1.11,
+"why": "KAS Eupen the favourite (86% by the prices); last 10: 1.7 vs 1.2 points a game, chances +0.4 vs -0.3 a game (shots on target); Flashscore home/away form 80%",
+"ts": 1797015600.0,
+"eid": "sr:match:72302266",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72302266|10||9"
+},
+{
+"t": "Fri 20:45",
+"game": "Bangor FC vs Linfield FC",
+"lg": "Northern Ireland - Premiership",
+"pick": "Double chance Linfield FC or draw",
+"odds": 1.09,
+"why": "Linfield FC the favourite (88% by the prices); last 10: 2.6 vs 1.0 points a game, chances +0.7 vs -0.4 a game (shots on target); Flashscore home/away form 90%",
+"ts": 1797018300.0,
+"eid": "sr:match:72346460",
+"mid": "10",
+"spec": "",
+"oid": "11",
+"k": "72346460|10||11"
+},
+{
+"t": "Fri 20:45",
+"game": "Institute FC vs Rathfriland Rangers",
+"lg": "Northern Ireland - Championship",
+"pick": "Double chance Institute FC or draw",
+"odds": 1.1,
+"why": "Institute FC the favourite (86% by the prices); last 10: 1.7 vs 1.4 points a game, chances +0.7 vs -0.5 a game (shots on target); Flashscore home/away form 70%",
+"ts": 1797018300.0,
+"eid": "sr:match:72347068",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72347068|10||9"
+},
+{
+"t": "Fri 23:30",
+"game": "Club Aurora vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Double chance Club Aurora or draw",
+"odds": 1.08,
+"why": "Club Aurora the favourite (88% by the prices); last 10: 1.5 vs 0.8 points a game, chances +0.6 vs -1.0 a game (shots on target); Flashscore home/away form 95%",
+"ts": 1797028200.0,
+"eid": "sr:match:77468474",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "77468474|10||9"
+},
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Double chance The Strongest or draw",
+"odds": 1.09,
+"why": "The Strongest the favourite (88% by the prices); last 10: 1.4 vs 1.4 points a game, chances +0.1 vs -0.4 a game (shots on target); Flashscore home/away form 90%",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "77468472|10||9"
+}
+],
+"chance": 0.2307
+}
+]
+},
+{
 "when": "Fri 11 Dec 08:15",
 "at": 1796973344,
 "req": {
@@ -4088,248 +4260,6 @@
 }
 ],
 "chance": 0.1292
-}
-]
-},
-{
-"when": "Sun 06 Dec 14:37",
-"at": 1796564252,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "corners",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbvk0j88hb9"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Chance all 15 legs win: about 3% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "PYJ9CK",
-"odds": 14.96,
-"legs": [
-{
-"t": "Sun 15:00",
-"game": "Everton vs Fulham",
-"lg": "England - Premier League",
-"pick": "Everton corners Under 7.5",
-"odds": 1.15,
-"why": "Everton 100% and Fulham 80% of their last games under 7.5 (averages 4.3 / 4.6)",
-"ts": 1796565600.0,
-"eid": "sr:match:72221464",
-"mid": "900300",
-"spec": "total=7.5",
-"oid": "31",
-"k": "72221464|900300|total=7.5|31"
-},
-{
-"t": "Sun 15:00",
-"game": "Viktoria Plzen vs FK Teplice",
-"lg": "Czechia - 1. Liga",
-"pick": "Viktoria Plzen corners Under 8.5",
-"odds": 1.33,
-"why": "Viktoria Plzen 90% and FK Teplice 100% of their last games under 8.5 (averages 5.7 / 5.3)",
-"ts": 1796565600.0,
-"eid": "sr:match:72796158",
-"mid": "900300",
-"spec": "total=8.5",
-"oid": "31",
-"k": "72796158|900300|total=8.5|31"
-},
-{
-"t": "Sun 15:30",
-"game": "Schalke vs Borussia Dortmund",
-"lg": "Germany - Bundesliga",
-"pick": "Schalke corners Over 1.5",
-"odds": 1.1,
-"why": "Schalke 100% and Borussia Dortmund 90% of their last games over 1.5 (averages 4.4 / 4.8)",
-"ts": 1796567400.0,
-"eid": "sr:match:72513360",
-"mid": "900300",
-"spec": "total=1.5",
-"oid": "30",
-"k": "72513360|900300|total=1.5|30"
-},
-{
-"t": "Sun 15:30",
-"game": "AFC Fylde vs Luton",
-"lg": "England - FA Cup",
-"pick": "AFC Fylde corners Over 1.5",
-"odds": 1.1,
-"why": "AFC Fylde 78% and Luton 100% of their last games over 1.5 (averages 5.2 / 5.1)",
-"ts": 1796567400.0,
-"eid": "sr:match:76511422",
-"mid": "900300",
-"spec": "total=1.5",
-"oid": "30",
-"k": "76511422|900300|total=1.5|30"
-},
-{
-"t": "Sun 16:15",
-"game": "Crewe Alexandra vs Plymouth Argyle",
-"lg": "England - FA Cup",
-"pick": "Crewe Alexandra corners Over 2.5",
-"odds": 1.23,
-"why": "Crewe Alexandra 80% and Plymouth Argyle 100% of their last games over 2.5 (averages 3.9 / 7.1)",
-"ts": 1796570100.0,
-"eid": "sr:match:76511420",
-"mid": "900300",
-"spec": "total=2.5",
-"oid": "30",
-"k": "76511420|900300|total=2.5|30"
-},
-{
-"t": "Sun 16:30",
-"game": "Estrela Amadora vs Gil Vicente Barcelos",
-"lg": "Portugal - Liga Portugal",
-"pick": "Estrela Amadora corners Over 2.5",
-"odds": 1.22,
-"why": "Estrela Amadora 90% and Gil Vicente Barcelos 90% of their last games over 2.5 (averages 4.8 / 4.4)",
-"ts": 1796571000.0,
-"eid": "sr:match:72531038",
-"mid": "900300",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72531038|900300|total=2.5|30"
-},
-{
-"t": "Sun 17:00",
-"game": "Trabzonspor vs Corum FK",
-"lg": "Turkiye - Super Lig",
-"pick": "Trabzonspor corners Under 8.5",
-"odds": 1.2,
-"why": "Trabzonspor 90% and Corum FK 90% of their last games under 8.5 (averages 5.2 / 4.6); footybets 92%",
-"ts": 1796572800.0,
-"eid": "sr:match:72723358",
-"mid": "900300",
-"spec": "total=8.5",
-"oid": "31",
-"k": "72723358|900300|total=8.5|31"
-},
-{
-"t": "Sun 17:00",
-"game": "Tromsoe IL vs IK Start",
-"lg": "Norway - Eliteserien",
-"pick": "Tromsoe IL corners Under 7.5",
-"odds": 1.31,
-"why": "Tromsoe IL 100% and IK Start 90% of their last games under 7.5 (averages 2.7 / 5.3)",
-"ts": 1796572800.0,
-"eid": "sr:match:67015508",
-"mid": "900300",
-"spec": "total=7.5",
-"oid": "31",
-"k": "67015508|900300|total=7.5|31"
-},
-{
-"t": "Sun 17:15",
-"game": "Rennes vs Brest",
-"lg": "France - Ligue 1",
-"pick": "Rennes corners Under 8.5",
-"odds": 1.23,
-"why": "Rennes 80% and Brest 100% of their last games under 8.5 (averages 6.1 / 6.2)",
-"ts": 1796573700.0,
-"eid": "sr:match:72036338",
-"mid": "900300",
-"spec": "total=8.5",
-"oid": "31",
-"k": "72036338|900300|total=8.5|31"
-},
-{
-"t": "Sun 17:30",
-"game": "SV 07 Elversberg vs Stuttgart",
-"lg": "Germany - Bundesliga",
-"pick": "SV 07 Elversberg corners Over 2.5",
-"odds": 1.16,
-"why": "SV 07 Elversberg 100% and Stuttgart 100% of their last games over 2.5 (averages 6.4 / 6.5)",
-"ts": 1796574600.0,
-"eid": "sr:match:72513362",
-"mid": "900300",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72513362|900300|total=2.5|30"
-},
-{
-"t": "Sun 17:30",
-"game": "Tottenham vs Arsenal",
-"lg": "England - Premier League",
-"pick": "Tottenham corners Over 2.5",
-"odds": 1.21,
-"why": "Tottenham 100% and Arsenal 90% of their last games over 2.5 (averages 7.5 / 4.0)",
-"ts": 1796574600.0,
-"eid": "sr:match:72221474",
-"mid": "900300",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72221474|900300|total=2.5|30"
-},
-{
-"t": "Sun 18:00",
-"game": "AC Horsens vs Copenhagen",
-"lg": "Denmark - Superliga",
-"pick": "AC Horsens corners Under 5.5",
-"odds": 1.14,
-"why": "AC Horsens 78% and Copenhagen 100% of their last games under 5.5 (averages 4.0 / 2.4); footybets 92%",
-"ts": 1796576400.0,
-"eid": "sr:match:71925126",
-"mid": "900300",
-"spec": "total=5.5",
-"oid": "31",
-"k": "71925126|900300|total=5.5|31"
-},
-{
-"t": "Sun 18:00",
-"game": "Juventus vs Udinese",
-"lg": "Italy - Serie A",
-"pick": "Juventus corners Under 9.5",
-"odds": 1.2,
-"why": "Juventus 80% and Udinese 100% of their last games under 9.5 (averages 6.3 / 4.4); footybets 94%",
-"ts": 1796576400.0,
-"eid": "sr:match:71945454",
-"mid": "900300",
-"spec": "total=9.5",
-"oid": "31",
-"k": "71945454|900300|total=9.5|31"
-},
-{
-"t": "Sun 20:45",
-"game": "Marseille vs Nice",
-"lg": "France - Ligue 1",
-"pick": "Marseille corners Under 7.5",
-"odds": 1.23,
-"why": "Marseille 90% and Nice 100% of their last games under 7.5 (averages 4.6 / 4.4)",
-"ts": 1796586300.0,
-"eid": "sr:match:72036332",
-"mid": "900300",
-"spec": "total=7.5",
-"oid": "31",
-"k": "72036332|900300|total=7.5|31"
-},
-{
-"t": "Sun 21:00",
-"game": "Atletico Madrid vs Betis",
-"lg": "Spain - LaLiga",
-"pick": "Atletico Madrid corners Under 8.5",
-"odds": 1.17,
-"why": "Atletico Madrid 90% and Betis 90% of their last games under 8.5 (averages 5.1 / 3.7)",
-"ts": 1796587200.0,
-"eid": "sr:match:72478750",
-"mid": "900300",
-"spec": "total=8.5",
-"oid": "31",
-"k": "72478750|900300|total=8.5|31"
-}
-],
-"chance": 0.0324
 }
 ]
 }
