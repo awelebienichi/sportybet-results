@@ -1,5 +1,26 @@
 [
 {
+"when": "Fri 11 Dec 08:02",
+"at": 1796972561,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "drawweak",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxin27rwoh3n"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 two weak teams (Fri 11) out of 174 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 08:00",
 "at": 1796972443,
 "req": {
@@ -5638,68 +5659,6 @@
 }
 ],
 "chance": 0.0945
-}
-]
-},
-{
-"when": "Thu 10 Dec 15:58",
-"at": 1796914733,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxhomlvqk0q2"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 2 games passed the checks (Thu 10, 62 games on SportyBet), so this ticket has 2 legs instead of 5. Tick more days or use 'Relaxed' for more.",
-"Chance all 2 legs win: about 11%."
-],
-"tickets": [
-{
-"code": "XTCLSZ",
-"odds": 8.55,
-"legs": [
-{
-"t": "Thu 18:00",
-"game": "Matebele vs Extension Gunners",
-"lg": "Botswana - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 41%), draw price 2.85; Flashscore home/away form 25%",
-"ts": 1796922000.0,
-"eid": "sr:match:73959878",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73959878|1||2"
-},
-{
-"t": "Thu 23:00",
-"game": "Sao Paulo FC SP vs SE Palmeiras SP",
-"lg": "Brazil - Paulista, Women",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.0; Flashscore home/away form 25%",
-"ts": 1796940000.0,
-"eid": "sr:match:77371716",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77371716|1||2"
-}
-],
-"chance": 0.1061
 }
 ]
 }
