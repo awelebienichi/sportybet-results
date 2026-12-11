@@ -1,5 +1,243 @@
 [
 {
+"when": "Fri 11 Dec 11:06",
+"at": 1796983567,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "combine",
+"codes": [
+"K1JG5B",
+"HY7GM3"
+],
+"rid": "mxitm03n39bi"
+},
+"ok": true,
+"kind": "combined K1JG5B + HY7GM3",
+"note": [
+"Chance all 15 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "RX9PRG",
+"odds": 195.64,
+"legs": [
+{
+"t": "Fri 13:00",
+"game": "CS Drobeta Turnu Severin vs ACS Oltul Curtisoara",
+"lg": "Romania - Liga 3",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.65,
+"why": "from HY7GM3",
+"ts": 1796990400.0,
+"eid": "sr:match:74088460",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "74088460|18|total=3.5|12"
+},
+{
+"t": "Fri 14:00",
+"game": "MS Football Hapoel Kiryat Yam vs Maccabi Kabilio Jaffa",
+"lg": "Israel - National League",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.55,
+"why": "from K1JG5B",
+"ts": 1796994000.0,
+"eid": "sr:match:72284232",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72284232|18|total=2.5|12"
+},
+{
+"t": "Fri 15:00",
+"game": "ES Mostaganem vs Jrb Taghit",
+"lg": "Algeria - Ligue 2",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.33,
+"why": "from K1JG5B",
+"ts": 1796997600.0,
+"eid": "sr:match:77474968",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77474968|18|total=2.5|12"
+},
+{
+"t": "Fri 18:30",
+"game": "SKU Amstetten vs Kapfenberger SV",
+"lg": "Austria - 2. Liga",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.44,
+"why": "from K1JG5B",
+"ts": 1797010200.0,
+"eid": "sr:match:72440816",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440816|18|total=2.5|12"
+},
+{
+"t": "Fri 18:30",
+"game": "Bayern Munich W vs 1. FC Nuremberg",
+"lg": "Germany Amateur - Women Bundesliga",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.37,
+"why": "from HY7GM3",
+"ts": 1797010200.0,
+"eid": "sr:match:72961118",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72961118|18|total=3.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Emmen vs Jong PSV Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.34,
+"why": "from K1JG5B",
+"ts": 1797015600.0,
+"eid": "sr:match:72044892",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044892|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Jong Ajax Amsterdam vs MVV Maastricht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.44,
+"why": "from K1JG5B",
+"ts": 1797015600.0,
+"eid": "sr:match:72044898",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044898|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "KAS Eupen vs Jeugd KAA Gent B",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.45,
+"why": "from K1JG5B",
+"ts": 1797015600.0,
+"eid": "sr:match:72302266",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302266|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Middlesbrough U21 vs Leicester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.61,
+"why": "from HY7GM3",
+"ts": 1797015600.0,
+"eid": "sr:match:73603238",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "73603238|18|total=3.5|12"
+},
+{
+"t": "Fri 20:15",
+"game": "Etoile Carouge FC vs FC Stade Nyonnais",
+"lg": "Switzerland - Challenge League",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.55,
+"why": "from K1JG5B",
+"ts": 1797016500.0,
+"eid": "sr:match:72176678",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176678|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Motherwell LFC vs Glasgow City LFC",
+"lg": "Scotland - Premier League, Women",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.24,
+"why": "from K1JG5B",
+"ts": 1797018300.0,
+"eid": "sr:match:72406806",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72406806|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Montrose FC vs Hibernian LFC",
+"lg": "Scotland - Premier League, Women",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.55,
+"why": "from HY7GM3",
+"ts": 1797018300.0,
+"eid": "sr:match:72406804",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72406804|18|total=3.5|12"
+},
+{
+"t": "Fri 21:00",
+"game": "Cef Puertos de Las Palmas vs UD Las Palmas",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.35,
+"why": "from HY7GM3",
+"ts": 1797019200.0,
+"eid": "sr:match:72885420",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885420|18|total=3.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.21,
+"why": "from K1JG5B",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468472|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "Club Aurora vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over/Under \u2013 Over 2.5",
+"odds": 1.33,
+"why": "from K1JG5B",
+"ts": 1797028200.0,
+"eid": "sr:match:77468474",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468474|18|total=2.5|12"
+}
+],
+"chance": 0.0025
+}
+]
+},
+{
 "when": "Fri 11 Dec 11:04",
 "at": 1796983498,
 "req": {
@@ -6041,116 +6279,6 @@
 }
 ],
 "chance": 0.4829
-}
-]
-},
-{
-"when": "Thu 10 Dec 19:15",
-"at": 1796926542,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1u25"
-],
-"rid": "mxhvnj7jfcoz"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"54 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 51%."
-],
-"tickets": [
-{
-"code": "XTCQ0A",
-"odds": 1.52,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "Hapoel Petah Tikva FC vs Ironi Tiberias",
-"lg": "Israel - Premier League",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 7 meetings",
-"ts": 1796990400.0,
-"eid": "sr:match:72225476",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72225476|68|total=2.5|13"
-},
-{
-"t": "Fri 14:00",
-"game": "Maccabi Ironi Kiryat Gat vs Hapoel Acre FC",
-"lg": "Israel - National League",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1796994000.0,
-"eid": "sr:match:72284238",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72284238|68|total=2.5|13"
-},
-{
-"t": "Sat 06:00",
-"game": "Shimizu S-Pulse vs Vissel Kobe",
-"lg": "Japan - J1 League",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1797051600.0,
-"eid": "sr:match:72149958",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72149958|68|total=2.5|13"
-},
-{
-"t": "Sun 06:00",
-"game": "Jubilo Iwata vs Albirex Niigata",
-"lg": "Japan - J2 League",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1797138000.0,
-"eid": "sr:match:72151458",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72151458|68|total=2.5|13"
-},
-{
-"t": "Sun 16:00",
-"game": "Partizani Tirana vs FK Vora",
-"lg": "Albania - Kategoria Superiore",
-"pick": "1st half Under 2.5",
-"odds": 1.08,
-"why": "stats rate 100% from both teams' last 10 and 7 meetings",
-"ts": 1797174000.0,
-"eid": "sr:match:72814340",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72814340|68|total=2.5|13"
-}
-],
-"chance": 0.514
 }
 ]
 }
