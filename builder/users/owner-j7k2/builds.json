@@ -1,5 +1,138 @@
 [
 {
+"when": "Fri 11 Dec 09:13",
+"at": 1796976791,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "u25",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxipkqe3hmg2"
+},
+"ok": true,
+"kind": "Under 2.5 (low-scoring leagues)",
+"note": [
+"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 7 games passed the checks (Fri 11, 182 games on SportyBet), so this ticket has 7 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Under 2.5 has been the weakest market in your tracker.",
+"Chance all 7 legs win: about 5%."
+],
+"tickets": [
+{
+"code": "SPL9MQ",
+"odds": 13.54,
+"legs": [
+{
+"t": "Fri 13:00",
+"game": "Mombasa United FC vs 3K FC",
+"lg": "Kenya - Premier League",
+"pick": "Under 2.5",
+"odds": 1.52,
+"why": "Under 2.5 in 60% / 60% of the teams' last 10, league avg 2.1 goals; Flashscore home/away form 55%, Vitibet tip 0-0, shots back it (chances worth 1.9 goals a game)",
+"ts": 1796990400.0,
+"eid": "sr:match:74057014",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "74057014|18|total=2.5|13"
+},
+{
+"t": "Fri 13:30",
+"game": "Ethiopia Nigd Bank vs Halaba Ketema",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.35,
+"why": "Under 2.5 in 80% / 75% of the teams' last 10, league avg 1.9 goals; Flashscore home/away form 57%, shots back it (chances worth 1.9 goals a game)",
+"ts": 1796992200.0,
+"eid": "sr:match:77630974",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630974|18|total=2.5|13"
+},
+{
+"t": "Fri 14:00",
+"game": "Hawassa Kenema SC vs Ethio Electric",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.31,
+"why": "Under 2.5 in 70% / 100% of the teams' last 10, 67% of 6 meetings, league avg 1.9 goals; Flashscore home/away form 65%, season: 1.6 goals a game",
+"ts": 1796994000.0,
+"eid": "sr:match:77630976",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630976|18|total=2.5|13"
+},
+{
+"t": "Fri 14:30",
+"game": "Orbit College FC vs Midlands Wanderers FC",
+"lg": "South Africa - Championship",
+"pick": "Under 2.5",
+"odds": 1.46,
+"why": "Under 2.5 in 70% / 90% of the teams' last 10, league avg 2.1 goals; Flashscore home/away form 65%, season: 1.7 goals a game",
+"ts": 1796995800.0,
+"eid": "sr:match:74058188",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "74058188|18|total=2.5|13"
+},
+{
+"t": "Fri 14:55",
+"game": "Oman Club vs Sohar",
+"lg": "Oman - Omani League",
+"pick": "Under 2.5",
+"odds": 1.63,
+"why": "Under 2.5 in 60% / 70% of the teams' last 10, 50% of 8 meetings, league avg 2.3 goals; Flashscore home/away form 55%",
+"ts": 1796997300.0,
+"eid": "sr:match:77611310",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77611310|18|total=2.5|13"
+},
+{
+"t": "Fri 16:00",
+"game": "GD Interclube vs FC Cabinda",
+"lg": "Angola - Girabola",
+"pick": "Under 2.5",
+"odds": 1.48,
+"why": "Under 2.5 in 90% / 60% of the teams' last 10, league avg 1.8 goals; Flashscore home/away form 65%",
+"ts": 1797001200.0,
+"eid": "sr:match:74436862",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "74436862|18|total=2.5|13"
+},
+{
+"t": "Fri 17:00",
+"game": "Binga FC vs AS Bakaridjan",
+"lg": "Mali - Ligue 1",
+"pick": "Under 2.5",
+"odds": 1.43,
+"why": "Under 2.5 in 70% / 60% of the teams' last 10, 83% of 6 meetings, league avg 2.0 goals; Flashscore home/away form 75%, Vitibet tip 1-0",
+"ts": 1797004800.0,
+"eid": "sr:match:77648312",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77648312|18|total=2.5|13"
+}
+],
+"chance": 0.0525
+}
+]
+},
+{
 "when": "Fri 11 Dec 09:09",
 "at": 1796976568,
 "req": {
@@ -5551,76 +5684,5 @@
 },
 "ok": false,
 "msg": "Enter at least two booking codes to combine."
-},
-{
-"when": "Thu 10 Dec 16:41",
-"at": 1796917315,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"KQSP12",
-"H5WMY9"
-],
-"rid": "mxhq62ccjz6f"
-},
-"ok": true,
-"kind": "combined KQSP12 + H5WMY9",
-"note": [
-"8 leg(s) had already started and were left out.",
-"Chance all 3 legs win: about 3%."
-],
-"tickets": [
-{
-"code": "QGAZYE",
-"odds": 27.38,
-"legs": [
-{
-"t": "Thu 19:00",
-"game": "Abo Qair Semads vs Smouha SC",
-"lg": "Egypt - Premier League",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.9,
-"why": "from KQSP12",
-"ts": 1796925600.0,
-"eid": "sr:match:73463752",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463752|1||2"
-},
-{
-"t": "Fri 02:30",
-"game": "FC Motagua Tegucigalpa vs CD Marathon San Pedro Sula",
-"lg": "Honduras - Liga Nacional",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.95,
-"why": "from KQSP12",
-"ts": 1796952600.0,
-"eid": "sr:match:77608512",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77608512|1||2"
-},
-{
-"t": "Fri 03:00",
-"game": "CF Cruz Azul vs CD Guadalajara",
-"lg": "Mexico - Liga MX",
-"pick": "1X2 \u2013 Draw",
-"odds": 3.2,
-"why": "from KQSP12",
-"ts": 1796954400.0,
-"eid": "sr:match:77575742",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77575742|1||2"
-}
-],
-"chance": 0.0316
-}
-]
 }
 ]
