@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "HP1EMY",
+"at": 1797002982,
+"when": "Fri 11 Dec 16:29",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 30.04,
+"status": "open",
+"legs": [
+{
+"t": "Fri 19:00",
+"game": "CF Rayo Majadahonda vs SD Huesca",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797012000.0
+},
+{
+"t": "Fri 21:00",
+"game": "Bolton Wanderers vs Wrexham AFC",
+"pick": "Draw",
+"odds": 3.23,
+"ts": 1797019200.0
+},
+{
+"t": "Fri 21:15",
+"game": "UE Sant Andreu vs AD Alcorcon",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797020100.0
+}
+]
+},
+{
 "code": "YAHG3H",
 "at": 1796989794,
 "when": "Fri 11 Dec 12:49",
@@ -1776,7 +1807,10 @@
 "game": "Orbit College FC vs Midlands Wanderers FC",
 "pick": "Under 2.5",
 "odds": 1.46,
-"ts": 1796995800.0
+"ts": 1796995800.0,
+"r": "L",
+"sc": "3-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 14:55",
@@ -1887,7 +1921,7 @@
 "odds": 6.37,
 "ts": 1796995800.0,
 "r": "L",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "1-0"
 },
 {
