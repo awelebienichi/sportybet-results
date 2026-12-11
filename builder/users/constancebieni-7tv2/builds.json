@@ -1,5 +1,126 @@
 [
 {
+"when": "Fri 11 Dec 06:06",
+"at": 1796965618,
+"req": {
+"type": "rollover",
+"legs": 7,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 3",
+"note": [
+"Stake \u20a639,254 \u2192 returns \u20a6236,702 if it wins"
+],
+"tickets": [
+{
+"code": "KVPD5N",
+"odds": 6.03,
+"legs": [
+{
+"t": "Fri 11:00",
+"game": "FC Vlasim vs Dukla Prague",
+"lg": "International Clubs - Club Friendly Games",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 40% / 40%; Flashscore home/away form 70% (Over 2.5 rollover)",
+"ts": 1796983200.0,
+"eid": "sr:match:77437764",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77437764|18|total=2.5|12"
+},
+{
+"t": "Fri 15:00",
+"game": "ES Mostaganem vs Jrb Taghit",
+"lg": "Algeria - Ligue 2",
+"pick": "Over 2.5",
+"odds": 1.25,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%; teams' last 10 30% / 70%; Flashscore home/away form 63% (Over 2.5 rollover)",
+"ts": 1796997600.0,
+"eid": "sr:match:77474968",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77474968|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Middlesbrough U21 vs Leicester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 80% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65% (Over 2.5 rollover)",
+"ts": 1797015600.0,
+"eid": "sr:match:73603238",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603238|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Emmen vs Jong PSV Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 90%, FotMob: 3.5 goals a game, shots back it (chances worth 3.3 goals a game) (Over 2.5 rollover)",
+"ts": 1797015600.0,
+"eid": "sr:match:72044892",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044892|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Jong Ajax Amsterdam vs MVV Maastricht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%, FotMob: 3.6 goals a game (Over 2.5 rollover)",
+"ts": 1797015600.0,
+"eid": "sr:match:72044898",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044898|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Motherwell LFC vs Glasgow City LFC",
+"lg": "Scotland - Premier League, Women",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%, 88% of 8 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, season: 3.9 goals a game (Over 2.5 rollover)",
+"ts": 1797018300.0,
+"eid": "sr:match:72406806",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72406806|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game) (Over 2.5 rollover)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468472|18|total=2.5|12"
+}
+],
+"chance": 0.1179
+}
+]
+},
+{
 "when": "Thu 10 Dec 21:36",
 "at": 1796934960,
 "req": {
@@ -4653,138 +4774,6 @@
 }
 ],
 "chance": 0.0117
-}
-]
-},
-{
-"when": "Sun 06 Dec 09:14",
-"at": 1796544850,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25quiet",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbjvjx799os"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 strong teams after 3 games without Over 2.5",
-"note": [
-"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 7 games passed the checks (Sun 06, 613 games on SportyBet), so this ticket has 7 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Chance all 7 legs win: about 4%."
-],
-"tickets": [
-{
-"code": "Z2Z7XK",
-"odds": 18.91,
-"legs": [
-{
-"t": "Sun 11:00",
-"game": "Iskenderun FK vs Hekimoglu Trabzon",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "high-scoring team; Hekimoglu Trabzon: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 2-0 0-1); ; Flashscore home/away form 50%",
-"ts": 1796551200.0,
-"eid": "sr:match:72837968",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837968|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "APS Zakynthos vs Olympiacos Piraeus B",
-"lg": "Greece - Super League 2",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices + high-scoring team; Olympiacos Piraeus B: Over 2.5 in 5/7 games before, then none in its last 3 (0-0 1-1 0-2); Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 50% / 50%; Flashscore home/away form 55%",
-"ts": 1796558400.0,
-"eid": "sr:match:74172594",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74172594|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Buriram United vs Port FC",
-"lg": "Thailand - Thai League 1",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices + high-scoring team; Port FC: Over 2.5 in 5/7 games before, then none in its last 3 (1-1 1-1 0-2); Over 2.5 at 1.59: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 40% / 50%; Flashscore home/away form 55%",
-"ts": 1796558400.0,
-"eid": "sr:match:72942600",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72942600|18|total=2.5|12"
-},
-{
-"t": "Sun 13:40",
-"game": "FC Palm City vs Dibba Al Fujairah",
-"lg": "United Arab Emirates - First Division",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices + high-scoring team; Dibba Al Fujairah: Over 2.5 in 5/7 games before, then none in its last 3 (0-1 0-0 1-1); Over 2.5 at 1.56: SportyBet's own price gives 60%; teams' last 10 70% / 50%; Flashscore home/away form 77%",
-"ts": 1796560800.0,
-"eid": "sr:match:75548402",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75548402|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Eintracht Norderstedt vs FC St. Pauli II",
-"lg": "Germany Amateur - Regionalliga North",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices + high-scoring team; FC St. Pauli II: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-1 1-1); Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 90% / 50%; Flashscore home/away form 70%, season: 4.0 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:72674492",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72674492|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "FC Midtjylland vs Silkeborg IF",
-"lg": "Denmark - Superliga",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices + high-scoring team; FC Midtjylland: Over 2.5 in 5/7 games before, then none in its last 3 (2-0 0-0 2-0); Over 2.5 at 1.47: SportyBet's own price gives 64%, 62% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%, footybets 93%, Vitibet tip 3-1",
-"ts": 1796562000.0,
-"eid": "sr:match:71925124",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "71925124|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "KAS Eupen vs RFC Seraing",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices + high-scoring team; RFC Seraing: Over 2.5 in 6/7 games before, then none in its last 3 (1-1 0-1 1-0); Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 60%",
-"ts": 1796569200.0,
-"eid": "sr:match:72302250",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302250|18|total=2.5|12"
-}
-],
-"chance": 0.0399
 }
 ]
 }
