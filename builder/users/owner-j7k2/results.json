@@ -599,14 +599,17 @@
 "when": "Fri 11 Dec 12:15",
 "kind": "Over 2.5 (lowest prices first)",
 "odds": 1415.65,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
 "game": "Csm FC Vaslui vs AFC Viitorul Onesti",
 "pick": "Over 2.5",
 "odds": 1.55,
-"ts": 1796990400.0
+"ts": 1796990400.0,
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Fri 14:00",
@@ -752,14 +755,17 @@
 "when": "Fri 11 Dec 11:17",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 772.89,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
 "game": "Csm FC Vaslui vs AFC Viitorul Onesti",
 "pick": "Over 2.5",
 "odds": 1.55,
-"ts": 1796990400.0
+"ts": 1796990400.0,
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Fri 14:00",
@@ -1921,7 +1927,10 @@
 "game": "Csm FC Vaslui vs AFC Viitorul Onesti",
 "pick": "Over 2.5",
 "odds": 1.55,
-"ts": 1796990400.0
+"ts": 1796990400.0,
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Fri 14:00",
