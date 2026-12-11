@@ -1108,7 +1108,7 @@
 "when": "Fri 11 Dec 07:47",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 4009.25,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 09:30",
@@ -1125,7 +1125,10 @@
 "game": "Sabah FC vs Kuala Lumpur City FC",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1796979600.0
+"ts": 1796979600.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-2"
 },
 {
 "t": "Fri 11:00",
