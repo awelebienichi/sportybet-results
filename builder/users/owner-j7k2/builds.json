@@ -1,5 +1,140 @@
 [
 {
+"when": "Fri 11 Dec 09:56",
+"at": 1796979362,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxir3qk9xhuq"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"4 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"34 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "HJ50DU",
+"odds": 2751.26,
+"legs": [
+{
+"t": "Sat 14:00",
+"game": "Fajr Sepasi FC vs Tractor Tabriz",
+"lg": "Iran - Pro League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 37%), draw price 3.1; Flashscore home/away form 40%",
+"ts": 1797080400.0,
+"eid": "sr:match:76570186",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76570186|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "Shabab AL Ordun vs AL Jazeera Club Amman",
+"lg": "Jordan - Jordan League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 35%",
+"ts": 1797091200.0,
+"eid": "sr:match:76638426",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76638426|1||2"
+},
+{
+"t": "Sat 17:30",
+"game": "US Albinoleffe vs Calcio Lecco 1912",
+"lg": "Italy - Serie C, Group A",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.1; Flashscore home/away form 40%",
+"ts": 1797093000.0,
+"eid": "sr:match:73293414",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73293414|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Brian Lignano Calcio vs Calcio Schio",
+"lg": "Italy - Serie D, Group C",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73628178",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73628178|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Angelana 1930 vs Forsempronese 1949 SD ARL",
+"lg": "Italy - Serie D, Group F",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73630760",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73630760|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Ragusa Calcio vs Gela",
+"lg": "Italy - Serie D, Group I",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 46%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73632308",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73632308|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Unione La Rocca Altavilla vs Fcd Conegliano 1907",
+"lg": "Italy - Serie D, Group C",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73628190",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73628190|1||2"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Fri 11 Dec 09:54",
 "at": 1796979280,
 "req": {
@@ -5832,114 +5967,6 @@
 }
 ],
 "chance": 0.457
-}
-]
-},
-{
-"when": "Thu 10 Dec 18:16",
-"at": 1796922961,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxhtibhxxp0x"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"9 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"10 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 35%."
-],
-"tickets": [
-{
-"code": "G5MW84",
-"odds": 2.22,
-"legs": [
-{
-"t": "Sat 01:30",
-"game": "Oriente Petrolero vs Cdt Real Oruro",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.1,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.10: SportyBet's own price gives 86%, 67% of 3 meetings; teams' last 10 60% / 70%; FotMob: 3.4 goals a game, shots back it (chances worth 3.9 goals a game)",
-"ts": 1797035400.0,
-"eid": "sr:match:77468476",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468476|18|total=2.5|12"
-},
-{
-"t": "Sat 20:00",
-"game": "CE Carroi vs Inter Club de Escaldes",
-"lg": "Andorra - Primera Divisio",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 75% of 8 meetings; teams' last 10 60% / 40%; Vitibet tip 1-3",
-"ts": 1797102000.0,
-"eid": "sr:match:75168796",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75168796|18|total=2.5|12"
-},
-{
-"t": "Sun 12:15",
-"game": "PSV Eindhoven vs SC Telstar",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 2.5",
-"odds": 1.2,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.20: SportyBet's own price gives 79%, 80% of 5 meetings; teams' last 10 70% / 60%; FotMob: 3.9 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 3.9 goals a game",
-"ts": 1797160500.0,
-"eid": "sr:match:72041314",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72041314|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Club Brugge vs KVC Westerlo",
-"lg": "Belgium - Pro League",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 90% / 60%; FotMob: 4.0 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 4.0 goals a game",
-"ts": 1797174000.0,
-"eid": "sr:match:72366488",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72366488|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Bodoe/Glimt vs Sarpsborg 08",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.15,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.15: SportyBet's own price gives 82%, 50% of 8 meetings; teams' last 10 60% / 80%; footybets 89%, FotMob xG 3.7 a game, Vitibet tip 3-1",
-"ts": 1797177600.0,
-"eid": "sr:match:67015514",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015514|18|total=2.5|12"
-}
-],
-"chance": 0.3525
 }
 ]
 }
