@@ -1,5 +1,180 @@
 [
 {
+"when": "Fri 11 Dec 11:04",
+"at": 1796983498,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxitke657j3t"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"25 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"5 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 10 legs win: about 2%."
+],
+"tickets": [
+{
+"code": "K1JG5B",
+"odds": 25.69,
+"legs": [
+{
+"t": "Fri 14:00",
+"game": "MS Football Hapoel Kiryat Yam vs Maccabi Kabilio Jaffa",
+"lg": "Israel - National League",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 67% of 3 meetings; teams' last 10 60% / 70%; Flashscore home/away form 50%, FotMob: 3.6 goals a game, Vitibet tip 3-1",
+"ts": 1796994000.0,
+"eid": "sr:match:72284232",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72284232|18|total=2.5|12"
+},
+{
+"t": "Fri 15:00",
+"game": "ES Mostaganem vs Jrb Taghit",
+"lg": "Algeria - Ligue 2",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 30% / 70%; Flashscore home/away form 63%",
+"ts": 1796997600.0,
+"eid": "sr:match:77474968",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77474968|18|total=2.5|12"
+},
+{
+"t": "Fri 18:30",
+"game": "SKU Amstetten vs Kapfenberger SV",
+"lg": "Austria - 2. Liga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%, shots back it (chances worth 3.3 goals a game)",
+"ts": 1797010200.0,
+"eid": "sr:match:72440816",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440816|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Emmen vs Jong PSV Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 90%, FotMob: 3.5 goals a game, shots back it (chances worth 3.3 goals a game)",
+"ts": 1797015600.0,
+"eid": "sr:match:72044892",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044892|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Jong Ajax Amsterdam vs MVV Maastricht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%, FotMob: 3.6 goals a game",
+"ts": 1797015600.0,
+"eid": "sr:match:72044898",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044898|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "KAS Eupen vs Jeugd KAA Gent B",
+"lg": "Belgium - Challenger Pro League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 60%, FotMob xG 3.2 a game",
+"ts": 1797015600.0,
+"eid": "sr:match:72302266",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302266|18|total=2.5|12"
+},
+{
+"t": "Fri 20:15",
+"game": "Etoile Carouge FC vs FC Stade Nyonnais",
+"lg": "Switzerland - Challenge League",
+"pick": "Over 2.5",
+"odds": 1.55,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 65%",
+"ts": 1797016500.0,
+"eid": "sr:match:72176678",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176678|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Motherwell LFC vs Glasgow City LFC",
+"lg": "Scotland - Premier League, Women",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%, 88% of 8 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, season: 3.9 goals a game",
+"ts": 1797018300.0,
+"eid": "sr:match:72406806",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72406806|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "The Strongest vs Guabira Montero",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468472|18|total=2.5|12"
+},
+{
+"t": "Fri 23:30",
+"game": "Club Aurora vs Blooming Santa Cruz",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%, 75% of 8 meetings; teams' last 10 50% / 40%; Flashscore home/away form 65%, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797028200.0,
+"eid": "sr:match:77468474",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468474|18|total=2.5|12"
+}
+],
+"chance": 0.0237
+}
+]
+},
+{
 "when": "Fri 11 Dec 11:03",
 "at": 1796983421,
 "req": {
@@ -5976,116 +6151,6 @@
 }
 ],
 "chance": 0.514
-}
-]
-},
-{
-"when": "Thu 10 Dec 19:14",
-"at": 1796926468,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1dc"
-],
-"rid": "mxhvm0y9yxlx"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"49 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 39%."
-],
-"tickets": [
-{
-"code": "MW79DA",
-"odds": 1.99,
-"legs": [
-{
-"t": "Thu 20:00",
-"game": "MC Alger vs ES Setif",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half double chance MC Alger or draw",
-"odds": 1.08,
-"why": "stats rate 82% from both teams' last 10 and 8 meetings",
-"ts": 1796929200.0,
-"eid": "sr:match:77467608",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "77467608|63||9"
-},
-{
-"t": "Fri 17:00",
-"game": "Al Wehdat vs AL Salt",
-"lg": "Jordan - Jordan League",
-"pick": "1st half double chance Al Wehdat or draw",
-"odds": 1.17,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1797004800.0,
-"eid": "sr:match:76638422",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "76638422|63||9"
-},
-{
-"t": "Fri 19:00",
-"game": "Kawkab Athletic Club of Marrakech vs Moghreb Athletic de Tetouan",
-"lg": "Morocco - Botola Pro D1",
-"pick": "1st half double chance Kawkab Athletic Club of Marrakech or draw",
-"odds": 1.11,
-"why": "stats rate 89% from both teams' last 10 and 8 meetings",
-"ts": 1797012000.0,
-"eid": "sr:match:77114610",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "77114610|63||9"
-},
-{
-"t": "Sat 14:45",
-"game": "Quevilly-Rouen Metropole vs SC Aubagne Air Bel",
-"lg": "France - Ligue 3",
-"pick": "1st half double chance Quevilly-Rouen Metropole or draw",
-"odds": 1.2,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings",
-"ts": 1797083100.0,
-"eid": "sr:match:72524072",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72524072|63||9"
-},
-{
-"t": "Sat 18:30",
-"game": "KF Teuta vs FC Dinamo City",
-"lg": "Albania - Kategoria Superiore",
-"pick": "1st half double chance KF Teuta or draw",
-"odds": 1.18,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings",
-"ts": 1797096600.0,
-"eid": "sr:match:72814352",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72814352|63||9"
-}
-],
-"chance": 0.3945
 }
 ]
 }
