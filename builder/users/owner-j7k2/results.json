@@ -1718,14 +1718,17 @@
 "when": "Fri 11 Dec 09:13",
 "kind": "Under 2.5 (low-scoring leagues)",
 "odds": 13.54,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
 "game": "Mombasa United FC vs 3K FC",
 "pick": "Under 2.5",
 "odds": 1.52,
-"ts": 1796990400.0
+"ts": 1796990400.0,
+"r": "L",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Fri 13:30",
