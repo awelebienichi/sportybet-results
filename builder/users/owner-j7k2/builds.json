@@ -1,5 +1,93 @@
 [
 {
+"when": "Fri 11 Dec 07:59",
+"at": 1796972345,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 4,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mximxd97fosa"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Chance all 4 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "SNZFUK",
+"odds": 1844.39,
+"legs": [
+{
+"t": "Fri 14:30",
+"game": "Orbit College FC vs Midlands Wanderers FC",
+"lg": "South Africa - Championship",
+"pick": "Correct score 0:0",
+"odds": 6.37,
+"why": "market expects few goals (Over 2.5 37%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.37); few-goals check: Flashscore home/away form 65%, season: 1.7 goals a game",
+"ts": 1796995800.0,
+"eid": "sr:match:74058188",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "74058188|45||274"
+},
+{
+"t": "Fri 15:00",
+"game": "El Bayadh vs RC Arbaa",
+"lg": "Algeria - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.46,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.46); few-goals check: Flashscore home/away form 55%",
+"ts": 1796997600.0,
+"eid": "sr:match:77474978",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77474978|45||274"
+},
+{
+"t": "Fri 16:00",
+"game": "GD Interclube vs FC Cabinda",
+"lg": "Angola - Girabola",
+"pick": "Correct score 0:0",
+"odds": 6.74,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 6.74); few-goals check: Flashscore home/away form 65%",
+"ts": 1797001200.0,
+"eid": "sr:match:74436862",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "74436862|45||274"
+},
+{
+"t": "Fri 18:00",
+"game": "USM Alger vs MC Oran",
+"lg": "Algeria - Ligue 1",
+"pick": "Correct score 0:0",
+"odds": 6.65,
+"why": "market expects few goals (Over 2.5 37%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 6.65); few-goals check: Flashscore home/away form 70%, footybets 90%, FotMob: 1.6 goals a game, Vitibet tip 1-0, season: 1.6 goals a game",
+"ts": 1797008400.0,
+"eid": "sr:match:77467614",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77467614|45||274"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Fri 11 Dec 07:56",
 "at": 1796972199,
 "req": {
@@ -5727,196 +5815,6 @@
 }
 ],
 "chance": 0.0071
-}
-]
-},
-{
-"when": "Thu 10 Dec 13:30",
-"at": 1796905807,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1bounce",
-"legs": 25,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxhj83e2sk1c"
-},
-"ok": true,
-"kind": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)",
-"note": [
-"Only 11 games passed the checks (Thu 10, Fri 11, Sat 12, Sun 13, 1006 games on SportyBet), so this ticket has 11 legs instead of 25. Tick more days or use 'Relaxed' for more.",
-"Chance all 11 legs win: about 3% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "J6SDSA",
-"odds": 21.43,
-"legs": [
-{
-"t": "Thu 16:00",
-"game": "Suez Petrojet vs Pyramids FC",
-"lg": "Egypt - Premier League",
-"pick": "1st half Over 0.5",
-"odds": 1.33,
-"why": "Suez Petrojet: 1st-half goal in 100% of its 5 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796914800.0,
-"eid": "sr:match:73463744",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73463744|68|total=0.5|12"
-},
-{
-"t": "Thu 20:00",
-"game": "MC Alger vs ES Setif",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half Over 0.5",
-"odds": 1.46,
-"why": "MC Alger: 1st-half goal in 80% of its 5 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796929200.0,
-"eid": "sr:match:77467608",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77467608|68|total=0.5|12"
-},
-{
-"t": "Fri 14:00",
-"game": "Hapoel Kfar Saba FC vs Hapoel Rishon Lezion FC",
-"lg": "Israel - National League",
-"pick": "1st half Over 0.5",
-"odds": 1.26,
-"why": "Hapoel Kfar Saba FC: 1st-half goal in 100% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796994000.0,
-"eid": "sr:match:72284240",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72284240|68|total=0.5|12"
-},
-{
-"t": "Fri 14:00",
-"game": "FC Kafr Qasim vs Hapoel Kfar Shalem FC",
-"lg": "Israel - National League",
-"pick": "1st half Over 0.5",
-"odds": 1.29,
-"why": "Hapoel Kfar Shalem FC: 1st-half goal in 100% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1796994000.0,
-"eid": "sr:match:72284236",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72284236|68|total=0.5|12"
-},
-{
-"t": "Sat 06:00",
-"game": "Fujieda MYFC vs Tochigi City FC",
-"lg": "Japan - J2 League",
-"pick": "1st half Over 0.5",
-"odds": 1.33,
-"why": "Tochigi City FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797051600.0,
-"eid": "sr:match:72151460",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72151460|68|total=0.5|12"
-},
-{
-"t": "Sat 14:45",
-"game": "AS Cannes vs Football Bourg-En-Bresse Peronnas 01",
-"lg": "France - Ligue 3",
-"pick": "1st half Over 0.5",
-"odds": 1.37,
-"why": "AS Cannes: 1st-half goal in 80% of its 5 games before, then 5 half-times 0-0 in a row (bounce-back)",
-"ts": 1797083100.0,
-"eid": "sr:match:72524068",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72524068|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "AFC Totton vs Farnham Town",
-"lg": "England Amateur - National League South",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "Farnham Town: 1st-half goal in 83% of its 6 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797087600.0,
-"eid": "sr:match:72758412",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72758412|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Annan Athletic FC vs Edinburgh City FC",
-"lg": "Scotland - League 2",
-"pick": "1st half Over 0.5",
-"odds": 1.28,
-"why": "Annan Athletic FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797087600.0,
-"eid": "sr:match:72204364",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72204364|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Dumbarton FC vs Kelty Hearts FC",
-"lg": "Scotland - League 2",
-"pick": "1st half Over 0.5",
-"odds": 1.3,
-"why": "Kelty Hearts FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797087600.0,
-"eid": "sr:match:72204368",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72204368|68|total=0.5|12"
-},
-{
-"t": "Sun 09:30",
-"game": "Java United FC vs PSM Makassar",
-"lg": "Indonesia - Super League",
-"pick": "1st half Over 0.5",
-"odds": 1.29,
-"why": "Java United FC: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797150600.0,
-"eid": "sr:match:73577220",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73577220|68|total=0.5|12"
-},
-{
-"t": "Sun 22:30",
-"game": "CSD Macara vs SD Aucas",
-"lg": "Ecuador - LigaPro Primera A",
-"pick": "1st half Over 0.5",
-"odds": 1.4,
-"why": "SD Aucas: 1st-half goal in 86% of its 7 games before, then 3 half-times 0-0 in a row (bounce-back)",
-"ts": 1797197400.0,
-"eid": "sr:match:74735134",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "74735134|68|total=0.5|12"
-}
-],
-"chance": 0.0273
 }
 ]
 }
