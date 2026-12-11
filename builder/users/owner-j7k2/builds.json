@@ -1,5 +1,83 @@
 [
 {
+"when": "Fri 11 Dec 18:39",
+"at": 1797010746,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxj9rpadois3"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"19 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 3 games passed the checks (Fri 11, 63 games on SportyBet), so this ticket has 3 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"18 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 24%."
+],
+"tickets": [
+{
+"code": "H1MH5N",
+"odds": 3.65,
+"legs": [
+{
+"t": "Fri 19:30",
+"game": "SC Preussen Munster II vs FC Eintracht Rheine",
+"lg": "Germany Amateur - Oberliga Westfalen",
+"pick": "Over 2.5",
+"odds": 1.56,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.56: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 80% / 80%; Flashscore home/away form 55%",
+"ts": 1797013800.0,
+"eid": "sr:match:72968606",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72968606|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "De Graafschap vs FC Dordrecht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.47,
+"why": "goal-fest teams; season: 3.2 and 3.7 goals a game (18/18 games); last 10 rate 70%; Flashscore home/away form 75%, footybets 82%, FotMob: 3.4 goals a game, CompactStats 65% (bookmaker 62%)",
+"ts": 1797015600.0,
+"eid": "sr:match:72044894",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044894|18|total=2.5|12"
+},
+{
+"t": "Fri 20:15",
+"game": "Stade Lausanne Ouchy vs FC Aarau",
+"lg": "Switzerland - Challenge League",
+"pick": "Over 2.5",
+"odds": 1.59,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 70%, footybets 90%, CompactStats 62% (bookmaker 61%)",
+"ts": 1797016500.0,
+"eid": "sr:match:72176674",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72176674|18|total=2.5|12"
+}
+],
+"chance": 0.2369
+}
+]
+},
+{
 "when": "Fri 11 Dec 18:35",
 "at": 1797010532,
 "req": {
@@ -5741,136 +5819,6 @@
 }
 ],
 "chance": 0.0245
-}
-]
-},
-{
-"when": "Fri 11 Dec 00:57",
-"at": 1796947029,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxi7uwvjbblm"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "JQHY5X",
-"odds": 2039.56,
-"legs": [
-{
-"t": "Fri 02:30",
-"game": "FC Motagua Tegucigalpa vs CD Marathon San Pedro Sula",
-"lg": "Honduras - Liga Nacional",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 40%), draw price 2.85; Flashscore home/away form 20%",
-"ts": 1796952600.0,
-"eid": "sr:match:77608512",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77608512|1||2"
-},
-{
-"t": "Fri 13:00",
-"game": "Mombasa United FC vs 3K FC",
-"lg": "Kenya - Premier League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 37%), draw price 3.0; Flashscore home/away form 40%",
-"ts": 1796990400.0,
-"eid": "sr:match:74057014",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057014|1||2"
-},
-{
-"t": "Fri 13:00",
-"game": "AL Karkh vs AL Minaa",
-"lg": "Iraq - Stars League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 38%), draw price 3.0; Flashscore home/away form 35%",
-"ts": 1796990400.0,
-"eid": "sr:match:77531730",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77531730|1||2"
-},
-{
-"t": "Fri 14:30",
-"game": "Orbit College FC vs Midlands Wanderers FC",
-"lg": "South Africa - Championship",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 37%), draw price 2.85; Flashscore home/away form 35%",
-"ts": 1796995800.0,
-"eid": "sr:match:74058188",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058188|1||2"
-},
-{
-"t": "Fri 15:00",
-"game": "USM Blida vs RC Kouba",
-"lg": "Algeria - Ligue 2",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 38%), draw price 3.0; Flashscore home/away form 30%",
-"ts": 1796997600.0,
-"eid": "sr:match:77474964",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77474964|1||2"
-},
-{
-"t": "Fri 15:35",
-"game": "Hajer FC vs Al-Orobah",
-"lg": "Saudi Arabia - Division 1",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 43%), draw price 3.0; Flashscore home/away form 35%",
-"ts": 1796999700.0,
-"eid": "sr:match:76867422",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76867422|1||2"
-},
-{
-"t": "Fri 21:15",
-"game": "UE Sant Andreu vs AD Alcorcon",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 40%",
-"ts": 1797020100.0,
-"eid": "sr:match:73068292",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73068292|1||2"
-}
-],
-"chance": 0.0003
 }
 ]
 }
