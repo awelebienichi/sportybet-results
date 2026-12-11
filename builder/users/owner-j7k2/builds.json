@@ -1,5 +1,140 @@
 [
 {
+"when": "Fri 11 Dec 09:52",
+"at": 1796979162,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxiqqj7c0u0i"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "HHQZEX",
+"odds": 1877.81,
+"legs": [
+{
+"t": "Sat 16:15",
+"game": "Cadiz vs CE Sabadell FC",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 42%), draw price 3.0; Flashscore home/away form 30%",
+"ts": 1797088500.0,
+"eid": "sr:match:72477672",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72477672|1||2"
+},
+{
+"t": "Sat 19:30",
+"game": "Derby Academie vs AS Real Bamako",
+"lg": "Mali - Ligue 1",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.9; Flashscore home/away form 35%",
+"ts": 1797100200.0,
+"eid": "sr:match:77648318",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77648318|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "USD Sestri Levante 1919 vs Asd Millesimo",
+"lg": "Italy - Serie D, Group A",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 42%), draw price 2.95",
+"ts": 1797168600.0,
+"eid": "sr:match:73627254",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73627254|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Maceratese vs Termoli",
+"lg": "Italy - Serie D, Group F",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 43%), draw price 2.95",
+"ts": 1797168600.0,
+"eid": "sr:match:73630770",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73630770|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "FC Francavilla 1931 vs ASC Ebolitana 1925",
+"lg": "Italy - Serie D, Group H",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 43%), draw price 2.95",
+"ts": 1797168600.0,
+"eid": "sr:match:73632914",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73632914|1||2"
+},
+{
+"t": "Sun 15:30",
+"game": "Jeunesse Sportive Soualem vs Mouloudia Club of Oujda",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 36%), draw price 2.85",
+"ts": 1797172200.0,
+"eid": "sr:match:77649048",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77649048|1||2"
+},
+{
+"t": "Sun 16:00",
+"game": "CF Uniao de Lamas vs CD Cinfaes",
+"lg": "Portugal - Campeonato de Portugal",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 39%), draw price 2.95",
+"ts": 1797174000.0,
+"eid": "sr:match:73207512",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73207512|1||2"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Fri 11 Dec 09:31",
 "at": 1796977890,
 "req": {
@@ -5778,28 +5913,5 @@
 "chance": 0.5248
 }
 ]
-},
-{
-"when": "Thu 10 Dec 18:14",
-"at": 1796922851,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o15",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "04:10",
-"rid": "mxhtgs7l8ovy"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 1.5 (Thu 10, Fri 11, Sat 12, Sun 13, 00:00\u201304:10) out of 10 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
