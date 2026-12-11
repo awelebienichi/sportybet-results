@@ -302,7 +302,7 @@ def pick_h1(target, max_legs=5):    # user, 29 Nov: at most 5 legs (10-12 short 
         if math.prod(l["odds"] for l in legs) >= target or len(legs) >= max_legs: break
     return legs, math.prod(l["odds"] for l in legs) if legs else 0
 
-O25_WON = ((1.30, .82), (1.45, .69), (1.60, .63), (9, .55))   # Over 2.5 won on the user's tracked legs since 17 Nov, by price (29 Nov review)
+O25_WON = ((1.30, .836), (1.45, .717), (1.60, .603), (9, .559))   # Over 2.5 won on the phone builder's 813 settled legs, by price (11 Dec review)
 def o25_won(od): return next(r for c, r in O25_WON if od <= c)
 def pick_o25(target, max_legs=7):
     """user, 1 Dec: an Over 2.5-only rollover at about 5 odds. Legs come from the "Over 2.5 – all together" pools (lowest prices,
@@ -312,7 +312,12 @@ def pick_o25(target, max_legs=7):
     now = time.time(); end = dt.datetime.combine(dt.datetime.now(LAGOS).date(), dt.time(23, 59), LAGOS).timestamp()
     phonebuild.ST["L"] = 0.1
     G = phonebuild.games_cached(now + 45 * 60, end); LX = phonebuild.fetch_teams(G)
-    P = sorted(phonebuild.pick_o25all(G, LX), key=lambda p: p["odds"])
+    # user, 11 Dec: "infuse [the Over 2.5 bankers] to the rollover so it can pull the highest win rate" – the bankers' legs join the
+    # pool, and a leg at 1.30-1.45 must pass the bankers' shots rule (chances worth 3.0+ goals a game: 73% won vs 68.6% on 37k matches)
+    import o25bank
+    B = o25bank.pick(G, LX); bank = {p["eid"] for p in B}
+    P = [p for p in B] + [p for p in phonebuild.pick_o25all(G, LX) if p["eid"] not in bank and (p["odds"] <= o25bank.SURE)]
+    P = sorted(P, key=lambda p: p["odds"])
     try:
         import extra
         P, _ = extra.confirm(P, len(P))
