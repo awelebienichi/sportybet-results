@@ -1605,7 +1605,10 @@
 "game": "UE Sant Andreu vs AD Alcorcon",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797020100.0
+"ts": 1797020100.0,
+"r": "L",
+"sc": "0-6",
+"ht": "0-2"
 }
 ]
 },
@@ -1719,14 +1722,17 @@
 "when": "Fri 11 Dec 12:31",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 2323605.21,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 21:15",
 "game": "UE Sant Andreu vs AD Alcorcon",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797020100.0
+"ts": 1797020100.0,
+"r": "L",
+"sc": "0-6",
+"ht": "0-2"
 },
 {
 "t": "Sat 05:00",
@@ -3232,14 +3238,17 @@
 "when": "Fri 11 Dec 09:57",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 2751.26,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 21:15",
 "game": "UE Sant Andreu vs AD Alcorcon",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797020100.0
+"ts": 1797020100.0,
+"r": "L",
+"sc": "0-6",
+"ht": "0-2"
 },
 {
 "t": "Sat 16:30",
