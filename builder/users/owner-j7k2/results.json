@@ -341,14 +341,17 @@
 "when": "Fri 11 Dec 12:20",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 1465818.23,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:35",
 "game": "Hajer FC vs Al-Orobah",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1796999700.0
+"ts": 1796999700.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:15",
@@ -1918,7 +1921,10 @@
 "game": "Hajer FC vs Al-Orobah",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1796999700.0
+"ts": 1796999700.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 18:00",
@@ -2204,7 +2210,10 @@
 "game": "Hajer FC vs Al-Orobah",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1796999700.0
+"ts": 1796999700.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 16:00",
@@ -2500,7 +2509,10 @@
 "game": "Hajer FC vs Al-Orobah",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1796999700.0
+"ts": 1796999700.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 21:15",
