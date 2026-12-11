@@ -1,5 +1,140 @@
 [
 {
+"when": "Fri 11 Dec 10:11",
+"at": 1796980282,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxirfbj7wywm"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"48 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "RPY12B",
+"odds": 2618.14,
+"legs": [
+{
+"t": "Fri 15:30",
+"game": "Stade Renard vs Canon Sportif Yaounde",
+"lg": "Cameroon - Elite One",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 41%), draw price 2.95; Flashscore home/away form 35%",
+"ts": 1796999400.0,
+"eid": "sr:match:77531558",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77531558|1||2"
+},
+{
+"t": "Sat 05:00",
+"game": "Criacao Shinjuku vs Azul Claro Numazu",
+"lg": "Japan - Japan Football League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797048000.0,
+"eid": "sr:match:72665154",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72665154|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "FC Jove Espanol San Vicente vs AC Torrellano",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 40%",
+"ts": 1797091200.0,
+"eid": "sr:match:73579044",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579044|1||2"
+},
+{
+"t": "Sun 12:00",
+"game": "AD San Clemente vs CD Tarancon",
+"lg": "Spain Amateur - Tercera Federacion, Group 18",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
+"ts": 1797159600.0,
+"eid": "sr:match:73560510",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73560510|1||2"
+},
+{
+"t": "Sun 12:00",
+"game": "AD Castro Daire vs AD Machico",
+"lg": "Portugal - Campeonato de Portugal",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
+"ts": 1797159600.0,
+"eid": "sr:match:73207500",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73207500|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Paganese Calcio vs Certosa Vigor Campagnano",
+"lg": "Italy - Serie D, Group G",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
+"ts": 1797168600.0,
+"eid": "sr:match:73864348",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73864348|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "SC Maria da Fonte vs Atletico de Vila Mea",
+"lg": "Portugal - Campeonato de Portugal",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
+"ts": 1797177600.0,
+"eid": "sr:match:73206950",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73206950|1||2"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Fri 11 Dec 09:57",
 "at": 1796979456,
 "req": {
@@ -5888,113 +6023,6 @@
 }
 ],
 "chance": 0.3582
-}
-]
-},
-{
-"when": "Thu 10 Dec 18:35",
-"at": 1796924135,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxhttydqgler"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 32%."
-],
-"tickets": [
-{
-"code": "K572H0",
-"odds": 2.48,
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "Almere City FC vs VVV Venlo",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "TOP TIER: goal in the 1st half in 90% of Almere City FC's last 10 and 100% of VVV Venlo's last 10",
-"ts": 1797015600.0,
-"eid": "sr:match:72044890",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72044890|68|total=0.5|12"
-},
-{
-"t": "Sat 02:00",
-"game": "Pumas Unam vs Club America",
-"lg": "Mexico - Liga MX, Women",
-"pick": "1st half Over 0.5",
-"odds": 1.14,
-"why": "TOP TIER: goal in the 1st half in 90% of Pumas Unam's last 10 and 100% of Club America's last 10",
-"ts": 1797037200.0,
-"eid": "sr:match:76914534",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76914534|68|total=0.5|12"
-},
-{
-"t": "Sat 14:00",
-"game": "TSV Havelse vs TSG Hoffenheim II",
-"lg": "Germany - 3. Liga",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "TOP TIER: goal in the 1st half in 100% of TSV Havelse's last 10 and 90% of TSG Hoffenheim II's last 10",
-"ts": 1797080400.0,
-"eid": "sr:match:72680364",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72680364|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Peterborough United vs Barnsley FC",
-"lg": "England - League One",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "TOP TIER: goal in the 1st half in 100% of Peterborough United's last 10 and 100% of Barnsley FC's last 10",
-"ts": 1797087600.0,
-"eid": "sr:match:72341474",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72341474|68|total=0.5|12"
-},
-{
-"t": "Sat 16:00",
-"game": "Farnborough FC vs Maidstone United FC",
-"lg": "England Amateur - National League South",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"why": "TOP TIER: goal in the 1st half in 100% of Farnborough FC's last 9 and 89% of Maidstone United FC's last 9",
-"ts": 1797087600.0,
-"eid": "sr:match:72758432",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72758432|68|total=0.5|12"
-}
-],
-"chance": 0.3156
 }
 ]
 }
