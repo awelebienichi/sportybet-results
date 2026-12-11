@@ -1,5 +1,99 @@
 [
 {
+"when": "Fri 11 Dec 10:27",
+"at": 1796981270,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxis1dxshwt5"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 4 games passed the checks (Fri 11, Sat 12, Sun 13, 1036 games on SportyBet), so this ticket has 4 legs instead of 7. Tick more days or use 'Relaxed' for more.",
+"76 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 4 legs win: about 1%."
+],
+"tickets": [
+{
+"code": "X3HH2V",
+"odds": 115.03,
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Sumsel United vs FC Adhyaksa Bekasi",
+"lg": "Indonesia - Championship",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 35%",
+"ts": 1797076800.0,
+"eid": "sr:match:111111114452419",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114452419|1||2"
+},
+{
+"t": "Sat 15:30",
+"game": "CD Pamplona vs AD San Juan Pamplona",
+"lg": "Spain Amateur - Tercera Federacion, Group 15",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.3; Flashscore home/away form 40%",
+"ts": 1797085800.0,
+"eid": "sr:match:75024634",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "75024634|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "Dagenham and Redbridge FC vs Sutton United",
+"lg": "England Amateur - FA Trophy",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.3; Flashscore home/away form 30%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889140",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76889140|1||2"
+},
+{
+"t": "Sun 16:00",
+"game": "CDC Montalegre vs AD Os Limianos",
+"lg": "Portugal - Campeonato de Portugal",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.25",
+"ts": 1797174000.0,
+"eid": "sr:match:73206944",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73206944|1||2"
+}
+],
+"chance": 0.0072
+}
+]
+},
+{
 "when": "Fri 11 Dec 10:18",
 "at": 1796980738,
 "req": {
@@ -5999,113 +6093,6 @@
 }
 ],
 "chance": 0.3798
-}
-]
-},
-{
-"when": "Thu 10 Dec 19:05",
-"at": 1796925908,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxhv78av3izm"
-},
-"ok": true,
-"kind": "1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite)",
-"note": [
-"39 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 22%."
-],
-"tickets": [
-{
-"code": "SSN46S",
-"odds": 3.6,
-"legs": [
-{
-"t": "Sat 14:45",
-"game": "Amiens vs Paris 13 Atletico",
-"lg": "France - Ligue 3",
-"pick": "1st half Under 1.5",
-"odds": 1.31,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 90% of the teams' last games; market expects few goals (Over 2.5 41%); few-goals check: FotMob: 1.9 goals a game, Vitibet tip 1-0, season: 1.9 goals a game",
-"ts": 1797083100.0,
-"eid": "sr:match:72524066",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72524066|68|total=1.5|13"
-},
-{
-"t": "Sat 16:00",
-"game": "NK Siroki Brijeg vs FK Velez Mostar",
-"lg": "Bosnia and Herzegovina - Premijer Liga",
-"pick": "1st half Under 1.5",
-"odds": 1.26,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 80% / 70% of the teams' last games; market expects few goals (Over 2.5 37%); chances worth 2.0 goals a game; few-goals check: FotMob: 2.2 goals a game, Vitibet tip 1-1, season: 2.2 goals a game, shots back it (chances worth 2.0 goals a game)",
-"ts": 1797087600.0,
-"eid": "sr:match:76161600",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "76161600|68|total=1.5|13"
-},
-{
-"t": "Sat 17:30",
-"game": "APO Levadiakos FC vs Asteras Tripolis",
-"lg": "Greece - Super League",
-"pick": "1st half Under 1.5",
-"odds": 1.27,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 90% / 60% of the teams' last games; market expects few goals (Over 2.5 37%); chances worth 2.0 goals a game; few-goals check: FotMob: 2.2 goals a game, FotMob xG 2.2 a game, season: 2.2 goals a game, shots back it (chances worth 2.0 goals a game)",
-"ts": 1797093000.0,
-"eid": "sr:match:72936184",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72936184|68|total=1.5|13"
-},
-{
-"t": "Sun 15:00",
-"game": "Lorient vs Lille",
-"lg": "France - Ligue 1",
-"pick": "1st half Under 1.5",
-"odds": 1.34,
-"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 41%); few-goals check: FotMob: 1.9 goals a game, FotMob xG 2.7 a game, Vitibet tip 1-1, season: 1.9 goals a game",
-"ts": 1797170400.0,
-"eid": "sr:match:72036354",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72036354|68|total=1.5|13"
-},
-{
-"t": "Sun 17:00",
-"game": "Ittihad Tanger vs Rs Berkane",
-"lg": "Morocco - Botola Pro D1",
-"pick": "1st half Under 1.5",
-"odds": 1.28,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 70% / 75% of the teams' last games; market expects few goals (Over 2.5 38%); few-goals check: FotMob: 1.8 goals a game, Vitibet tip 1-1, season: 1.8 goals a game",
-"ts": 1797177600.0,
-"eid": "sr:match:77114620",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "77114620|68|total=1.5|13"
-}
-],
-"chance": 0.2179
 }
 ]
 }
