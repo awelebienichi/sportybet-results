@@ -1,5 +1,321 @@
 [
 {
+"when": "Fri 11 Dec 22:18",
+"at": 1797023897,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxjhm8ddrhmu"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"28 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"40 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "KDSRUQ",
+"odds": 1224.87,
+"legs": [
+{
+"t": "Sat 11:00",
+"game": "Gyori ETO FC vs Zalaegerszeg TE",
+"lg": "Hungary - U19 National",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 90% / 50%",
+"ts": 1797069600.0,
+"eid": "sr:match:73549306",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73549306|18|total=2.5|12"
+},
+{
+"t": "Sat 11:00",
+"game": "Sampdoria Genoa vs Venezia FC",
+"lg": "Italy - Primavera 2",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.42: SportyBet's own price gives 66%, 100% of 3 meetings; teams' last 10 80% / 40%; Flashscore home/away form 70%",
+"ts": 1797069600.0,
+"eid": "sr:match:73711582",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73711582|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "CF Union Viera vs AD Huracan",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 80%",
+"ts": 1797076800.0,
+"eid": "sr:match:72885422",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72885422|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "FC Cartagena vs Atletico Madrid B",
+"lg": "Spain - Primera Federacion",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 50% of 4 meetings; teams' last 10 80% / 70%",
+"ts": 1797076800.0,
+"eid": "sr:match:73068278",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73068278|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Oud-Heverlee Leuven W vs Standard Liege",
+"lg": "Belgium - Super League, Women",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%, 75% of 8 meetings; teams' last 10 50% / 60%; Flashscore home/away form 75%",
+"ts": 1797078600.0,
+"eid": "sr:match:72303018",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72303018|18|total=2.5|12"
+},
+{
+"t": "Sat 14:00",
+"game": "SC Gjilani vs KF Vushtrria",
+"lg": "Kosovo - Superliga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 40% of 5 meetings; teams' last 10 40% / 80%",
+"ts": 1797080400.0,
+"eid": "sr:match:77621038",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77621038|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Cardiff Draconians vs Pontardawe Town FC",
+"lg": "Wales - Cymru Championship South",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 60% / 80%; Flashscore home/away form 75%",
+"ts": 1797084000.0,
+"eid": "sr:match:74745860",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74745860|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "VV Kloetinge vs De Treffers Groesbeek",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%; teams' last 10 80% / 70%; Flashscore home/away form 75%, FotMob: 4.0 goals a game, season: 4.0 goals a game",
+"ts": 1797084000.0,
+"eid": "sr:match:72594738",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594738|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Rohda Raalte vs Jong Almere City FC",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 90%; Flashscore home/away form 70%, FotMob: 4.0 goals a game, season: 4.0 goals a game",
+"ts": 1797084000.0,
+"eid": "sr:match:72594742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594742|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Pogon Grodzisk Mazowiecki vs KS Lechia Gdansk",
+"lg": "Poland - 1. Liga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 67% of 3 meetings; teams' last 10 50% / 80%",
+"ts": 1797085800.0,
+"eid": "sr:match:72230924",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72230924|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Schwarz-Weiss Bregenz vs FC Liefering",
+"lg": "Austria - 2. Liga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 88% of 8 meetings; teams' last 10 60% / 90%",
+"ts": 1797085800.0,
+"eid": "sr:match:72440826",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440826|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Southend United vs Dartford FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 80% / 70%; Flashscore home/away form 85%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889154",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889154|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Cheshunt FC vs AFC Whyteleafe",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.41: SportyBet's own price gives 67%; teams' last 10 80% / 70%; Flashscore home/away form 60%",
+"ts": 1797087600.0,
+"eid": "sr:match:73026184",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026184|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Whitehawk FC vs Enfield Town",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.42: SportyBet's own price gives 66%, 86% of 7 meetings; teams' last 10 80% / 70%; Flashscore home/away form 90%",
+"ts": 1797087600.0,
+"eid": "sr:match:73026200",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026200|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Cardiff City vs Southampton",
+"lg": "England - Championship",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 30%; Flashscore home/away form 60%, FotMob xG 3.4 a game, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797087600.0,
+"eid": "sr:match:72340156",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72340156|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Farnborough FC vs Maidstone United FC",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%, 43% of 7 meetings; teams' last 10 90% / 60%; Flashscore home/away form 55%",
+"ts": 1797087600.0,
+"eid": "sr:match:72758432",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758432|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Chesham United vs Wealdstone FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 67% of 3 meetings; teams' last 10 50% / 70%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889136",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889136|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Hartlepool United vs Ashton United FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 70% / 70%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889108",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889108|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Truro City vs Walton and Hersham FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%; teams' last 10 60% / 60%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889146",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889146|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Chertsey Town vs Havant & Waterlooville",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 50% of 4 meetings; teams' last 10 80% / 60%",
+"ts": 1797087600.0,
+"eid": "sr:match:73025250",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73025250|18|total=2.5|12"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Fri 11 Dec 22:15",
 "at": 1797023737,
 "req": {
@@ -6306,127 +6622,6 @@
 }
 ],
 "chance": 0.0009
-}
-]
-},
-{
-"when": "Fri 11 Dec 06:07",
-"at": 1796965627,
-"req": {
-"type": "rollover",
-"legs": 7,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 3",
-"note": [
-"Stake \u20a639,254 \u2192 returns \u20a6236,702 if it wins"
-],
-"tickets": [
-{
-"code": "KVPD5N",
-"odds": 6.03,
-"legs": [
-{
-"t": "Fri 11:00",
-"game": "FC Vlasim vs Dukla Prague",
-"lg": "International Clubs - Club Friendly Games",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 62% of 8 meetings; teams' last 10 40% / 40%; Flashscore home/away form 70% (Over 2.5 rollover)",
-"ts": 1796983200.0,
-"eid": "sr:match:77437764",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77437764|18|total=2.5|12"
-},
-{
-"t": "Fri 15:00",
-"game": "ES Mostaganem vs Jrb Taghit",
-"lg": "Algeria - Ligue 2",
-"pick": "Over 2.5",
-"odds": 1.25,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.25: SportyBet's own price gives 75%; teams' last 10 30% / 70%; Flashscore home/away form 63% (Over 2.5 rollover)",
-"ts": 1796997600.0,
-"eid": "sr:match:77474968",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77474968|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Middlesbrough U21 vs Leicester City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 80% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65% (Over 2.5 rollover)",
-"ts": 1797015600.0,
-"eid": "sr:match:73603238",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603238|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "FC Emmen vs Jong PSV Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.34,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.34: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 90%, FotMob: 3.5 goals a game, shots back it (chances worth 3.3 goals a game) (Over 2.5 rollover)",
-"ts": 1797015600.0,
-"eid": "sr:match:72044892",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044892|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Jong Ajax Amsterdam vs MVV Maastricht",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%, FotMob: 3.6 goals a game (Over 2.5 rollover)",
-"ts": 1797015600.0,
-"eid": "sr:match:72044898",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044898|18|total=2.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Motherwell LFC vs Glasgow City LFC",
-"lg": "Scotland - Premier League, Women",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.24: SportyBet's own price gives 76%, 88% of 8 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, season: 3.9 goals a game (Over 2.5 rollover)",
-"ts": 1797018300.0,
-"eid": "sr:match:72406806",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72406806|18|total=2.5|12"
-},
-{
-"t": "Fri 23:30",
-"game": "The Strongest vs Guabira Montero",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game) (Over 2.5 rollover)",
-"ts": 1797028200.0,
-"eid": "sr:match:77468472",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468472|18|total=2.5|12"
-}
-],
-"chance": 0.1179
 }
 ]
 }
