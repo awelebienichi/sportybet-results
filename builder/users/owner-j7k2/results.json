@@ -2,6 +2,44 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZJQXJA",
+"at": 1796947615,
+"when": "Fri 11 Dec 01:06",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 123.87,
+"status": "open",
+"legs": [
+{
+"t": "Fri 13:00",
+"game": "Hapoel Petah Tikva FC vs Ironi Tiberias",
+"pick": "Draw",
+"odds": 3.4,
+"ts": 1796990400.0
+},
+{
+"t": "Fri 20:30",
+"game": "FC Crotone vs Scafatese Calcio 1922",
+"pick": "Draw",
+"odds": 3.3,
+"ts": 1797017400.0
+},
+{
+"t": "Fri 20:45",
+"game": "Birkirkara FC vs Balzan FC",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797018300.0
+},
+{
+"t": "Fri 21:00",
+"game": "Bolton Wanderers vs Wrexham AFC",
+"pick": "Draw",
+"odds": 3.45,
+"ts": 1797019200.0
+}
+]
+},
+{
 "code": "LLSAW7",
 "at": 1796947522,
 "when": "Fri 11 Dec 01:05",
