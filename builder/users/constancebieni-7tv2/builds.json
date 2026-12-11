@@ -1,5 +1,25 @@
 [
 {
+"when": "Fri 11 Dec 08:13",
+"at": 1796973229,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "h1bounce",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxin8m1310zl"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for 1st half Over 0.5 bounce-back (after 3 half-time 0-0s) (Fri 11, 18:00\u201323:59) out of 84 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 06:06",
 "at": 1796965618,
 "req": {
@@ -4532,248 +4552,6 @@
 }
 ],
 "chance": 0.0084
-}
-]
-},
-{
-"when": "Sun 06 Dec 11:20",
-"at": 1796552401,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-06"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxbonm50dwnk"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"Chance all 15 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "HLJDL1",
-"odds": 41.06,
-"legs": [
-{
-"t": "Sun 12:00",
-"game": "Malaga CF vs Arenas Armilla CD U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 100% / 80%; season: 4.0 goals a game",
-"ts": 1796554800.0,
-"eid": "sr:match:72884362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884362|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Sevilla FC vs Tomares UD",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 70% / 70%",
-"ts": 1796554800.0,
-"eid": "sr:match:72884348",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884348|18|total=2.5|12"
-},
-{
-"t": "Sun 12:30",
-"game": "Geylang International II vs BG Tampines Rovers II",
-"lg": "Singapore - Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.23: SportyBet's own price gives 77%, 67% of 3 meetings; teams' last 10 80% / 90%; Flashscore home/away form 85%, season: 4.0 goals a game",
-"ts": 1796556600.0,
-"eid": "sr:match:73737100",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73737100|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "ADO 20 Heemskerk vs HVV Hollandia Hoorn",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 90% / 70%; Flashscore home/away form 65%, season: 4.0 goals a game",
-"ts": 1796562000.0,
-"eid": "sr:match:72595614",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72595614|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "VV Gemert vs EVV Echt",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%; teams' last 10 44% / 40%; Flashscore home/away form 55%",
-"ts": 1796562000.0,
-"eid": "sr:match:72596288",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596288|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "VV Goes vs SV Togb",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.26: SportyBet's own price gives 75%; teams' last 10 100% / 70%; Flashscore home/away form 70%, season: 4.3 goals a game",
-"ts": 1796563800.0,
-"eid": "sr:match:72596290",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596290|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Estac Troyes vs Dijon FCO",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 80% / 40%",
-"ts": 1796563800.0,
-"eid": "sr:match:73111898",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111898|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Ajax vs FC Utrecht",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.32: SportyBet's own price gives 71%, 88% of 8 meetings; teams' last 10 70% / 80%; Flashscore home/away form 80%, footybets 93%, season: 4.2 goals a game",
-"ts": 1796563800.0,
-"eid": "sr:match:72041286",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72041286|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "US Quevilly-Rouen Metropole vs Amiens SC",
-"lg": "France - U19 National",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.32: SportyBet's own price gives 71%, 75% of 8 meetings; teams' last 10 90% / 90%; season: 4.3 goals a game",
-"ts": 1796563800.0,
-"eid": "sr:match:73111714",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73111714|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Swift Hesperange vs US Mondorf-Les-Bains",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.27: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 100% / 100%; Flashscore home/away form 85%, Vitibet tip 1-4, season: 3.7 goals a game",
-"ts": 1796569200.0,
-"eid": "sr:match:72963894",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72963894|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Victoria Rosport vs Atert Bissen",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 80% / 100%; Flashscore home/away form 75%, Vitibet tip 1-3, season: 4.2 goals a game",
-"ts": 1796569200.0,
-"eid": "sr:match:72963890",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72963890|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Un Kaerjeng 97 vs FC Wiltz 71",
-"lg": "Luxembourg - Division Nationale",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.30: SportyBet's own price gives 73%, 62% of 8 meetings; teams' last 10 100% / 70%; Flashscore home/away form 80%, Vitibet tip 3-1, season: 4.3 goals a game",
-"ts": 1796569200.0,
-"eid": "sr:match:72963900",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72963900|18|total=2.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "FC Den Bosch vs Jong Ajax Amsterdam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.27: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 70% / 80%; Flashscore home/away form 65%, footybets 93%",
-"ts": 1796571900.0,
-"eid": "sr:match:72044870",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044870|18|total=2.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "NAC Breda vs FC Volendam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 65%, footybets 91%, season: 3.9 goals a game",
-"ts": 1796571900.0,
-"eid": "sr:match:72044886",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044886|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Montego Bay United vs Treasure Beach FC",
-"lg": "Jamaica - Premier League",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 60% of 5 meetings; teams' last 10 70% / 40%; Flashscore home/away form 50%, Vitibet tip 3-1",
-"ts": 1796587200.0,
-"eid": "sr:match:77436084",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77436084|18|total=2.5|12"
-}
-],
-"chance": 0.0117
 }
 ]
 }
