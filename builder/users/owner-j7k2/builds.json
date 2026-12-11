@@ -1,5 +1,140 @@
 [
 {
+"when": "Fri 11 Dec 10:16",
+"at": 1796980596,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11",
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxiru9zo0q7s"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"62 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "XYW4TT",
+"odds": 3326.14,
+"legs": [
+{
+"t": "Sat 13:30",
+"game": "Halkanoras vs Apea Akrotiriou",
+"lg": "Cyprus - 2nd Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 20%",
+"ts": 1797078600.0,
+"eid": "sr:match:74084638",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74084638|1||2"
+},
+{
+"t": "Sat 13:35",
+"game": "Sur SC vs Ibri",
+"lg": "Oman - Omani League",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.2; Flashscore home/away form 20%",
+"ts": 1797078900.0,
+"eid": "sr:match:77611314",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77611314|1||2"
+},
+{
+"t": "Sat 19:00",
+"game": "Lusitania FC Lourosa vs CD Tondela",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.2; Flashscore home/away form 30%",
+"ts": 1797098400.0,
+"eid": "sr:match:72531730",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531730|1||2"
+},
+{
+"t": "Sun 05:00",
+"game": "Montedio Yamagata vs Vanraure Hachinohe FC",
+"lg": "Japan - J2 League",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 47%), draw price 3.25",
+"ts": 1797134400.0,
+"eid": "sr:match:72151448",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72151448|1||2"
+},
+{
+"t": "Sun 14:30",
+"game": "Polisportiva Ossese vs Cynthia",
+"lg": "Italy - Serie D, Group G",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
+"ts": 1797168600.0,
+"eid": "sr:match:73631384",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73631384|1||2"
+},
+{
+"t": "Sun 16:15",
+"game": "Granada vs Girona",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.25",
+"ts": 1797174900.0,
+"eid": "sr:match:72477680",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72477680|1||2"
+},
+{
+"t": "Sun 17:30",
+"game": "Crevillente Deportivo vs Torrent CF",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 44%), draw price 3.1",
+"ts": 1797179400.0,
+"eid": "sr:match:73579058",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579058|1||2"
+}
+],
+"chance": 0.0002
+}
+]
+},
+{
 "when": "Fri 11 Dec 10:12",
 "at": 1796980374,
 "req": {
@@ -5944,113 +6079,6 @@
 }
 ],
 "chance": 0.6152
-}
-]
-},
-{
-"when": "Thu 10 Dec 19:00",
-"at": 1796925652,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "dcall",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-10",
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxhus6a3zokw"
-},
-"ok": true,
-"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
-"note": [
-"29 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 5 legs win: about 60%."
-],
-"tickets": [
-{
-"code": "SYS5TP",
-"odds": 1.31,
-"legs": [
-{
-"t": "Fri 12:40",
-"game": "Al Qadsiah vs Al-Fateh SC",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Double chance Al Qadsiah or draw",
-"odds": 1.06,
-"why": "Al Qadsiah the favourite (91% by the prices); last 10: 2.2 vs 0.7 points a game, chances +0.5 vs -0.6 a game (shots on target); Flashscore home/away form 85%, Zulubet 94%",
-"ts": 1796989200.0,
-"eid": "sr:match:76638944",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "76638944|10||9"
-},
-{
-"t": "Fri 14:00",
-"game": "Terengganu FC vs Kelantan Red Warrior FC",
-"lg": "Malaysia - Super League",
-"pick": "Double chance Terengganu FC or draw",
-"odds": 1.05,
-"why": "Terengganu FC the favourite (91% by the prices); last 10: 1.1 vs 0.4 points a game, chances -0.1 vs -1.8 a game (shots on target); Flashscore home/away form 70%",
-"ts": 1796994000.0,
-"eid": "sr:match:73062464",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73062464|10||9"
-},
-{
-"t": "Fri 14:00",
-"game": "Al Baqaa vs Al Hussein Irbid",
-"lg": "Jordan - Jordan League",
-"pick": "Double chance Al Hussein Irbid or draw",
-"odds": 1.06,
-"why": "Al Hussein Irbid the favourite (90% by the prices); last 10: 1.7 vs 1.1 points a game, chances +1.6 vs -0.0 a game (shots on target); Flashscore home/away form 70%",
-"ts": 1796994000.0,
-"eid": "sr:match:76638420",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "76638420|10||11"
-},
-{
-"t": "Sat 10:00",
-"game": "AFC Chindia Targoviste vs CSC Dumbravita",
-"lg": "Romania - Liga 2",
-"pick": "Double chance AFC Chindia Targoviste or draw",
-"odds": 1.05,
-"why": "AFC Chindia Targoviste the favourite (91% by the prices); last 10: 2.2 vs 0.6 points a game, chances +0.8 vs -0.5 a game (shots on target)",
-"ts": 1797066000.0,
-"eid": "sr:match:73086818",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73086818|10||9"
-},
-{
-"t": "Sun 16:00",
-"game": "Doqarah FC vs AL Faisaly (Jor)",
-"lg": "Jordan - Jordan League",
-"pick": "Double chance AL Faisaly (Jor) or draw",
-"odds": 1.06,
-"why": "AL Faisaly (Jor) the favourite (91% by the prices); last 10: 0.8 vs 0.8 points a game, chances +0.2 vs -0.1 a game (shots on target)",
-"ts": 1797174000.0,
-"eid": "sr:match:76638428",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "76638428|10||11"
-}
-],
-"chance": 0.5967
 }
 ]
 }
