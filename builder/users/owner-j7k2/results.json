@@ -319,14 +319,17 @@
 "when": "Fri 11 Dec 16:29",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 30.04,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 19:00",
 "game": "CF Rayo Majadahonda vs SD Huesca",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1797012000.0
+"ts": 1797012000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:00",
@@ -2835,7 +2838,10 @@
 "game": "CF Rayo Majadahonda vs SD Huesca",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1797012000.0
+"ts": 1797012000.0,
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 21:00",
