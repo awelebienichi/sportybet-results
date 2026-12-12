@@ -7,14 +7,17 @@
 "when": "Sat 12 Dec 13:41",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 8.39,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 18:00",
 "game": "FC St. Gallen 1879 vs FC Vaduz",
 "pick": "Over 3.5",
 "odds": 1.74,
-"ts": 1797094800.0
+"ts": 1797094800.0,
+"r": "L",
+"sc": "1-2",
+"ht": "1-0"
 },
 {
 "t": "Sat 18:30",
