@@ -1,6 +1,30 @@
 [
 {
 "when": "Sat 12 Dec 07:56",
+"at": 1797058591,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "best",
+"legs": 10,
+"tickets": 5,
+"days": [
+"2026-12-12",
+"2026-12-13",
+"2026-12-14",
+"2026-12-15",
+"2026-12-16"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk1y45ikvka"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your tracker's best markets (Sat 12, Sun 13, Mon 14, Tue 15, Wed 16, 18:00\u201323:59) out of 206 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Sat 12 Dec 07:56",
 "at": 1797058574,
 "req": {
 "u": "constancebieni-7tv2",
