@@ -1,1 +1,23 @@
-[]
+[
+{
+"when": "Sat 12 Dec 07:10",
+"at": 1797055838,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o35all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxk0n84yh5or"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Sat 12, 18:00\u201323:59) out of 94 on SportyBet. Try 'Relaxed', more days, or another type."
+}
+]
