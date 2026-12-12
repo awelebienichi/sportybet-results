@@ -1,4 +1,29 @@
 {
 "from": 1797056716,
-"tickets": []
+"tickets": [
+{
+"code": "GWR8TX",
+"at": 1797057690,
+"when": "Sat 12 Dec 07:41",
+"kind": "Over 1.5",
+"odds": 1.25,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "FC St. Gallen 1879 vs FC Vaduz",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797094800.0
+},
+{
+"t": "Sun 18:30",
+"game": "Cordoba CF vs CD Castellon",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1797183000.0
+}
+]
+}
+]
 }
