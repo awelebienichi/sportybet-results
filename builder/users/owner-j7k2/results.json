@@ -1172,7 +1172,7 @@
 "when": "Sat 12 Dec 05:56",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 2112.36,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 12:00",
@@ -1189,7 +1189,10 @@
 "game": "Lamphun Warriors FC vs Prachuap FC",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797073200.0
+"ts": 1797073200.0,
+"r": "L",
+"sc": "2-3",
+"ht": "1-1"
 },
 {
 "t": "Sat 12:30",
@@ -1322,7 +1325,7 @@
 "odds": 1.8,
 "ts": 1797073200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "2-3",
 "ht": "1-0"
 },
 {
@@ -1748,7 +1751,7 @@
 "when": "Fri 11 Dec 23:36",
 "kind": "combined KFM6K8 + X90ZFV + XV7JGB + GU9YZ2 + GK3YBY + TFAB3V + KDSRUQ + MDPZ6V + V1RYBN",
 "odds": 291.53,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 10:00",
@@ -1765,7 +1768,10 @@
 "game": "SD Indautxu U19 vs Athletic Bilbao",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1797074100.0
+"ts": 1797074100.0,
+"r": "L",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Sat 13:00",
@@ -1782,7 +1788,10 @@
 "game": "FC Gutersloh 2000 vs 1. FC Cologne II",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.59,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:30",
@@ -2148,7 +2157,10 @@
 "game": "Chelsea FC W vs London City Lionesses",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -3379,7 +3391,10 @@
 "game": "SD Indautxu U19 vs Athletic Bilbao",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1797074100.0
+"ts": 1797074100.0,
+"r": "L",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Sat 12:30",
@@ -3524,7 +3539,10 @@
 "game": "Chelsea FC W vs London City Lionesses",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 13:45",
@@ -3545,7 +3563,10 @@
 "game": "FC Gutersloh 2000 vs 1. FC Cologne II",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.59,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -4109,7 +4130,10 @@
 "game": "FC Gutersloh 2000 vs 1. FC Cologne II",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 15:00",
@@ -4543,7 +4567,10 @@
 "game": "Chelsea FC W vs London City Lionesses",
 "pick": "Over 2.5",
 "odds": 1.5,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sat 14:00",
@@ -5001,7 +5028,10 @@
 "game": "SD Indautxu U19 vs Athletic Bilbao",
 "pick": "Over 2.5",
 "odds": 1.34,
-"ts": 1797074100.0
+"ts": 1797074100.0,
+"r": "L",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Sat 13:00",
@@ -6206,7 +6236,10 @@
 "game": "Lamphun Warriors FC vs Prachuap FC",
 "pick": "Draw",
 "odds": 2.95,
-"ts": 1797073200.0
+"ts": 1797073200.0,
+"r": "L",
+"sc": "2-3",
+"ht": "1-1"
 },
 {
 "t": "Sat 14:00",
