@@ -1,5 +1,166 @@
 [
 {
+"when": "Sat 12 Dec 07:56",
+"at": 1797058574,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "best",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk1w9hxsrhf"
+},
+"ok": true,
+"kind": "your tracker's best markets",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 9 games passed the checks (Sat 12, Sun 13, 18:00\u201323:59, 150 games on SportyBet), so this ticket has 9 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 9 legs win: about 13%."
+],
+"tickets": [
+{
+"code": "NSU08Z",
+"odds": 5.04,
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Malaga CF vs Barcelona",
+"lg": "Spain - LaLiga",
+"pick": "Barcelona to win (1UP)",
+"odds": 1.08,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 65%, FotMob: 1st vs 20th of 20, Vitibet 88%, Zulubet 90%, season: won 94%, rival lost 67%",
+"ts": 1797096600.0,
+"eid": "sr:match:72478778",
+"mid": "60200",
+"spec": "",
+"oid": "3",
+"k": "72478778|60200||3"
+},
+{
+"t": "Sat 19:00",
+"game": "Difaa Hassani d'el-Jadida vs Hassania Union Sport Agadir",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Difaa Hassani d'el-Jadida or GG",
+"odds": 1.31,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings",
+"ts": 1797098400.0,
+"eid": "sr:match:77114616",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "77114616|860||74"
+},
+{
+"t": "Sun 18:30",
+"game": "VfB Stuttgart vs RB Leipzig",
+"lg": "Germany Amateur - Women Bundesliga",
+"pick": "Goal bounds 2-5+",
+"odds": 1.17,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 90%, Vitibet tip 2-1, CompactStats 87% (bookmaker 85%)",
+"ts": 1797183000.0,
+"eid": "sr:match:72961114",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72961114|450001||25"
+},
+{
+"t": "Sun 18:30",
+"game": "PAOK vs Panathinaikos",
+"lg": "Greece - Super League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.24,
+"why": "stats rate 92% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%, FotMob: 3.0 goals a game, FotMob xG 3.1 a game, CompactStats 78% (bookmaker 78%)",
+"ts": 1797183000.0,
+"eid": "sr:match:72936186",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72936186|450001||25"
+},
+{
+"t": "Sun 18:45",
+"game": "Real Murcia Imperial FC vs Valencia CF Mestalla",
+"lg": "Spain - Segunda Federacion",
+"pick": "Goal bounds 2-5+",
+"odds": 1.29,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 80%",
+"ts": 1797183900.0,
+"eid": "sr:match:72507654",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72507654|450001||25"
+},
+{
+"t": "Sun 19:30",
+"game": "Rapid Bucuresti 1923 vs FC Uta Arad",
+"lg": "Romania - Superliga",
+"pick": "Rapid Bucuresti 1923 to win (1UP)",
+"odds": 1.42,
+"why": "stats rate 69% from both teams' last 10; Flashscore home/away form 65%, FotMob: 2nd vs 9th of 16, Vitibet 57%, season: won 67%, rival lost 50%",
+"ts": 1797186600.0,
+"eid": "sr:match:72388150",
+"mid": "60200",
+"spec": "",
+"oid": "1",
+"k": "72388150|60200||1"
+},
+{
+"t": "Sun 20:00",
+"game": "Crystal Palace vs Man Utd",
+"lg": "England - Premier League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.15,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 100%, FotMob: 3.6 goals a game, FotMob xG 3.6 a game, Vitibet tip 1-2",
+"ts": 1797188400.0,
+"eid": "sr:match:72221482",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72221482|450001||25"
+},
+{
+"t": "Sun 21:00",
+"game": "Real Madrid vs Osasuna",
+"lg": "Spain - LaLiga",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 99%, FotMob: 3.0 goals a game, FotMob xG 3.1 a game, Vitibet tip 3-1",
+"ts": 1797192000.0,
+"eid": "sr:match:72478780",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72478780|450001||25"
+},
+{
+"t": "Sun 21:30",
+"game": "Porto vs Estrela Amadora",
+"lg": "Portugal - Liga Portugal",
+"pick": "Porto to win (1UP)",
+"odds": 1.09,
+"why": "stats rate 77% from both teams' last 10; Flashscore home/away form 60%, FotMob: 1st vs 12th of 18, Vitibet 80%",
+"ts": 1797193800.0,
+"eid": "sr:match:72531066",
+"mid": "60200",
+"spec": "",
+"oid": "1",
+"k": "72531066|60200||1"
+}
+],
+"chance": 0.1278
+}
+]
+},
+{
 "when": "Sat 12 Dec 07:44",
 "at": 1797057874,
 "req": {
