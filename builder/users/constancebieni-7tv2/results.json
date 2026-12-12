@@ -2,6 +2,79 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "NSU08Z",
+"at": 1797058574,
+"when": "Sat 12 Dec 07:56",
+"kind": "your tracker's best markets",
+"odds": 5.04,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Malaga CF vs Barcelona",
+"pick": "Barcelona to win (1UP)",
+"odds": 1.08,
+"ts": 1797096600.0
+},
+{
+"t": "Sat 19:00",
+"game": "Difaa Hassani d'el-Jadida vs Hassania Union Sport Agadir",
+"pick": "Difaa Hassani d'el-Jadida or GG",
+"odds": 1.31,
+"ts": 1797098400.0
+},
+{
+"t": "Sun 18:30",
+"game": "VfB Stuttgart vs RB Leipzig",
+"pick": "Goal bounds 2-5+",
+"odds": 1.17,
+"ts": 1797183000.0
+},
+{
+"t": "Sun 18:30",
+"game": "PAOK vs Panathinaikos",
+"pick": "Goal bounds 2-5+",
+"odds": 1.24,
+"ts": 1797183000.0
+},
+{
+"t": "Sun 18:45",
+"game": "Real Murcia Imperial FC vs Valencia CF Mestalla",
+"pick": "Goal bounds 2-5+",
+"odds": 1.29,
+"ts": 1797183900.0
+},
+{
+"t": "Sun 19:30",
+"game": "Rapid Bucuresti 1923 vs FC Uta Arad",
+"pick": "Rapid Bucuresti 1923 to win (1UP)",
+"odds": 1.42,
+"ts": 1797186600.0
+},
+{
+"t": "Sun 20:00",
+"game": "Crystal Palace vs Man Utd",
+"pick": "Goal bounds 2-5+",
+"odds": 1.15,
+"ts": 1797188400.0
+},
+{
+"t": "Sun 21:00",
+"game": "Real Madrid vs Osasuna",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"ts": 1797192000.0
+},
+{
+"t": "Sun 21:30",
+"game": "Porto vs Estrela Amadora",
+"pick": "Porto to win (1UP)",
+"odds": 1.09,
+"ts": 1797193800.0
+}
+]
+},
+{
 "code": "H2V9LK",
 "at": 1797057874,
 "when": "Sat 12 Dec 07:44",
