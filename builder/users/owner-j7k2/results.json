@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "TFXFBD",
+"at": 1797087348,
+"when": "Sat 12 Dec 15:55",
+"kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
+"odds": 33.25,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:30",
+"game": "CF Algeciras vs CD Teruel",
+"pick": "Half-time draw",
+"odds": 1.99,
+"ts": 1797089400.0
+},
+{
+"t": "Sat 17:00",
+"game": "Shabab AL Ordun vs AL Jazeera Club Amman",
+"pick": "Half-time draw",
+"odds": 2.1,
+"ts": 1797091200.0
+},
+{
+"t": "Sat 17:30",
+"game": "APO Levadiakos FC vs Asteras Tripolis",
+"pick": "Half-time draw",
+"odds": 1.98,
+"ts": 1797093000.0
+},
+{
+"t": "Sat 18:30",
+"game": "KF Teuta vs FC Dinamo City",
+"pick": "Half-time draw",
+"odds": 2.05,
+"ts": 1797096600.0
+},
+{
+"t": "Sat 18:45",
+"game": "Unionistas de Salamanca CF vs SD Ponferradina",
+"pick": "Half-time draw",
+"odds": 1.96,
+"ts": 1797097500.0
+}
+]
+},
+{
 "code": "X76ULT",
 "at": 1797084463,
 "when": "Sat 12 Dec 15:07",
@@ -2369,7 +2414,10 @@
 "game": "Olympiacos Piraeus vs Atromitos Athinon",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:30",
@@ -2768,7 +2816,7 @@
 "odds": 1.48,
 "ts": 1797080400.0,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": "1-0"
 },
 {
@@ -3036,7 +3084,10 @@
 "game": "Rijnsburgse Boys vs BVV Barendrecht",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 15:30",
@@ -4115,7 +4166,10 @@
 "game": "Olympiacos Piraeus vs Atromitos Athinon",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:00",
@@ -4188,7 +4242,7 @@
 "odds": 1.48,
 "ts": 1797080400.0,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": "1-0"
 },
 {
@@ -4261,7 +4315,10 @@
 "game": "Rijnsburgse Boys vs BVV Barendrecht",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.34,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 14:30",
@@ -4727,7 +4784,10 @@
 "game": "Olympiacos Piraeus vs Atromitos Athinon",
 "pick": "Over 2.5",
 "odds": 1.58,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:00",
@@ -5369,7 +5429,7 @@
 "odds": 1.48,
 "ts": 1797080400.0,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": "1-0"
 },
 {
@@ -5723,7 +5783,10 @@
 "game": "Rijnsburgse Boys vs BVV Barendrecht",
 "pick": "Over 2.5",
 "odds": 1.34,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sat 14:30",
