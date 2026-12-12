@@ -165,14 +165,17 @@ def build(req):
     strict = req.get("strict", "normal") == "strict"
     def judge(item):
         g, opts = item; nba = "NBA" in g["lg"] and "G League" not in g["lg"]; ok = []
-        for o in opts[:4]:
+        ncaa = "NCAA" in g["lg"]
+        for o in opts[:8 if ncaa else 4]:
             try: sup, bad = bbsources.check(g, o, nba)
             except Exception: sup, bad = [], []
             if bad or (strict and not sup): continue
             if sup: o["why"] += "; " + ", ".join(sup)
+            o["dk"] = any("of fair" in x for x in sup)
             ok.append(o)
-            if len(ok) == 2: break
-        return g["eid"], ok
+            if len(ok) == (4 if ncaa else 2): break
+        ok.sort(key=lambda o: not o.get("dk"))                                 # college: a total DraftKings backs comes first (dktotals.py)
+        return g["eid"], ok[:2]
     res = {}
     with ThreadPoolExecutor(8) as ex:
         futs = {ex.submit(judge, c): c for c in cand}

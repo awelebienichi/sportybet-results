@@ -166,6 +166,11 @@ def check(g, leg, nba):
         import ncaa
         s2, b2 = ncaa.check(g, leg); sup += s2; bad += b2
     except Exception: pass
+    # 0a2) college total points against DraftKings' line (dktotals.py): below 0.92 of fair out, fair or better backed
+    try:
+        import dktotals
+        s2, b2 = dktotals.check(g, leg); sup += s2; bad += b2
+    except Exception: pass
     # 0b) head-to-head totals, every league (Sportradar meetings): how the two teams' past meetings went against this line
     if mid in ("225", "227", "228") and v is not None:
         try:
@@ -212,5 +217,5 @@ def warm():
         import covers
         import ncaa
         return dict(injured_teams=len(injuries() or {}), rated=len(ratings()), flashscore=len(fs_list()), oddsshark_games=covers.warm(),
-                    ncaa_rated=len(ncaa.ratings(fetch=True)))
+                    ncaa_rated=len(ncaa.ratings(fetch=True)), draftkings_totals=len(__import__("dktotals").lines(fetch=True)))
     except Exception as e: return str(e)
