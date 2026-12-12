@@ -2,6 +2,65 @@
 "from": 1794401861,
 "tickets": [
 {
+"code": "KM4G2F",
+"at": 1797051635,
+"when": "Sat 12 Dec 06:00",
+"kind": "daily rollover \u2013 day 1",
+"odds": 6.04,
+"status": "open",
+"legs": [
+{
+"t": "Sat 10:00",
+"game": "Yadanarbon vs Mahar Sagaing United FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1797066000.0
+},
+{
+"t": "Sat 12:30",
+"game": "Geylang International II vs Balestier Khalsa II",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1797075000.0
+},
+{
+"t": "Sat 13:00",
+"game": "Asa Aarhus vs HB KOEGE W",
+"pick": "Over 2.5",
+"odds": 1.3,
+"ts": 1797076800.0
+},
+{
+"t": "Sat 13:00",
+"game": "Broendby IF vs Koldingq",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1797076800.0
+},
+{
+"t": "Sat 15:00",
+"game": "SV Togb vs Dongen",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1797084000.0
+},
+{
+"t": "Sat 20:00",
+"game": "Academia del Balompie Boliviano vs CA Nacional Potosi",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1797102000.0
+},
+{
+"t": "Sat 22:30",
+"game": "Orense SC vs Manta FC",
+"pick": "Over 2.5",
+"odds": 1.29,
+"ts": 1797111000.0
+}
+]
+},
+{
 "code": "NL2XUM",
 "at": 1797001893,
 "when": "Fri 11 Dec 16:11",
