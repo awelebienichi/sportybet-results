@@ -2,6 +2,44 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "Q1NAHK",
+"at": 1797079275,
+"when": "Sat 12 Dec 13:41",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 8.39,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "FC St. Gallen 1879 vs FC Vaduz",
+"pick": "Over 3.5",
+"odds": 1.74,
+"ts": 1797094800.0
+},
+{
+"t": "Sat 18:30",
+"game": "Borussia M\u00b4gladbach vs Eintracht Frankfurt",
+"pick": "Over 3.5",
+"odds": 1.81,
+"ts": 1797096600.0
+},
+{
+"t": "Sat 19:00",
+"game": "RSC Anderlecht vs KAA Gent",
+"pick": "Over 3.5",
+"odds": 1.44,
+"ts": 1797098400.0
+},
+{
+"t": "Sat 20:00",
+"game": "Union Rochefortoise vs FC Flenu",
+"pick": "Over 3.5",
+"odds": 1.85,
+"ts": 1797102000.0
+}
+]
+},
+{
 "code": "NSU08Z",
 "at": 1797058574,
 "when": "Sat 12 Dec 07:56",
