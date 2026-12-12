@@ -1,5 +1,26 @@
 [
 {
+"when": "Sat 12 Dec 07:23",
+"at": 1797056607,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "goalfest",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxk0rg8jmmp3"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for goal-fest teams (season data) (Sat 12, 18:00\u201323:59) out of 95 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 12 Dec 07:11",
 "at": 1797055919,
 "req": {
