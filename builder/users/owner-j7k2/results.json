@@ -2,6 +2,51 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QQAF3L",
+"at": 1797099795,
+"when": "Sat 12 Dec 19:23",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 11.98,
+"status": "open",
+"legs": [
+{
+"t": "Sun 06:15",
+"game": "Lucky Mile vs Sham Shui Po SA",
+"pick": "Over 3.5",
+"odds": 1.75,
+"ts": 1797138900.0
+},
+{
+"t": "Sun 11:00",
+"game": "Adana 1954 FK vs Iskenderun FK",
+"pick": "Over 3.5",
+"odds": 1.74,
+"ts": 1797156000.0
+},
+{
+"t": "Sun 12:00",
+"game": "PKR Svay Rieng vs MOI Kompong Dewa FC",
+"pick": "Over 3.5",
+"odds": 1.75,
+"ts": 1797159600.0
+},
+{
+"t": "Sun 15:00",
+"game": "Wolverhampton Wanderers WFC vs Cambridge United Women",
+"pick": "Over 3.5",
+"odds": 1.3,
+"ts": 1797170400.0
+},
+{
+"t": "Sun 15:00",
+"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
+"pick": "Over 3.5",
+"odds": 1.73,
+"ts": 1797170400.0
+}
+]
+},
+{
 "code": "GUADPT",
 "at": 1797098592,
 "when": "Sat 12 Dec 19:03",
@@ -322,7 +367,10 @@
 "game": "KF Teuta vs FC Dinamo City",
 "pick": "Half-time draw",
 "odds": 2.05,
-"ts": 1797096600.0
+"ts": 1797096600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 18:45",
