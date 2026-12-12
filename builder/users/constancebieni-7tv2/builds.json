@@ -1,6 +1,26 @@
 [
 {
 "when": "Sat 12 Dec 07:08",
+"at": 1797055689,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o35all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk0j58akjk0"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 3.5 \u2013 all together (lowest prices + goal-fest) (Sat 12, 18:00\u201323:59) out of 94 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Sat 12 Dec 07:08",
 "at": 1797055681,
 "req": {
 "u": "constancebieni-7tv2",
@@ -3091,25 +3111,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for full-time 0-0 (most likely, near-fair price \u2013 singles or doubles) (Mon 07) out of 1 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 20:46",
-"at": 1796672793,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "drawweak",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdjinsa25tb"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 two weak teams (Mon 07) out of 1 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
