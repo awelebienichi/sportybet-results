@@ -2,6 +2,30 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "H2V9LK",
+"at": 1797057874,
+"when": "Sat 12 Dec 07:44",
+"kind": "your tracker's best markets",
+"odds": 1.21,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Malaga CF vs Barcelona",
+"pick": "Barcelona to win (1UP)",
+"odds": 1.09,
+"ts": 1797096600.0
+},
+{
+"t": "Sat 20:30",
+"game": "Young Boys Bern vs Lausanne-Sport",
+"pick": "Goal bounds 2-5+",
+"odds": 1.11,
+"ts": 1797103800.0
+}
+]
+},
+{
 "code": "GWR8TX",
 "at": 1797057690,
 "when": "Sat 12 Dec 07:41",
