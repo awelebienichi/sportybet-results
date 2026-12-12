@@ -1,5 +1,209 @@
 [
 {
+"when": "Sat 12 Dec 14:07",
+"at": 1797080878,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxkfjfrmhjmt"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"11 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 12 games passed the checks (Sat 12, 446 games on SportyBet), so this ticket has 12 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 12 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "W3VPSP",
+"odds": 67.14,
+"legs": [
+{
+"t": "Sat 14:30",
+"game": "Pescara Calcio vs Latina Calcio",
+"lg": "Italy - Primavera 2",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 at 1.41; teams' last 10 Over 2.5: 80% / 60%; chances worth 3.2 goals a game (shots on target); Flashscore home/away form 80%, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797082200.0,
+"eid": "sr:match:73712088",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73712088|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "SV Togb vs Dongen",
+"lg": "Netherlands - Derde Divisie",
+"pick": "Over 2.5",
+"odds": 1.39,
+"why": "Over 2.5 at 1.39; teams' last 10 Over 2.5: 70% / 70%; Flashscore home/away form 85%, season: 3.8 goals a game",
+"ts": 1797084000.0,
+"eid": "sr:match:72596300",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72596300|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "VV Kloetinge vs De Treffers Groesbeek",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 at 1.40; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 75%, FotMob: 4.0 goals a game, season: 4.0 goals a game",
+"ts": 1797084000.0,
+"eid": "sr:match:72594738",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594738|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Rohda Raalte vs Jong Almere City FC",
+"lg": "Netherlands - Tweede Divisie",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 70% / 90%; Flashscore home/away form 70%, FotMob: 4.0 goals a game, season: 4.0 goals a game",
+"ts": 1797084000.0,
+"eid": "sr:match:72594742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72594742|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "CD Leganes vs Merida",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 40% / 60%; chances worth 3.0 goals a game (shots on target); shots back it (chances worth 3.0 goals a game)",
+"ts": 1797085800.0,
+"eid": "sr:match:72884926",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72884926|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Cardiff City vs Southampton",
+"lg": "England - Championship",
+"pick": "Over 2.5",
+"odds": 1.39,
+"why": "Over 2.5 at 1.39; teams' last 10 Over 2.5: 80% / 30%; chances worth 3.2 goals a game (shots on target); Flashscore home/away form 60%, FotMob xG 3.4 a game, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797087600.0,
+"eid": "sr:match:72340156",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72340156|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Southend United vs Dartford FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.41,
+"why": "Over 2.5 at 1.41; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 85%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889154",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889154|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Chichester City FC vs Taunton Town",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 90%, season: 3.9 goals a game",
+"ts": 1797087600.0,
+"eid": "sr:match:73025252",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73025252|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Hartlepool United vs Ashton United FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 70% / 70%; Flashscore home/away form 60%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889108",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76889108|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "FC Cartagena vs CD Castellon SAD",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 at 1.45; teams' last 10 Over 2.5: 60% / 70%; chances worth 3.2 goals a game (shots on target); shots back it (chances worth 3.2 goals a game)",
+"ts": 1797087600.0,
+"eid": "sr:match:72885940",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72885940|18|total=2.5|12"
+},
+{
+"t": "Sat 17:15",
+"game": "PSG vs Paris FC",
+"lg": "France - Ligue 1",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 at 1.42; teams' last 10 Over 2.5: 50% / 50%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 55%, FotMob xG 3.2 a game, shots back it (chances worth 3.3 goals a game)",
+"ts": 1797092100.0,
+"eid": "sr:match:72036360",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72036360|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "FK Zeleziarne Podbrezova vs MSK Zilina",
+"lg": "Slovakia - Superliga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 60% / 70%; chances worth 3.4 goals a game (shots on target); Flashscore home/away form 80%, FotMob: 3.8 goals a game, season: 3.8 goals a game, CompactStats 68% (bookmaker 66%), shots back it (chances worth 3.4 goals a game)",
+"ts": 1797094800.0,
+"eid": "sr:match:72042374",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72042374|18|total=2.5|12"
+}
+],
+"chance": 0.0083
+}
+]
+},
+{
 "when": "Sat 12 Dec 14:05",
 "at": 1797080718,
 "req": {
@@ -13198,244 +13402,6 @@
 }
 ],
 "chance": 0.0005
-}
-]
-},
-{
-"when": "Fri 11 Dec 11:06",
-"at": 1796983567,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"K1JG5B",
-"HY7GM3"
-],
-"rid": "mxitm03n39bi"
-},
-"ok": true,
-"kind": "combined K1JG5B + HY7GM3",
-"note": [
-"Chance all 15 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "RX9PRG",
-"odds": 195.64,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "CS Drobeta Turnu Severin vs ACS Oltul Curtisoara",
-"lg": "Romania - Liga 3",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.65,
-"why": "from HY7GM3",
-"ts": 1796990400.0,
-"eid": "sr:match:74088460",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "74088460|18|total=3.5|12"
-},
-{
-"t": "Fri 14:00",
-"game": "MS Football Hapoel Kiryat Yam vs Maccabi Kabilio Jaffa",
-"lg": "Israel - National League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"why": "from K1JG5B",
-"ts": 1796994000.0,
-"eid": "sr:match:72284232",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72284232|18|total=2.5|12"
-},
-{
-"t": "Fri 15:00",
-"game": "ES Mostaganem vs Jrb Taghit",
-"lg": "Algeria - Ligue 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"why": "from K1JG5B",
-"ts": 1796997600.0,
-"eid": "sr:match:77474968",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77474968|18|total=2.5|12"
-},
-{
-"t": "Fri 18:30",
-"game": "SKU Amstetten vs Kapfenberger SV",
-"lg": "Austria - 2. Liga",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.44,
-"why": "from K1JG5B",
-"ts": 1797010200.0,
-"eid": "sr:match:72440816",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72440816|18|total=2.5|12"
-},
-{
-"t": "Fri 18:30",
-"game": "Bayern Munich W vs 1. FC Nuremberg",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.37,
-"why": "from HY7GM3",
-"ts": 1797010200.0,
-"eid": "sr:match:72961118",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72961118|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "FC Emmen vs Jong PSV Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.34,
-"why": "from K1JG5B",
-"ts": 1797015600.0,
-"eid": "sr:match:72044892",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044892|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Jong Ajax Amsterdam vs MVV Maastricht",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.44,
-"why": "from K1JG5B",
-"ts": 1797015600.0,
-"eid": "sr:match:72044898",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044898|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "KAS Eupen vs Jeugd KAA Gent B",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.45,
-"why": "from K1JG5B",
-"ts": 1797015600.0,
-"eid": "sr:match:72302266",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302266|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Middlesbrough U21 vs Leicester City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.61,
-"why": "from HY7GM3",
-"ts": 1797015600.0,
-"eid": "sr:match:73603238",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73603238|18|total=3.5|12"
-},
-{
-"t": "Fri 20:15",
-"game": "Etoile Carouge FC vs FC Stade Nyonnais",
-"lg": "Switzerland - Challenge League",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.55,
-"why": "from K1JG5B",
-"ts": 1797016500.0,
-"eid": "sr:match:72176678",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72176678|18|total=2.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Motherwell LFC vs Glasgow City LFC",
-"lg": "Scotland - Premier League, Women",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.24,
-"why": "from K1JG5B",
-"ts": 1797018300.0,
-"eid": "sr:match:72406806",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72406806|18|total=2.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Montrose FC vs Hibernian LFC",
-"lg": "Scotland - Premier League, Women",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.55,
-"why": "from HY7GM3",
-"ts": 1797018300.0,
-"eid": "sr:match:72406804",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72406804|18|total=3.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Cef Puertos de Las Palmas vs UD Las Palmas",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.35,
-"why": "from HY7GM3",
-"ts": 1797019200.0,
-"eid": "sr:match:72885420",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885420|18|total=3.5|12"
-},
-{
-"t": "Fri 23:30",
-"game": "The Strongest vs Guabira Montero",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.21,
-"why": "from K1JG5B",
-"ts": 1797028200.0,
-"eid": "sr:match:77468472",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468472|18|total=2.5|12"
-},
-{
-"t": "Fri 23:30",
-"game": "Club Aurora vs Blooming Santa Cruz",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.33,
-"why": "from K1JG5B",
-"ts": 1797028200.0,
-"eid": "sr:match:77468474",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468474|18|total=2.5|12"
-}
-],
-"chance": 0.0025
 }
 ]
 }
