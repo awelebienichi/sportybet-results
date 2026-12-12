@@ -1335,14 +1335,17 @@
 "when": "Fri 11 Dec 23:36",
 "kind": "combined KFM6K8 + X90ZFV + XV7JGB + GU9YZ2 + GK3YBY + TFAB3V + KDSRUQ + MDPZ6V + V1RYBN",
 "odds": 239.92,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 11:00",
 "game": "CE Casa de Portugal vs FC Santa Coloma",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.26,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 12:30",
@@ -3100,7 +3103,10 @@
 "game": "CE Casa de Portugal vs FC Santa Coloma",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.26,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 11:00",
@@ -3835,7 +3841,7 @@
 "when": "Fri 11 Dec 23:14",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 5271.12,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 07:00",
@@ -3862,7 +3868,10 @@
 "game": "CE Casa de Portugal vs FC Santa Coloma",
 "pick": "Over 2.5",
 "odds": 1.25,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 11:00",
