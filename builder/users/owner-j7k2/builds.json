@@ -1,5 +1,80 @@
 [
 {
+"when": "Sat 12 Dec 18:58",
+"at": 1797098339,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxkpqojxrfy7"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 3 games passed the checks (Sat 12, 48 games on SportyBet), so this ticket has 3 legs instead of 5. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 3%."
+],
+"tickets": [
+{
+"code": "VT20GE",
+"odds": 25.17,
+"legs": [
+{
+"t": "Sat 19:30",
+"game": "Derby Academie vs AS Real Bamako",
+"lg": "Mali - Ligue 1",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 35%), draw price 2.8; Flashscore home/away form 35%",
+"ts": 1797100200.0,
+"eid": "sr:match:77648318",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77648318|1||2"
+},
+{
+"t": "Sat 21:00",
+"game": "CODM Meknes vs Raja Casablanca Athletic",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 36%), draw price 2.9; Flashscore home/away form 35%",
+"ts": 1797105600.0,
+"eid": "sr:match:77114618",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77114618|1||2"
+},
+{
+"t": "Sat 22:30",
+"game": "Carabobo FC vs Deportivo Tachira",
+"lg": "Venezuela - Primera Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1797111000.0,
+"eid": "sr:match:77429790",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77429790|1||2"
+}
+],
+"chance": 0.0343
+}
+]
+},
+{
 "when": "Sat 12 Dec 18:51",
 "at": 1797097888,
 "req": {
@@ -12998,229 +13073,6 @@
 "spec": "",
 "oid": "2",
 "k": "72523598|1||2"
-}
-],
-"chance": 0.0
-}
-]
-},
-{
-"when": "Fri 11 Dec 12:21",
-"at": 1796988110,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"target": 1000000,
-"stake": 100,
-"win": 100000000,
-"rid": "mxiwbbtfpgug"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"27 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Stake \u20a6100 to win \u20a6100,000,000: ZWZ41X pays \u20a6244,175,463 (2,441,754.63 odds). SportyBet's prices can move a little before you place it.",
-"Chance all 13 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "ZWZ41X",
-"odds": 2441754.63,
-"legs": [
-{
-"t": "Sat 13:30",
-"game": "KF Laci vs KF Tirana",
-"lg": "Albania - Kategoria Superiore",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 39%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1797078600.0,
-"eid": "sr:match:72814344",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72814344|1||2"
-},
-{
-"t": "Sat 14:00",
-"game": "Fajr Sepasi FC vs Tractor Tabriz",
-"lg": "Iran - Pro League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 37%), draw price 3.1; Flashscore home/away form 40%",
-"ts": 1797080400.0,
-"eid": "sr:match:76570186",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76570186|1||2"
-},
-{
-"t": "Sat 17:00",
-"game": "Shabab AL Ordun vs AL Jazeera Club Amman",
-"lg": "Jordan - Jordan League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 35%",
-"ts": 1797091200.0,
-"eid": "sr:match:76638426",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76638426|1||2"
-},
-{
-"t": "Sat 17:30",
-"game": "US Albinoleffe vs Calcio Lecco 1912",
-"lg": "Italy - Serie C, Group A",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.1; Flashscore home/away form 40%",
-"ts": 1797093000.0,
-"eid": "sr:match:73293414",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73293414|1||2"
-},
-{
-"t": "Sat 19:00",
-"game": "Difaa Hassani d'el-Jadida vs Hassania Union Sport Agadir",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 42%), draw price 3.1",
-"ts": 1797098400.0,
-"eid": "sr:match:77114616",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77114616|1||2"
-},
-{
-"t": "Sat 22:30",
-"game": "Carabobo FC vs Deportivo Tachira",
-"lg": "Venezuela - Primera Division",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1797111000.0,
-"eid": "sr:match:77429790",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77429790|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Brian Lignano Calcio vs Calcio Schio",
-"lg": "Italy - Serie D, Group C",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73628178",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73628178|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Angelana 1930 vs Forsempronese 1949 SD ARL",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73630760",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630760|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Ragusa Calcio vs Gela",
-"lg": "Italy - Serie D, Group I",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 46%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73632308",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73632308|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Unione La Rocca Altavilla vs Fcd Conegliano 1907",
-"lg": "Italy - Serie D, Group C",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73628190",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73628190|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Club Milano SSD vs Rovato Vertovese",
-"lg": "Italy - Serie D, Group B",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73628840",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73628840|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Polisportiva Pietralunghese vs Lanciano FC",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73630774",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630774|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "ASD Castrumfavara vs Asd Digiesse Praiatortora",
-"lg": "Italy - Serie D, Group I",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73632300",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73632300|1||2"
 }
 ],
 "chance": 0.0
