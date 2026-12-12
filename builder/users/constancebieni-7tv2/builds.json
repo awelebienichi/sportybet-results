@@ -1,5 +1,69 @@
 [
 {
+"when": "Sat 12 Dec 07:41",
+"at": 1797057690,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 50,
+"tickets": 1,
+"days": [
+"2026-12-12",
+"2026-12-13"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxk1c9zy8ez8"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"10 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 2 games passed the checks (Sat 12, Sun 13, 18:00\u201323:59, 150 games on SportyBet), so this ticket has 2 legs instead of 50. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 72%."
+],
+"tickets": [
+{
+"code": "GWR8TX",
+"odds": 1.25,
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "FC St. Gallen 1879 vs FC Vaduz",
+"lg": "Switzerland - Super League",
+"pick": "Over 1.5",
+"odds": 1.09,
+"why": "TOP TIER: Over 1.5 in 90% / 90% of the teams' last 10, 50% of 8 meetings, league avg 3.9 goals; Flashscore home/away form 95%, FotMob: 3.7 goals a game, FotMob xG 3.6 a game, Vitibet tip 2-1, season: 3.7 goals a game, shots back it (chances worth 3.0 goals a game)",
+"ts": 1797094800.0,
+"eid": "sr:match:74379876",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "74379876|18|total=1.5|12"
+},
+{
+"t": "Sun 18:30",
+"game": "Cordoba CF vs CD Castellon",
+"lg": "Spain - LaLiga 2",
+"pick": "Over 1.5",
+"odds": 1.15,
+"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 75% of 8 meetings, league avg 3.2 goals; Flashscore home/away form 85%, FotMob: 2.9 goals a game, FotMob xG 3.1 a game, season: 2.9 goals a game",
+"ts": 1797183000.0,
+"eid": "sr:match:72477674",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "72477674|18|total=1.5|12"
+}
+],
+"chance": 0.7236
+}
+]
+},
+{
 "when": "Sat 12 Dec 07:28",
 "at": 1797056937,
 "req": {
