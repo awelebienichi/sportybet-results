@@ -2,6 +2,30 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "MB9776",
+"at": 1797099872,
+"when": "Sat 12 Dec 19:24",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 3.15,
+"status": "open",
+"legs": [
+{
+"t": "Sun 13:00",
+"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Sebat Genclik Spor",
+"pick": "Over 3.5",
+"odds": 1.79,
+"ts": 1797163200.0
+},
+{
+"t": "Sun 15:00",
+"game": "Oud-Heverlee Leuven vs KFC Dessel Sport",
+"pick": "Over 3.5",
+"odds": 1.76,
+"ts": 1797170400.0
+}
+]
+},
+{
 "code": "QQAF3L",
 "at": 1797099795,
 "when": "Sat 12 Dec 19:23",
@@ -876,7 +900,10 @@
 "game": "FK Zeleziarne Podbrezova vs MSK Zilina",
 "pick": "Over 2.5",
 "odds": 1.44,
-"ts": 1797094800.0
+"ts": 1797094800.0,
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 }
 ]
 },
