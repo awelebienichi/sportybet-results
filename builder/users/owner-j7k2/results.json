@@ -7,14 +7,17 @@
 "when": "Sat 12 Dec 15:55",
 "kind": "half-time draw \u2013 all together (quiet 1st halves, few goals expected, 2.50 or less)",
 "odds": 33.25,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 16:30",
 "game": "CF Algeciras vs CD Teruel",
 "pick": "Half-time draw",
 "odds": 1.99,
-"ts": 1797089400.0
+"ts": 1797089400.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 17:00",
@@ -2955,8 +2958,8 @@
 "odds": 1.5,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "4-1",
-"ht": ""
+"sc": "5-1",
+"ht": "4-1"
 },
 {
 "t": "Sat 16:00",
@@ -3364,8 +3367,8 @@
 "odds": 1.59,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "3-2",
+"ht": "3-1"
 },
 {
 "t": "Sat 16:00",
@@ -3497,7 +3500,10 @@
 "game": "SK Sturm Graz II vs Austria Salzburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797085800.0
+"ts": 1797085800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:00",
@@ -3599,8 +3605,8 @@
 "odds": 1.5,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "4-1",
-"ht": ""
+"sc": "5-1",
+"ht": "4-1"
 },
 {
 "t": "Sat 16:00",
@@ -4757,7 +4763,10 @@
 "game": "SK Sturm Graz II vs Austria Salzburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797085800.0
+"ts": 1797085800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:30",
@@ -4861,8 +4870,8 @@
 "odds": 1.59,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "3-2",
+"ht": "3-1"
 },
 {
 "t": "Sat 16:00",
@@ -5075,7 +5084,10 @@
 "game": "SK Sturm Graz II vs Austria Salzburg",
 "pick": "Over 2.5",
 "odds": 1.58,
-"ts": 1797085800.0
+"ts": 1797085800.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:00",
@@ -5213,8 +5225,8 @@
 "odds": 1.59,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "3-1",
-"ht": ""
+"sc": "3-2",
+"ht": "3-1"
 },
 {
 "t": "Sat 16:00",
@@ -5768,8 +5780,8 @@
 "odds": 1.5,
 "ts": 1797087600.0,
 "r": "W",
-"sc": "4-1",
-"ht": ""
+"sc": "5-1",
+"ht": "4-1"
 },
 {
 "t": "Sat 16:00",
