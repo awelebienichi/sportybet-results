@@ -1,5 +1,66 @@
 [
 {
+"when": "Sat 12 Dec 07:44",
+"at": 1797057874,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "best",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk1unjmep65"
+},
+"ok": true,
+"kind": "your tracker's best markets",
+"note": [
+"Only 2 games passed the checks (Sat 12, 18:00\u201323:59, 100 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 75%."
+],
+"tickets": [
+{
+"code": "H2V9LK",
+"odds": 1.21,
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Malaga CF vs Barcelona",
+"lg": "Spain - LaLiga",
+"pick": "Barcelona to win (1UP)",
+"odds": 1.09,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 65%, FotMob: 1st vs 20th of 20, Vitibet 88%, Zulubet 90%, season: won 94%, rival lost 67%",
+"ts": 1797096600.0,
+"eid": "sr:match:72478778",
+"mid": "60200",
+"spec": "",
+"oid": "3",
+"k": "72478778|60200||3"
+},
+{
+"t": "Sat 20:30",
+"game": "Young Boys Bern vs Lausanne-Sport",
+"lg": "Switzerland - Super League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.11,
+"why": "stats rate 82% from both teams' last 10 and 8 meetings; Flashscore home/away form 70%, FotMob: 3.6 goals a game, FotMob xG 3.3 a game, Vitibet tip 2-1",
+"ts": 1797103800.0,
+"eid": "sr:match:74379878",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74379878|450001||25"
+}
+],
+"chance": 0.7497
+}
+]
+},
+{
 "when": "Sat 12 Dec 07:42",
 "at": 1797057771,
 "req": {
