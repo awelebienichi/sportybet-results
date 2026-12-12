@@ -1,5 +1,67 @@
 [
 {
+"when": "Sat 12 Dec 07:08",
+"at": 1797055681,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "goalfest",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk07mset66c"
+},
+"ok": true,
+"kind": "goal-fest teams (season data)",
+"note": [
+"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 2 games passed the checks (Sat 12, 18:00\u201323:59, 94 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 46%."
+],
+"tickets": [
+{
+"code": "HKCXN6",
+"odds": 1.97,
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "FC St. Gallen 1879 vs FC Vaduz",
+"lg": "Switzerland - Super League",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "season: 3.5 and 3.9 goals a game (16/16 games); last 10 rate 75%; Flashscore home/away form 90%, FotMob: 3.7 goals a game, FotMob xG 3.6 a game, shots back it (chances worth 3.0 goals a game)",
+"ts": 1797094800.0,
+"eid": "sr:match:74379876",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74379876|18|total=2.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "Calavera CF vs CD Mosquito",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.49,
+"why": "season: 3.6 and 3.8 goals a game (14/14 games); last 10 rate 75%; season: 3.7 goals a game, shots back it (chances worth 3.6 goals a game)",
+"ts": 1797102000.0,
+"eid": "sr:match:72884374",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72884374|18|total=2.5|12"
+}
+],
+"chance": 0.4612
+}
+]
+},
+{
 "when": "Sat 12 Dec 06:00",
 "at": 1797051635,
 "req": {
@@ -3049,25 +3111,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for full-time draw \u2013 two weak teams (Mon 07) out of 1 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 07 Dec 20:46",
-"at": 1796672793,
-"req": {
-"u": "constancebieni-7tv2",
-"name": "Constance Bienichi",
-"type": "htdrawweak",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-07"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxdjgwtkajzc"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for half-time draw \u2013 weak teams (Mon 07) out of 1 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
