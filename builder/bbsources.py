@@ -160,6 +160,12 @@ def check(g, leg, nba):
         import covers
         s2, b2 = covers.check(g, leg); sup += s2; bad += b2
     except Exception: pass
+    # 0a) college winners: TeamRankings' predictive rating must make our side a 10+ point favourite (ncaa.py: under 10 won 73-74%
+    #     vs 77-78% implied this season; 15+ won 96-100%)
+    try:
+        import ncaa
+        s2, b2 = ncaa.check(g, leg); sup += s2; bad += b2
+    except Exception: pass
     # 0b) head-to-head totals, every league (Sportradar meetings): how the two teams' past meetings went against this line
     if mid in ("225", "227", "228") and v is not None:
         try:
@@ -204,5 +210,7 @@ def warm():
     """listener warm-up (runs in the background): injuries, ratings, Flashscore basketball list"""
     try:
         import covers
-        return dict(injured_teams=len(injuries() or {}), rated=len(ratings()), flashscore=len(fs_list()), oddsshark_games=covers.warm())
+        import ncaa
+        return dict(injured_teams=len(injuries() or {}), rated=len(ratings()), flashscore=len(fs_list()), oddsshark_games=covers.warm(),
+                    ncaa_rated=len(ncaa.ratings(fetch=True)))
     except Exception as e: return str(e)
