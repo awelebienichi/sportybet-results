@@ -1,5 +1,136 @@
 [
 {
+"when": "Sat 12 Dec 05:54",
+"at": 1797051277,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxjxx4dm21gn"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"9 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "WVKAY4",
+"odds": 1666.02,
+"legs": [
+{
+"t": "Sat 14:00",
+"game": "Sunrise FC vs Bugesera FC",
+"lg": "Rwanda - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 25%",
+"ts": 1797080400.0,
+"eid": "sr:match:73806192",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73806192|1||2"
+},
+{
+"t": "Sat 14:45",
+"game": "Le Puy-En Velay FC vs FC Rouen",
+"lg": "France - Ligue 3",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 45%), draw price 2.9; Flashscore home/away form 20%",
+"ts": 1797083100.0,
+"eid": "sr:match:72524062",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72524062|1||2"
+},
+{
+"t": "Sat 15:00",
+"game": "Hamrun Spartans FC vs Valletta FC",
+"lg": "Malta - Premier League",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 43%), draw price 2.9; Flashscore home/away form 20%",
+"ts": 1797084000.0,
+"eid": "sr:match:77510556",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77510556|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "NK Siroki Brijeg vs FK Velez Mostar",
+"lg": "Bosnia and Herzegovina - Premijer Liga",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 37%), draw price 2.9; Flashscore home/away form 20%",
+"ts": 1797087600.0,
+"eid": "sr:match:76161600",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76161600|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "CD Binissalem vs CD Llosetense",
+"lg": "Spain Amateur - Tercera Federacion, Group 11",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 39%), draw price 2.9; Flashscore home/away form 20%",
+"ts": 1797089400.0,
+"eid": "sr:match:73584788",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73584788|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "Union Sportive Bougouba vs FC Diarra",
+"lg": "Mali - Ligue 1",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 35%), draw price 2.85; Flashscore home/away form 25%",
+"ts": 1797091200.0,
+"eid": "sr:match:77648320",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77648320|1||2"
+},
+{
+"t": "Sat 21:00",
+"game": "CODM Meknes vs Raja Casablanca Athletic",
+"lg": "Morocco - Botola Pro D1",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 36%), draw price 2.9; Flashscore home/away form 35%",
+"ts": 1797105600.0,
+"eid": "sr:match:77114618",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77114618|1||2"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Sat 12 Dec 05:38",
 "at": 1797050338,
 "req": {
@@ -12103,139 +12234,6 @@
 }
 ],
 "chance": 0.0005
-}
-]
-},
-{
-"when": "Fri 11 Dec 09:13",
-"at": 1796976791,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "u25",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxipkqe3hmg2"
-},
-"ok": true,
-"kind": "Under 2.5 (low-scoring leagues)",
-"note": [
-"2 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 7 games passed the checks (Fri 11, 182 games on SportyBet), so this ticket has 7 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Under 2.5 has been the weakest market in your tracker.",
-"Chance all 7 legs win: about 5%."
-],
-"tickets": [
-{
-"code": "SPL9MQ",
-"odds": 13.54,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "Mombasa United FC vs 3K FC",
-"lg": "Kenya - Premier League",
-"pick": "Under 2.5",
-"odds": 1.52,
-"why": "Under 2.5 in 60% / 60% of the teams' last 10, league avg 2.1 goals; Flashscore home/away form 55%, Vitibet tip 0-0, shots back it (chances worth 1.9 goals a game)",
-"ts": 1796990400.0,
-"eid": "sr:match:74057014",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74057014|18|total=2.5|13"
-},
-{
-"t": "Fri 13:30",
-"game": "Ethiopia Nigd Bank vs Halaba Ketema",
-"lg": "Ethiopia - Premier League",
-"pick": "Under 2.5",
-"odds": 1.35,
-"why": "Under 2.5 in 80% / 75% of the teams' last 10, league avg 1.9 goals; Flashscore home/away form 57%, shots back it (chances worth 1.9 goals a game)",
-"ts": 1796992200.0,
-"eid": "sr:match:77630974",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "77630974|18|total=2.5|13"
-},
-{
-"t": "Fri 14:00",
-"game": "Hawassa Kenema SC vs Ethio Electric",
-"lg": "Ethiopia - Premier League",
-"pick": "Under 2.5",
-"odds": 1.31,
-"why": "Under 2.5 in 70% / 100% of the teams' last 10, 67% of 6 meetings, league avg 1.9 goals; Flashscore home/away form 65%, season: 1.6 goals a game",
-"ts": 1796994000.0,
-"eid": "sr:match:77630976",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "77630976|18|total=2.5|13"
-},
-{
-"t": "Fri 14:30",
-"game": "Orbit College FC vs Midlands Wanderers FC",
-"lg": "South Africa - Championship",
-"pick": "Under 2.5",
-"odds": 1.46,
-"why": "Under 2.5 in 70% / 90% of the teams' last 10, league avg 2.1 goals; Flashscore home/away form 65%, season: 1.7 goals a game",
-"ts": 1796995800.0,
-"eid": "sr:match:74058188",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74058188|18|total=2.5|13"
-},
-{
-"t": "Fri 14:55",
-"game": "Oman Club vs Sohar",
-"lg": "Oman - Omani League",
-"pick": "Under 2.5",
-"odds": 1.63,
-"why": "Under 2.5 in 60% / 70% of the teams' last 10, 50% of 8 meetings, league avg 2.3 goals; Flashscore home/away form 55%",
-"ts": 1796997300.0,
-"eid": "sr:match:77611310",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "77611310|18|total=2.5|13"
-},
-{
-"t": "Fri 16:00",
-"game": "GD Interclube vs FC Cabinda",
-"lg": "Angola - Girabola",
-"pick": "Under 2.5",
-"odds": 1.48,
-"why": "Under 2.5 in 90% / 60% of the teams' last 10, league avg 1.8 goals; Flashscore home/away form 65%",
-"ts": 1797001200.0,
-"eid": "sr:match:74436862",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74436862|18|total=2.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "Binga FC vs AS Bakaridjan",
-"lg": "Mali - Ligue 1",
-"pick": "Under 2.5",
-"odds": 1.43,
-"why": "Under 2.5 in 70% / 60% of the teams' last 10, 83% of 6 meetings, league avg 2.0 goals; Flashscore home/away form 75%, Vitibet tip 1-0",
-"ts": 1797004800.0,
-"eid": "sr:match:77648312",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "13",
-"k": "77648312|18|total=2.5|13"
-}
-],
-"chance": 0.0525
 }
 ]
 }
