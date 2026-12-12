@@ -1,5 +1,319 @@
 [
 {
+"when": "Sat 12 Dec 12:28",
+"at": 1797074893,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "u25",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxkbo4m7s0dw"
+},
+"ok": true,
+"kind": "Under 2.5 (low-scoring leagues)",
+"note": [
+"7 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Under 2.5 has been the weakest market in your tracker.",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "RKNTWB",
+"odds": 1108.76,
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Adama City FC vs Welwalo Adigrat",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.32,
+"why": "Under 2.5 in 80% / 60% of the teams' last 10, 75% of 4 meetings, league avg 2.0 goals; Flashscore home/away form 75%, season: 1.4 goals a game",
+"ts": 1797076800.0,
+"eid": "sr:match:77630980",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630980|18|total=2.5|13"
+},
+{
+"t": "Sat 13:00",
+"game": "Negelle Arsi vs Bahir Dar Kenema FC",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.26,
+"why": "Under 2.5 in 70% / 60% of the teams' last 10, league avg 2.0 goals; Flashscore home/away form 70%",
+"ts": 1797076800.0,
+"eid": "sr:match:77630978",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630978|18|total=2.5|13"
+},
+{
+"t": "Sat 13:30",
+"game": "KS Burreli vs KF Oriku",
+"lg": "Albania - Kategoria e Pare",
+"pick": "Under 2.5",
+"odds": 1.42,
+"why": "Under 2.5 in 80% / 90% of the teams' last 10, 80% of 5 meetings, league avg 2.1 goals; Flashscore home/away form 65%, shots back it (chances worth 1.3 goals a game)",
+"ts": 1797078600.0,
+"eid": "sr:match:73753234",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73753234|18|total=2.5|13"
+},
+{
+"t": "Sat 13:30",
+"game": "Defense Force SC vs Wolaita Dicha SC",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.26,
+"why": "Under 2.5 in 80% / 70% of the teams' last 10, 75% of 8 meetings, league avg 2.0 goals; money coming in: Under 1.43 \u2192 1.26 in 30h",
+"ts": 1797078600.0,
+"eid": "sr:match:77630982",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630982|18|total=2.5|13"
+},
+{
+"t": "Sat 13:30",
+"game": "Mighty Wanderers FC vs Mitundu Baptist",
+"lg": "Malawi - Super League",
+"pick": "Under 2.5",
+"odds": 1.57,
+"why": "Under 2.5 in 60% / 90% of the teams' last 10, league avg 2.0 goals; Flashscore home/away form 85%, shots back it (chances worth 1.8 goals a game)",
+"ts": 1797078600.0,
+"eid": "sr:match:70381790",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "70381790|18|total=2.5|13"
+},
+{
+"t": "Sat 14:00",
+"game": "Nkana FC vs Napsa Stars",
+"lg": "Zambia - Super League",
+"pick": "Under 2.5",
+"odds": 1.36,
+"why": "Under 2.5 in 80% / 80% of the teams' last 10, 100% of 8 meetings, league avg 1.9 goals; Flashscore home/away form 60%",
+"ts": 1797080400.0,
+"eid": "sr:match:77638384",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77638384|18|total=2.5|13"
+},
+{
+"t": "Sat 14:00",
+"game": "CA Batna vs MO Bejaia",
+"lg": "Algeria - Ligue 2",
+"pick": "Under 2.5",
+"odds": 1.39,
+"why": "Under 2.5 in 100% / 50% of the teams' last 10, 62% of 8 meetings, league avg 2.0 goals; Flashscore home/away form 60%, season: 1.6 goals a game",
+"ts": 1797080400.0,
+"eid": "sr:match:77474948",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77474948|18|total=2.5|13"
+},
+{
+"t": "Sat 14:00",
+"game": "Sunrise FC vs Bugesera FC",
+"lg": "Rwanda - Premier League",
+"pick": "Under 2.5",
+"odds": 1.48,
+"why": "Under 2.5 in 70% / 70% of the teams' last 10, 88% of 8 meetings, league avg 1.9 goals; Flashscore home/away form 70%, shots back it (chances worth 1.7 goals a game)",
+"ts": 1797080400.0,
+"eid": "sr:match:73806192",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73806192|18|total=2.5|13"
+},
+{
+"t": "Sat 14:00",
+"game": "Etoile de Lest vs SC Kiyovu ",
+"lg": "Rwanda - Premier League",
+"pick": "Under 2.5",
+"odds": 1.55,
+"why": "Under 2.5 in 60% / 70% of the teams' last 10, 75% of 4 meetings, league avg 1.9 goals; Flashscore home/away form 80%, shots back it (chances worth 1.3 goals a game)",
+"ts": 1797080400.0,
+"eid": "sr:match:73806190",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73806190|18|total=2.5|13"
+},
+{
+"t": "Sat 15:15",
+"game": "Al-Gharraf SC vs Zakho FC",
+"lg": "Iraq - Stars League",
+"pick": "Under 2.5",
+"odds": 1.44,
+"why": "Under 2.5 in 60% / 60% of the teams' last 10, league avg 2.1 goals; shots back it (chances worth 2.1 goals a game)",
+"ts": 1797084900.0,
+"eid": "sr:match:77531736",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77531736|18|total=2.5|13"
+},
+{
+"t": "Sat 15:30",
+"game": "Petroleos Do Lobito vs CD Lunda Sul",
+"lg": "Angola - Girabola",
+"pick": "Under 2.5",
+"odds": 1.4,
+"why": "Under 2.5 in 70% / 70% of the teams' last 10, 62% of 8 meetings, league avg 2.0 goals; Flashscore home/away form 90%, season: 1.7 goals a game",
+"ts": 1797085800.0,
+"eid": "sr:match:74436868",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "74436868|18|total=2.5|13"
+},
+{
+"t": "Sat 16:00",
+"game": "Sheger Ketema vs Fasil Kenema SC",
+"lg": "Ethiopia - Premier League",
+"pick": "Under 2.5",
+"odds": 1.3,
+"why": "Under 2.5 in 70% / 80% of the teams' last 10, league avg 2.0 goals; Flashscore home/away form 80%",
+"ts": 1797087600.0,
+"eid": "sr:match:77630986",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77630986|18|total=2.5|13"
+},
+{
+"t": "Sat 16:00",
+"game": "Hearts of Oak vs Swedru All Blacks",
+"lg": "Ghana - Premier League",
+"pick": "Under 2.5",
+"odds": 1.55,
+"why": "Under 2.5 in 80% / 70% of the teams' last 10, league avg 1.6 goals; Flashscore home/away form 60%, FotMob: 1.5 goals a game, Vitibet tip 1-0, season: 1.5 goals a game, shots back it (chances worth 1.4 goals a game)",
+"ts": 1797087600.0,
+"eid": "sr:match:77361418",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77361418|18|total=2.5|13"
+},
+{
+"t": "Sat 16:00",
+"game": "Vision FC (GHA) vs FC Samartex",
+"lg": "Ghana - Premier League",
+"pick": "Under 2.5",
+"odds": 1.53,
+"why": "Under 2.5 in 70% / 80% of the teams' last 10, 50% of 4 meetings, league avg 1.6 goals; Flashscore home/away form 60%, FotMob: 1.9 goals a game, Vitibet tip 1-0",
+"ts": 1797087600.0,
+"eid": "sr:match:77361426",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77361426|18|total=2.5|13"
+},
+{
+"t": "Sat 16:30",
+"game": "Mouna FC vs ASEC Mimosas",
+"lg": "Ivory Coast - Ligue 1",
+"pick": "Under 2.5",
+"odds": 1.33,
+"why": "Under 2.5 in 80% / 80% of the teams' last 10, 83% of 6 meetings, league avg 1.7 goals; Flashscore home/away form 85%, season: 1.4 goals a game",
+"ts": 1797089400.0,
+"eid": "sr:match:77677742",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77677742|18|total=2.5|13"
+},
+{
+"t": "Sat 16:30",
+"game": "CD Cabeza Del Buey vs Moralo CP",
+"lg": "Spain Amateur - Tercera Federacion, Group 14",
+"pick": "Under 2.5",
+"odds": 1.57,
+"why": "Under 2.5 in 50% / 70% of the teams' last 10, league avg 2.2 goals; Flashscore home/away form 60%",
+"ts": 1797089400.0,
+"eid": "sr:match:73564472",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73564472|18|total=2.5|13"
+},
+{
+"t": "Sat 17:30",
+"game": "ASC Diambars vs ASC Linguere",
+"lg": "Senegal - Ligue 1",
+"pick": "Under 2.5",
+"odds": 1.34,
+"why": "Under 2.5 in 80% / 80% of the teams' last 10, 62% of 8 meetings, league avg 1.7 goals; Flashscore home/away form 75%, season: 1.3 goals a game",
+"ts": 1797093000.0,
+"eid": "sr:match:77703074",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77703074|18|total=2.5|13"
+},
+{
+"t": "Sat 17:30",
+"game": "Al Quwa Al Jawiya vs Al Kahrabaa SC",
+"lg": "Iraq - Stars League",
+"pick": "Under 2.5",
+"odds": 1.56,
+"why": "Under 2.5 in 60% / 70% of the teams' last 10, 50% of 4 meetings, league avg 2.1 goals; Flashscore home/away form 75%, Vitibet tip 1-0",
+"ts": 1797093000.0,
+"eid": "sr:match:77531740",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77531740|18|total=2.5|13"
+},
+{
+"t": "Sat 18:00",
+"game": "US Goree vs Casa Sport",
+"lg": "Senegal - Ligue 1",
+"pick": "Under 2.5",
+"odds": 1.23,
+"why": "Under 2.5 in 90% / 70% of the teams' last 10, 88% of 8 meetings, league avg 1.7 goals; Flashscore home/away form 75%, season: 1.6 goals a game",
+"ts": 1797094800.0,
+"eid": "sr:match:77698398",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "77698398|18|total=2.5|13"
+},
+{
+"t": "Sat 18:30",
+"game": "KF Teuta vs FC Dinamo City",
+"lg": "Albania - Kategoria Superiore",
+"pick": "Under 2.5",
+"odds": 1.64,
+"why": "Under 2.5 in 80% / 60% of the teams' last 10, 100% of 8 meetings, league avg 2.0 goals; Flashscore home/away form 75%",
+"ts": 1797096600.0,
+"eid": "sr:match:72814352",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "13",
+"k": "72814352|18|total=2.5|13"
+}
+],
+"chance": 0.0003
+}
+]
+},
+{
 "when": "Sat 12 Dec 12:15",
 "at": 1797074141,
 "req": {
@@ -12984,110 +13298,6 @@
 }
 ],
 "chance": 0.0237
-}
-]
-},
-{
-"when": "Fri 11 Dec 11:03",
-"at": 1796983421,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxitipm155ri"
-},
-"ok": true,
-"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
-"note": [
-"9 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 5 games passed the checks (Fri 11, 174 games on SportyBet), so this ticket has 5 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 5 legs win: about 10%."
-],
-"tickets": [
-{
-"code": "HY7GM3",
-"odds": 7.62,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "CS Drobeta Turnu Severin vs ACS Oltul Curtisoara",
-"lg": "Romania - Liga 3",
-"pick": "Over 3.5",
-"odds": 1.65,
-"why": "Over 3.5 lowest prices; expected goals 3.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 61%",
-"ts": 1796990400.0,
-"eid": "sr:match:74088460",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "74088460|18|total=3.5|12"
-},
-{
-"t": "Fri 18:30",
-"game": "Bayern Munich W vs 1. FC Nuremberg",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "Over 3.5",
-"odds": 1.37,
-"why": "Over 3.5 lowest prices; expected goals 3.7 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%, Vitibet tip 4-1",
-"ts": 1797010200.0,
-"eid": "sr:match:72961118",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72961118|18|total=3.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Middlesbrough U21 vs Leicester City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 3.5",
-"odds": 1.61,
-"why": "Over 3.5 lowest prices; expected goals 4.0 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%, money coming in: Over 1.85 \u2192 1.61 in 19h",
-"ts": 1797015600.0,
-"eid": "sr:match:73603238",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73603238|18|total=3.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Montrose FC vs Hibernian LFC",
-"lg": "Scotland - Premier League, Women",
-"pick": "Over 3.5",
-"odds": 1.55,
-"why": "Over 3.5 lowest prices; expected goals 4.4 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%",
-"ts": 1797018300.0,
-"eid": "sr:match:72406804",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72406804|18|total=3.5|12"
-},
-{
-"t": "Fri 21:00",
-"game": "Cef Puertos de Las Palmas vs UD Las Palmas",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.35,
-"why": "goal-fest teams + Over 3.5 lowest prices; season: 4.2 and 4.8 goals a game (12/12 games); last 10 rate 75%",
-"ts": 1797019200.0,
-"eid": "sr:match:72885420",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885420|18|total=3.5|12"
-}
-],
-"chance": 0.1029
 }
 ]
 }
