@@ -1,6 +1,112 @@
 [
 {
 "when": "Sat 12 Dec 06:09",
+"at": 1797052185,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxjygquw4uxj"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"10 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 5 games passed the checks (Sat 12, 625 games on SportyBet), so this ticket has 5 legs instead of 7. Tick more days or use 'Relaxed' for more.",
+"28 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "NJ8QJS",
+"odds": 396.0,
+"legs": [
+{
+"t": "Sat 12:30",
+"game": "Estrella CF vs CD Mensajero",
+"lg": "Spain Amateur - Tercera Federacion, Group 12",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 44%), draw price 3.25; Flashscore home/away form 20%",
+"ts": 1797075000.0,
+"eid": "sr:match:73585850",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73585850|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "Dagenham and Redbridge FC vs Sutton United",
+"lg": "England Amateur - FA Trophy",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.3; Flashscore home/away form 30%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889140",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76889140|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "AFC Hornchurch vs Kidderminster Harriers FC",
+"lg": "England Amateur - FA Trophy",
+"pick": "Draw",
+"odds": 3.33,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.33; Flashscore home/away form 20%",
+"ts": 1797087600.0,
+"eid": "sr:match:76889166",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76889166|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "Estoril Praia vs Santa Clara Azores",
+"lg": "Portugal - Liga Portugal",
+"pick": "Draw",
+"odds": 3.36,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 46%), draw price 3.36; Flashscore home/away form 30%",
+"ts": 1797089400.0,
+"eid": "sr:match:72531058",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531058|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "Bodrum FK vs Igdir FK",
+"lg": "Turkiye - 1. Lig",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.3; Flashscore home/away form 30%",
+"ts": 1797091200.0,
+"eid": "sr:match:72735986",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72735986|1||2"
+}
+],
+"chance": 0.002
+}
+]
+},
+{
+"when": "Sat 12 Dec 06:09",
 "at": 1797052156,
 "req": {
 "u": "owner-j7k2",
@@ -12077,141 +12183,6 @@
 }
 ],
 "chance": 0.0002
-}
-]
-},
-{
-"when": "Fri 11 Dec 10:11",
-"at": 1796980282,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxirfbj7wywm"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"48 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "RPY12B",
-"odds": 2618.14,
-"legs": [
-{
-"t": "Fri 15:30",
-"game": "Stade Renard vs Canon Sportif Yaounde",
-"lg": "Cameroon - Elite One",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 41%), draw price 2.95; Flashscore home/away form 35%",
-"ts": 1796999400.0,
-"eid": "sr:match:77531558",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77531558|1||2"
-},
-{
-"t": "Sat 05:00",
-"game": "Criacao Shinjuku vs Azul Claro Numazu",
-"lg": "Japan - Japan Football League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797048000.0,
-"eid": "sr:match:72665154",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72665154|1||2"
-},
-{
-"t": "Sat 17:00",
-"game": "FC Jove Espanol San Vicente vs AC Torrellano",
-"lg": "Spain Amateur - Tercera Federacion, Group 6",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 40%",
-"ts": 1797091200.0,
-"eid": "sr:match:73579044",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73579044|1||2"
-},
-{
-"t": "Sun 12:00",
-"game": "AD San Clemente vs CD Tarancon",
-"lg": "Spain Amateur - Tercera Federacion, Group 18",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
-"ts": 1797159600.0,
-"eid": "sr:match:73560510",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73560510|1||2"
-},
-{
-"t": "Sun 12:00",
-"game": "AD Castro Daire vs AD Machico",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 43%), draw price 3.1",
-"ts": 1797159600.0,
-"eid": "sr:match:73207500",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73207500|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Paganese Calcio vs Certosa Vigor Campagnano",
-"lg": "Italy - Serie D, Group G",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73864348",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73864348|1||2"
-},
-{
-"t": "Sun 17:00",
-"game": "SC Maria da Fonte vs Atletico de Vila Mea",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797177600.0,
-"eid": "sr:match:73206950",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73206950|1||2"
-}
-],
-"chance": 0.0003
 }
 ]
 }
