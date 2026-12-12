@@ -1,5 +1,131 @@
 [
 {
+"when": "Sat 12 Dec 19:28",
+"at": 1797100130,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "combine",
+"codes": [
+"MB9776",
+"QQAF3L"
+],
+"rid": "mxkr0gkxzyns"
+},
+"ok": true,
+"kind": "combined MB9776 + QQAF3L",
+"note": [
+"Chance all 7 legs win: about 2%."
+],
+"tickets": [
+{
+"code": "WMM84E",
+"odds": 37.76,
+"legs": [
+{
+"t": "Sun 06:15",
+"game": "Lucky Mile vs Sham Shui Po SA",
+"lg": "Hong Kong, China - 1. Division",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.75,
+"why": "from QQAF3L",
+"ts": 1797138900.0,
+"eid": "sr:match:74058712",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "74058712|18|total=3.5|12"
+},
+{
+"t": "Sun 11:00",
+"game": "Adana 1954 FK vs Iskenderun FK",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.74,
+"why": "from QQAF3L",
+"ts": 1797156000.0,
+"eid": "sr:match:72837990",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72837990|18|total=3.5|12"
+},
+{
+"t": "Sun 12:00",
+"game": "PKR Svay Rieng vs MOI Kompong Dewa FC",
+"lg": "Cambodia - Cambodian Premier League",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.75,
+"why": "from QQAF3L",
+"ts": 1797159600.0,
+"eid": "sr:match:73349848",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "73349848|18|total=3.5|12"
+},
+{
+"t": "Sun 13:00",
+"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Sebat Genclik Spor",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.79,
+"why": "from MB9776",
+"ts": 1797163200.0,
+"eid": "sr:match:72837412",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72837412|18|total=3.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Oud-Heverlee Leuven vs KFC Dessel Sport",
+"lg": "Belgium - Nationale 1 VV",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.76,
+"why": "from MB9776",
+"ts": 1797170400.0,
+"eid": "sr:match:72533406",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72533406|18|total=3.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Wolverhampton Wanderers WFC vs Cambridge United Women",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.3,
+"why": "from QQAF3L",
+"ts": 1797170400.0,
+"eid": "sr:match:76908750",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76908750|18|total=3.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.73,
+"why": "from QQAF3L",
+"ts": 1797170400.0,
+"eid": "sr:match:76908748",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76908748|18|total=3.5|12"
+}
+],
+"chance": 0.0188
+}
+]
+},
+{
 "when": "Sat 12 Dec 19:24",
 "at": 1797099872,
 "req": {
@@ -12653,249 +12779,6 @@
 }
 ],
 "chance": 0.2369
-}
-]
-},
-{
-"when": "Fri 11 Dec 18:35",
-"at": 1797010532,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxj9en09ne30"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"19 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 15 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "YHV7ZM",
-"odds": 109.23,
-"legs": [
-{
-"t": "Fri 19:00",
-"game": "Excelsior Rotterdam vs Hera United",
-"lg": "Netherlands - KNVB beker, Women",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 60% / 100%; Flashscore home/away form 85%, money coming in: Over 1.53 \u2192 1.33 in 26h",
-"ts": 1797012000.0,
-"eid": "sr:match:76079678",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76079678|18|total=2.5|12"
-},
-{
-"t": "Fri 19:30",
-"game": "Fortuna Dusseldorf II vs Schwarz-Weiss Essen",
-"lg": "Germany Amateur - Oberliga Niederrhein",
-"pick": "Over 2.5",
-"odds": 1.3,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.30: SportyBet's own price gives 73%, 60% of 5 meetings; teams' last 10 60% / 70%; Flashscore home/away form 55%",
-"ts": 1797013800.0,
-"eid": "sr:match:72963260",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72963260|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Middlesbrough U21 vs Leicester City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 80% of 5 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65%",
-"ts": 1797015600.0,
-"eid": "sr:match:73603238",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603238|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "FC Emmen vs Jong PSV Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%, 75% of 8 meetings; teams' last 10 60% / 60%; Flashscore home/away form 65%, footybets 90%, FotMob: 3.5 goals a game, shots back it (chances worth 3.3 goals a game)",
-"ts": 1797015600.0,
-"eid": "sr:match:72044892",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044892|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Derby County U21 vs Brentford U21",
-"lg": "England Amateur - Premier League Cup",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.33: SportyBet's own price gives 71%, 50% of 4 meetings; teams' last 10 80% / 90%; Flashscore home/away form 75%, season: 3.7 goals a game",
-"ts": 1797015600.0,
-"eid": "sr:match:77398128",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77398128|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "SC Verl II vs SpVgg Vreden 1921",
-"lg": "Germany Amateur - Oberliga Westfalen",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.38: SportyBet's own price gives 68%, 75% of 4 meetings; teams' last 10 90% / 70%; Flashscore home/away form 75%, season: 4.0 goals a game",
-"ts": 1797015600.0,
-"eid": "sr:match:72968620",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72968620|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "SPVG Frechen 20 vs Spvg Porz",
-"lg": "Germany Amateur - Mittelrheinliga",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.40: SportyBet's own price gives 67%, 50% of 6 meetings; teams' last 10 80% / 80%; Flashscore home/away form 75%",
-"ts": 1797015600.0,
-"eid": "sr:match:73348032",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73348032|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Jong Ajax Amsterdam vs MVV Maastricht",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.43: SportyBet's own price gives 66%, 62% of 8 meetings; teams' last 10 80% / 70%; Flashscore home/away form 65%, footybets 83%, FotMob: 3.6 goals a game",
-"ts": 1797015600.0,
-"eid": "sr:match:72044898",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044898|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "KAS Eupen vs Jeugd KAA Gent B",
-"lg": "Belgium - Challenger Pro League",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 70% / 50%; Flashscore home/away form 60%, FotMob xG 3.2 a game",
-"ts": 1797015600.0,
-"eid": "sr:match:72302266",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72302266|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "SG Union Klosterfelde vs FC Anker Wismar 1997",
-"lg": "Germany Amateur - Oberliga NOFV North",
-"pick": "Over 2.5",
-"odds": 1.5,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.50: SportyBet's own price gives 63%; teams' last 10 50% / 80%; Flashscore home/away form 65%",
-"ts": 1797015600.0,
-"eid": "sr:match:72728362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72728362|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "TOP Oss vs FC Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.56,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.56: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 50% / 70%; Flashscore home/away form 75%",
-"ts": 1797015600.0,
-"eid": "sr:match:72044906",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044906|18|total=2.5|12"
-},
-{
-"t": "Fri 20:15",
-"game": "Etoile Carouge FC vs FC Stade Nyonnais",
-"lg": "Switzerland - Challenge League",
-"pick": "Over 2.5",
-"odds": 1.55,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.55: SportyBet's own price gives 61%, 50% of 8 meetings; teams' last 10 50% / 80%; Flashscore home/away form 65%",
-"ts": 1797016500.0,
-"eid": "sr:match:72176678",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72176678|18|total=2.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Motherwell LFC vs Glasgow City LFC",
-"lg": "Scotland - Premier League, Women",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.27: SportyBet's own price gives 74%, 88% of 8 meetings; teams' last 10 40% / 90%; Flashscore home/away form 75%, season: 3.9 goals a game",
-"ts": 1797018300.0,
-"eid": "sr:match:72406806",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72406806|18|total=2.5|12"
-},
-{
-"t": "Fri 23:30",
-"game": "The Strongest vs Guabira Montero",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.21: SportyBet's own price gives 78%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 85%, footybets 91%, shots back it (chances worth 3.6 goals a game)",
-"ts": 1797028200.0,
-"eid": "sr:match:77468472",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468472|18|total=2.5|12"
-},
-{
-"t": "Fri 23:30",
-"game": "Club Aurora vs Blooming Santa Cruz",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 75% of 8 meetings; teams' last 10 50% / 40%; Flashscore home/away form 65%, shots back it (chances worth 3.6 goals a game)",
-"ts": 1797028200.0,
-"eid": "sr:match:77468474",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468474|18|total=2.5|12"
-}
-],
-"chance": 0.0044
 }
 ]
 }
