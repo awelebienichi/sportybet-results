@@ -1,6 +1,26 @@
 [
 {
 "when": "Sat 12 Dec 07:41",
+"at": 1797057698,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxk1n8dyd29z"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 1.5 (Sat 12, 18:00\u201323:59) out of 100 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Sat 12 Dec 07:41",
 "at": 1797057690,
 "req": {
 "u": "constancebieni-7tv2",
