@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VT20GE",
+"at": 1797098339,
+"when": "Sat 12 Dec 18:58",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 25.17,
+"status": "open",
+"legs": [
+{
+"t": "Sat 19:30",
+"game": "Derby Academie vs AS Real Bamako",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797100200.0
+},
+{
+"t": "Sat 21:00",
+"game": "CODM Meknes vs Raja Casablanca Athletic",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797105600.0
+},
+{
+"t": "Sat 22:30",
+"game": "Carabobo FC vs Deportivo Tachira",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797111000.0
+}
+]
+},
+{
 "code": "TKTB74",
 "at": 1797097754,
 "when": "Sat 12 Dec 18:49",
@@ -2227,7 +2258,10 @@
 "game": "Union Sportive Bougouba vs FC Diarra",
 "pick": "Draw",
 "odds": 2.85,
-"ts": 1797091200.0
+"ts": 1797091200.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 21:00",
