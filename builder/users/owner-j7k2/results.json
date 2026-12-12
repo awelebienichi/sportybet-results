@@ -2,6 +2,156 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "RKNTWB",
+"at": 1797074893,
+"when": "Sat 12 Dec 12:28",
+"kind": "Under 2.5 (low-scoring leagues)",
+"odds": 1108.76,
+"status": "open",
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Adama City FC vs Welwalo Adigrat",
+"pick": "Under 2.5",
+"odds": 1.32,
+"ts": 1797076800.0
+},
+{
+"t": "Sat 13:00",
+"game": "Negelle Arsi vs Bahir Dar Kenema FC",
+"pick": "Under 2.5",
+"odds": 1.26,
+"ts": 1797076800.0
+},
+{
+"t": "Sat 13:30",
+"game": "KS Burreli vs KF Oriku",
+"pick": "Under 2.5",
+"odds": 1.42,
+"ts": 1797078600.0
+},
+{
+"t": "Sat 13:30",
+"game": "Defense Force SC vs Wolaita Dicha SC",
+"pick": "Under 2.5",
+"odds": 1.26,
+"ts": 1797078600.0
+},
+{
+"t": "Sat 13:30",
+"game": "Mighty Wanderers FC vs Mitundu Baptist",
+"pick": "Under 2.5",
+"odds": 1.57,
+"ts": 1797078600.0
+},
+{
+"t": "Sat 14:00",
+"game": "Nkana FC vs Napsa Stars",
+"pick": "Under 2.5",
+"odds": 1.36,
+"ts": 1797080400.0
+},
+{
+"t": "Sat 14:00",
+"game": "CA Batna vs MO Bejaia",
+"pick": "Under 2.5",
+"odds": 1.39,
+"ts": 1797080400.0
+},
+{
+"t": "Sat 14:00",
+"game": "Sunrise FC vs Bugesera FC",
+"pick": "Under 2.5",
+"odds": 1.48,
+"ts": 1797080400.0
+},
+{
+"t": "Sat 14:00",
+"game": "Etoile de Lest vs SC Kiyovu ",
+"pick": "Under 2.5",
+"odds": 1.55,
+"ts": 1797080400.0
+},
+{
+"t": "Sat 15:15",
+"game": "Al-Gharraf SC vs Zakho FC",
+"pick": "Under 2.5",
+"odds": 1.44,
+"ts": 1797084900.0
+},
+{
+"t": "Sat 15:30",
+"game": "Petroleos Do Lobito vs CD Lunda Sul",
+"pick": "Under 2.5",
+"odds": 1.4,
+"ts": 1797085800.0
+},
+{
+"t": "Sat 16:00",
+"game": "Sheger Ketema vs Fasil Kenema SC",
+"pick": "Under 2.5",
+"odds": 1.3,
+"ts": 1797087600.0
+},
+{
+"t": "Sat 16:00",
+"game": "Hearts of Oak vs Swedru All Blacks",
+"pick": "Under 2.5",
+"odds": 1.55,
+"ts": 1797087600.0
+},
+{
+"t": "Sat 16:00",
+"game": "Vision FC (GHA) vs FC Samartex",
+"pick": "Under 2.5",
+"odds": 1.53,
+"ts": 1797087600.0
+},
+{
+"t": "Sat 16:30",
+"game": "Mouna FC vs ASEC Mimosas",
+"pick": "Under 2.5",
+"odds": 1.33,
+"ts": 1797089400.0
+},
+{
+"t": "Sat 16:30",
+"game": "CD Cabeza Del Buey vs Moralo CP",
+"pick": "Under 2.5",
+"odds": 1.57,
+"ts": 1797089400.0
+},
+{
+"t": "Sat 17:30",
+"game": "ASC Diambars vs ASC Linguere",
+"pick": "Under 2.5",
+"odds": 1.34,
+"ts": 1797093000.0
+},
+{
+"t": "Sat 17:30",
+"game": "Al Quwa Al Jawiya vs Al Kahrabaa SC",
+"pick": "Under 2.5",
+"odds": 1.56,
+"ts": 1797093000.0
+},
+{
+"t": "Sat 18:00",
+"game": "US Goree vs Casa Sport",
+"pick": "Under 2.5",
+"odds": 1.23,
+"ts": 1797094800.0
+},
+{
+"t": "Sat 18:30",
+"game": "KF Teuta vs FC Dinamo City",
+"pick": "Under 2.5",
+"odds": 1.64,
+"ts": 1797096600.0
+}
+]
+},
+{
 "code": "JL8TEK",
 "at": 1797074141,
 "when": "Sat 12 Dec 12:15",
@@ -2019,7 +2169,10 @@
 "game": "Kastamonuspor vs Belediye Derincespor",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.23,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 13:00",
@@ -2966,7 +3119,10 @@
 "game": "Kastamonuspor vs Belediye Derincespor",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.23,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 12:00",
@@ -4779,7 +4935,10 @@
 "game": "Kastamonuspor vs Belediye Derincespor",
 "pick": "Over 2.5",
 "odds": 1.23,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 12:30",
