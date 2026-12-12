@@ -1,5 +1,107 @@
 [
 {
+"when": "Sat 12 Dec 10:41",
+"at": 1797068464,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "nil",
+"legs": 5,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxk7rd3wbgf8"
+},
+"ok": true,
+"kind": "full-time 0-0 (most likely, near-fair price \u2013 singles or doubles)",
+"note": [
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "V5EXP9",
+"odds": 8503.37,
+"legs": [
+{
+"t": "Sat 13:45",
+"game": "Saham vs AL Nasr SC (OMA)",
+"lg": "Oman - Omani League",
+"pick": "Correct score 0:0",
+"odds": 6.28,
+"why": "market expects few goals (Over 2.5 37%); 0-0 in 13% of 1053 similar matches (fair price 7.63, SportyBet 6.28); Vitibet tip 0-1 (draw 28%); few-goals check: Flashscore home/away form 65%, Vitibet tip 0-1",
+"ts": 1797079500.0,
+"eid": "sr:match:77611308",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77611308|45||274"
+},
+{
+"t": "Sat 14:00",
+"game": "JSM Skikda vs JS Djidjel",
+"lg": "Algeria - Ligue 2",
+"pick": "Correct score 0:0",
+"odds": 6.8,
+"why": "market expects few goals (Over 2.5 38%); 0-0 in 14% of 166 similar matches (fair price 7.22, SportyBet 6.8); few-goals check: Flashscore home/away form 65%",
+"ts": 1797080400.0,
+"eid": "sr:match:77474960",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77474960|45||274"
+},
+{
+"t": "Sat 15:30",
+"game": "US Musulmane Oujda vs Ittihad Khemisset",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Correct score 0:0",
+"odds": 5.74,
+"why": "market expects few goals (Over 2.5 35%); 0-0 in 14% of 588 similar matches (fair price 7.00, SportyBet 5.74); few-goals check: Flashscore home/away form 55%",
+"ts": 1797085800.0,
+"eid": "sr:match:77649042",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77649042|45||274"
+},
+{
+"t": "Sat 15:30",
+"game": "Wydad Fes vs Stade Marocain",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Correct score 0:0",
+"odds": 5.85,
+"why": "market expects few goals (Over 2.5 35%); 0-0 in 14% of 588 similar matches (fair price 7.00, SportyBet 5.85); few-goals check: Flashscore home/away form 50%",
+"ts": 1797085800.0,
+"eid": "sr:match:77649040",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "77649040|45||274"
+},
+{
+"t": "Sat 15:30",
+"game": "Petroleos Do Lobito vs CD Lunda Sul",
+"lg": "Angola - Girabola",
+"pick": "Correct score 0:0",
+"odds": 5.93,
+"why": "market expects few goals (Over 2.5 35%); 0-0 in 14% of 588 similar matches (fair price 7.00, SportyBet 5.93); few-goals check: Flashscore home/away form 90%, season: 1.7 goals a game",
+"ts": 1797085800.0,
+"eid": "sr:match:74436868",
+"mid": "45",
+"spec": "",
+"oid": "274",
+"k": "74436868|45||274"
+}
+],
+"chance": 0.0001
+}
+]
+},
+{
 "when": "Sat 12 Dec 08:57",
 "at": 1797062252,
 "req": {
@@ -12768,141 +12870,6 @@
 }
 ],
 "chance": 0.0072
-}
-]
-},
-{
-"when": "Fri 11 Dec 10:18",
-"at": 1796980738,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxirx9ffcfe1"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"69 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "J01W6S",
-"odds": 3956.71,
-"legs": [
-{
-"t": "Fri 16:00",
-"game": "Flamurtari Vlore vs KS Pogradeci",
-"lg": "Albania - Kategoria e Pare",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.25; Flashscore home/away form 25%",
-"ts": 1797001200.0,
-"eid": "sr:match:73753238",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73753238|1||2"
-},
-{
-"t": "Fri 21:00",
-"game": "Bolton Wanderers vs Wrexham AFC",
-"lg": "England - Championship",
-"pick": "Draw",
-"odds": 3.35,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 47%), draw price 3.35; Flashscore home/away form 30%",
-"ts": 1797019200.0,
-"eid": "sr:match:72340154",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72340154|1||2"
-},
-{
-"t": "Sat 16:30",
-"game": "Alcantarilla FC vs San Javier Mar Menor CF",
-"lg": "Spain Amateur - Tercera Federacion, Group 13",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 46%), draw price 3.25; Flashscore home/away form 46%",
-"ts": 1797089400.0,
-"eid": "sr:match:73586738",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73586738|1||2"
-},
-{
-"t": "Sat 16:30",
-"game": "Estoril Praia vs Santa Clara Azores",
-"lg": "Portugal - Liga Portugal",
-"pick": "Draw",
-"odds": 3.36,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 46%), draw price 3.36; Flashscore home/away form 30%",
-"ts": 1797089400.0,
-"eid": "sr:match:72531058",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72531058|1||2"
-},
-{
-"t": "Sat 17:00",
-"game": "Bodrum FK vs Igdir FK",
-"lg": "Turkiye - 1. Lig",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.25; Flashscore home/away form 30%",
-"ts": 1797091200.0,
-"eid": "sr:match:72735986",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72735986|1||2"
-},
-{
-"t": "Sun 16:00",
-"game": "1 Dezembro vs Alcochetense",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
-"ts": 1797174000.0,
-"eid": "sr:match:74567932",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74567932|1||2"
-},
-{
-"t": "Sun 16:30",
-"game": "Pontevedra CF B vs Racing Club Villalbes",
-"lg": "Spain Amateur - Tercera Federacion, Group 1",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.2",
-"ts": 1797175800.0,
-"eid": "sr:match:73553900",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73553900|1||2"
-}
-],
-"chance": 0.0002
 }
 ]
 }
