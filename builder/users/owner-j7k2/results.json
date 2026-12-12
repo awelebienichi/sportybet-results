@@ -533,7 +533,7 @@
 "when": "Sat 12 Dec 12:28",
 "kind": "Under 2.5 (low-scoring leagues)",
 "odds": 1108.76,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:00",
@@ -588,7 +588,10 @@
 "game": "CA Batna vs MO Bejaia",
 "pick": "Under 2.5",
 "odds": 1.39,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "L",
+"sc": "3-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 14:00",
@@ -2464,7 +2467,10 @@
 "game": "Rkav Volendam vs VV Katwijk",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.57,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-1"
 },
 {
 "t": "Sat 15:00",
@@ -4122,7 +4128,10 @@
 "game": "Rkav Volendam vs VV Katwijk",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.57,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-1"
 },
 {
 "t": "Sat 14:30",
@@ -4756,7 +4765,10 @@
 "game": "Rkav Volendam vs VV Katwijk",
 "pick": "Over 2.5",
 "odds": 1.57,
-"ts": 1797082200.0
+"ts": 1797082200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "2-1"
 },
 {
 "t": "Sat 15:00",
