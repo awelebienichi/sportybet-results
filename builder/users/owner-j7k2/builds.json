@@ -1,5 +1,317 @@
 [
 {
+"when": "Sat 12 Dec 12:15",
+"at": 1797074141,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxkb4196z0qr"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"Chance all 20 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "JL8TEK",
+"odds": 38.16,
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Eintracht Braunschweig vs Karlsruher SC",
+"lg": "Germany - 2. Bundesliga",
+"pick": "Eintracht Braunschweig corners Under 7.5",
+"odds": 1.25,
+"why": "Eintracht Braunschweig 80% and Karlsruher SC 100% of their last games under 7.5 (averages 5.0 / 4.3)",
+"ts": 1797076800.0,
+"eid": "sr:match:72514044",
+"mid": "900300",
+"spec": "total=7.5",
+"oid": "31",
+"k": "72514044|900300|total=7.5|31"
+},
+{
+"t": "Sat 13:30",
+"game": "Preston North End vs Middlesbrough FC",
+"lg": "England - Championship",
+"pick": "Preston North End corners Under 6.5",
+"odds": 1.17,
+"why": "Preston North End 70% and Middlesbrough FC 100% of their last games under 6.5 (averages 4.6 / 3.7)",
+"ts": 1797078600.0,
+"eid": "sr:match:72340164",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "72340164|900300|total=6.5|31"
+},
+{
+"t": "Sat 15:30",
+"game": "Borussia Dortmund vs Augsburg",
+"lg": "Germany - Bundesliga",
+"pick": "Borussia Dortmund corners Under 8.5",
+"odds": 1.23,
+"why": "Borussia Dortmund 90% and Augsburg 90% of their last games under 8.5 (averages 4.5 / 3.2); footybets 89%",
+"ts": 1797085800.0,
+"eid": "sr:match:72513364",
+"mid": "900300",
+"spec": "total=8.5",
+"oid": "31",
+"k": "72513364|900300|total=8.5|31"
+},
+{
+"t": "Sat 15:30",
+"game": "Cologne vs RB Leipzig",
+"lg": "Germany - Bundesliga",
+"pick": "Cologne corners Under 6.5",
+"odds": 1.24,
+"why": "Cologne 90% and RB Leipzig 90% of their last games under 6.5 (averages 4.2 / 4.4)",
+"ts": 1797085800.0,
+"eid": "sr:match:72513376",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "72513376|900300|total=6.5|31"
+},
+{
+"t": "Sat 16:00",
+"game": "Ipswich Town vs Newcastle",
+"lg": "England - Premier League",
+"pick": "Ipswich Town corners Under 6.5",
+"odds": 1.2,
+"why": "Ipswich Town 90% and Newcastle 90% of their last games under 6.5 (averages 3.3 / 3.5); footybets 89%",
+"ts": 1797087600.0,
+"eid": "sr:match:72221488",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "72221488|900300|total=6.5|31"
+},
+{
+"t": "Sat 16:00",
+"game": "Raith Rovers FC vs Greenock Morton FC",
+"lg": "Scotland - Championship",
+"pick": "Raith Rovers FC corners Under 7.5",
+"odds": 1.3,
+"why": "Raith Rovers FC 100% and Greenock Morton FC 100% of their last games under 7.5 (averages 3.1 / 4.6)",
+"ts": 1797087600.0,
+"eid": "sr:match:72202768",
+"mid": "900300",
+"spec": "total=7.5",
+"oid": "31",
+"k": "72202768|900300|total=7.5|31"
+},
+{
+"t": "Sat 16:00",
+"game": "Portsmouth FC vs Birmingham City",
+"lg": "England - Championship",
+"pick": "Portsmouth FC corners Over 2.5",
+"odds": 1.16,
+"why": "Portsmouth FC 80% and Birmingham City 90% of their last games over 2.5 (averages 4.5 / 4.7); footybets 90%",
+"ts": 1797087600.0,
+"eid": "sr:match:72340162",
+"mid": "900300",
+"spec": "total=2.5",
+"oid": "30",
+"k": "72340162|900300|total=2.5|30"
+},
+{
+"t": "Sat 16:15",
+"game": "Villarreal vs Rayo Vallecano",
+"lg": "Spain - LaLiga",
+"pick": "Villarreal corners Under 8.5",
+"odds": 1.25,
+"why": "Villarreal 90% and Rayo Vallecano 90% of their last games under 8.5 (averages 5.0 / 5.1)",
+"ts": 1797088500.0,
+"eid": "sr:match:72478784",
+"mid": "900300",
+"spec": "total=8.5",
+"oid": "31",
+"k": "72478784|900300|total=8.5|31"
+},
+{
+"t": "Sat 16:30",
+"game": "Estoril Praia vs Santa Clara Azores",
+"lg": "Portugal - Liga Portugal",
+"pick": "Estoril Praia corners Over 2.5",
+"odds": 1.16,
+"why": "Estoril Praia 80% and Santa Clara Azores 90% of their last games over 2.5 (averages 5.4 / 5.6)",
+"ts": 1797089400.0,
+"eid": "sr:match:72531058",
+"mid": "900300",
+"spec": "total=2.5",
+"oid": "30",
+"k": "72531058|900300|total=2.5|30"
+},
+{
+"t": "Sat 17:00",
+"game": "Eyupspor vs Galatasaray Istanbul",
+"lg": "Turkiye - Super Lig",
+"pick": "Eyupspor corners Over 1.5",
+"odds": 1.23,
+"why": "Eyupspor 100% and Galatasaray Istanbul 90% of their last games over 1.5 (averages 4.1 / 4.2)",
+"ts": 1797091200.0,
+"eid": "sr:match:72723378",
+"mid": "900300",
+"spec": "total=1.5",
+"oid": "30",
+"k": "72723378|900300|total=1.5|30"
+},
+{
+"t": "Sat 17:15",
+"game": "PSG vs Paris FC",
+"lg": "France - Ligue 1",
+"pick": "PSG corners Under 8.5",
+"odds": 1.18,
+"why": "PSG 90% and Paris FC 100% of their last games under 8.5 (averages 5.6 / 2.5)",
+"ts": 1797092100.0,
+"eid": "sr:match:72036360",
+"mid": "900300",
+"spec": "total=8.5",
+"oid": "31",
+"k": "72036360|900300|total=8.5|31"
+},
+{
+"t": "Sat 18:15",
+"game": "RAAL La Louviere vs Royal Antwerp FC",
+"lg": "Belgium - Pro League",
+"pick": "RAAL La Louviere corners Under 7.5",
+"odds": 1.14,
+"why": "RAAL La Louviere 100% and Royal Antwerp FC 70% of their last games under 7.5 (averages 3.9 / 6.2)",
+"ts": 1797095700.0,
+"eid": "sr:match:72366494",
+"mid": "900300",
+"spec": "total=7.5",
+"oid": "31",
+"k": "72366494|900300|total=7.5|31"
+},
+{
+"t": "Sat 18:30",
+"game": "Borussia M\u00b4gladbach vs Eintracht Frankfurt",
+"lg": "Germany - Bundesliga",
+"pick": "Borussia M\u00b4gladbach corners Under 7.5",
+"odds": 1.16,
+"why": "Borussia M\u00b4gladbach 100% and Eintracht Frankfurt 80% of their last games under 7.5 (averages 4.0 / 5.3)",
+"ts": 1797096600.0,
+"eid": "sr:match:72513372",
+"mid": "900300",
+"spec": "total=7.5",
+"oid": "31",
+"k": "72513372|900300|total=7.5|31"
+},
+{
+"t": "Sat 18:30",
+"game": "Man City vs Chelsea",
+"lg": "England - Premier League",
+"pick": "Man City corners Under 8.5",
+"odds": 1.24,
+"why": "Man City 90% and Chelsea 100% of their last games under 8.5 (averages 5.4 / 4.1)",
+"ts": 1797096600.0,
+"eid": "sr:match:72221492",
+"mid": "900300",
+"spec": "total=8.5",
+"oid": "31",
+"k": "72221492|900300|total=8.5|31"
+},
+{
+"t": "Sat 18:30",
+"game": "Malaga CF vs Barcelona",
+"lg": "Spain - LaLiga",
+"pick": "Malaga CF corners Over 1.5",
+"odds": 1.18,
+"why": "Malaga CF 90% and Barcelona 90% of their last games over 1.5 (averages 4.7 / 4.3)",
+"ts": 1797096600.0,
+"eid": "sr:match:72478778",
+"mid": "900300",
+"spec": "total=1.5",
+"oid": "30",
+"k": "72478778|900300|total=1.5|30"
+},
+{
+"t": "Sat 18:45",
+"game": "SC Heerenveen vs Go Ahead Eagles",
+"lg": "Netherlands - Eredivisie",
+"pick": "SC Heerenveen corners Under 8.5",
+"odds": 1.21,
+"why": "SC Heerenveen 90% and Go Ahead Eagles 100% of their last games under 8.5 (averages 5.6 / 4.5)",
+"ts": 1797097500.0,
+"eid": "sr:match:72041316",
+"mid": "900300",
+"spec": "total=8.5",
+"oid": "31",
+"k": "72041316|900300|total=8.5|31"
+},
+{
+"t": "Sat 19:30",
+"game": "Sampdoria Genoa vs L.R. Vicenza",
+"lg": "Italy - Serie B",
+"pick": "Sampdoria Genoa corners Under 7.5",
+"odds": 1.21,
+"why": "Sampdoria Genoa 90% and L.R. Vicenza 90% of their last games under 7.5 (averages 4.9 / 4.1)",
+"ts": 1797100200.0,
+"eid": "sr:match:73093234",
+"mid": "900300",
+"spec": "total=7.5",
+"oid": "31",
+"k": "73093234|900300|total=7.5|31"
+},
+{
+"t": "Sat 20:45",
+"game": "Brest vs ESTAC Troyes",
+"lg": "France - Ligue 1",
+"pick": "Brest corners Under 6.5",
+"odds": 1.21,
+"why": "Brest 100% and ESTAC Troyes 90% of their last games under 6.5 (averages 2.4 / 3.0)",
+"ts": 1797104700.0,
+"eid": "sr:match:72036350",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "72036350|900300|total=6.5|31"
+},
+{
+"t": "Sat 20:45",
+"game": "Angers vs Strasbourg",
+"lg": "France - Ligue 1",
+"pick": "Angers corners Under 6.5",
+"odds": 1.17,
+"why": "Angers 100% and Strasbourg 80% of their last games under 6.5 (averages 3.6 / 3.6)",
+"ts": 1797104700.0,
+"eid": "sr:match:72036346",
+"mid": "900300",
+"spec": "total=6.5",
+"oid": "31",
+"k": "72036346|900300|total=6.5|31"
+},
+{
+"t": "Sat 21:30",
+"game": "Gil Vicente Barcelos vs Sporting",
+"lg": "Portugal - Liga Portugal",
+"pick": "Gil Vicente Barcelos corners Over 1.5",
+"odds": 1.12,
+"why": "Gil Vicente Barcelos 90% and Sporting 80% of their last games over 1.5 (averages 3.9 / 3.4)",
+"ts": 1797107400.0,
+"eid": "sr:match:72531060",
+"mid": "900300",
+"spec": "total=1.5",
+"oid": "30",
+"k": "72531060|900300|total=1.5|30"
+}
+],
+"chance": 0.0099
+}
+]
+},
+{
 "when": "Sat 12 Dec 10:41",
 "at": 1797068464,
 "req": {
@@ -12776,100 +13088,6 @@
 }
 ],
 "chance": 0.1029
-}
-]
-},
-{
-"when": "Fri 11 Dec 10:27",
-"at": 1796981270,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxis1dxshwt5"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 4 games passed the checks (Fri 11, Sat 12, Sun 13, 1036 games on SportyBet), so this ticket has 4 legs instead of 7. Tick more days or use 'Relaxed' for more.",
-"76 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 4 legs win: about 1%."
-],
-"tickets": [
-{
-"code": "X3HH2V",
-"odds": 115.03,
-"legs": [
-{
-"t": "Sat 13:00",
-"game": "Sumsel United vs FC Adhyaksa Bekasi",
-"lg": "Indonesia - Championship",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 35%",
-"ts": 1797076800.0,
-"eid": "sr:match:111111114452419",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114452419|1||2"
-},
-{
-"t": "Sat 15:30",
-"game": "CD Pamplona vs AD San Juan Pamplona",
-"lg": "Spain Amateur - Tercera Federacion, Group 15",
-"pick": "Draw",
-"odds": 3.3,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.3; Flashscore home/away form 40%",
-"ts": 1797085800.0,
-"eid": "sr:match:75024634",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "75024634|1||2"
-},
-{
-"t": "Sat 16:00",
-"game": "Dagenham and Redbridge FC vs Sutton United",
-"lg": "England Amateur - FA Trophy",
-"pick": "Draw",
-"odds": 3.3,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.3; Flashscore home/away form 30%",
-"ts": 1797087600.0,
-"eid": "sr:match:76889140",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76889140|1||2"
-},
-{
-"t": "Sun 16:00",
-"game": "CDC Montalegre vs AD Os Limianos",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.25",
-"ts": 1797174000.0,
-"eid": "sr:match:73206944",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73206944|1||2"
-}
-],
-"chance": 0.0072
 }
 ]
 }
