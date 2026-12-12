@@ -217,7 +217,7 @@
 "when": "Fri 11 Dec 08:17",
 "kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
 "odds": 2.66,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:30",
@@ -314,7 +314,10 @@
 "game": "The Strongest vs Guabira Montero",
 "pick": "Double chance The Strongest or draw",
 "odds": 1.09,
-"ts": 1797028200.0
+"ts": 1797028200.0,
+"r": "L",
+"sc": "1-2",
+"ht": "1-1"
 }
 ]
 },
