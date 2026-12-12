@@ -574,7 +574,10 @@
 "game": "Mighty Wanderers FC vs Mitundu Baptist",
 "pick": "Under 2.5",
 "odds": 1.57,
-"ts": 1797078600.0
+"ts": 1797078600.0,
+"r": "L",
+"sc": "3-0",
+"ht": "1-0"
 },
 {
 "t": "Sat 14:00",
@@ -590,7 +593,7 @@
 "odds": 1.39,
 "ts": 1797080400.0,
 "r": "L",
-"sc": "3-0",
+"sc": "3-1",
 "ht": "1-0"
 },
 {
@@ -1389,14 +1392,17 @@
 "when": "Sat 12 Dec 06:09",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 3224.58,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 12:30",
 "game": "FC Dunav Ruse vs FC Lokomotiv 1929 Sofia",
 "pick": "Draw",
 "odds": 3.2,
-"ts": 1797075000.0
+"ts": 1797075000.0,
+"r": "L",
+"sc": "2-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:00",
@@ -1455,7 +1461,10 @@
 "game": "KF Laci vs KF Tirana",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797078600.0
+"ts": 1797078600.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 14:00",
@@ -6568,7 +6577,10 @@
 "game": "KF Laci vs KF Tirana",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797078600.0
+"ts": 1797078600.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 14:00",
