@@ -890,7 +890,7 @@
 "odds": 1.14,
 "ts": 1797075000.0,
 "r": "W",
-"sc": "2-0",
+"sc": "3-0",
 "ht": "0-0"
 },
 {
@@ -1402,7 +1402,7 @@
 "when": "Fri 11 Dec 23:49",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 203.67,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 10:00",
@@ -1439,7 +1439,10 @@
 "game": "Geylang International II vs Balestier Khalsa II",
 "pick": "Over 3.5",
 "odds": 1.75,
-"ts": 1797075000.0
+"ts": 1797075000.0,
+"r": "L",
+"sc": "2-1",
+"ht": "0-1"
 },
 {
 "t": "Sat 13:00",
