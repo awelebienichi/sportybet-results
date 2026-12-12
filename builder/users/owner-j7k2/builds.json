@@ -1,5 +1,25 @@
 [
 {
+"when": "Sat 12 Dec 05:38",
+"at": 1797050338,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-11"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxjx3jgxjhcy"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 11) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 11 Dec 23:49",
 "at": 1797029367,
 "req": {
@@ -12218,28 +12238,5 @@
 "chance": 0.0525
 }
 ]
-},
-{
-"when": "Fri 11 Dec 09:09",
-"at": 1796976568,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "dcall",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"target": 500,
-"stake": 200,
-"win": 100000,
-"rid": "mxipf0vxczfk"
-},
-"ok": false,
-"msg": "Could not reach 500 odds with 40 legs or fewer from the 0 games that pass the checks for double chance \u2013 all together (favourite or draw: better form and better shots, short price) (Fri 11). Allow more legs or a lower target."
 }
 ]
