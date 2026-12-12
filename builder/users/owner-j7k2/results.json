@@ -1226,7 +1226,7 @@
 "odds": 1.6,
 "ts": 1797069600.0,
 "r": "W",
-"sc": "0-3",
+"sc": "0-4",
 "ht": "0-1"
 },
 {
@@ -2282,7 +2282,7 @@
 "when": "Fri 11 Dec 23:36",
 "kind": "combined KFM6K8 + X90ZFV + XV7JGB + GU9YZ2 + GK3YBY + TFAB3V + KDSRUQ + MDPZ6V + V1RYBN",
 "odds": 361.37,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 06:00",
@@ -2299,7 +2299,10 @@
 "game": "Sampdoria Genoa vs Venezia FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.44,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 13:00",
@@ -3000,7 +3003,7 @@
 "when": "Fri 11 Dec 23:33",
 "kind": "combined KFM6K8 + X90ZFV + XV7JGB + GU9YZ2 + GK3YBY + TFAB3V + KDSRUQ + MDPZ6V + V1RYBN",
 "odds": 6.928585247783698e+16,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 01:30",
@@ -3106,7 +3109,7 @@
 "odds": 1.6,
 "ts": 1797069600.0,
 "r": "W",
-"sc": "0-3",
+"sc": "0-4",
 "ht": "0-1"
 },
 {
@@ -3124,7 +3127,10 @@
 "game": "Sampdoria Genoa vs Venezia FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.44,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 11:00",
@@ -3865,7 +3871,7 @@
 "odds": 1.6,
 "ts": 1797069600.0,
 "r": "W",
-"sc": "0-3",
+"sc": "0-4",
 "ht": "0-1"
 },
 {
@@ -4593,7 +4599,7 @@
 "when": "Fri 11 Dec 22:18",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1224.87,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 11:00",
@@ -4610,7 +4616,10 @@
 "game": "Sampdoria Genoa vs Venezia FC",
 "pick": "Over 2.5",
 "odds": 1.42,
-"ts": 1797069600.0
+"ts": 1797069600.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 13:00",
