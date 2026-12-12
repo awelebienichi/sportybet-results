@@ -2843,7 +2843,7 @@
 "when": "Fri 11 Dec 23:36",
 "kind": "combined KFM6K8 + X90ZFV + XV7JGB + GU9YZ2 + GK3YBY + TFAB3V + KDSRUQ + MDPZ6V + V1RYBN",
 "odds": 352.16,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 07:00",
@@ -2877,7 +2877,10 @@
 "game": "AL Ittifaq vs Forte Virtus FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 14:00",
@@ -3144,7 +3147,10 @@
 "game": "Koninklijke HFC vs SV Spakenburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 14:30",
@@ -4060,7 +4066,10 @@
 "game": "AL Ittifaq vs Forte Virtus FC",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.58,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 13:45",
@@ -4138,7 +4147,10 @@
 "game": "Koninklijke HFC vs SV Spakenburg",
 "pick": "Over/Under \u2013 Over 2.5",
 "odds": 1.51,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 14:00",
@@ -4584,7 +4596,10 @@
 "game": "AL Ittifaq vs Forte Virtus FC",
 "pick": "Over 2.5",
 "odds": 1.58,
-"ts": 1797079500.0
+"ts": 1797079500.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -5186,7 +5201,10 @@
 "game": "Koninklijke HFC vs SV Spakenburg",
 "pick": "Over 2.5",
 "odds": 1.51,
-"ts": 1797080400.0
+"ts": 1797080400.0,
+"r": "W",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Sat 14:30",
