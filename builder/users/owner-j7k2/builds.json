@@ -1,5 +1,138 @@
 [
 {
+"when": "Sat 12 Dec 06:09",
+"at": 1797052156,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxjyg2udvx42"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"10 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"21 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 7 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "Z4NRRP",
+"odds": 3224.58,
+"legs": [
+{
+"t": "Sat 12:30",
+"game": "FC Dunav Ruse vs FC Lokomotiv 1929 Sofia",
+"lg": "Bulgaria - Bulgarian Cup",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 48%), draw price 3.2; Flashscore home/away form 35%",
+"ts": 1797075000.0,
+"eid": "sr:match:76192314",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76192314|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "FC Famalicao vs CD Feirense",
+"lg": "Portugal - U19 Campeonato Nacional",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 48%), draw price 3.1; Flashscore home/away form 20%",
+"ts": 1797087600.0,
+"eid": "sr:match:72874526",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72874526|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "Shabab AL Ordun vs AL Jazeera Club Amman",
+"lg": "Jordan - Jordan League",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 47%), draw price 3.2; Flashscore home/away form 35%",
+"ts": 1797091200.0,
+"eid": "sr:match:76638426",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76638426|1||2"
+},
+{
+"t": "Sat 17:30",
+"game": "US Albinoleffe vs Calcio Lecco 1912",
+"lg": "Italy - Serie C, Group A",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.2; Flashscore home/away form 40%",
+"ts": 1797093000.0,
+"eid": "sr:match:73293414",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73293414|1||2"
+},
+{
+"t": "Sat 18:30",
+"game": "CD Lalin vs CD Estradense",
+"lg": "Spain Amateur - Tercera Federacion, Group 1",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1797096600.0,
+"eid": "sr:match:73553902",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73553902|1||2"
+},
+{
+"t": "Sat 19:00",
+"game": "Lusitania FC Lourosa vs CD Tondela",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.2; Flashscore home/away form 30%",
+"ts": 1797098400.0,
+"eid": "sr:match:72531730",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531730|1||2"
+},
+{
+"t": "Sat 19:00",
+"game": "FC De Montlouis vs Colmar",
+"lg": "France - National 1",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 48%), draw price 3.2; Flashscore home/away form 40%",
+"ts": 1797098400.0,
+"eid": "sr:match:73080546",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73080546|1||2"
+}
+],
+"chance": 0.0002
+}
+]
+},
+{
 "when": "Sat 12 Dec 06:08",
 "at": 1797052083,
 "req": {
@@ -12076,141 +12209,6 @@
 "spec": "",
 "oid": "2",
 "k": "73206950|1||2"
-}
-],
-"chance": 0.0003
-}
-]
-},
-{
-"when": "Fri 11 Dec 09:57",
-"at": 1796979456,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11",
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxir5r8s8tab"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"5 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"41 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 7 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "XVU3VQ",
-"odds": 2751.26,
-"legs": [
-{
-"t": "Fri 21:15",
-"game": "UE Sant Andreu vs AD Alcorcon",
-"lg": "Spain - Primera Federacion",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 40%",
-"ts": 1797020100.0,
-"eid": "sr:match:73068292",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73068292|1||2"
-},
-{
-"t": "Sat 16:30",
-"game": "CD Binissalem vs CD Llosetense",
-"lg": "Spain Amateur - Tercera Federacion, Group 11",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 41%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1797089400.0,
-"eid": "sr:match:73584788",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73584788|1||2"
-},
-{
-"t": "Sat 18:30",
-"game": "CD Lalin vs CD Estradense",
-"lg": "Spain Amateur - Tercera Federacion, Group 1",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1797096600.0,
-"eid": "sr:match:73553902",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73553902|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Club Milano SSD vs Rovato Vertovese",
-"lg": "Italy - Serie D, Group B",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73628840",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73628840|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Polisportiva Pietralunghese vs Lanciano FC",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73630774",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630774|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "ASD Castrumfavara vs Asd Digiesse Praiatortora",
-"lg": "Italy - Serie D, Group I",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73632300",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73632300|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "AC Bra vs Asti Calcio",
-"lg": "Italy - Serie D, Group A",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797168600.0,
-"eid": "sr:match:73627240",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73627240|1||2"
 }
 ],
 "chance": 0.0003
