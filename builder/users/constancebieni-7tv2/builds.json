@@ -1,5 +1,96 @@
 [
 {
+"when": "Sat 12 Dec 07:11",
+"at": 1797055919,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o35all",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-12"
+],
+"strict": "relaxed",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxk0ou4g7w21"
+},
+"ok": true,
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"note": [
+"14 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 4 games passed the checks (Sat 12, 18:00\u201323:59, 94 games on SportyBet), so this ticket has 4 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 4 legs win: about 8%."
+],
+"tickets": [
+{
+"code": "Q1NAHK",
+"odds": 9.99,
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "FC St. Gallen 1879 vs FC Vaduz",
+"lg": "Switzerland - Super League",
+"pick": "Over 3.5",
+"odds": 1.8,
+"why": "Over 3.5 lowest prices; expected goals 4.0 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%, footybets 68%",
+"ts": 1797094800.0,
+"eid": "sr:match:74379876",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "74379876|18|total=3.5|12"
+},
+{
+"t": "Sat 18:30",
+"game": "Borussia M\u00b4gladbach vs Eintracht Frankfurt",
+"lg": "Germany - Bundesliga",
+"pick": "Over 3.5",
+"odds": 1.97,
+"why": "Over 3.5 lowest prices; expected goals 3.2 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 55%, footybets 62%",
+"ts": 1797096600.0,
+"eid": "sr:match:72513372",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72513372|18|total=3.5|12"
+},
+{
+"t": "Sat 19:00",
+"game": "RSC Anderlecht vs KAA Gent",
+"lg": "Belgium - Super League, Women",
+"pick": "Over 3.5",
+"odds": 1.49,
+"why": "Over 3.5 lowest prices; expected goals 3.5 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
+"ts": 1797098400.0,
+"eid": "sr:match:72303014",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72303014|18|total=3.5|12"
+},
+{
+"t": "Sat 20:00",
+"game": "Union Rochefortoise vs FC Flenu",
+"lg": "Belgium - Nationale 1 ACFF",
+"pick": "Over 3.5",
+"odds": 1.89,
+"why": "Over 3.5 lowest prices; expected goals 3.3 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 50%",
+"ts": 1797102000.0,
+"eid": "sr:match:76120994",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76120994|18|total=3.5|12"
+}
+],
+"chance": 0.0824
+}
+]
+},
+{
 "when": "Sat 12 Dec 07:10",
 "at": 1797055838,
 "req": {
