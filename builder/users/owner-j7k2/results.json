@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "U2Y82A",
+"at": 1797171030,
+"when": "Sun 13 Dec 15:10",
+"kind": "your chosen markets",
+"odds": 1.45,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "GD Vitoria Sernache vs UD Oliveirense",
+"pick": "1st half GG \u2013 No",
+"odds": 1.12,
+"ts": 1797174000.0
+},
+{
+"t": "Sun 19:00",
+"game": "Wydad AC vs Maghreb AS de Fes",
+"pick": "1st half GG \u2013 No",
+"odds": 1.1,
+"ts": 1797184800.0
+},
+{
+"t": "Sun 19:30",
+"game": "Rapid Bucuresti 1923 vs FC Uta Arad",
+"pick": "1st half GG \u2013 No",
+"odds": 1.18,
+"ts": 1797186600.0
+}
+]
+},
+{
 "code": "VAC0PP",
 "at": 1797170968,
 "when": "Sun 13 Dec 15:09",
