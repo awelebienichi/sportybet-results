@@ -1,5 +1,318 @@
 [
 {
+"when": "Sun 13 Dec 07:21",
+"at": 1797142875,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxlggfr92ya3"
+},
+"ok": true,
+"kind": "Over 2.5 (lowest prices first)",
+"note": [
+"21 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "HH508Y",
+"odds": 135.66,
+"legs": [
+{
+"t": "Sun 08:30",
+"game": "Yuen Long FC vs Hoi King",
+"lg": "Hong Kong, China - 1. Division",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 50% / 80%; shots back it (chances worth 3.4 goals a game)",
+"ts": 1797147000.0,
+"eid": "sr:match:74058720",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74058720|18|total=2.5|12"
+},
+{
+"t": "Sun 11:00",
+"game": "Adana 1954 FK vs Iskenderun FK",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28: SportyBet's own price gives 74%, 75% of 4 meetings; teams' last 10 70% / 50%; Flashscore home/away form 75%",
+"ts": 1797156000.0,
+"eid": "sr:match:72837990",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837990|18|total=2.5|12"
+},
+{
+"t": "Sun 12:00",
+"game": "PAOK Thessaloniki vs OFI",
+"lg": "Greece - Super League, Women",
+"pick": "Over 2.5",
+"odds": 1.18,
+"why": "Over 2.5 at 1.18: SportyBet's own price gives 80%, 62% of 8 meetings; teams' last 10 50% / 60%; Flashscore home/away form 75%",
+"ts": 1797159600.0,
+"eid": "sr:match:74281456",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74281456|18|total=2.5|12"
+},
+{
+"t": "Sun 12:00",
+"game": "CD Toledo Sad vs CD Guadalajara B",
+"lg": "Spain Amateur - Tercera Federacion, Group 18",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 40% / 60%; Flashscore home/away form 55%, shots back it (chances worth 3.0 goals a game)",
+"ts": 1797159600.0,
+"eid": "sr:match:73560508",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73560508|18|total=2.5|12"
+},
+{
+"t": "Sun 12:15",
+"game": "FC Twente Enschede W vs PEC Zwolle",
+"lg": "Netherlands - KNVB beker, Women",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28: SportyBet's own price gives 74%, 88% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%",
+"ts": 1797160500.0,
+"eid": "sr:match:76079672",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76079672|18|total=2.5|12"
+},
+{
+"t": "Sun 13:00",
+"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Sebat Genclik Spor",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 60% / 80%",
+"ts": 1797163200.0,
+"eid": "sr:match:72837412",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837412|18|total=2.5|12"
+},
+{
+"t": "Sun 13:00",
+"game": "Arsenal U21 vs Newcastle United U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.38,
+"why": "Over 2.5 at 1.38: SportyBet's own price gives 68%, 88% of 8 meetings; teams' last 10 80% / 60%",
+"ts": 1797163200.0,
+"eid": "sr:match:73603250",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603250|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "Durham LFC vs Stoke City Lfc",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 100% / 80%; Flashscore home/away form 75%",
+"ts": 1797166800.0,
+"eid": "sr:match:76969980",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76969980|18|total=2.5|12"
+},
+{
+"t": "Sun 14:00",
+"game": "Derby County Lfc vs Leeds United LFC",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 100% / 80%; Flashscore home/away form 75%",
+"ts": 1797166800.0,
+"eid": "sr:match:76908726",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76908726|18|total=2.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Wolverhampton Wanderers WFC vs Cambridge United Women",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 2.5",
+"odds": 1.11,
+"why": "Over 2.5 at 1.11: SportyBet's own price gives 85%; teams' last 10 100% / 71%; Flashscore home/away form 85%",
+"ts": 1797170400.0,
+"eid": "sr:match:76908750",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76908750|18|total=2.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 75% / 78%",
+"ts": 1797170400.0,
+"eid": "sr:match:76908748",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76908748|18|total=2.5|12"
+},
+{
+"t": "Sun 15:00",
+"game": "Stockport County Lfc vs Loughborough Lightning Women",
+"lg": "England Amateur - FA Cup, Women",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 90% / 100%; Flashscore home/away form 75%",
+"ts": 1797170400.0,
+"eid": "sr:match:76908730",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76908730|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "Club Brugge vs KVC Westerlo",
+"lg": "Belgium - Pro League",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 90% / 60%; Flashscore home/away form 65%, footybets 84%, FotMob: 4.0 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 4.0 goals a game",
+"ts": 1797174000.0,
+"eid": "sr:match:72366488",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72366488|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "CD Calahorra vs CD Cenicero",
+"lg": "Spain Amateur - Tercera Federacion, Group 16",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 100% / 70%; Flashscore home/away form 70%",
+"ts": 1797174000.0,
+"eid": "sr:match:73563092",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73563092|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "The Belval Belvaux vs FC Differdange 03",
+"lg": "Luxembourg - Coupe de Luxembourg",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 70% / 80%; Flashscore home/away form 75%",
+"ts": 1797174000.0,
+"eid": "sr:match:77124494",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77124494|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "FC Mondercange vs Un Kaerjeng 97",
+"lg": "Luxembourg - Coupe de Luxembourg",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 at 1.27: SportyBet's own price gives 74%, 75% of 8 meetings; teams' last 10 60% / 100%",
+"ts": 1797174000.0,
+"eid": "sr:match:77124490",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77124490|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "SC Freiburg vs VfL Wolfsburg W",
+"lg": "Germany Amateur - Women Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%, 88% of 8 meetings; teams' last 10 70% / 90%; Flashscore home/away form 80%",
+"ts": 1797174000.0,
+"eid": "sr:match:72961110",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72961110|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "Avenir Beggen vs Union Titus Petange",
+"lg": "Luxembourg - Coupe de Luxembourg",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 at 1.35: SportyBet's own price gives 70%, 80% of 5 meetings; teams' last 10 70% / 80%; Flashscore home/away form 55%",
+"ts": 1797174000.0,
+"eid": "sr:match:77124502",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77124502|18|total=2.5|12"
+},
+{
+"t": "Sun 18:00",
+"game": "Pen-y-Bont FC vs Holyhead Hotspur",
+"lg": "Wales - FAW Welsh Cup",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 70% / 50%; Flashscore home/away form 50%",
+"ts": 1797181200.0,
+"eid": "sr:match:76880294",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76880294|18|total=2.5|12"
+},
+{
+"t": "Sun 21:00",
+"game": "San Antonio Bulo Bulo vs Club Bolivar",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%, footybets 85%, shots back it (chances worth 3.1 goals a game)",
+"ts": 1797192000.0,
+"eid": "sr:match:77468484",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468484|18|total=2.5|12"
+}
+],
+"chance": 0.0028
+}
+]
+},
+{
 "when": "Sun 13 Dec 07:20",
 "at": 1797142838,
 "req": {
@@ -8156,25 +8469,5 @@
 "chance": 0.0004
 }
 ]
-},
-{
-"when": "Sat 12 Dec 05:38",
-"at": 1797050338,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-11"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxjx3jgxjhcy"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 11) out of 0 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
