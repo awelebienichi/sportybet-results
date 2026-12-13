@@ -124,7 +124,10 @@
 "game": "NK Kustosija Zagreb vs NK Solin",
 "pick": "Goal Bounds \u2013 2-5+",
 "odds": 1.06,
-"ts": 1797175800.0
+"ts": 1797175800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 16:30",
@@ -470,14 +473,17 @@
 "when": "Sun 13 Dec 15:06",
 "kind": "your chosen markets",
 "odds": 1.2,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 16:30",
 "game": "NK Kustosija Zagreb vs NK Solin",
 "pick": "Goal bounds 2-5+",
 "odds": 1.06,
-"ts": 1797175800.0
+"ts": 1797175800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 17:00",
@@ -901,7 +907,7 @@
 "odds": 1.35,
 "ts": 1797174000.0,
 "r": "W",
-"sc": "1-2",
+"sc": "1-3",
 "ht": "0-0"
 },
 {
@@ -1078,7 +1084,10 @@
 "game": "Moreirense vs FC Famalicao",
 "pick": "Draw",
 "odds": 3.05,
-"ts": 1797175800
+"ts": 1797175800,
+"r": "W",
+"sc": "2-2",
+"ht": "2-1"
 },
 {
 "t": "Sun 17:00",
@@ -1402,7 +1411,7 @@
 "odds": 1.35,
 "ts": 1797174000,
 "r": "W",
-"sc": "1-2",
+"sc": "1-3",
 "ht": "0-0"
 },
 {
@@ -1678,7 +1687,10 @@
 "game": "NK Kustosija Zagreb vs Solin U19",
 "pick": "Over 2.5",
 "odds": 1.32,
-"ts": 1797175800
+"ts": 1797175800,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 17:00",
@@ -2285,7 +2297,10 @@
 "game": "NK Kustosija Zagreb vs Solin U19",
 "pick": "Over 2.5",
 "odds": 1.32,
-"ts": 1797175800
+"ts": 1797175800,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 17:00",
