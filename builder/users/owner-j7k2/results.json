@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VGG27L",
+"at": 1797170512,
+"when": "Sun 13 Dec 15:01",
+"kind": "strong favourites to win",
+"odds": 1.45,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "SC Freiburg vs VfL Wolfsburg W",
+"pick": "VfL Wolfsburg W to win",
+"odds": 1.17,
+"ts": 1797174000.0
+},
+{
+"t": "Sun 18:00",
+"game": "Atletico Madrid vs CF Trival Valderas Alcorcon",
+"pick": "Atletico Madrid to win",
+"odds": 1.06,
+"ts": 1797181200.0
+},
+{
+"t": "Sun 21:30",
+"game": "Porto vs Estrela Amadora",
+"pick": "Porto to win",
+"odds": 1.17,
+"ts": 1797193800.0
+}
+]
+},
+{
 "code": "MSKNP5",
 "at": 1797170468,
 "when": "Sun 13 Dec 15:01",
@@ -217,7 +248,10 @@
 "game": "FC Groningen vs Feyenoord",
 "pick": "Over 2.5",
 "odds": 1.43,
-"ts": 1797168600.0
+"ts": 1797168600.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sun 15:00",
@@ -698,7 +732,10 @@
 "game": "Groningen vs Feyenoord",
 "pick": "Over 2.5",
 "odds": 1.4,
-"ts": 1797168600
+"ts": 1797168600,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sun 14:30",
@@ -1580,7 +1617,7 @@
 "odds": 1.47,
 "ts": 1797165000.0,
 "r": "L",
-"sc": "0-4",
+"sc": "1-4",
 "ht": "0-3"
 },
 {
@@ -1761,7 +1798,7 @@
 "odds": 1.24,
 "ts": 1797168600.0,
 "r": "W",
-"sc": "2-0",
+"sc": "3-0",
 "ht": ""
 },
 {
@@ -2481,14 +2518,20 @@
 "game": "Rasisalai United vs Sisaket United FC",
 "pick": "Over 2.5",
 "odds": 1.6,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:45",
 "game": "Khor Fakkan Club vs Ajman Club",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1797165900.0
+"ts": 1797165900.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Sun 15:00",
@@ -2816,7 +2859,10 @@
 "game": "FC Groningen vs Feyenoord",
 "pick": "Over 2.5",
 "odds": 1.45,
-"ts": 1797168600.0
+"ts": 1797168600.0,
+"r": "W",
+"sc": "3-0",
+"ht": ""
 },
 {
 "t": "Sun 14:30",
