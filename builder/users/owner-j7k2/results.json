@@ -1578,7 +1578,7 @@
 "when": "Sun 13 Dec 07:50",
 "kind": "3 goals in a row \u2013 No (any team)",
 "odds": 27.29,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 10:00",
@@ -1605,7 +1605,10 @@
 "game": "Juventus Next Gen vs US Folgore Caratese",
 "pick": "Any team 3+ goals in a row \u2013 No",
 "odds": 1.21,
-"ts": 1797161400.0
+"ts": 1797161400.0,
+"r": "L",
+"sc": "3-0",
+"ht": "1-0"
 },
 {
 "t": "Sun 13:40",
@@ -1751,21 +1754,27 @@
 "when": "Sun 13 Dec 07:45",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 930.45,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "UD Almansa vs UD Socuellamos CF",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:00",
 "game": "CD Huetor Vega vs UD Almeria B",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:30",
@@ -1965,14 +1974,17 @@
 "when": "Sun 13 Dec 07:33",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 716.85,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "UD Torre Del Mar vs CR Granada",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 13:00",
@@ -2017,7 +2029,7 @@
 "when": "Sun 13 Dec 07:30",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 636.92,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 11:30",
@@ -2034,7 +2046,10 @@
 "game": "AD San Clemente vs CD Tarancon",
 "pick": "Draw",
 "odds": 2.95,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -2433,7 +2448,7 @@
 "when": "Sun 13 Dec 07:17",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 2513.85,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
@@ -2450,7 +2465,10 @@
 "game": "Dos Hermanas CF 1971 vs Conil CF",
 "pick": "Over 2.5",
 "odds": 1.48,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:00",
@@ -2881,14 +2899,17 @@
 "when": "Sun 13 Dec 06:33",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 8253.78,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "UD Almansa vs UD Socuellamos CF",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:00",
@@ -2902,7 +2923,10 @@
 "game": "CD Huetor Vega vs UD Almeria B",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:00",
@@ -3085,21 +3109,27 @@
 "when": "Sun 13 Dec 06:33",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 5929.93,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 12:00",
 "game": "AD San Clemente vs CD Tarancon",
 "pick": "Draw",
 "odds": 2.95,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-1"
 },
 {
 "t": "Sun 12:00",
 "game": "UD Torre Del Mar vs CR Granada",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "L",
+"sc": "0-3",
+"ht": "0-2"
 },
 {
 "t": "Sun 14:30",
