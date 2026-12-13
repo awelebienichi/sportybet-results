@@ -2,6 +2,30 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "U1HPB5",
+"at": 1797171317,
+"when": "Sun 13 Dec 15:15",
+"kind": "your chosen markets",
+"odds": 1.55,
+"status": "open",
+"legs": [
+{
+"t": "Sun 21:00",
+"game": "AD Berazategui vs Club Estrella Del Sur (Alejandro Korn)",
+"pick": "1st half double chance AD Berazategui or draw",
+"odds": 1.29,
+"ts": 1797192000.0
+},
+{
+"t": "Sun 23:00",
+"game": "Alianza Lima vs Universitario de Deportes",
+"pick": "1st half double chance Alianza Lima or draw",
+"odds": 1.2,
+"ts": 1797199200.0
+}
+]
+},
+{
 "code": "U2Y82A",
 "at": 1797171030,
 "when": "Sun 13 Dec 15:10",
@@ -405,7 +429,7 @@
 "odds": 1.43,
 "ts": 1797168600.0,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -895,7 +919,7 @@
 "odds": 1.4,
 "ts": 1797168600,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": ""
 },
 {
@@ -1959,7 +1983,7 @@
 "odds": 1.24,
 "ts": 1797168600.0,
 "r": "W",
-"sc": "3-0",
+"sc": "3-1",
 "ht": ""
 },
 {
