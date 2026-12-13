@@ -7,14 +7,17 @@
 "when": "Sat 12 Dec 23:52",
 "kind": "basketball \u2013 total points",
 "odds": 60.65,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 01:00",
 "game": "Washington Wizards vs Charlotte Hornets",
 "pick": "Over 201.5 total points",
 "odds": 1.24,
-"ts": 1797120000.0
+"ts": 1797120000.0,
+"r": "L",
+"sc": "90-96",
+"ht": "33-19"
 },
 {
 "t": "Sun 02:00",
