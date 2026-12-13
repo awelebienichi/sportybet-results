@@ -455,7 +455,7 @@
 "when": "Sun 13 Dec 10:48",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Bet9ja)",
 "odds": 2107.31,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 11:30",
@@ -472,7 +472,10 @@
 "game": "Nairobi City Stars vs Sofapaka",
 "pick": "Draw",
 "odds": 2.95,
-"ts": 1797163200
+"ts": 1797163200,
+"r": "L",
+"sc": "2-1",
+"ht": "1-0"
 },
 {
 "t": "Sun 16:00",
@@ -1648,7 +1651,7 @@
 "odds": 1.47,
 "ts": 1797165000.0,
 "r": "L",
-"sc": "1-4",
+"sc": "2-4",
 "ht": "0-3"
 },
 {
@@ -2331,7 +2334,10 @@
 "game": "Nairobi City Stars FC vs Sofapaka FC",
 "pick": "Draw",
 "odds": 3.0,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "2-1",
+"ht": "1-0"
 },
 {
 "t": "Sun 14:30",
