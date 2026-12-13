@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "PHAVZ1",
+"at": 1797169845,
+"when": "Sun 13 Dec 14:50",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.37,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:30",
+"game": "Casa Pia Lisbon vs Nacional da Madeira",
+"pick": "1st half Casa Pia Lisbon corners Under 4.5",
+"odds": 1.11,
+"ts": 1797175800.0
+},
+{
+"t": "Sun 17:15",
+"game": "Rennes vs Monaco",
+"pick": "1st half Rennes corners Under 4.5",
+"odds": 1.12,
+"ts": 1797178500.0
+},
+{
+"t": "Sun 20:45",
+"game": "Napoli vs AC Milan",
+"pick": "1st half Napoli corners Under 4.5",
+"odds": 1.1,
+"ts": 1797191100.0
+}
+]
+},
+{
 "code": "LYBA99",
 "at": 1797169697,
 "when": "Sun 13 Dec 14:48",
@@ -2317,7 +2348,7 @@
 "odds": 1.58,
 "ts": 1797163200.0,
 "r": "W",
-"sc": "0-5",
+"sc": "0-6",
 "ht": "0-3"
 },
 {
@@ -2332,7 +2363,10 @@
 "game": "CD Lugo U19 vs Racing de Santander",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 13:00",
@@ -2516,7 +2550,10 @@
 "game": "FK BSK Banja Luka vs FK Borac Banja Luka",
 "pick": "Over 2.5",
 "odds": 1.54,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 13:30",
