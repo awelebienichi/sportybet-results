@@ -1,6 +1,83 @@
 [
 {
 "when": "Sun 13 Dec 14:47",
+"at": 1797169662,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxlweknxfnqb"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"27 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"3 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 45%."
+],
+"tickets": [
+{
+"code": "KJ35ZD",
+"odds": 1.91,
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "CD Calahorra vs CD Cenicero",
+"lg": "Spain Amateur - Tercera Federacion, Group 16",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 100% / 70%; Flashscore home/away form 70%",
+"ts": 1797174000.0,
+"eid": "sr:match:73563092",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73563092|18|total=2.5|12"
+},
+{
+"t": "Sun 16:00",
+"game": "The Belval Belvaux vs FC Differdange 03",
+"lg": "Luxembourg - Coupe de Luxembourg",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%; teams' last 10 70% / 80%; Flashscore home/away form 75%",
+"ts": 1797174000.0,
+"eid": "sr:match:77124494",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77124494|18|total=2.5|12"
+},
+{
+"t": "Sun 21:00",
+"game": "San Antonio Bulo Bulo vs Club Bolivar",
+"lg": "Bolivia - Division Profesional",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.24: SportyBet's own price gives 76%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%, shots back it (chances worth 3.1 goals a game)",
+"ts": 1797192000.0,
+"eid": "sr:match:77468484",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77468484|18|total=2.5|12"
+}
+],
+"chance": 0.4531
+}
+]
+},
+{
+"when": "Sun 13 Dec 14:47",
 "at": 1797169624,
 "req": {
 "u": "owner-j7k2",
@@ -7485,318 +7562,6 @@
 }
 ],
 "chance": 0.0062
-}
-]
-},
-{
-"when": "Sat 12 Dec 23:30",
-"at": 1797114636,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "bball",
-"kind": "mix",
-"legs": 20,
-"days": [
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "relaxed",
-"rid": "mxkzjhb2pqc4"
-},
-"ok": true,
-"kind": "basketball \u2013 best market per game",
-"note": [
-"Relaxed: in testing about 80 in 100 such legs came true.",
-"Chance all 20 legs win: about 2% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "YCCLJ5",
-"odds": 17.59,
-"legs": [
-{
-"t": "Sun 00:00",
-"game": "Cal State East Bay Pioneers vs Northwest Nazarene Nighthawks",
-"lg": "USA - NCAA, Regular Season",
-"pick": "Cal State East Bay Pioneers to win (incl. OT)",
-"odds": 1.2,
-"why": "expected Cal State East Bay Pioneers 76 \u2013 Northwest Nazarene Nighthawks 69 (last 10/10 games, home edge included); 69% by the stats, 74% with the price",
-"ts": 1797116400.0,
-"eid": "sr:match:75922654",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "75922654|219||4"
-},
-{
-"t": "Sun 00:30",
-"game": "Marquette Golden Eagles vs Mississippi State Bulldogs",
-"lg": "USA - NCAA, Regular Season",
-"pick": "Marquette Golden Eagles to win (incl. OT)",
-"odds": 1.21,
-"why": "expected Marquette Golden Eagles 77 \u2013 Mississippi State Bulldogs 68 (last 10/10 games, home edge included); 73% by the stats, 75% with the price; Flashscore home/away form 70%",
-"ts": 1797118200.0,
-"eid": "sr:match:72714644",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72714644|219||4"
-},
-{
-"t": "Sun 06:05",
-"game": "Tryhoop Okayama vs Bambitious Nara",
-"lg": "Japan - B League One",
-"pick": "Tryhoop Okayama to win (incl. OT)",
-"odds": 1.05,
-"why": "expected Tryhoop Okayama 84 \u2013 Bambitious Nara 71 (last 10/10 games, home edge included, Tryhoop Okayama on 2nd game in 2 days, Bambitious Nara on 2nd game in 2 days); 81% by the stats, 85% with the price; Flashscore home/away form 85%",
-"ts": 1797138300.0,
-"eid": "sr:match:72703426",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72703426|219||4"
-},
-{
-"t": "Sun 06:05",
-"game": "Toyama Grouses vs Yokohama B-Corsairs",
-"lg": "Japan - B League Premier",
-"pick": "Toyama Grouses to win (incl. OT)",
-"odds": 1.1,
-"why": "expected Toyama Grouses 86 \u2013 Yokohama B-Corsairs 77 (last 10/10 games, home edge included, Toyama Grouses on 2nd game in 2 days, Yokohama B-Corsairs on 2nd game in 2 days); 72% by the stats, 79% with the price",
-"ts": 1797138300.0,
-"eid": "sr:match:72696438",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72696438|219||4"
-},
-{
-"t": "Sun 06:05",
-"game": "Altiri Chiba vs Sendai 89Ers",
-"lg": "Japan - B League Premier",
-"pick": "Sendai 89Ers to win (incl. OT)",
-"odds": 1.07,
-"why": "expected Altiri Chiba 79 \u2013 Sendai 89Ers 85 (last 10/10 games, home edge included); 65% by the stats, 77% with the price; Flashscore home/away form 70%",
-"ts": 1797138300.0,
-"eid": "sr:match:72696436",
-"mid": "219",
-"spec": "",
-"oid": "5",
-"k": "72696436|219||5"
-},
-{
-"t": "Sun 10:00",
-"game": "Dubai Basketball vs KD Ilirija",
-"lg": "International - Liga ABA",
-"pick": "KD Ilirija Q1 Over 15.5 points",
-"odds": 1.34,
-"why": "expected Dubai Basketball 83 \u2013 KD Ilirija 78 (last 10/10 games, home edge included); 79% by the stats, 74% with the price",
-"ts": 1797152400.0,
-"eid": "sr:match:74131998",
-"mid": "757",
-"spec": "total=15.5|quarternr=1",
-"oid": "12",
-"k": "74131998|757|total=15.5|quarternr=1|12"
-},
-{
-"t": "Sun 12:00",
-"game": "BC Lokomotiv Kuban vs BK Uralmash Yekaterinburg",
-"lg": "International - United League",
-"pick": "BC Lokomotiv Kuban to win (incl. OT)",
-"odds": 1.09,
-"why": "expected BC Lokomotiv Kuban 93 \u2013 BK Uralmash Yekaterinburg 83 (last 10/10 games, home edge included); 75% by the stats, 81% with the price",
-"ts": 1797159600.0,
-"eid": "sr:match:73734750",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "73734750|219||4"
-},
-{
-"t": "Sun 12:00",
-"game": "Olimpia Milano vs Pallacanestro Reggiana",
-"lg": "Italy - Serie A",
-"pick": "Olimpia Milano to win (incl. OT)",
-"odds": 1.1,
-"why": "expected Olimpia Milano 89 \u2013 Pallacanestro Reggiana 80 (last 10/10 games, home edge included); 72% by the stats, 79% with the price",
-"ts": 1797159600.0,
-"eid": "sr:match:73432208",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "73432208|219||4"
-},
-{
-"t": "Sun 12:30",
-"game": "Celta Baloncesto vs Uni Girona Cb",
-"lg": "Spain - Liga Femenina, Women",
-"pick": "Uni Girona Cb to win (incl. OT)",
-"odds": 1.08,
-"why": "expected Celta Baloncesto 69 \u2013 Uni Girona Cb 81 (last 10/10 games, home edge included); 77% by the stats, 82% with the price",
-"ts": 1797161400.0,
-"eid": "sr:match:73115596",
-"mid": "219",
-"spec": "",
-"oid": "5",
-"k": "73115596|219||5"
-},
-{
-"t": "Sun 12:30",
-"game": "Hebei vs Sichuan",
-"lg": "China - WCBA",
-"pick": "Sichuan to win (incl. OT)",
-"odds": 1.09,
-"why": "expected Hebei 74 \u2013 Sichuan 80 (last 10/10 games, home edge included); 65% by the stats, 76% with the price",
-"ts": 1797161400.0,
-"eid": "sr:match:76692246",
-"mid": "219",
-"spec": "",
-"oid": "5",
-"k": "76692246|219||5"
-},
-{
-"t": "Sun 14:30",
-"game": "BC Guco Lier vs Sfs Bcca Neufchateau",
-"lg": "Belgium - Top Division 1",
-"pick": "BC Guco Lier to win (incl. OT)",
-"odds": 1.05,
-"why": "expected BC Guco Lier 89 \u2013 Sfs Bcca Neufchateau 71 (last 10/10 games, home edge included); 88% by the stats, 89% with the price",
-"ts": 1797168600.0,
-"eid": "sr:match:111111114246092",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "111111114246092|219||4"
-},
-{
-"t": "Sun 15:00",
-"game": "LKS Lodz vs Wkk Wroclaw",
-"lg": "Poland - 1. Liga",
-"pick": "LKS Lodz to win (incl. OT)",
-"odds": 1.11,
-"why": "expected LKS Lodz 92 \u2013 Wkk Wroclaw 85 (last 10/10 games, home edge included); 68% by the stats, 77% with the price; Flashscore home/away form 70%",
-"ts": 1797170400.0,
-"eid": "sr:match:73659692",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "73659692|219||4"
-},
-{
-"t": "Sun 15:00",
-"game": "MKS Dabrowa Gornicza vs Stal Ostrow Wielkopolski",
-"lg": "Poland - PLK",
-"pick": "MKS Dabrowa Gornicza to win (incl. OT)",
-"odds": 1.28,
-"why": "expected MKS Dabrowa Gornicza 90 \u2013 Stal Ostrow Wielkopolski 79 (last 10/10 games, home edge included); 76% by the stats, 75% with the price; Flashscore home/away form 70%",
-"ts": 1797170400.0,
-"eid": "sr:match:72677012",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72677012|219||4"
-},
-{
-"t": "Sun 15:50",
-"game": "Gargzdai Basketball vs BC Jonava",
-"lg": "Lithuania - LKL",
-"pick": "Gargzdai Basketball to win (incl. OT)",
-"odds": 1.3,
-"why": "expected Gargzdai Basketball 91 \u2013 BC Jonava 78 (last 10/10 games, home edge included); 80% by the stats, 76% with the price; Flashscore home/away form 75%",
-"ts": 1797173400.0,
-"eid": "sr:match:73659048",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "73659048|219||4"
-},
-{
-"t": "Sun 16:00",
-"game": "Helsinki Seagulls vs Honka Espoo",
-"lg": "Finland - Korisliiga",
-"pick": "Helsinki Seagulls to win (incl. OT)",
-"odds": 1.2,
-"why": "expected Helsinki Seagulls 98 \u2013 Honka Espoo 89 (last 10/10 games, home edge included); 71% by the stats, 75% with the price; Flashscore home/away form 75%",
-"ts": 1797174000.0,
-"eid": "sr:match:72686212",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72686212|219||4"
-},
-{
-"t": "Sun 16:30",
-"game": "JDA Dijon Basket vs Boulazac Basket Dordogne",
-"lg": "France - LNB Elite",
-"pick": "JDA Dijon Basket to win (incl. OT)",
-"odds": 1.24,
-"why": "expected JDA Dijon Basket 91 \u2013 Boulazac Basket Dordogne 81 (last 10/10 games, home edge included); 75% by the stats, 76% with the price; Flashscore home/away form 75%",
-"ts": 1797175800.0,
-"eid": "sr:match:74295788",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "74295788|219||4"
-},
-{
-"t": "Sun 17:00",
-"game": "KK Zadar vs BC Vienna",
-"lg": "International - Liga ABA",
-"pick": "KK Zadar to win (incl. OT)",
-"odds": 1.25,
-"why": "expected KK Zadar 92 \u2013 BC Vienna 76 (last 10/10 games, home edge included, BC Vienna on 2nd game in 2 days); 85% by the stats, 80% with the price",
-"ts": 1797177600.0,
-"eid": "sr:match:74131992",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "74131992|219||4"
-},
-{
-"t": "Sun 17:00",
-"game": "Srsni Pisek vs USK Prague",
-"lg": "Czechia - NBL",
-"pick": "Srsni Pisek to win (incl. OT)",
-"odds": 1.14,
-"why": "expected Srsni Pisek 93 \u2013 USK Prague 84 (last 10/10 games, home edge included); 72% by the stats, 77% with the price",
-"ts": 1797177600.0,
-"eid": "sr:match:72627146",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "72627146|219||4"
-},
-{
-"t": "Sun 17:00",
-"game": "KK Studio Zagreb vs ZKK Tresnjevka 2009",
-"lg": "Croatia - Premijer Liga, Women",
-"pick": "KK Studio Zagreb to win (incl. OT)",
-"odds": 1.2,
-"why": "expected KK Studio Zagreb 72 \u2013 ZKK Tresnjevka 2009 64 (last 10/10 games, home edge included); 71% by the stats, 75% with the price",
-"ts": 1797177600.0,
-"eid": "sr:match:73932630",
-"mid": "219",
-"spec": "",
-"oid": "4",
-"k": "73932630|219||4"
-},
-{
-"t": "Sun 18:00",
-"game": "BK Wolves Radotin vs BK Jindrichuv Hradec",
-"lg": "Czechia - 1. Liga",
-"pick": "BK Jindrichuv Hradec to win (incl. OT)",
-"odds": 1.05,
-"why": "expected BK Wolves Radotin 80 \u2013 BK Jindrichuv Hradec 86 (last 10/10 games, home edge included); 66% by the stats, 78% with the price",
-"ts": 1797181200.0,
-"eid": "sr:match:72628622",
-"mid": "219",
-"spec": "",
-"oid": "5",
-"k": "72628622|219||5"
-}
-],
-"chance": 0.0214
 }
 ]
 }
