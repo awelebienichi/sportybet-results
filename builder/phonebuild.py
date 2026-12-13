@@ -174,7 +174,8 @@ def league_stats(G, LX):
             for m in LX.get(t, []): L[g["lg"]][m["id"]] = m["gf"] + m["ga"]
     return {k: (sum(v.values())/len(v), sum(x >= 3 for x in v.values())/len(v), sum(x <= 1 for x in v.values())/len(v)) for k, v in L.items() if len(v) >= 15}
 
-O25_MAX = {0.0: 1.50, 0.1: 1.60, 0.2: 1.70}   # Over 2.5 price cap by strictness: tracked legs at 1.70+ won 35-39% vs 46-56% implied
+O25_MAX = {0.0: 1.40, 0.1: 1.45, 0.2: 1.50}   # Over 2.5 price cap by strictness: tracked legs at 1.70+ won 35-39% vs 46-56% implied;
+# 13 Dec (user: "lower it"): 1.45-1.60 lost every week – 58.7% (30 Nov-6 Dec, 235 legs) and 60.7% (7-13 Dec, 214) vs 65.5% implied
 U35_FAV = 1.60   # no Under 3.5 when either side is priced under this to win: Under 3.5 came true 42% (favourite <1.30) / 58-61% (1.30-1.60)
                  # vs 67-70% (1.60+) on 612 priced favourites – blowouts (Boca 5-0, Canuelas 4-0, PAOK 4-0) were most of the losses
 U35_MAX, U35_EXP = 1.25, 2.8   # Under 3.5 (17 Nov, 4,149 replayed games): came true 76% when expected goals < 2.4, 64% at 2.8-3.2,
@@ -224,7 +225,7 @@ def pick_goals(G, LX, kind):
             # Over 2.5 is PRICE-LED (16 Nov test, 1,002 priced candidates + 581 tracked legs): teams on hot Over 2.5 runs did WORSE
             # than their odds (both 70%+ of last 10: won 60% vs 67% implied; 80%+: 51% vs 68%) – the bookmaker already prices the
             # run in. The price itself was honest (1.50 or less: 70-73% won), so legs are taken lowest price first, under a cap.
-            if g["ou"][(spec, oid)] > O25_MAX.get(round(ST["L"], 1), 1.60): continue
+            if g["ou"][(spec, oid)] > O25_MAX.get(round(ST["L"], 1), 1.45): continue
             C.append((g, sum(m["gf"] + m["ga"] >= 3 for m in H) / len(H), sum(m["gf"] + m["ga"] >= 3 for m in A) / len(A), lambda n: n >= 3)); continue
         hit = (lambda n: n >= line) if over else (lambda n: n < line)
         hu = sum(hit(m["gf"] + m["ga"]) for m in H) / len(H); au = sum(hit(m["gf"] + m["ga"]) for m in A) / len(A)
@@ -365,7 +366,7 @@ def pick_goalmix(G, LX):
     """user's type (24 Nov): Over 2.5 and Over 1.5 together from teams that score a lot. Over 2.5 legs: goal-fest games only (season
     goals a game, same gate as pick_season goalfest) priced up to the Over 2.5 cap, taken lowest price first (16 Nov: the price is what
     held up for Over 2.5); Over 1.5 legs: the top tier only (o15_top). Each leg is tagged so the tickets keep the user's 35/65 split."""
-    O25 = [p for p in pick_season(G, LX, "goalfest", 200) if p["spec"] == "total=2.5" and p["odds"] <= O25_MAX.get(round(ST["L"], 1), 1.60)]
+    O25 = [p for p in pick_season(G, LX, "goalfest", 200) if p["spec"] == "total=2.5" and p["odds"] <= O25_MAX.get(round(ST["L"], 1), 1.45)]
     for p in O25: p["part"] = "o25"; p["rate"] = 1 / (p["odds"] * 1.06)
     O15 = [p for p in pick_goals(G, LX, "o15") if p.get("top")]
     for p in O15: p["part"] = "o15"
@@ -390,7 +391,7 @@ def pick_o25quiet(G, LX, k=3):
     last3 = lambda L: " ".join(f"{m['gf']}-{m['ga']}" for m in L[:k])
     for name, P_ in pools:
         for p in sorted(P_, key=lambda p: p["odds"]):
-            if p["eid"] in seen or p["eid"] not in GM or p["odds"] > O25_MAX.get(round(ST["L"], 1), 1.60): continue
+            if p["eid"] in seen or p["eid"] not in GM or p["odds"] > O25_MAX.get(round(ST["L"], 1), 1.45): continue
             g = GM[p["eid"]]; H, A = LX.get(g["hid"], []), LX.get(g["aid"], [])
             if not (q3(H) or q3(A)) or (q3(H) and q3(A)): continue
             Q = H if q3(H) else A; rest = Q[k:]                                    # the quiet team must really be a high scorer (user, 25 Nov):
@@ -410,7 +411,7 @@ def pick_o25all(G, LX):
     member, first = {}, {}
     for name, P_ in pools:
         for p in P_:
-            if p["odds"] > O25_MAX.get(round(ST["L"], 1), 1.60): continue
+            if p["odds"] > O25_MAX.get(round(ST["L"], 1), 1.45): continue
             member.setdefault(p["eid"], []).append(name); first.setdefault(p["eid"], p)
     return [dict(p, rate=1 / (p["odds"] * 1.06), why=" + ".join(dict.fromkeys(member[e])) + "; " + p.get("why", "")) for e, p in first.items()]
 
@@ -617,7 +618,7 @@ def safe_enough(k, g, LX, rate, odds):
         if len(H_) < 6 or len(A_) < 6 or exp_goals(H_, A_) >= U35_EXP: return False   # no Under 3.5 between teams that score a lot
         if goals_avg(H_, A_) >= 2.0 + 2 * ST["L"]: return False                         # teams that hardly score only (29 Nov)
         if min(g["x"].get("1", 99), g["x"].get("3", 99)) < U35_FAV: return False       # nor with a strong favourite (blowouts)
-    if k == "o25": mx = min(mx, O25_MAX.get(round(ST["L"], 1), 1.60))
+    if k == "o25": mx = min(mx, O25_MAX.get(round(ST["L"], 1), 1.45))
     if odds > mx or rate < bar(k): return False
     try:
         import rollover
@@ -971,7 +972,7 @@ def rebuild(req):
             elif k == "u35":
                 if od > U35_MAX or exp_goals(LX[g["hid"]], LX[g["aid"]]) >= U35_EXP or min(xh, xa) < U35_FAV or goals_avg(LX[g["hid"]], LX[g["aid"]]) >= 2.0 + 2 * ST["L"]: continue
             elif k == "o25":
-                if od > O25_MAX.get(round(ST["L"], 1), 1.60): continue
+                if od > O25_MAX.get(round(ST["L"], 1), 1.45): continue
                 pb = 1 / (od * 1.06)                                              # price-led: hot Over 2.5 runs did worse than the odds
             opts.append(dict(k=k, od=od, r=pb, rs=R[k], mid=mid, spec=spec, oid=oid, lab=lab.format(h=g["h"], a=g["a"])))
         if not opts: continue
@@ -1211,7 +1212,7 @@ def pick_season(G, LX, kind, want):
         if not od or od < 1.06: continue
         if not (mid == "1" and oid == "2") and (r_ < floor or od > 1.70): continue    # no coin-flip prices (draws are judged on their draw rate)
         if spec == "total=3.5" and oid == "13" and od > U35_MAX: continue
-        if spec == "total=2.5" and oid == "12" and od > O25_MAX.get(round(ST["L"], 1), 1.60): continue   # 29 Nov: goal-fest Over 2.5 above 1.60 won 50% vs 61% implied
+        if spec == "total=2.5" and oid == "12" and od > O25_MAX.get(round(ST["L"], 1), 1.45): continue   # 29 Nov: goal-fest Over 2.5 above 1.60 won 50% vs 61% implied
         if mid == "18" and spec == "total=2.5" and oid == "13" and r_ < .80 and kind != "lowbounce": continue     # Under 2.5: the tracker's weakest market (the lowbounce type uses the normal bar)
         if mid == "1" and oid == "2" and od < 3.0: continue                             # the draw only pays at 3.00+ (35% needs 2.86 to break even)
         v = edge(r_, od) + (1 if mid == "1" and oid == "2" else 0)                  # a draw that meets the tested rule takes the game (25 Nov)
