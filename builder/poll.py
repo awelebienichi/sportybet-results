@@ -12,6 +12,25 @@ STATE = os.path.join(HERE, "state.json"); BUILDS = os.path.join(HERE, "builds.js
 LAGOS = dt.timezone(dt.timedelta(hours=1))
 
 import users
+def set_skip(uid, req, builds):
+    """'Skip games from my earlier builds' (req.fresh): phonebuild.AVOID = the games of EVERY build since the person's last Reset
+    (up to the last 15 pulls), so pull after pull keeps giving new games until they press Reset; games that have kicked off no longer
+    count. Rollover and live builds don't count. OFF unless asked (user, 17 Nov – skipping games cut how many games the builder can use).
+    Used by the cloud listener and, for Bet9ja, by b9mac.py (13 Dec: Bet9ja requests went to the Mac before this ran, so the box did
+    nothing there). Bet9ja and SportyBet legs share Sportradar ids (sr:match:...), so either book's earlier games are skipped."""
+    phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
+    if not req.get("fresh") or req.get("type") in ("live", "bblive", "livemix", "rebuild", "combine"): return
+    def _rq(b):
+        r = b.get("req") or {}
+        if isinstance(r, str):
+            try: import ast; r = ast.literal_eval(r)
+            except Exception: r = {}
+        return r
+    since = users.profile(uid).get("skip_from", 0)
+    pulls = [b for b in builds if b.get("ok") and (b.get("at") or 0) >= since and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")][:15]
+    phonebuild.AVOID["eids"] = {l.get("eid") for b in pulls for t in (b.get("tickets") or []) for l in t.get("legs") or []
+                                if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
+
 def notify(title, body, prio="high", tags="soccer", topic=None, click=None):
     topic = topic or OUT
     if not topic: print("NOTIFY", title, body); return
@@ -78,20 +97,7 @@ def handle(msgs, state):
         for _k in ("key", "sig", "ts"): req.pop(_k, None)                        # nothing secret goes into the public lists
         builds = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
         print("building", uid, req, flush=True); t0 = time.time()
-        phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
-        if req.get("fresh") and req.get("type") not in ("live", "bblive", "livemix", "rebuild", "combine"):   # OFF unless asked: user, 17 Nov – skipping games cut how many games the builder can use
-            # 7 Dec (user): the games of EVERY build since the person's last Reset (up to the last 15 pulls), so pull after pull keeps
-            # giving new games until they press Reset; games that have kicked off no longer count. Rollover and live builds don't count.
-            def _rq(b):
-                r = b.get("req") or {}
-                if isinstance(r, str):
-                    try: import ast; r = ast.literal_eval(r)
-                    except Exception: r = {}
-                return r
-            since = users.profile(uid).get("skip_from", 0)
-            pulls = [b for b in builds if b.get("ok") and (b.get("at") or 0) >= since and str(_rq(b).get("type", "")) not in ("rollover", "live", "bblive", "livemix")][:15]
-            phonebuild.AVOID["eids"] = {l.get("eid") for b in pulls for t in (b.get("tickets") or []) for l in t.get("legs") or []
-                                        if isinstance(l, dict) and float(l.get("ts") or 0) > time.time()}
+        set_skip(uid, req, builds)
         try: res = phonebuild.main(req)
         except Exception as e: res = dict(ok=False, msg=f"Builder error: {e}")
         phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()

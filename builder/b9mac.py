@@ -33,8 +33,14 @@ def handle(req):
     import users, poll, bet9ja
     uid = users.resolve(req.get("u")); say = poll.notifier(uid)
     print("bet9ja build", uid, req, flush=True); t0 = time.time()
+    refresh()                                                                  # this person's latest Recent tickets (SportyBet and Bet9ja)
+    try: builds = json.load(open(users.paths(uid)["builds"]))
+    except Exception: builds = []
+    poll.set_skip(uid, req, builds)                                            # 'Skip games from my earlier builds' (13 Dec: was ignored here)
     try: res = bet9ja.build(req)
     except Exception as e: traceback.print_exc(); res = dict(ok=False, msg=f"Bet9ja builder error: {e}")
+    finally:
+        import phonebuild; phonebuild.AVOID["eids"], phonebuild.AVOID["hit"] = set(), set()
     when = dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M")
     if not res.get("ok"):
         msg = res.get("msg") or "; ".join(res.get("note", [])) or "No ticket passed the checks."
