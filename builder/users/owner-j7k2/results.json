@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "LZN9KH",
+"at": 1797170136,
+"when": "Sun 13 Dec 14:55",
+"kind": "2nd half Over 0.5",
+"odds": 1.41,
+"status": "open",
+"legs": [
+{
+"t": "Sun 15:20",
+"game": "Al-Sulaibikhat SC vs AL Tadhamon",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"ts": 1797171600.0
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Aalesunds FK",
+"pick": "2nd half Over 0.5",
+"odds": 1.08,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 17:00",
+"game": "Rosenborg BK vs KFUM Oslo",
+"pick": "2nd half Over 0.5",
+"odds": 1.1,
+"ts": 1797177600.0
+}
+]
+},
+{
 "code": "JJF009",
 "at": 1797170027,
 "when": "Sun 13 Dec 14:53",
@@ -1918,14 +1949,17 @@
 "when": "Sun 13 Dec 07:47",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 32.24,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 13:00",
 "game": "KF Malisheva vs FC Drita",
 "pick": "Draw",
 "odds": 3.25,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Sun 13:30",
