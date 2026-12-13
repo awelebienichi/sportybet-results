@@ -1,5 +1,26 @@
 [
 {
+"when": "Sun 13 Dec 10:36",
+"at": 1797154615,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mxlmxpo3qrc6"
+},
+"ok": false,
+"msg": "20 leg(s) left out: Bet9ja doesn't offer that market for the game."
+},
+{
 "when": "Sun 13 Dec 10:18",
 "at": 1797153538,
 "req": {
@@ -7690,25 +7711,5 @@
 "chance": 0.0343
 }
 ]
-},
-{
-"when": "Sat 12 Dec 18:51",
-"at": 1797097888,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25quiet",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-12"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxkpoazqt52t"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 strong teams after 3 games without Over 2.5 (Sat 12) out of 48 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
