@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "JJF009",
+"at": 1797170027,
+"when": "Sun 13 Dec 14:53",
+"kind": "1st half Over 0.5",
+"odds": 1.68,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:30",
+"game": "Al Dhafra SSC vs Al-Nasr Dubai CSC",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1797175800.0
+},
+{
+"t": "Sun 20:00",
+"game": "Ajax vs SC Cambuur",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"ts": 1797188400.0
+},
+{
+"t": "Sun 21:00",
+"game": "Real Madrid vs Osasuna",
+"pick": "1st half Over 0.5",
+"odds": 1.17,
+"ts": 1797192000.0
+}
+]
+},
+{
 "code": "PHAVZ1",
 "at": 1797169845,
 "when": "Sun 13 Dec 14:50",
@@ -567,7 +598,10 @@
 "game": "Arsenal U21 vs Newcastle Utd U21",
 "pick": "Over 2.5",
 "odds": 1.35,
-"ts": 1797163200
+"ts": 1797163200,
+"r": "L",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Sun 14:00",
@@ -1309,7 +1343,10 @@
 "game": "Arsenal U21 vs Newcastle Utd U21",
 "pick": "Over 2.5",
 "odds": 1.35,
-"ts": 1797163200
+"ts": 1797163200,
+"r": "L",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Sun 13:45",
@@ -1990,7 +2027,10 @@
 "game": "KF Dukagjini vs FC Prishtina",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "W",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 15:00",
@@ -2356,7 +2396,10 @@
 "game": "Kanchanaburi Power FC vs Muang Thong United",
 "pick": "Over 2.5",
 "odds": 1.59,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "W",
+"sc": "2-1",
+"ht": "1-0"
 },
 {
 "t": "Sun 13:00",
@@ -2862,7 +2905,10 @@
 "game": "Arsenal U21 vs Newcastle United U21",
 "pick": "Over 2.5",
 "odds": 1.38,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "L",
+"sc": "0-2",
+"ht": "0-0"
 },
 {
 "t": "Sun 14:00",
