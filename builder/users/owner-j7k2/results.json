@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "WUCEZ4",
+"at": 1797170615,
+"when": "Sun 13 Dec 15:03",
+"kind": "smallest-odds favourites to win",
+"odds": 1.82,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "AD Union Adarve vs Real Madrid",
+"pick": "Real Madrid to win",
+"odds": 1.13,
+"ts": 1797174000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Club Haro Deportivo vs CD Pradejon",
+"pick": "Club Haro Deportivo to win",
+"odds": 1.23,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 17:30",
+"game": "Ravenna FC 1913 vs US Grosseto",
+"pick": "Ravenna FC 1913 to win",
+"odds": 1.31,
+"ts": 1797179400.0
+}
+]
+},
+{
 "code": "VGG27L",
 "at": 1797170512,
 "when": "Sun 13 Dec 15:01",
@@ -883,8 +914,8 @@
 "odds": 1.33,
 "ts": 1797165900,
 "r": "W",
-"sc": "2-2",
-"ht": ""
+"sc": "3-2",
+"ht": "2-2"
 },
 {
 "t": "Sun 14:00",
@@ -1454,8 +1485,8 @@
 "odds": 1.32,
 "ts": 1797165900,
 "r": "W",
-"sc": "2-2",
-"ht": ""
+"sc": "3-2",
+"ht": "2-2"
 },
 {
 "t": "Sun 14:00",
@@ -2530,7 +2561,7 @@
 "odds": 1.59,
 "ts": 1797165900.0,
 "r": "W",
-"sc": "2-1",
+"sc": "2-2",
 "ht": "1-1"
 },
 {
