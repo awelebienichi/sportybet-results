@@ -1,5 +1,25 @@
 [
 {
+"when": "Sun 13 Dec 21:03",
+"at": 1797192209,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "03:00",
+"rid": "mxm9u2g5jgea"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Mon 14, 00:00\u201303:00) out of 4 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sun 13 Dec 20:57",
 "at": 1797191861,
 "req": {
@@ -4738,84 +4758,6 @@
 }
 ],
 "chance": 0.0152
-}
-]
-},
-{
-"when": "Sun 13 Dec 07:47",
-"at": 1797144433,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlhdz61sn4g"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"8 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 3 games passed the checks (Sun 13, 590 games on SportyBet), so this ticket has 3 legs instead of 6. Tick more days or use 'Relaxed' for more.",
-"42 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 3%."
-],
-"tickets": [
-{
-"code": "TZ28TT",
-"odds": 32.24,
-"legs": [
-{
-"t": "Sun 13:00",
-"game": "KF Malisheva vs FC Drita",
-"lg": "Kosovo - Superliga",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 25%",
-"ts": 1797163200.0,
-"eid": "sr:match:77621040",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77621040|1||2"
-},
-{
-"t": "Sun 13:30",
-"game": "Digenis Akritas Morphou FC vs Spartakos Kitiou FC",
-"lg": "Cyprus - 2nd Division",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 35%",
-"ts": 1797165000.0,
-"eid": "sr:match:74084650",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74084650|1||2"
-},
-{
-"t": "Sun 17:00",
-"game": "Unisport Du Haut Nkam vs Colombe Sportive Du Dja Et Lobo",
-"lg": "Cameroon - Elite One",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 45%), draw price 3.2",
-"ts": 1797177600.0,
-"eid": "sr:match:75619168",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "75619168|1||2"
-}
-],
-"chance": 0.0268
 }
 ]
 }
