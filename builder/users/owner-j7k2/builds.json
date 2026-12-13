@@ -1,6 +1,27 @@
 [
 {
 "when": "Sun 13 Dec 21:18",
+"at": 1797193137,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mxm4w5s3lrws"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Sun 13) out of 7 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
+"when": "Sun 13 Dec 21:18",
 "at": 1797193109,
 "req": {
 "u": "owner-j7k2",
@@ -4253,248 +4274,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Sun 13) out of 633 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 13 Dec 07:53",
-"at": 1797144781,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxlhk3yyk2lb"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"Only 15 games passed the checks (Sun 13, 632 games on SportyBet), so this ticket has 15 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Chance all 15 legs win: about 3% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "XDB6SG",
-"odds": 15.97,
-"legs": [
-{
-"t": "Sun 11:00",
-"game": "Eastern SC vs Kitchee",
-"lg": "Hong Kong, China - Premier League",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 90% of Eastern SC's last 10 and 80% of Kitchee's last 10",
-"ts": 1797156000.0,
-"eid": "sr:match:73296522",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73296522|68|total=0.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "FC Polissya Zhytomyr vs FC Chernomorets Odessa",
-"lg": "Ukraine - Premier League",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"why": "goal in the 1st half in 80% of FC Polissya Zhytomyr's last 10 and 80% of FC Chernomorets Odessa's last 10",
-"ts": 1797159600.0,
-"eid": "sr:match:72409842",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72409842|68|total=0.5|12"
-},
-{
-"t": "Sun 12:15",
-"game": "PSV Eindhoven vs SC Telstar",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.14,
-"why": "goal in the 1st half in 90% of PSV Eindhoven's last 10 and 80% of SC Telstar's last 10",
-"ts": 1797160500.0,
-"eid": "sr:match:72041314",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041314|68|total=0.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Caykur Rizespor vs Istanbul BB",
-"lg": "Turkiye - Super Lig",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "goal in the 1st half in 80% of Caykur Rizespor's last 10 and 80% of Istanbul BB's last 10",
-"ts": 1797166800.0,
-"eid": "sr:match:72723382",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72723382|68|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Potenza Calcio vs Giugliano Calcio 1928",
-"lg": "Italy - Serie C, Group C",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"why": "TOP TIER: goal in the 1st half in 100% of Potenza Calcio's last 10 and 90% of Giugliano Calcio 1928's last 10",
-"ts": 1797168600.0,
-"eid": "sr:match:73294916",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73294916|68|total=0.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "FC Groningen vs Feyenoord",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.24,
-"why": "goal in the 1st half in 100% of FC Groningen's last 10 and 80% of Feyenoord's last 10",
-"ts": 1797168600.0,
-"eid": "sr:match:72041306",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041306|68|total=0.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "Al Dhafra SSC vs Al-Nasr Dubai CSC",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "1st half Over 0.5",
-"odds": 1.23,
-"why": "TOP TIER: goal in the 1st half in 80% of Al Dhafra SSC's last 10 and 90% of Al-Nasr Dubai CSC's last 10",
-"ts": 1797175800.0,
-"eid": "sr:match:75174776",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75174776|68|total=0.5|12"
-},
-{
-"t": "Sun 16:45",
-"game": "Alkmaar vs NEC Nijmegen",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.25,
-"why": "goal in the 1st half in 80% of Alkmaar's last 10 and 90% of NEC Nijmegen's last 10",
-"ts": 1797176700.0,
-"eid": "sr:match:72041304",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041304|68|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Rosenborg BK vs KFUM Oslo",
-"lg": "Norway - Eliteserien",
-"pick": "1st half Over 0.5",
-"odds": 1.16,
-"why": "goal in the 1st half in 80% of Rosenborg BK's last 10 and 80% of KFUM Oslo's last 10",
-"ts": 1797177600.0,
-"eid": "sr:match:67015522",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015522|68|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Sandefjord Fotball vs Vaalerenga IF",
-"lg": "Norway - Eliteserien",
-"pick": "1st half Over 0.5",
-"odds": 1.18,
-"why": "goal in the 1st half in 80% of Sandefjord Fotball's last 10 and 80% of Vaalerenga IF's last 10",
-"ts": 1797177600.0,
-"eid": "sr:match:67015524",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015524|68|total=0.5|12"
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Bayern Munich",
-"lg": "Germany - Bundesliga",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 80% of Hoffenheim's last 10 and 80% of Bayern Munich's last 10",
-"ts": 1797179400.0,
-"eid": "sr:match:72513368",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72513368|68|total=0.5|12"
-},
-{
-"t": "Sun 19:15",
-"game": "KSC Lokeren Temse vs Club NXT",
-"lg": "Belgium - Challenger Pro League",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 90% of KSC Lokeren Temse's last 10 and 80% of Club NXT's last 10",
-"ts": 1797185700.0,
-"eid": "sr:match:72302256",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72302256|68|total=0.5|12"
-},
-{
-"t": "Sun 20:00",
-"game": "Ajax vs SC Cambuur",
-"lg": "Netherlands - Eredivisie",
-"pick": "1st half Over 0.5",
-"odds": 1.17,
-"why": "goal in the 1st half in 90% of Ajax's last 10 and 80% of SC Cambuur's last 10",
-"ts": 1797188400.0,
-"eid": "sr:match:72041302",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72041302|68|total=0.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "Real Madrid vs Osasuna",
-"lg": "Spain - LaLiga",
-"pick": "1st half Over 0.5",
-"odds": 1.17,
-"why": "TOP TIER: goal in the 1st half in 80% of Real Madrid's last 10 and 80% of Osasuna's last 10",
-"ts": 1797192000.0,
-"eid": "sr:match:72478780",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72478780|68|total=0.5|12"
-},
-{
-"t": "Sun 21:30",
-"game": "USA vs Jamaica",
-"lg": "International - Int. Friendly Games",
-"pick": "1st half Over 0.5",
-"odds": 1.2,
-"why": "goal in the 1st half in 100% of USA's last 10 and 80% of Jamaica's last 10",
-"ts": 1797193800.0,
-"eid": "sr:match:75856062",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75856062|68|total=0.5|12"
-}
-],
-"chance": 0.0301
-}
-]
 }
 ]
