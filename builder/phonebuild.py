@@ -93,7 +93,12 @@ def lastx(t, fresh=False):
     f = os.path.join(CACHE, t + ".json")
     if fresh or not (os.path.exists(f) and time.time() - os.path.getmtime(f) < 6 * 3600):
         d = get(f"https://stats.fn.sportradar.com/sportybet/en/Europe:Berlin/gismo/stats_team_lastx/{t}/10", "https://www.sportybet.com/")
-        if d:   # atomic, and a temp name of its own: the listener's warm-up thread may fetch the same team at the same moment
+        # 13 Dec (user: "users' builder not pulling any games"): a refused / rate-limited answer is a dict too, and it used to be
+        # saved over the team's last 10 – the team then had "no games" for 6 hours and every pick with it was dropped. Only a
+        # real list of matches is saved now; otherwise the last good copy is kept, however old.
+        try: ok = isinstance(d["doc"][0]["data"]["matches"], list)
+        except Exception: ok = False
+        if ok:  # atomic, and a temp name of its own: the listener's warm-up thread may fetch the same team at the same moment
             tmp = f"{f}.{os.getpid()}.{threading.get_ident()}.tmp"
             try: json.dump(d, open(tmp, "w")); os.replace(tmp, f)
             except OSError: pass
@@ -126,7 +131,10 @@ def fetch_teams(G):
     if miss:
         time.sleep(3)
         with ThreadPoolExecutor(4) as ex: LX.update(zip(miss, ex.map(lambda t: lastx(t, fresh=True), miss)))
+    TEAMS.update(asked=len(T), missing=sum(len(LX[t]) < 6 for t in T))
+    print(f"teams: {len(T)} asked, {TEAMS['missing']} without 6 recent games", flush=True)
     return LX
+TEAMS = {"asked": 0, "missing": 0}     # the last fetch_teams: shown on an empty build so a stats outage isn't mistaken for "no games"
 
 ST = {"L": 0.1}     # strictness: strict 0, normal 0.1 (default), relaxed 0.2; lowers the stats bars by about that much
 YW = re.compile(r"U1[5-9]|U2[0-3]|Youth|Junior|Juniori|Primavera|Reserve|Women|Femin|Frauen|Damallsvenskan|Elitettan|Toppserien|Next Gen|Development", re.I)
@@ -1522,7 +1530,10 @@ def main(req):
     if len(P) < (1 if kind == "nil" else 2):                                    # a 0-0 single is fine
         if kind == "earlynogoal" or (kind == "markets" and set(req.get("markets") or []) <= {"m5x", "m10x"}):
             return dict(ok=False, msg=f"Only {len(P)} game(s) have a strong 1–5 / 1–10 minutes draw right now ({span}). SportyBet opens these markets on only a few games, mostly on match day and mainly in the bigger leagues – try again closer to kick-off, or tick them together with other markets.")
-        return dict(ok=False, msg=f"Only {len(P)} game(s) pass the checks for {names[kind]} ({span}) out of {len(G)} on SportyBet. Try 'Relaxed', more days, or another type.")
+        bad = TEAMS["missing"] > max(5, TEAMS["asked"] * .3)
+        return dict(ok=False, msg=f"Only {len(P)} game(s) pass the checks for {names[kind]} ({span}) out of {len(G)} on SportyBet. " +
+                    (f"The stats feed didn't send recent results for {TEAMS['missing']} of {TEAMS['asked']} teams just now – please try again in a few minutes." if bad else
+                     "Try 'Relaxed', more days, or another type."))
     if len(P) < legs:
         note.append(f"Only {len(P)} games passed the checks ({span}, {len(G)} games on SportyBet), so this ticket has {len(P)} legs instead of {legs}. Tick more days or use 'Relaxed' for more.")
         legs = len(P)
