@@ -1,5 +1,81 @@
 [
 {
+"when": "Sun 13 Dec 14:55",
+"at": 1797170136,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h2o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxlwnbyri095"
+},
+"ok": true,
+"kind": "2nd half Over 0.5",
+"note": [
+"13 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 61%."
+],
+"tickets": [
+{
+"code": "LZN9KH",
+"odds": 1.41,
+"legs": [
+{
+"t": "Sun 15:20",
+"game": "Al-Sulaibikhat SC vs AL Tadhamon",
+"lg": "Kuwait - Premier League",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"why": "goal in the 2nd half in 100% of Al-Sulaibikhat SC's last 9 and 100% of AL Tadhamon's last 8",
+"ts": 1797171600.0,
+"eid": "sr:match:75953984",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "75953984|90|total=0.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "SK Brann vs Aalesunds FK",
+"lg": "Norway - Eliteserien",
+"pick": "2nd half Over 0.5",
+"odds": 1.08,
+"why": "goal in the 2nd half in 100% of SK Brann's last 10 and 100% of Aalesunds FK's last 10",
+"ts": 1797177600.0,
+"eid": "sr:match:67015516",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "67015516|90|total=0.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Rosenborg BK vs KFUM Oslo",
+"lg": "Norway - Eliteserien",
+"pick": "2nd half Over 0.5",
+"odds": 1.1,
+"why": "goal in the 2nd half in 100% of Rosenborg BK's last 10 and 100% of KFUM Oslo's last 10",
+"ts": 1797177600.0,
+"eid": "sr:match:67015522",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "67015522|90|total=0.5|12"
+}
+],
+"chance": 0.611
+}
+]
+},
+{
 "when": "Sun 13 Dec 14:53",
 "at": 1797170027,
 "req": {
@@ -6333,249 +6409,6 @@
 "pick": "Over 2.5",
 "odds": 1.29,
 "why": "Over 2.5 lowest prices; Over 2.5 at 1.29: SportyBet's own price gives 73%, 50% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 60%, footybets 85%, shots back it (chances worth 3.1 goals a game)",
-"ts": 1797192000.0,
-"eid": "sr:match:77468484",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77468484|18|total=2.5|12"
-}
-],
-"chance": 0.0164
-}
-]
-},
-{
-"when": "Sun 13 Dec 06:49",
-"at": 1797140943,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25bank",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxlf4xsatcjk"
-},
-"ok": true,
-"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
-"note": [
-"21 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 15 legs win: about 2% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "WE9Q6G",
-"odds": 29.42,
-"legs": [
-{
-"t": "Sun 08:30",
-"game": "Yuen Long FC vs Hoi King",
-"lg": "Hong Kong, China - 1. Division",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 80%; chances worth 3.4 goals a game (shots on target); shots back it (chances worth 3.4 goals a game)",
-"ts": 1797147000.0,
-"eid": "sr:match:74058720",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74058720|18|total=2.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Adana 1954 FK vs Iskenderun FK",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 50%; Flashscore home/away form 75%",
-"ts": 1797156000.0,
-"eid": "sr:match:72837990",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837990|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "PAOK Thessaloniki vs OFI",
-"lg": "Greece - Super League, Women",
-"pick": "Over 2.5",
-"odds": 1.18,
-"why": "Over 2.5 at 1.18 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 60%; chances worth 2.7 goals a game (shots on target); Flashscore home/away form 75%",
-"ts": 1797159600.0,
-"eid": "sr:match:74281456",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74281456|18|total=2.5|12"
-},
-{
-"t": "Sun 12:15",
-"game": "FC Twente Enschede W vs PEC Zwolle",
-"lg": "Netherlands - KNVB beker, Women",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 50%; Flashscore home/away form 65%",
-"ts": 1797160500.0,
-"eid": "sr:match:76079672",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76079672|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Sebat Genclik Spor",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 80%",
-"ts": 1797163200.0,
-"eid": "sr:match:72837412",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837412|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Durham LFC vs Stoke City Lfc",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 at 1.32; teams' last 10 Over 2.5: 100% / 80%; Flashscore home/away form 75%",
-"ts": 1797166800.0,
-"eid": "sr:match:76969980",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76969980|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Wolverhampton Wanderers WFC vs Cambridge United Women",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over 2.5",
-"odds": 1.11,
-"why": "Over 2.5 at 1.11 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 71%; Flashscore home/away form 85%",
-"ts": 1797170400.0,
-"eid": "sr:match:76908750",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76908750|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 75% / 78%",
-"ts": 1797170400.0,
-"eid": "sr:match:76908748",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76908748|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Club Brugge vs KVC Westerlo",
-"lg": "Belgium - Pro League",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 at 1.21 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 60%; chances worth 3.7 goals a game (shots on target); Flashscore home/away form 65%, footybets 84%, FotMob: 4.0 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 4.0 goals a game",
-"ts": 1797174000.0,
-"eid": "sr:match:72366488",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72366488|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "CD Calahorra vs CD Cenicero",
-"lg": "Spain Amateur - Tercera Federacion, Group 16",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 70%; Flashscore home/away form 70%",
-"ts": 1797174000.0,
-"eid": "sr:match:73563092",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73563092|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "The Belval Belvaux vs FC Differdange 03",
-"lg": "Luxembourg - Coupe de Luxembourg",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 80%; Flashscore home/away form 75%",
-"ts": 1797174000.0,
-"eid": "sr:match:77124494",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77124494|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Mondercange vs Un Kaerjeng 97",
-"lg": "Luxembourg - Coupe de Luxembourg",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 at 1.27 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 100%",
-"ts": 1797174000.0,
-"eid": "sr:match:77124490",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77124490|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "SC Freiburg vs VfL Wolfsburg W",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 90%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 80%",
-"ts": 1797174000.0,
-"eid": "sr:match:72961110",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72961110|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Pen-y-Bont FC vs Holyhead Hotspur",
-"lg": "Wales - FAW Welsh Cup",
-"pick": "Over 2.5",
-"odds": 1.24,
-"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 50%; Flashscore home/away form 50%",
-"ts": 1797181200.0,
-"eid": "sr:match:76880294",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76880294|18|total=2.5|12"
-},
-{
-"t": "Sun 21:00",
-"game": "San Antonio Bulo Bulo vs Club Bolivar",
-"lg": "Bolivia - Division Profesional",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 60%; chances worth 3.1 goals a game (shots on target); Flashscore home/away form 60%, footybets 85%, shots back it (chances worth 3.1 goals a game)",
 "ts": 1797192000.0,
 "eid": "sr:match:77468484",
 "mid": "18",
