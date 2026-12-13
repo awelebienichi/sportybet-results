@@ -1,5 +1,15 @@
 [
 {
+"when": "Sun 13 Dec 10:10",
+"at": 1797153048,
+"req": {
+"type": "rollover",
+"rid": "mxlmc6dqmn30"
+},
+"ok": false,
+"msg": "No safe rollover ticket today (0.00 odds possible, your minimum 1.8). Your stake waits for tomorrow."
+},
+{
 "when": "Sat 12 Dec 13:41",
 "at": 1797079275,
 "req": {
