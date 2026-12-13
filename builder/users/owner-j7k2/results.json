@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "TZ28TT",
+"at": 1797144433,
+"when": "Sun 13 Dec 07:47",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 32.24,
+"status": "open",
+"legs": [
+{
+"t": "Sun 13:00",
+"game": "KF Malisheva vs FC Drita",
+"pick": "Draw",
+"odds": 3.25,
+"ts": 1797163200.0
+},
+{
+"t": "Sun 13:30",
+"game": "Digenis Akritas Morphou FC vs Spartakos Kitiou FC",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797165000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Unisport Du Haut Nkam vs Colombe Sportive Du Dja Et Lobo",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797177600.0
+}
+]
+},
+{
 "code": "RCBK50",
 "at": 1797144357,
 "when": "Sun 13 Dec 07:45",
