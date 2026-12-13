@@ -88,8 +88,8 @@
 "odds": 1.24,
 "ts": 1797174000.0,
 "r": "W",
-"sc": "1-2",
-"ht": ""
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 16:00",
@@ -684,8 +684,8 @@
 "odds": 1.24,
 "ts": 1797174000.0,
 "r": "W",
-"sc": "1-2",
-"ht": ""
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 21:00",
@@ -733,7 +733,7 @@
 "when": "Sun 13 Dec 13:52",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 44.15,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 14:30",
@@ -760,7 +760,10 @@
 "game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
 "pick": "Over 2.5",
 "odds": 1.29,
-"ts": 1797170400.0
+"ts": 1797170400.0,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -793,8 +796,8 @@
 "odds": 1.24,
 "ts": 1797174000.0,
 "r": "W",
-"sc": "1-2",
-"ht": ""
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 16:00",
@@ -1121,7 +1124,10 @@
 "game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
 "pick": "Over 3.5",
 "odds": 1.73,
-"ts": 1797170400
+"ts": 1797170400,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 16:00",
@@ -1135,7 +1141,10 @@
 "game": "The Belval Belvaux vs Differdange 03",
 "pick": "Over 3.5",
 "odds": 1.66,
-"ts": 1797174000
+"ts": 1797174000,
+"r": "W",
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 16:00",
@@ -1468,7 +1477,10 @@
 "game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
 "pick": "Over 2.5",
 "odds": 1.27,
-"ts": 1797170400
+"ts": 1797170400,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -1511,8 +1523,8 @@
 "odds": 1.24,
 "ts": 1797174000,
 "r": "W",
-"sc": "1-2",
-"ht": ""
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 16:00",
@@ -2060,7 +2072,10 @@
 "game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
 "pick": "Over 2.5",
 "odds": 1.27,
-"ts": 1797170400
+"ts": 1797170400,
+"r": "L",
+"sc": "1-1",
+"ht": "0-1"
 },
 {
 "t": "Sun 15:00",
@@ -2103,8 +2118,8 @@
 "odds": 1.24,
 "ts": 1797174000,
 "r": "W",
-"sc": "1-2",
-"ht": ""
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Sun 16:00",
