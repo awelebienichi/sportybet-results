@@ -2,6 +2,58 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "P6ALCR",
+"at": 1797193669,
+"when": "Sun 13 Dec 21:27",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 956.89,
+"status": "open",
+"legs": [
+{
+"t": "Mon 00:30",
+"game": "San Luis de Quillota vs CD Antofagasta",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797204600.0
+},
+{
+"t": "Mon 13:00",
+"game": "Equity vs Mfalme FC",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797249600.0
+},
+{
+"t": "Mon 14:00",
+"game": "AS Gabes vs US Tataouine",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797253200.0
+},
+{
+"t": "Mon 17:35",
+"game": "Al Sahel vs Al Jahra",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797266100.0
+},
+{
+"t": "Mon 19:45",
+"game": "FC Felgueiras 1932 vs SCU Torreense",
+"pick": "Draw",
+"odds": 3.3,
+"ts": 1797273900.0
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"pick": "Draw",
+"odds": 3.31,
+"ts": 1797278400.0
+}
+]
+},
+{
 "code": "LURVDK",
 "at": 1797171397,
 "when": "Sun 13 Dec 15:16",
@@ -322,7 +374,10 @@
 "game": "Real Madrid vs Osasuna",
 "pick": "1st Half - Over/Under \u2013 Over 0.5",
 "odds": 1.18,
-"ts": 1797192000.0
+"ts": 1797192000.0,
+"r": "W",
+"sc": "1-0",
+"ht": ""
 },
 {
 "t": "Sun 21:00",
@@ -706,7 +761,7 @@
 "when": "Sun 13 Dec 14:53",
 "kind": "1st half Over 0.5",
 "odds": 1.68,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Sun 16:30",
@@ -733,7 +788,10 @@
 "game": "Real Madrid vs Osasuna",
 "pick": "1st half Over 0.5",
 "odds": 1.17,
-"ts": 1797192000.0
+"ts": 1797192000.0,
+"r": "W",
+"sc": "1-0",
+"ht": ""
 }
 ]
 },
