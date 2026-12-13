@@ -160,14 +160,17 @@
 "when": "Sat 12 Dec 23:30",
 "kind": "basketball \u2013 best market per game",
 "odds": 17.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 00:00",
 "game": "Cal State East Bay Pioneers vs Northwest Nazarene Nighthawks",
 "pick": "Cal State East Bay Pioneers to win (incl. OT)",
 "odds": 1.2,
-"ts": 1797116400.0
+"ts": 1797116400.0,
+"r": "L",
+"sc": "84-85",
+"ht": ""
 },
 {
 "t": "Sun 00:30",
