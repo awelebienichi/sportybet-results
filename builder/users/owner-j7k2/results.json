@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QJTJ4Y",
+"at": 1797169052,
+"when": "Sun 13 Dec 14:37",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.82,
+"status": "open",
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "Club Brugge vs KVC Westerlo",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1797174000.0
+},
+{
+"t": "Sun 17:00",
+"game": "Marbella FC vs Atletico Melilla CF",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1797177600.0
+},
+{
+"t": "Sun 18:00",
+"game": "Pen-y-Bont FC vs Holyhead Hotspur",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1797181200.0
+}
+]
+},
+{
 "code": "SKYEYC",
 "at": 1797166343,
 "when": "Sun 13 Dec 13:52",
@@ -3510,7 +3541,10 @@
 "game": "CB Coruna vs Baskonia Vitoria-Gasteiz",
 "pick": "Under 203.5 total points",
 "odds": 1.24,
-"ts": 1797161400.0
+"ts": 1797161400.0,
+"r": "W",
+"sc": "91-99",
+"ht": "26-23"
 },
 {
 "t": "Sun 12:35",
@@ -3527,7 +3561,10 @@
 "game": "Galatasaray vs Ogm Ormanspor",
 "pick": "Under 165.5 total points",
 "odds": 1.2,
-"ts": 1797163200.0
+"ts": 1797163200.0,
+"r": "W",
+"sc": "103-56",
+"ht": "26-12"
 },
 {
 "t": "Sun 17:00",
