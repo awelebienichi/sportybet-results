@@ -1,5 +1,84 @@
 [
 {
+"when": "Sun 13 Dec 15:06",
+"at": 1797170812,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"gb25"
+],
+"rid": "mxlx36o7afm3"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"24 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 72%."
+],
+"tickets": [
+{
+"code": "KG8SGB",
+"odds": 1.2,
+"legs": [
+{
+"t": "Sun 16:30",
+"game": "NK Kustosija Zagreb vs NK Solin",
+"lg": "Croatia - U19 Prva NL Juniori",
+"pick": "Goal bounds 2-5+",
+"odds": 1.06,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1797175800.0,
+"eid": "sr:match:73497168",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73497168|450001||25"
+},
+{
+"t": "Sun 17:00",
+"game": "Fredrikstad FK vs Molde",
+"lg": "Norway - Eliteserien",
+"pick": "Goal bounds 2-5+",
+"odds": 1.06,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 93%, FotMob: 3.7 goals a game, FotMob xG 3.5 a game, Vitibet tip 1-2",
+"ts": 1797177600.0,
+"eid": "sr:match:67015518",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "67015518|450001||25"
+},
+{
+"t": "Sun 17:30",
+"game": "Hoffenheim vs Bayern Munich",
+"lg": "Germany - Bundesliga",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 99%, FotMob: 3.4 goals a game, FotMob xG 3.7 a game, Vitibet tip 1-2",
+"ts": 1797179400.0,
+"eid": "sr:match:72513368",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72513368|450001||25"
+}
+],
+"chance": 0.7185
+}
+]
+},
+{
 "when": "Sun 13 Dec 15:04",
 "at": 1797170675,
 "req": {
@@ -5211,279 +5290,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Sun 13) out of 555 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 13 Dec 07:19",
-"at": 1797142786,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 20,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlgeglbr8ha"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"39 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 17 games passed the checks (Sun 13, 572 games on SportyBet), so this ticket has 17 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"60 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 17 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "LZN2RD",
-"odds": 2490.17,
-"legs": [
-{
-"t": "Sun 11:00",
-"game": "Elazigspor vs Mus 1984 Musspor",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%; teams' last 10 60% / 80%",
-"ts": 1797156000.0,
-"eid": "sr:match:72837414",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837414|18|total=2.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Inegolspor vs 52 Orduspor FK",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 60% / 50%",
-"ts": 1797156000.0,
-"eid": "sr:match:72837992",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72837992|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "FK Sileks Kratovo vs FK Arsimi 1973",
-"lg": "North Macedonia - 1. MFL",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%, 40% of 5 meetings; teams' last 10 10% / 50%; Flashscore home/away form 50%, Vitibet tip 3-1, shots back it (chances worth 2.9 goals a game)",
-"ts": 1797159600.0,
-"eid": "sr:match:72045870",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72045870|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Garuda Yaksa vs Dewa United",
-"lg": "Indonesia - Super League",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 50% / 70%",
-"ts": 1797163200.0,
-"eid": "sr:match:73577224",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73577224|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Kanchanaburi Power FC vs Muang Thong United",
-"lg": "Thailand - Thai League 2",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 70% / 60%",
-"ts": 1797163200.0,
-"eid": "sr:match:74170290",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74170290|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "CD Lugo U19 vs Racing de Santander",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 60% / 80%",
-"ts": 1797163200.0,
-"eid": "sr:match:72882684",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72882684|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Rasisalai United vs Sisaket United FC",
-"lg": "Thailand - Thai League 1",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%; teams' last 10 80% / 70%",
-"ts": 1797163200.0,
-"eid": "sr:match:72942616",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72942616|18|total=2.5|12"
-},
-{
-"t": "Sun 13:45",
-"game": "Khor Fakkan Club vs Ajman Club",
-"lg": "United Arab Emirates - Arabian Gulf League",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 88% of 8 meetings; teams' last 10 70% / 50%",
-"ts": 1797165900.0,
-"eid": "sr:match:75174772",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75174772|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Tomares UD vs Sporting Atletico Ceuta",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%; teams' last 10 80% / 30%",
-"ts": 1797170400.0,
-"eid": "sr:match:72884382",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884382|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "SP Tre Penne vs AC Libertas",
-"lg": "San Marino - Campionato Sammarinese",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 75% of 8 meetings; teams' last 10 50% / 60%",
-"ts": 1797170400.0,
-"eid": "sr:match:76224112",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76224112|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "West Ham United FC Women vs Aston Villa WFC",
-"lg": "England Amateur - Super League Women",
-"pick": "Over 2.5",
-"odds": 1.6,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.60: SportyBet's own price gives 59%, 62% of 8 meetings; teams' last 10 70% / 40%",
-"ts": 1797170400.0,
-"eid": "sr:match:73346142",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73346142|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "FC Malaga City vs Atletico Malagueno",
-"lg": "Spain Amateur - Tercera Federacion, Group 9",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 50% of 6 meetings; teams' last 10 60% / 60%",
-"ts": 1797174000.0,
-"eid": "sr:match:73583002",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73583002|18|total=2.5|12"
-},
-{
-"t": "Sun 16:30",
-"game": "Union Molinense CF 2020 vs Bullas Deportivo",
-"lg": "Spain Amateur - Tercera Federacion, Group 13",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%; teams' last 10 20% / 70%",
-"ts": 1797175800.0,
-"eid": "sr:match:73586730",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73586730|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Lillestroem SK vs Tromsoe IL",
-"lg": "Norway - Eliteserien",
-"pick": "Over 2.5",
-"odds": 1.59,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.59: SportyBet's own price gives 59%, 50% of 8 meetings; teams' last 10 50% / 70%",
-"ts": 1797177600.0,
-"eid": "sr:match:67015520",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "67015520|18|total=2.5|12"
-},
-{
-"t": "Sun 17:15",
-"game": "Rennes vs Monaco",
-"lg": "France - Ligue 1",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 62% of 8 meetings; teams' last 10 80% / 60%",
-"ts": 1797178500.0,
-"eid": "sr:match:72036362",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72036362|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Slovan Bratislava vs DAC 1904 Dunajska Streda",
-"lg": "Slovakia - Superliga",
-"pick": "Over 2.5",
-"odds": 1.58,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.58: SportyBet's own price gives 60%, 75% of 8 meetings; teams' last 10 56% / 70%",
-"ts": 1797181200.0,
-"eid": "sr:match:72042380",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72042380|18|total=2.5|12"
-},
-{
-"t": "Sun 18:30",
-"game": "VfB Stuttgart vs RB Leipzig",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.57,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.57: SportyBet's own price gives 60%; teams' last 10 70% / 80%",
-"ts": 1797183000.0,
-"eid": "sr:match:72961114",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72961114|18|total=2.5|12"
-}
-],
-"chance": 0.0002
-}
-]
 }
 ]
