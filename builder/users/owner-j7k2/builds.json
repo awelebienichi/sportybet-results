@@ -1,5 +1,138 @@
 [
 {
+"when": "Sun 13 Dec 10:46",
+"at": 1797155182,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"book": "bet9ja",
+"rid": "mxlnqnnvbjxa"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Bet9ja)",
+"note": [
+"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app.",
+"6 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."
+],
+"tickets": [
+{
+"code": "65QYSMG",
+"book": "Bet9ja",
+"odds": 1764.64,
+"legs": [
+{
+"t": "Sun 11:30",
+"game": "Sevilla Atletico vs Xerez",
+"lg": "Spain - Segunda RFEF",
+"pick": "Draw",
+"odds": 2.98,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 42%), draw price 2.96; Flashscore home/away form 50%",
+"ts": 1797157800,
+"eid": "sr:match:72508656",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72508656|1||2"
+},
+{
+"t": "Sun 14:00",
+"game": "Bukedea Town Council vs Lugazi Municipal",
+"lg": "Uganda - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 20%",
+"ts": 1797166800,
+"eid": "sr:match:73961810",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73961810|1||2"
+},
+{
+"t": "Sun 14:00",
+"game": "Mukura VS vs Marines Gisenyi",
+"lg": "Rwanda - National League",
+"pick": "Draw",
+"odds": 2.92,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 41%), draw price 2.92; Flashscore home/away form 40%",
+"ts": 1797166800,
+"eid": "sr:match:73806188",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73806188|1||2"
+},
+{
+"t": "Sun 15:30",
+"game": "Jeunesse Sportive Soualem vs Mouloudia Club of Oujda",
+"lg": "Morocco - Botola 2",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 41%), draw price 2.95; Flashscore home/away form 50%",
+"ts": 1797172200,
+"eid": "sr:match:77649048",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77649048|1||2"
+},
+{
+"t": "Sun 16:00",
+"game": "AD Almudevar vs CD Caspe",
+"lg": "Spain - Tercera RFEF",
+"pick": "Draw",
+"odds": 2.88,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 39%), draw price 2.88; Flashscore home/away form 30%",
+"ts": 1797174000,
+"eid": "sr:match:73562296",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73562296|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "Geita Gold vs Jkt Tanzania",
+"lg": "Tanzania - Premier League",
+"pick": "Draw",
+"odds": 2.88,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 41%), draw price 2.88; Flashscore home/away form 40%",
+"ts": 1797177600,
+"eid": "sr:match:73019706",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73019706|1||2"
+},
+{
+"t": "Sun 17:00",
+"game": "CD Utiel vs CD Eldense B",
+"lg": "Spain - Tercera RFEF",
+"pick": "Draw",
+"odds": 2.96,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 42%), draw price 2.96; Flashscore home/away form 51%",
+"ts": 1797177600,
+"eid": "sr:match:73579052",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579052|1||2"
+}
+],
+"chance": 0.0004
+}
+]
+},
+{
 "when": "Sun 13 Dec 10:36",
 "at": 1797154615,
 "req": {
@@ -7634,81 +7767,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Sat 12 Dec 18:58",
-"at": 1797098339,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 5,
-"tickets": 1,
-"days": [
-"2026-12-12"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxkpqojxrfy7"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 3 games passed the checks (Sat 12, 48 games on SportyBet), so this ticket has 3 legs instead of 5. Tick more days or use 'Relaxed' for more.",
-"Chance all 3 legs win: about 3%."
-],
-"tickets": [
-{
-"code": "VT20GE",
-"odds": 25.17,
-"legs": [
-{
-"t": "Sat 19:30",
-"game": "Derby Academie vs AS Real Bamako",
-"lg": "Mali - Ligue 1",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 35%), draw price 2.8; Flashscore home/away form 35%",
-"ts": 1797100200.0,
-"eid": "sr:match:77648318",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77648318|1||2"
-},
-{
-"t": "Sat 21:00",
-"game": "CODM Meknes vs Raja Casablanca Athletic",
-"lg": "Morocco - Botola Pro D1",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 36%), draw price 2.9; Flashscore home/away form 35%",
-"ts": 1797105600.0,
-"eid": "sr:match:77114618",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77114618|1||2"
-},
-{
-"t": "Sat 22:30",
-"game": "Carabobo FC vs Deportivo Tachira",
-"lg": "Venezuela - Primera Division",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 47%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1797111000.0,
-"eid": "sr:match:77429790",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77429790|1||2"
-}
-],
-"chance": 0.0343
 }
 ]
 }
