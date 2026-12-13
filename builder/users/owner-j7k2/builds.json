@@ -1,5 +1,80 @@
 [
 {
+"when": "Sun 13 Dec 14:37",
+"at": 1797169052,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxlvtqgw5pwh"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"13 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 3 legs win: about 48%."
+],
+"tickets": [
+{
+"code": "QJTJ4Y",
+"odds": 1.82,
+"legs": [
+{
+"t": "Sun 16:00",
+"game": "Club Brugge vs KVC Westerlo",
+"lg": "Belgium - Pro League",
+"pick": "Over 2.5",
+"odds": 1.21,
+"why": "Over 2.5 at 1.21 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 60%; chances worth 3.7 goals a game (shots on target); Flashscore home/away form 65%, footybets 84%, FotMob: 4.0 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 4.0 goals a game",
+"ts": 1797174000.0,
+"eid": "sr:match:72366488",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72366488|18|total=2.5|12"
+},
+{
+"t": "Sun 17:00",
+"game": "Marbella FC vs Atletico Melilla CF",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 at 1.23 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 90%; season: 4.0 goals a game",
+"ts": 1797177600.0,
+"eid": "sr:match:72884368",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72884368|18|total=2.5|12"
+},
+{
+"t": "Sun 18:00",
+"game": "Pen-y-Bont FC vs Holyhead Hotspur",
+"lg": "Wales - FAW Welsh Cup",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 50%; Flashscore home/away form 50%",
+"ts": 1797181200.0,
+"eid": "sr:match:76880294",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76880294|18|total=2.5|12"
+}
+],
+"chance": 0.4758
+}
+]
+},
+{
 "when": "Sun 13 Dec 13:52",
 "at": 1797166343,
 "req": {
@@ -7810,132 +7885,6 @@
 }
 ],
 "chance": 0.2245
-}
-]
-},
-{
-"when": "Sat 12 Dec 19:28",
-"at": 1797100130,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"MB9776",
-"QQAF3L"
-],
-"rid": "mxkr0gkxzyns"
-},
-"ok": true,
-"kind": "combined MB9776 + QQAF3L",
-"note": [
-"Chance all 7 legs win: about 2%."
-],
-"tickets": [
-{
-"code": "WMM84E",
-"odds": 37.76,
-"legs": [
-{
-"t": "Sun 06:15",
-"game": "Lucky Mile vs Sham Shui Po SA",
-"lg": "Hong Kong, China - 1. Division",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.75,
-"why": "from QQAF3L",
-"ts": 1797138900.0,
-"eid": "sr:match:74058712",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "74058712|18|total=3.5|12"
-},
-{
-"t": "Sun 11:00",
-"game": "Adana 1954 FK vs Iskenderun FK",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.74,
-"why": "from QQAF3L",
-"ts": 1797156000.0,
-"eid": "sr:match:72837990",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72837990|18|total=3.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "PKR Svay Rieng vs MOI Kompong Dewa FC",
-"lg": "Cambodia - Cambodian Premier League",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.75,
-"why": "from QQAF3L",
-"ts": 1797159600.0,
-"eid": "sr:match:73349848",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "73349848|18|total=3.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Arnavutkoy Belediyesi Genclik Ve Spor vs Sebat Genclik Spor",
-"lg": "Turkiye Amateur - 2. Lig",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.79,
-"why": "from MB9776",
-"ts": 1797163200.0,
-"eid": "sr:match:72837412",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72837412|18|total=3.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Oud-Heverlee Leuven vs KFC Dessel Sport",
-"lg": "Belgium - Nationale 1 VV",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.76,
-"why": "from MB9776",
-"ts": 1797170400.0,
-"eid": "sr:match:72533406",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72533406|18|total=3.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Wolverhampton Wanderers WFC vs Cambridge United Women",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.3,
-"why": "from QQAF3L",
-"ts": 1797170400.0,
-"eid": "sr:match:76908750",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "76908750|18|total=3.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.73,
-"why": "from QQAF3L",
-"ts": 1797170400.0,
-"eid": "sr:match:76908748",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "76908748|18|total=3.5|12"
-}
-],
-"chance": 0.0188
 }
 ]
 }
