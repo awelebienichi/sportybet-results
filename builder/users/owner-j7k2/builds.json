@@ -1,5 +1,25 @@
 [
 {
+"when": "Sun 13 Dec 14:38",
+"at": 1797169090,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o15",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-13"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxlw2cra7gg3"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for Over 1.5 (Sun 13) out of 289 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sun 13 Dec 14:37",
 "at": 1797169052,
 "req": {
@@ -7727,98 +7747,6 @@
 "note": [
 "8 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
 "Only 4 games passed the checks (Sun 13, 638 games on SportyBet), so this ticket has 4 legs instead of 20. Tick more days or use 'Relaxed' for more.",
-"Only 4 games qualified, enough for 1 ticket(s) of 4 with no game repeated (you asked for 10).",
-"Chance all 4 legs win: about 22%."
-],
-"tickets": [
-{
-"code": "U2477K",
-"odds": 3.66,
-"legs": [
-{
-"t": "Sun 12:00",
-"game": "San Felix CD vs Cadiz CF",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.67,
-"why": "strong side Cadiz CF (win 1.6) scores 1.8 a game, 60% of its games over 2.5; San Felix CD concedes 2.4 a game",
-"ts": 1797159600.0,
-"eid": "sr:match:72884372",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884372|18|total=2.5|12"
-},
-{
-"t": "Sun 15:00",
-"game": "Dulwich Hamlet Lfc vs Moneyfields Ladies",
-"lg": "England Amateur - FA Cup, Women",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "strong side Moneyfields Ladies (win 1.23) scores 2.6 a game, 78% of its games over 2.5; Dulwich Hamlet Lfc concedes 1.9 a game",
-"ts": 1797170400.0,
-"eid": "sr:match:76908748",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76908748|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "SC Freiburg vs VfL Wolfsburg W",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "strong side VfL Wolfsburg W (win 1.17) scores 3.6 a game, 90% of its games over 2.5; SC Freiburg concedes 1.5 a game; 88% of 8 meetings over; Flashscore home/away form 80%",
-"ts": 1797174000.0,
-"eid": "sr:match:72961110",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72961110|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Marbella FC vs Atletico Melilla CF",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "strong side Marbella FC (win 1.26) scores 2.5 a game, 60% of its games over 2.5; Atletico Melilla CF concedes 3.4 a game; season: 4.0 goals a game",
-"ts": 1797177600.0,
-"eid": "sr:match:72884368",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884368|18|total=2.5|12"
-}
-],
-"chance": 0.2245
-}
-]
-},
-{
-"when": "Sat 12 Dec 23:01",
-"at": 1797112910,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25yw",
-"legs": 20,
-"tickets": 10,
-"days": [
-"2026-12-12",
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxkyfkya4agf"
-},
-"ok": true,
-"kind": "Over 2.5 (strong teams in youth & women's leagues)",
-"note": [
-"8 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 4 games passed the checks (Sat 12, Sun 13, 639 games on SportyBet), so this ticket has 4 legs instead of 20. Tick more days or use 'Relaxed' for more.",
 "Only 4 games qualified, enough for 1 ticket(s) of 4 with no game repeated (you asked for 10).",
 "Chance all 4 legs win: about 22%."
 ],
