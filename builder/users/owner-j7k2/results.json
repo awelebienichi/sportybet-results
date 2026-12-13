@@ -2,6 +2,37 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "P422HB",
+"at": 1797170860,
+"when": "Sun 13 Dec 15:07",
+"kind": "your chosen markets",
+"odds": 1.39,
+"status": "open",
+"legs": [
+{
+"t": "Sun 17:30",
+"game": "GKS Katowice vs Wisla Krakow",
+"pick": "1st half Under 2.5",
+"odds": 1.13,
+"ts": 1797179400.0
+},
+{
+"t": "Sun 19:00",
+"game": "Vitoria SC Guimaraes vs Alverca Futebol",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1797184800.0
+},
+{
+"t": "Sun 22:30",
+"game": "CD Universidad Catolica del Ecuador vs LDU Quito",
+"pick": "1st half Under 2.5",
+"odds": 1.12,
+"ts": 1797197400.0
+}
+]
+},
+{
 "code": "KG8SGB",
 "at": 1797170812,
 "when": "Sun 13 Dec 15:06",
@@ -1685,7 +1716,7 @@
 "odds": 1.47,
 "ts": 1797165000.0,
 "r": "L",
-"sc": "2-4",
+"sc": "2-5",
 "ht": "0-3"
 },
 {
