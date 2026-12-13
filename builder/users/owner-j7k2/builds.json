@@ -1,5 +1,34 @@
 [
 {
+"when": "Sun 13 Dec 18:55",
+"at": 1797184553,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "lowbounce",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-13",
+"2026-12-14",
+"2026-12-15",
+"2026-12-16",
+"2026-12-17",
+"2026-12-18",
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"target": 1500,
+"stake": 200,
+"win": 300000,
+"rid": "mxm59r2ail2l"
+},
+"ok": false,
+"msg": "Could not reach 1500 odds with 40 legs or fewer from the 1 games that pass the checks for low-scoring teams back to low (Under 2.5 after a 3+ goal game) (Sun 13, Mon 14, Tue 15, Wed 16, Thu 17, Fri 18, Sat 19). Allow more legs or a lower target."
+},
+{
 "when": "Sun 13 Dec 18:53",
 "at": 1797184384,
 "req": {
@@ -4981,125 +5010,6 @@
 }
 ],
 "chance": 0.0008
-}
-]
-},
-{
-"when": "Sun 13 Dec 07:35",
-"at": 1797143746,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlgz8xrdm6t"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"8 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"24 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 6 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "S6PGZK",
-"odds": 858.87,
-"legs": [
-{
-"t": "Sun 11:30",
-"game": "SC Torrevieja CF vs Atzeneta UE",
-"lg": "Spain Amateur - Tercera Federacion, Group 6",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 44%), draw price 3.1; Flashscore home/away form 36%",
-"ts": 1797157800.0,
-"eid": "sr:match:73579046",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73579046|1||2"
-},
-{
-"t": "Sun 12:00",
-"game": "Club Atletico Central vs CD Badajoz",
-"lg": "Spain - Segunda Federacion",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 48%), draw price 3.0; Flashscore home/away form 25%",
-"ts": 1797159600.0,
-"eid": "sr:match:72508646",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72508646|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Paganese Calcio vs Certosa Vigor Campagnano",
-"lg": "Italy - Serie D, Group G",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 32%",
-"ts": 1797168600.0,
-"eid": "sr:match:73864348",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73864348|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Angelana 1930 vs Forsempronese 1949 SD ARL",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 21%",
-"ts": 1797168600.0,
-"eid": "sr:match:73630760",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630760|1||2"
-},
-{
-"t": "Sun 14:30",
-"game": "Notaresco Calcio vs Atletico Ascoli",
-"lg": "Italy - Serie D, Group F",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1797168600.0,
-"eid": "sr:match:73630772",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73630772|1||2"
-},
-{
-"t": "Sun 17:00",
-"game": "SC Maria da Fonte vs Atletico de Vila Mea",
-"lg": "Portugal - Campeonato de Portugal",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1797177600.0,
-"eid": "sr:match:73206950",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73206950|1||2"
-}
-],
-"chance": 0.0009
 }
 ]
 }
