@@ -267,14 +267,17 @@
 "when": "Sun 13 Dec 10:16",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
 "odds": 520.92,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sun 10:45",
 "game": "Inter Milano vs Hellas Verona",
 "pick": "Over 2.5",
 "odds": 1.38,
-"ts": 1797155100
+"ts": 1797155100,
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Sun 12:00",
@@ -444,7 +447,10 @@
 "game": "CD Toledo Sad vs CD Guadalajara B",
 "pick": "Over 2.5",
 "odds": 1.35,
-"ts": 1797159600
+"ts": 1797159600,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sun 12:15",
@@ -2427,7 +2433,10 @@
 "game": "CD Toledo Sad vs CD Guadalajara B",
 "pick": "Over 2.5",
 "odds": 1.36,
-"ts": 1797159600.0
+"ts": 1797159600.0,
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sun 12:15",
