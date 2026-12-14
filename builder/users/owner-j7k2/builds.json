@@ -1,5 +1,29 @@
 [
 {
+"when": "Mon 14 Dec 15:22",
+"at": 1797258142,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"u35"
+],
+"rid": "mxnd3affwbgg"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for your chosen markets (Mon 14) out of 31 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 14 Dec 15:21",
 "at": 1797258102,
 "req": {
@@ -3089,85 +3113,6 @@
 }
 ],
 "chance": 0.5689
-}
-]
-},
-{
-"when": "Sun 13 Dec 15:07",
-"at": 1797170860,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1u25"
-],
-"rid": "mxlx4d3wb0be"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"27 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 62%."
-],
-"tickets": [
-{
-"code": "P422HB",
-"odds": 1.39,
-"legs": [
-{
-"t": "Sun 17:30",
-"game": "GKS Katowice vs Wisla Krakow",
-"lg": "Poland - Ekstraklasa",
-"pick": "1st half Under 2.5",
-"odds": 1.13,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1797179400.0,
-"eid": "sr:match:72043392",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72043392|68|total=2.5|13"
-},
-{
-"t": "Sun 19:00",
-"game": "Vitoria SC Guimaraes vs Alverca Futebol",
-"lg": "Portugal - Liga Portugal",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 95% from both teams' last 10 and 4 meetings",
-"ts": 1797184800.0,
-"eid": "sr:match:72531070",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72531070|68|total=2.5|13"
-},
-{
-"t": "Sun 22:30",
-"game": "CD Universidad Catolica del Ecuador vs LDU Quito",
-"lg": "Ecuador - LigaPro Primera A",
-"pick": "1st half Under 2.5",
-"odds": 1.12,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1797197400.0,
-"eid": "sr:match:74735136",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "74735136|68|total=2.5|13"
-}
-],
-"chance": 0.6205
 }
 ]
 }
