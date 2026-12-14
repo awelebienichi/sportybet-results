@@ -304,6 +304,17 @@ def run_once():
     for f in glob.glob(os.path.join(HERE, "users", "*", "builds.json")) + [BUILDS]:   # everyone's tickets
         try: B += json.load(open(f))
         except Exception: pass
+    # 14 Dec (user: "I didn't get rollover"): builds.json keeps each person's last 40 builds only – the owner makes 40-50 a day, so
+    # morning tickets dropped out before their games ended and their legs were never settled (6 of 7 legs of rollover UYQH5N open
+    # all night; Sat 16:00 games: 119 of 420 legs open). Every still-open ticket in each person's results list (last 500 tickets) is
+    # now settled too, and for up to 3 days after kick-off.
+    for f in glob.glob(os.path.join(HERE, "users", "*", "results.json")):
+        try: R = json.load(open(f))["tickets"]
+        except Exception: continue
+        have = {t["code"] for b in B if b.get("ok") for t in b.get("tickets", [])}
+        open_ = [dict(code=t["code"], legs=[dict(l) for l in t["legs"]]) for t in R
+                 if t.get("status") == "open" and t["code"] not in have and any(not l.get("r") for l in t["legs"])]
+        if open_: B.append(dict(ok=True, req={}, tickets=open_, _from_results=True))
     if not B: return {}
     now = time.time(); legs = {}
     for b in B:
@@ -311,7 +322,7 @@ def run_once():
         backfill(b)
         for t in b["tickets"]:
             for l in t["legs"]:
-                if "k" in l and now - 36 * 3600 < l["ts"] < now + 5 * 60: legs[l["k"]] = l
+                if "k" in l and now - 72 * 3600 < l["ts"] < now + 5 * 60: legs[l["k"]] = l
     games = {}
     for k, l in legs.items(): games.setdefault(l["eid"], l)
     day_list(False)                              # starts the Flashscore download in the background if needed

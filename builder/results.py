@@ -34,7 +34,8 @@ def update(doc):
             for t in b["tickets"]:
                 if t["code"] in by: continue
                 e = dict(code=t["code"], at=b["at"], when=b.get("when", ""), kind=b.get("kind", ""), odds=t["odds"], status="open",
-                         legs=[dict(t=l.get("t", ""), game=l["game"], pick=l["pick"], odds=l["odds"], ts=l.get("ts")) for l in t["legs"]])
+                         legs=[dict(t=l.get("t", ""), game=l["game"], pick=l["pick"], odds=l["odds"], ts=l.get("ts"),
+                                    **{x: l[x] for x in ("k", "eid", "mid", "spec", "oid") if x in l}) for l in t["legs"]])   # so scores.py can still settle it after the build leaves builds.json
                 R["tickets"].insert(0, e); by[t["code"]] = e; ch = True
         for e in R["tickets"]:
             if e["status"] != "open" and all(l.get("r") for l in e["legs"]): continue
