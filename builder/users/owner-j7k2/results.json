@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VHPZVJ",
+"at": 1797249999,
+"when": "Mon 14 Dec 13:06",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 8.7,
+"status": "open",
+"legs": [
+{
+"t": "Tue 17:00",
+"game": "AS Kayes vs Centre Sportif de Bamako",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797350400.0,
+"k": "77759160|1||2",
+"eid": "sr:match:77759160",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 17:00",
+"game": "Polokwane City vs Lamontville Golden Arrows",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797436800.0,
+"k": "73258930|1||2",
+"eid": "sr:match:73258930",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "NBJV80",
 "at": 1797249853,
 "when": "Mon 14 Dec 13:04",
