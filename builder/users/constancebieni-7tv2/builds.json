@@ -1,5 +1,126 @@
 [
 {
+"when": "Mon 14 Dec 06:00",
+"at": 1797224418,
+"req": {
+"type": "rollover",
+"legs": 7,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a66,070 if it wins"
+],
+"tickets": [
+{
+"code": "QP3EKD",
+"odds": 6.07,
+"legs": [
+{
+"t": "Mon 13:15",
+"game": "AL Ansar SC vs AL Mabarrah",
+"lg": "Lebanon - Premier League",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 30%; chances worth 2.2 goals a game (shots on target); Flashscore home/away form 60% (Over 2.5 rollover)",
+"ts": 1797250500.0,
+"eid": "sr:match:75019774",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "75019774|18|total=2.5|12"
+},
+{
+"t": "Mon 17:00",
+"game": "Al Ittihad vs Etehad Alreef",
+"lg": "Bahrain - First Division",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 30% / 70% (Over 2.5 rollover)",
+"ts": 1797264000.0,
+"eid": "sr:match:76938344",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76938344|18|total=2.5|12"
+},
+{
+"t": "Mon 17:00",
+"game": "Isa Town vs Qalali Club",
+"lg": "Bahrain - First Division",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 60% (Over 2.5 rollover)",
+"ts": 1797264000.0,
+"eid": "sr:match:76938348",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76938348|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Leeds United U21 vs Brentford U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 at 1.33; teams' last 10 Over 2.5: 90% / 90%; Flashscore home/away form 80%, season: 4.5 goals a game (Over 2.5 rollover)",
+"ts": 1797274800.0,
+"eid": "sr:match:73603262",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603262|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 at 1.36; teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 85%, season: 5.3 goals a game (Over 2.5 rollover)",
+"ts": 1797274800.0,
+"eid": "sr:match:76969946",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76969946|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Blackburn Rovers U21 vs Norwich City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 85%, season: 4.4 goals a game (Over 2.5 rollover)",
+"ts": 1797274800.0,
+"eid": "sr:match:73603254",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603254|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Chelsea U21 vs Wolverhampton Wanderers U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 70%; Flashscore home/away form 80%, Vitibet tip 3-1, season: 3.9 goals a game (Over 2.5 rollover)",
+"ts": 1797274800.0,
+"eid": "sr:match:77440772",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77440772|18|total=2.5|12"
+}
+],
+"chance": 0.1171
+}
+]
+},
+{
 "when": "Sun 13 Dec 14:43",
 "at": 1797169412,
 "req": {
