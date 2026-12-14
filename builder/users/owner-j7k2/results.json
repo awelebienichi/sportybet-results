@@ -2,6 +2,98 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "V7A6CS",
+"at": 1797257571,
+"when": "Mon 14 Dec 15:12",
+"kind": "strong favourites to win",
+"odds": 2.6,
+"status": "open",
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "AL Ahly SC (EGY) vs Asyut Petroleum",
+"pick": "AL Ahly SC (EGY) to win",
+"odds": 1.21,
+"ts": 1797271200.0,
+"k": "73463764|1||1",
+"eid": "sr:match:73463764",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Mon 19:00",
+"game": "Pyramids FC vs National Bank of Egypt SC",
+"pick": "Pyramids FC to win",
+"odds": 1.5,
+"ts": 1797271200.0,
+"k": "73463758|1||1",
+"eid": "sr:match:73463758",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Mon 20:45",
+"game": "Juventus vs Monza",
+"pick": "Juventus to win",
+"odds": 1.41,
+"ts": 1797277500.0,
+"k": "71945476|1||1",
+"eid": "sr:match:71945476",
+"mid": "1",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
+"code": "H6K5KT",
+"at": 1797257527,
+"when": "Mon 14 Dec 15:12",
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"odds": 1.21,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:15",
+"game": "Neftchi Baku PFC vs Imisli FK",
+"pick": "Double chance Neftchi Baku PFC or draw",
+"odds": 1.09,
+"ts": 1797261300.0,
+"k": "73409378|10||9",
+"eid": "sr:match:73409378",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Mon 18:00",
+"game": "Pafos FC vs Karmiotissa FC",
+"pick": "Double chance Pafos FC or draw",
+"odds": 1.05,
+"ts": 1797267600.0,
+"k": "73160534|10||9",
+"eid": "sr:match:73160534",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Mon 18:00",
+"game": "NK Lokomotiva Zagreb vs GNK Dinamo Zagreb",
+"pick": "Double chance GNK Dinamo Zagreb or draw",
+"odds": 1.06,
+"ts": 1797267600.0,
+"k": "71913166|10||11",
+"eid": "sr:match:71913166",
+"mid": "10",
+"spec": "",
+"oid": "11"
+}
+]
+},
+{
 "code": "KQUD38",
 "at": 1797257446,
 "when": "Mon 14 Dec 15:10",
