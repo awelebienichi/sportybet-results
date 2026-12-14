@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QM91MU",
+"at": 1797238878,
+"when": "Mon 14 Dec 10:01",
+"kind": "daily rollover \u2013 day 1",
+"odds": 2.42,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:00",
+"game": "Smouha SC vs Zamalek SC",
+"pick": "1st half Under 1.5",
+"odds": 1.26,
+"ts": 1797260400.0,
+"k": "73463756|68|total=1.5|13",
+"eid": "sr:match:73463756",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Mon 20:45",
+"game": "Sochaux-Montbeliard vs Montpellier",
+"pick": "1st half Under 1.5",
+"odds": 1.39,
+"ts": 1797277500.0,
+"k": "72037504|68|total=1.5|13",
+"eid": "sr:match:72037504",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"pick": "1st half Under 1.5",
+"odds": 1.38,
+"ts": 1797278400.0,
+"k": "72478774|68|total=1.5|13",
+"eid": "sr:match:72478774",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "Z6J5MR",
 "at": 1797237617,
 "when": "Mon 14 Dec 09:40",
