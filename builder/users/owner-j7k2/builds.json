@@ -1,5 +1,71 @@
 [
 {
+"when": "Mon 14 Dec 15:21",
+"at": 1797258102,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"h1u25"
+],
+"rid": "mxnd2b9d27k8"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Mon 14, 33 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"26 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 2 legs win: about 74%."
+],
+"tickets": [
+{
+"code": "KHGRC4",
+"odds": 1.22,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Van Spor FK vs Esenler Erokspor",
+"lg": "Turkiye - 1. Lig",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1797267600.0,
+"eid": "sr:match:72735982",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "72735982|68|total=2.5|13"
+},
+{
+"t": "Mon 21:00",
+"game": "Hull City vs Tottenham",
+"lg": "England - Premier League",
+"pick": "1st half Under 2.5",
+"odds": 1.11,
+"why": "stats rate 100% from both teams' last 10 and 8 meetings",
+"ts": 1797278400.0,
+"eid": "sr:match:75807060",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "75807060|68|total=2.5|13"
+}
+],
+"chance": 0.7429
+}
+]
+},
+{
 "when": "Mon 14 Dec 15:19",
 "at": 1797257985,
 "req": {
@@ -3102,85 +3168,6 @@
 }
 ],
 "chance": 0.6205
-}
-]
-},
-{
-"when": "Sun 13 Dec 15:06",
-"at": 1797170812,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"gb25"
-],
-"rid": "mxlx36o7afm3"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"24 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 72%."
-],
-"tickets": [
-{
-"code": "KG8SGB",
-"odds": 1.2,
-"legs": [
-{
-"t": "Sun 16:30",
-"game": "NK Kustosija Zagreb vs NK Solin",
-"lg": "Croatia - U19 Prva NL Juniori",
-"pick": "Goal bounds 2-5+",
-"odds": 1.06,
-"why": "stats rate 90% from both teams' last 10",
-"ts": 1797175800.0,
-"eid": "sr:match:73497168",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73497168|450001||25"
-},
-{
-"t": "Sun 17:00",
-"game": "Fredrikstad FK vs Molde",
-"lg": "Norway - Eliteserien",
-"pick": "Goal bounds 2-5+",
-"odds": 1.06,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 93%, FotMob: 3.7 goals a game, FotMob xG 3.5 a game, Vitibet tip 1-2",
-"ts": 1797177600.0,
-"eid": "sr:match:67015518",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "67015518|450001||25"
-},
-{
-"t": "Sun 17:30",
-"game": "Hoffenheim vs Bayern Munich",
-"lg": "Germany - Bundesliga",
-"pick": "Goal bounds 2-5+",
-"odds": 1.07,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 99%, FotMob: 3.4 goals a game, FotMob xG 3.7 a game, Vitibet tip 1-2",
-"ts": 1797179400.0,
-"eid": "sr:match:72513368",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72513368|450001||25"
-}
-],
-"chance": 0.7185
 }
 ]
 }
