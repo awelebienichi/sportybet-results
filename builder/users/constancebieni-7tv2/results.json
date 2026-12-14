@@ -383,7 +383,7 @@
 "when": "Mon 14 Dec 08:32",
 "kind": "2nd half Over 0.5",
 "odds": 1376.6,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 18:00",
@@ -494,7 +494,10 @@
 "game": "GD Chaves vs FC Porto B",
 "pick": "2nd half Over 0.5",
 "odds": 1.21,
-"ts": 1797281100.0
+"ts": 1797281100.0,
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 18:30",

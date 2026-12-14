@@ -319,7 +319,10 @@
 "eid": "sr:match:72531722",
 "mid": "90",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 }
 ]
 },
@@ -583,7 +586,7 @@
 "when": "Mon 14 Dec 15:10",
 "kind": "2nd half Over 0.5",
 "odds": 1.68,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 18:00",
@@ -622,7 +625,10 @@
 "eid": "sr:match:72531722",
 "mid": "90",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 }
 ]
 },
