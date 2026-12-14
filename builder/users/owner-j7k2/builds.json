@@ -1,5 +1,122 @@
 [
 {
+"when": "Mon 14 Dec 11:22",
+"at": 1797243742,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxn4dcz5kuwl"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 6 games passed the checks (Mon 14, 99 games on SportyBet), so this ticket has 6 legs instead of 7. Tick more days or use 'Relaxed' for more.",
+"Chance all 6 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "HJ6BTM",
+"odds": 933.98,
+"legs": [
+{
+"t": "Mon 13:30",
+"game": "Kiminini Combined vs Kibera Soccer",
+"lg": "Kenya - Super League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 40%), draw price 3.0",
+"ts": 1797251400.0,
+"eid": "sr:match:111111114783640",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114783640|1||2"
+},
+{
+"t": "Mon 14:00",
+"game": "AS Gabes vs US Tataouine",
+"lg": "Tunisia - Ligue 2",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 37%), draw price 2.95; Flashscore home/away form 25%",
+"ts": 1797253200.0,
+"eid": "sr:match:77649524",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77649524|1||2"
+},
+{
+"t": "Mon 17:35",
+"game": "Al Sahel vs Al Jahra",
+"lg": "Kuwait - Premier League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 41%), draw price 3.0; Flashscore home/away form 25%",
+"ts": 1797266100.0,
+"eid": "sr:match:75953988",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "75953988|1||2"
+},
+{
+"t": "Mon 19:45",
+"game": "FC Felgueiras 1932 vs SCU Torreense",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 45%",
+"ts": 1797273900.0,
+"eid": "sr:match:72531728",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531728|1||2"
+},
+{
+"t": "Mon 20:30",
+"game": "Club Deportivo Eldense vs FC Andorra",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.3; Flashscore home/away form 20%",
+"ts": 1797276600.0,
+"eid": "sr:match:72477678",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72477678|1||2"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "Draw",
+"odds": 3.28,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 45%), draw price 3.28; Flashscore home/away form 35%",
+"ts": 1797278400.0,
+"eid": "sr:match:72478774",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72478774|1||2"
+}
+],
+"chance": 0.0008
+}
+]
+},
+{
 "when": "Mon 14 Dec 10:01",
 "at": 1797238878,
 "req": {
@@ -3244,298 +3361,6 @@
 }
 ],
 "chance": 0.0078
-}
-]
-},
-{
-"when": "Sun 13 Dec 10:16",
-"at": 1797153395,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"book": "bet9ja",
-"target": 500,
-"stake": 100,
-"win": 50000,
-"rid": "mxlmf7jali5i"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Bet9ja)",
-"note": [
-"Booked on Bet9ja \u2013 games and prices from Bet9ja; load the code(s) on bet9ja.com or the Bet9ja app.",
-"43 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"1 leg(s) left out: Bet9ja doesn't offer that market for the game."
-],
-"tickets": [
-{
-"code": "65QTZNF",
-"book": "Bet9ja",
-"odds": 520.92,
-"legs": [
-{
-"t": "Sun 10:45",
-"game": "Inter Milano vs Hellas Verona",
-"lg": "Italy - Campionato Primavera 1",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.38: SportyBet's own price gives 68%, 62% of 8 meetings; teams' last 10 60% / 50%; Flashscore home/away form 60%",
-"ts": 1797155100,
-"eid": "sr:match:72440056",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72440056|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Preah Khan Reach Svay Rieng vs MOI Kompong Dewa FC",
-"lg": "Cambodia - Cambodian Premier League",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 88% of 8 meetings; teams' last 10 50% / 50%; Flashscore home/away form 65%",
-"ts": 1797159600,
-"eid": "sr:match:73349848",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73349848|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "CD Castellon B vs RCD Mallorca B",
-"lg": "Spain - Segunda RFEF",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 70% / 80%; Flashscore home/away form 70%",
-"ts": 1797159600,
-"eid": "sr:match:73760356",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73760356|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "FKS Stal Mielec vs Unia Skierniewice",
-"lg": "Poland - I Liga",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%; teams' last 10 60% / 50%; Flashscore home/away form 60%, DFP 66%, shots back it (chances worth 3.1 goals a game)",
-"ts": 1797159600,
-"eid": "sr:match:72230938",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72230938|18|total=2.5|12"
-},
-{
-"t": "Sun 12:00",
-"game": "Azuaga vs Atletico Club Pueblonuevo",
-"lg": "Spain - Tercera RFEF",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.47: SportyBet's own price gives 64%, 50% of 8 meetings; teams' last 10 30% / 70%; Flashscore home/away form 50%",
-"ts": 1797159600,
-"eid": "sr:match:73564470",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73564470|18|total=2.5|12"
-},
-{
-"t": "Sun 13:00",
-"game": "Arsenal U21 vs Newcastle Utd U21",
-"lg": "England - Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.35: SportyBet's own price gives 70%, 88% of 8 meetings; teams' last 10 80% / 60%; Flashscore home/away form 50%",
-"ts": 1797163200,
-"eid": "sr:match:73603250",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603250|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Sheffield Utd Ladies vs Burnley Ladies",
-"lg": "England - FA Cup, Women",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 90% / 60%; Flashscore home/away form 65%",
-"ts": 1797166800,
-"eid": "sr:match:77758860",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77758860|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Blauw Geel 38 vs VV Gemert",
-"lg": "Netherlands - Derde Divisie",
-"pick": "Over 2.5",
-"odds": 1.42,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.42: SportyBet's own price gives 66%; teams' last 10 50% / 44%; Flashscore home/away form 60%",
-"ts": 1797166800,
-"eid": "sr:match:72596304",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72596304|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Luzern vs Servette",
-"lg": "Switzerland - Super League",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%, 88% of 8 meetings; teams' last 10 70% / 60%; Flashscore home/away form 65%, FotMob xG 3.5 a game, CompactStats 68% (bookmaker 64%), shots back it (chances worth 3.3 goals a game)",
-"ts": 1797166800,
-"eid": "sr:match:74379880",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74379880|18|total=2.5|12"
-},
-{
-"t": "Sun 14:00",
-"game": "Paop Neas Amisou vs Xanthi",
-"lg": "Greece - 3rd League",
-"pick": "Over 2.5",
-"odds": 1.46,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.46: SportyBet's own price gives 65%; teams' last 10 80% / 50%",
-"ts": 1797166800,
-"eid": "sr:match:74037258",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74037258|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Groningen vs Feyenoord",
-"lg": "Netherlands - Eredivisie",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%, 62% of 8 meetings; teams' last 10 70% / 40%; Flashscore home/away form 75%, FotMob: 4.2 goals a game, FotMob xG 3.7 a game, DFP 65%, season: 4.2 goals a game, CompactStats 68% (bookmaker 67%)",
-"ts": 1797168600,
-"eid": "sr:match:72041306",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72041306|18|total=2.5|12"
-},
-{
-"t": "Sun 14:30",
-"game": "Pistoiese vs Oltrepo FBC",
-"lg": "Italy - Serie D",
-"pick": "Over 2.5",
-"odds": 1.43,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.43: SportyBet's own price gives 66%; teams' last 10 20% / 60%; Flashscore home/away form 55%",
-"ts": 1797168600,
-"eid": "sr:match:73629498",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73629498|18|total=2.5|12"
-},
-{
-"t": "Sun 16:00",
-"game": "Avenir Beggen vs Union Titus Petange",
-"lg": "Luxembourg - Coupe de Luxembourg",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 80% of 5 meetings; teams' last 10 70% / 80%; Flashscore home/away form 55%",
-"ts": 1797174000,
-"eid": "sr:match:77124502",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77124502|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Fenerbahce Istanbul vs Trabzonspor",
-"lg": "Turkey - Super Lig",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 75% of 8 meetings; teams' last 10 90% / 30%; Flashscore home/away form 70%, FotMob xG 3.4 a game, DFP 65%, shots back it (chances worth 3.3 goals a game)",
-"ts": 1797177600,
-"eid": "sr:match:72723388",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72723388|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Atl\u00e9tico Zabal vs Malaga U19",
-"lg": "Spain - Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.47,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.47: SportyBet's own price gives 64%; teams' last 10 80% / 100%; season: 4.3 goals a game",
-"ts": 1797177600,
-"eid": "sr:match:72884378",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884378|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "AEK Athens vs Volos NPS",
-"lg": "Greece - Super League 1",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.38: SportyBet's own price gives 68%, 75% of 8 meetings; teams' last 10 60% / 50%; Flashscore home/away form 70%, Vitibet tip 3-1",
-"ts": 1797181200,
-"eid": "sr:match:72936176",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72936176|18|total=2.5|12"
-},
-{
-"t": "Sun 19:30",
-"game": "Hansa Rostock vs Verl",
-"lg": "Germany - 3. Liga",
-"pick": "Over 2.5",
-"odds": 1.44,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.44: SportyBet's own price gives 66%, 83% of 6 meetings; teams' last 10 30% / 80%; Flashscore home/away form 55%, DFP 66%, shots back it (chances worth 2.8 goals a game)",
-"ts": 1797186600,
-"eid": "sr:match:72680352",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72680352|18|total=2.5|12"
-},
-{
-"t": "Sun 22:00",
-"game": "Alianza FC vs CD Inca Aruba",
-"lg": "El Salvador - Primera Division, Reserves, Apertura, Playoffs",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.38: SportyBet's own price gives 68%, 33% of 3 meetings; teams' last 10 80% / 50%; season: 4.2 goals a game",
-"ts": 1797195600,
-"eid": "sr:match:77655102",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77655102|18|total=2.5|12"
-}
-],
-"chance": 0.0008
 }
 ]
 }
