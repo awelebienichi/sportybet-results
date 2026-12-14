@@ -1,5 +1,81 @@
 [
 {
+"when": "Mon 14 Dec 15:02",
+"at": 1797256960,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxncdowpz50h"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"8 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "GHAPRS",
+"odds": 1.49,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "AE Kifisia FC vs OFI Crete",
+"lg": "Greece - Super League",
+"pick": "1st half AE Kifisia FC corners Under 4.5",
+"odds": 1.1,
+"why": "AE Kifisia FC 80% and OFI Crete 100% of their last games under 4.5 (averages 2.7 / 2.1)",
+"ts": 1797267600.0,
+"eid": "sr:match:72936182",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72936182|900302|total=4.5|31"
+},
+{
+"t": "Mon 18:30",
+"game": "ASC Otelul Galati vs FC Petrolul Ploiesti",
+"lg": "Romania - Superliga",
+"pick": "1st half ASC Otelul Galati corners Under 4.5",
+"odds": 1.1,
+"why": "ASC Otelul Galati 89% and FC Petrolul Ploiesti 100% of their last games under 4.5 (averages 2.2 / 1.8)",
+"ts": 1797269400.0,
+"eid": "sr:match:72388154",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72388154|900302|total=4.5|31"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "Celta corners Over 2.5",
+"odds": 1.23,
+"why": "Espanyol 100% and Celta 100% of their last games over 2.5 (averages 7.2 / 5.1)",
+"ts": 1797278400.0,
+"eid": "sr:match:72478774",
+"mid": "900301",
+"spec": "total=2.5",
+"oid": "30",
+"k": "72478774|900301|total=2.5|30"
+}
+],
+"chance": 0.5804
+}
+]
+},
+{
 "when": "Mon 14 Dec 15:00",
 "at": 1797256857,
 "req": {
@@ -3156,55 +3232,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for Over 2.5 (strong teams in youth & women's leagues) (Sun 13) out of 235 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 13 Dec 14:48",
-"at": 1797169697,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "goalmix",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwff2wgkl5"
-},
-"ok": true,
-"kind": "Over 2.5 + Over 1.5 mix (high-scoring teams)",
-"note": [
-"12 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 0 Over 2.5 and 1 Over 1.5 legs passed (Sun 13); this ticket has 0 + 1 instead of 1 + 2. Tick more days for more.",
-"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 1 legs win: about 84%."
-],
-"tickets": [
-{
-"code": "LYBA99",
-"odds": 1.14,
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "Heart of Midlothian FC vs Motherwell FC",
-"lg": "Scotland - Premiership",
-"pick": "Over 1.5",
-"odds": 1.14,
-"why": "TOP TIER: Over 1.5 in 90% / 80% of the teams' last 10, 62% of 8 meetings, league avg 3.5 goals; Flashscore home/away form 85%, FotMob: 3.5 goals a game, FotMob xG 3.3 a game, Vitibet tip 2-1, season: 3.5 goals a game",
-"ts": 1797174000.0,
-"eid": "sr:match:72201772",
-"mid": "18",
-"spec": "total=1.5",
-"oid": "12",
-"k": "72201772|18|total=1.5|12"
-}
-],
-"chance": 0.8354
-}
-]
 }
 ]
