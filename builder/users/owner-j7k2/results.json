@@ -18204,14 +18204,17 @@
 "when": "Thu 10 Dec 19:16",
 "kind": "your chosen markets",
 "odds": 1.62,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 20:00",
 "game": "Middlesbrough U21 vs Leicester City U21",
 "pick": "Middlesbrough U21 or GG",
 "odds": 1.1,
-"ts": 1797015600.0
+"ts": 1797015600.0,
+"r": "L",
+"sc": "0-4",
+"ht": ""
 },
 {
 "t": "Sat 17:00",
