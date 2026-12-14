@@ -1,5 +1,81 @@
 [
 {
+"when": "Mon 14 Dec 15:10",
+"at": 1797257446,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h2o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxnco4zqkei3"
+},
+"ok": true,
+"kind": "2nd half Over 0.5",
+"note": [
+"11 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 51%."
+],
+"tickets": [
+{
+"code": "KQUD38",
+"odds": 1.68,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Maccabi Achi Nazareth FC vs Hapoel Ra`anana FC",
+"lg": "Israel - National League",
+"pick": "2nd half Over 0.5",
+"odds": 1.17,
+"why": "goal in the 2nd half in 90% of Maccabi Achi Nazareth FC's last 10 and 90% of Hapoel Ra`anana FC's last 10",
+"ts": 1797267600.0,
+"eid": "sr:match:76408600",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76408600|90|total=0.5|12"
+},
+{
+"t": "Mon 19:00",
+"game": "Hapoel Haifa FC vs Hapoel Be`er Sheva FC",
+"lg": "Israel - Premier League",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 2nd half in 90% of Hapoel Haifa FC's last 10 and 90% of Hapoel Be`er Sheva FC's last 10",
+"ts": 1797271200.0,
+"eid": "sr:match:72225482",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72225482|90|total=0.5|12"
+},
+{
+"t": "Mon 21:45",
+"game": "GD Chaves vs FC Porto B",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 2nd half in 90% of GD Chaves's last 10 and 100% of FC Porto B's last 10",
+"ts": 1797281100.0,
+"eid": "sr:match:72531722",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72531722|90|total=0.5|12"
+}
+],
+"chance": 0.5129
+}
+]
+},
+{
 "when": "Mon 14 Dec 15:03",
 "at": 1797257005,
 "req": {
@@ -3154,82 +3230,6 @@
 }
 ],
 "chance": 0.5133
-}
-]
-},
-{
-"when": "Sun 13 Dec 14:50",
-"at": 1797169845,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwietxsq78"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"7 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 63%."
-],
-"tickets": [
-{
-"code": "PHAVZ1",
-"odds": 1.37,
-"legs": [
-{
-"t": "Sun 16:30",
-"game": "Casa Pia Lisbon vs Nacional da Madeira",
-"lg": "Portugal - Liga Portugal",
-"pick": "1st half Casa Pia Lisbon corners Under 4.5",
-"odds": 1.11,
-"why": "Casa Pia Lisbon 100% and Nacional da Madeira 90% of their last games under 4.5 (averages 1.5 / 3.2)",
-"ts": 1797175800.0,
-"eid": "sr:match:72531056",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72531056|900302|total=4.5|31"
-},
-{
-"t": "Sun 17:15",
-"game": "Rennes vs Monaco",
-"lg": "France - Ligue 1",
-"pick": "1st half Rennes corners Under 4.5",
-"odds": 1.12,
-"why": "Rennes 100% and Monaco 100% of their last games under 4.5 (averages 2.2 / 1.7)",
-"ts": 1797178500.0,
-"eid": "sr:match:72036362",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72036362|900302|total=4.5|31"
-},
-{
-"t": "Sun 20:45",
-"game": "Napoli vs AC Milan",
-"lg": "Italy - Serie A",
-"pick": "1st half Napoli corners Under 4.5",
-"odds": 1.1,
-"why": "Napoli 100% and AC Milan 90% of their last games under 4.5 (averages 2.0 / 2.1)",
-"ts": 1797191100.0,
-"eid": "sr:match:71945482",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "71945482|900302|total=4.5|31"
-}
-],
-"chance": 0.6317
 }
 ]
 }
