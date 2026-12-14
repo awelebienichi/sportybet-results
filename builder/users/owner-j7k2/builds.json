@@ -1,5 +1,80 @@
 [
 {
+"when": "Mon 14 Dec 14:59",
+"at": 1797256764,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxnc9ob1l1t1"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 3 legs win: about 46%."
+],
+"tickets": [
+{
+"code": "XXPWE0",
+"odds": 1.86,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Birmingham City U21 vs Manchester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 100%; Flashscore home/away form 80%, Vitibet tip 1-3, season: 4.9 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603252",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603252|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Bournemouth U21 vs Sunderland U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 at 1.23 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 80%; Flashscore home/away form 80%, season: 4.6 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603256",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603256|18|total=2.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Derby County U21 vs Fulham U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 100%; Flashscore home/away form 90%, season: 4.9 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603260",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603260|18|total=2.5|12"
+}
+],
+"chance": 0.4642
+}
+]
+},
+{
 "when": "Mon 14 Dec 14:58",
 "at": 1797256734,
 "req": {
@@ -3143,81 +3218,6 @@
 }
 ],
 "chance": 0.4531
-}
-]
-},
-{
-"when": "Sun 13 Dec 14:47",
-"at": 1797169624,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxlwdulx2zaw"
-},
-"ok": true,
-"kind": "Over 2.5 (lowest prices first)",
-"note": [
-"26 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 3 legs win: about 48%."
-],
-"tickets": [
-{
-"code": "QJTJ4Y",
-"odds": 1.82,
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "Club Brugge vs KVC Westerlo",
-"lg": "Belgium - Pro League",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 at 1.21: SportyBet's own price gives 78%, 62% of 8 meetings; teams' last 10 90% / 60%; Flashscore home/away form 65%, footybets 84%, FotMob: 4.0 goals a game, FotMob xG 3.6 a game, Vitibet tip 3-1, season: 4.0 goals a game",
-"ts": 1797174000.0,
-"eid": "sr:match:72366488",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72366488|18|total=2.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Marbella FC vs Atletico Melilla CF",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.23,
-"why": "Over 2.5 at 1.23: SportyBet's own price gives 77%; teams' last 10 60% / 90%; season: 4.0 goals a game",
-"ts": 1797177600.0,
-"eid": "sr:match:72884368",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884368|18|total=2.5|12"
-},
-{
-"t": "Sun 18:00",
-"game": "Pen-y-Bont FC vs Holyhead Hotspur",
-"lg": "Wales - FAW Welsh Cup",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 70% / 50%; Flashscore home/away form 50%",
-"ts": 1797181200.0,
-"eid": "sr:match:76880294",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76880294|18|total=2.5|12"
-}
-],
-"chance": 0.4758
 }
 ]
 }
