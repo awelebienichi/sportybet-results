@@ -1,5 +1,26 @@
 [
 {
+"when": "Mon 14 Dec 15:14",
+"at": 1797257665,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1u15",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxncsy41wa9u"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Mon 14) out of 27 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 14 Dec 15:13",
 "at": 1797257620,
 "req": {
@@ -3155,83 +3176,6 @@
 }
 ],
 "chance": 0.4744
-}
-]
-},
-{
-"when": "Sun 13 Dec 15:01",
-"at": 1797170512,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "fav",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwwv1uc6x5"
-},
-"ok": true,
-"kind": "strong favourites to win",
-"note": [
-"11 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"18 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 60%."
-],
-"tickets": [
-{
-"code": "VGG27L",
-"odds": 1.45,
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "SC Freiburg vs VfL Wolfsburg W",
-"lg": "Germany Amateur - Women Bundesliga",
-"pick": "VfL Wolfsburg W to win",
-"odds": 1.17,
-"why": "won 90% lost 10% of last 10, rival lost 50%, won 88% of 8 meetings; Flashscore home/away form 65%, Vitibet 73%, season: won 82%, rival lost 55%",
-"ts": 1797174000.0,
-"eid": "sr:match:72961110",
-"mid": "1",
-"spec": "",
-"oid": "3",
-"k": "72961110|1||3"
-},
-{
-"t": "Sun 18:00",
-"game": "Atletico Madrid vs CF Trival Valderas Alcorcon",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Atletico Madrid to win",
-"odds": 1.06,
-"why": "won 90% lost 0% of last 10, rival lost 70%; season: won 67%, rival lost 67%",
-"ts": 1797181200.0,
-"eid": "sr:match:72884932",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72884932|1||1"
-},
-{
-"t": "Sun 21:30",
-"game": "Porto vs Estrela Amadora",
-"lg": "Portugal - Liga Portugal",
-"pick": "Porto to win",
-"odds": 1.17,
-"why": "won 90% lost 0% of last 10, rival lost 50%, won 83% of 6 meetings; Flashscore home/away form 60%, FotMob: 1st vs 12th of 18, Vitibet 80%",
-"ts": 1797193800.0,
-"eid": "sr:match:72531066",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72531066|1||1"
-}
-],
-"chance": 0.5953
 }
 ]
 }
