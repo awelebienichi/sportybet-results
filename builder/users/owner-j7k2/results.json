@@ -7,7 +7,7 @@
 "when": "Mon 14 Dec 15:24",
 "kind": "combined V7A6CS + H6K5KT + KQUD38 + GHAPRS + P0THU4 + XXPWE0 + WXETUK + KHGRC4",
 "odds": 45.13,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 16:15",
@@ -175,7 +175,10 @@
 "eid": "sr:match:76969946",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -675,7 +678,7 @@
 "when": "Mon 14 Dec 15:00",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 1.86,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 20:00",
@@ -687,7 +690,10 @@
 "eid": "sr:match:76969946",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -1292,7 +1298,10 @@
 "eid": "sr:match:76969946",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -1538,7 +1547,10 @@
 "eid": "sr:match:76969946",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",

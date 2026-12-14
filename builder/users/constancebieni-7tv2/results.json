@@ -723,7 +723,7 @@
 "when": "Mon 14 Dec 08:30",
 "kind": "Over 1.5",
 "odds": 2.38,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 20:00",
@@ -770,7 +770,10 @@
 "game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
 "pick": "Over 1.5",
 "odds": 1.1,
-"ts": 1797274800.0
+"ts": 1797274800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Tue 20:45",
@@ -815,7 +818,7 @@
 "when": "Mon 14 Dec 08:28",
 "kind": "Over 1.5",
 "odds": 1.42,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 20:00",
@@ -862,7 +865,10 @@
 "game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
 "pick": "Over 1.5",
 "odds": 1.1,
-"ts": 1797274800.0
+"ts": 1797274800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 }
 ]
 },
@@ -916,7 +922,10 @@
 "game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
 "pick": "Over 2.5",
 "odds": 1.36,
-"ts": 1797274800.0
+"ts": 1797274800.0,
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
