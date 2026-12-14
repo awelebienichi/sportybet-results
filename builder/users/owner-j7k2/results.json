@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VVY4DK",
+"at": 1797257620,
+"when": "Mon 14 Dec 15:13",
+"kind": "smallest-odds favourites to win",
+"odds": 5.35,
+"status": "open",
+"legs": [
+{
+"t": "Mon 16:15",
+"game": "Damac U21 vs AL Fateh",
+"pick": "AL Fateh to win",
+"odds": 1.52,
+"ts": 1797261300.0,
+"k": "73326602|1||3",
+"eid": "sr:match:73326602",
+"mid": "1",
+"spec": "",
+"oid": "3"
+},
+{
+"t": "Mon 18:15",
+"game": "AL Ahli Jeddah vs AL Taawoun U21",
+"pick": "AL Ahli Jeddah to win",
+"odds": 2.0,
+"ts": 1797268500.0,
+"k": "73326606|1||1",
+"eid": "sr:match:73326606",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Mon 20:45",
+"game": "Latina Calcio vs US Livorno 1915",
+"pick": "Latina Calcio to win",
+"odds": 1.76,
+"ts": 1797277500.0,
+"k": "73294164|1||1",
+"eid": "sr:match:73294164",
+"mid": "1",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
 "code": "V7A6CS",
 "at": 1797257571,
 "when": "Mon 14 Dec 15:12",
