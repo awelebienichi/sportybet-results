@@ -301,7 +301,10 @@
 "eid": "sr:match:75807060",
 "mid": "68",
 "spec": "total=2.5",
-"oid": "13"
+"oid": "13",
+"r": "W",
+"sc": "2-0",
+"ht": "2-0"
 },
 {
 "t": "Mon 21:45",
@@ -323,7 +326,7 @@
 "when": "Mon 14 Dec 15:21",
 "kind": "your chosen markets",
 "odds": 1.22,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Mon 18:00",
@@ -350,7 +353,10 @@
 "eid": "sr:match:75807060",
 "mid": "68",
 "spec": "total=2.5",
-"oid": "13"
+"oid": "13",
+"r": "W",
+"sc": "2-0",
+"ht": "2-0"
 }
 ]
 },
