@@ -1,5 +1,70 @@
 [
 {
+"when": "Mon 14 Dec 12:36",
+"at": 1797248177,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": "mxn7533xtso6"
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 1",
+"note": [
+"Stake \u20a61,000 \u2192 returns \u20a62,300 if it wins"
+],
+"tickets": [
+{
+"code": "G59DW2",
+"odds": 2.3,
+"legs": [
+{
+"t": "Mon 15:00",
+"game": "Ben Aknoun vs MC Alger",
+"lg": "Algeria - Ligue 1",
+"pick": "1st half Under 1.5",
+"odds": 1.2,
+"why": "1st half Under 1.5 at 1.2 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797256800.0,
+"eid": "sr:match:75049158",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "75049158|68|total=1.5|13"
+},
+{
+"t": "Mon 20:45",
+"game": "Sochaux-Montbeliard vs Montpellier",
+"lg": "France - Ligue 2",
+"pick": "1st half Under 1.5",
+"odds": 1.39,
+"why": "1st halves: 1.0 goals a game, Under 1.5 in 70% / 70% of the teams' last games; market expects few goals (Over 2.5 47%); chances worth 2.8 goals a game; few-goals check: Flashscore home/away form 70%, FotMob: 2.1 goals a game, FotMob xG 2.7 a game, Vitibet tip 0-1, season: 2.1 goals a game (1st half Under 1.5 rollover, relaxed)",
+"ts": 1797277500.0,
+"eid": "sr:match:72037504",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "72037504|68|total=1.5|13"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "1st half Under 1.5",
+"odds": 1.38,
+"why": "1st halves: 1.0 goals a game, Under 1.5 in 70% / 70% of the teams' last games; market expects few goals (Over 2.5 46%); chances worth 2.8 goals a game; few-goals check: Flashscore home/away form 85%, FotMob: 2.1 goals a game, FotMob xG 2.5 a game, Vitibet tip 1-1, season: 2.1 goals a game (1st half Under 1.5 rollover, relaxed)",
+"ts": 1797278400.0,
+"eid": "sr:match:72478774",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "72478774|68|total=1.5|13"
+}
+],
+"chance": 0.3753
+}
+]
+},
+{
 "when": "Mon 14 Dec 08:36",
 "at": 1797233772,
 "req": {
