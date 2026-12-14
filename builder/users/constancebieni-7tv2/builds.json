@@ -1,5 +1,84 @@
 [
 {
+"when": "Mon 14 Dec 18:49",
+"at": 1797270544,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "markets",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-14",
+"2026-12-15"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"markets": [
+"u55"
+],
+"rid": "mxnkboi3iglb"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 3 games passed the checks (Mon 14, Tue 15, 18:00\u201323:59, 75 games on SportyBet), so this ticket has 3 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 66%."
+],
+"tickets": [
+{
+"code": "YFFAK0",
+"odds": 1.31,
+"legs": [
+{
+"t": "Mon 21:15",
+"game": "Benfica vs Braga",
+"lg": "Portugal - Liga Portugal",
+"pick": "Under 5.5",
+"odds": 1.13,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.0 goals a game, FotMob xG 2.7 a game, Vitibet tip 2-1, season: 3.0 goals a game",
+"ts": 1797279300.0,
+"eid": "sr:match:72531068",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "72531068|18|total=5.5|13"
+},
+{
+"t": "Tue 19:00",
+"game": "Zamora CF vs Betis",
+"lg": "Spain - Copa del Rey",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 95%",
+"ts": 1797357600.0,
+"eid": "sr:match:77140698",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "77140698|18|total=5.5|13"
+},
+{
+"t": "Tue 20:45",
+"game": "Torquay United vs Dover Athletic FC",
+"lg": "England Amateur - National League South",
+"pick": "Under 5.5",
+"odds": 1.08,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 2-1, season: 2.9 goals a game",
+"ts": 1797363900.0,
+"eid": "sr:match:76635000",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "76635000|18|total=5.5|13"
+}
+],
+"chance": 0.6615
+}
+]
+},
+{
 "when": "Mon 14 Dec 12:36",
 "at": 1797248177,
 "req": {
