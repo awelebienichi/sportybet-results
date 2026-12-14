@@ -2,6 +2,52 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "G59DW2",
+"at": 1797248177,
+"when": "Mon 14 Dec 12:36",
+"kind": "daily rollover \u2013 day 1",
+"odds": 2.3,
+"status": "open",
+"legs": [
+{
+"t": "Mon 15:00",
+"game": "Ben Aknoun vs MC Alger",
+"pick": "1st half Under 1.5",
+"odds": 1.2,
+"ts": 1797256800.0,
+"k": "75049158|68|total=1.5|13",
+"eid": "sr:match:75049158",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Mon 20:45",
+"game": "Sochaux-Montbeliard vs Montpellier",
+"pick": "1st half Under 1.5",
+"odds": 1.39,
+"ts": 1797277500.0,
+"k": "72037504|68|total=1.5|13",
+"eid": "sr:match:72037504",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"pick": "1st half Under 1.5",
+"odds": 1.38,
+"ts": 1797278400.0,
+"k": "72478774|68|total=1.5|13",
+"eid": "sr:match:72478774",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "U9GBX1",
 "at": 1797233772,
 "when": "Mon 14 Dec 08:36",
