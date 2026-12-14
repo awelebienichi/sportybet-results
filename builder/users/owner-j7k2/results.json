@@ -232,7 +232,10 @@
 "eid": "sr:match:73603260",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -703,7 +706,7 @@
 "when": "Mon 14 Dec 14:59",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 1.86,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Mon 20:00",
@@ -745,7 +748,10 @@
 "eid": "sr:match:73603260",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "0-3",
+"ht": "0-0"
 }
 ]
 },
@@ -812,7 +818,10 @@
 "eid": "sr:match:73603260",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
@@ -1202,7 +1211,10 @@
 "eid": "sr:match:73603260",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Mon 20:00",
