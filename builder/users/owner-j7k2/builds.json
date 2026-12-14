@@ -1,5 +1,26 @@
 [
 {
+"when": "Mon 14 Dec 15:03",
+"at": 1797257005,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxncemjlnug7"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Mon 14) out of 40 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 14 Dec 15:02",
 "at": 1797256960,
 "req": {
@@ -3211,26 +3232,5 @@
 "chance": 0.6317
 }
 ]
-},
-{
-"when": "Sun 13 Dec 14:48",
-"at": 1797169733,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25yw",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwgawxjlqq"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for Over 2.5 (strong teams in youth & women's leagues) (Sun 13) out of 235 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
