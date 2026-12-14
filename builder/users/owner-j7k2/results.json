@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "GHAPRS",
+"at": 1797256960,
+"when": "Mon 14 Dec 15:02",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.49,
+"status": "open",
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "AE Kifisia FC vs OFI Crete",
+"pick": "1st half AE Kifisia FC corners Under 4.5",
+"odds": 1.1,
+"ts": 1797267600.0,
+"k": "72936182|900302|total=4.5|31",
+"eid": "sr:match:72936182",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Mon 18:30",
+"game": "ASC Otelul Galati vs FC Petrolul Ploiesti",
+"pick": "1st half ASC Otelul Galati corners Under 4.5",
+"odds": 1.1,
+"ts": 1797269400.0,
+"k": "72388154|900302|total=4.5|31",
+"eid": "sr:match:72388154",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"pick": "Celta corners Over 2.5",
+"odds": 1.23,
+"ts": 1797278400.0,
+"k": "72478774|900301|total=2.5|30",
+"eid": "sr:match:72478774",
+"mid": "900301",
+"spec": "total=2.5",
+"oid": "30"
+}
+]
+},
+{
 "code": "P0THU4",
 "at": 1797256857,
 "when": "Mon 14 Dec 15:00",
