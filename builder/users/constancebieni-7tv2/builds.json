@@ -1,5 +1,156 @@
 [
 {
+"when": "Mon 14 Dec 08:34",
+"at": 1797233665,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "ftdrawall",
+"legs": 25,
+"tickets": 5,
+"days": [
+"2026-12-14",
+"2026-12-15",
+"2026-12-16",
+"2026-12-17",
+"2026-12-18"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxmyikk0ica9"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 8 games passed the checks (Mon 14, Tue 15, Wed 16, Thu 17, Fri 18, 18:00\u201323:59, 171 games on SportyBet), so this ticket has 8 legs instead of 25. Tick more days or use 'Relaxed' for more.",
+"Only 8 games qualified, enough for 1 ticket(s) of 8 with no game repeated (you asked for 5).",
+"Chance all 8 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "L5QDYD",
+"odds": 10740.96,
+"legs": [
+{
+"t": "Mon 19:45",
+"game": "FC Felgueiras 1932 vs SCU Torreense",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 45%",
+"ts": 1797273900.0,
+"eid": "sr:match:72531728",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531728|1||2"
+},
+{
+"t": "Mon 20:30",
+"game": "Club Deportivo Eldense vs FC Andorra",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.3; Flashscore home/away form 20%",
+"ts": 1797276600.0,
+"eid": "sr:match:72477678",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72477678|1||2"
+},
+{
+"t": "Mon 21:00",
+"game": "Espanyol vs Celta",
+"lg": "Spain - LaLiga",
+"pick": "Draw",
+"odds": 3.29,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 46%), draw price 3.29; Flashscore home/away form 35%",
+"ts": 1797278400.0,
+"eid": "sr:match:72478774",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72478774|1||2"
+},
+{
+"t": "Tue 19:00",
+"game": "El Qanah FC vs Al Ittihad Alexandria Club",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 36%), draw price 2.85; Flashscore home/away form 35%",
+"ts": 1797357600.0,
+"eid": "sr:match:73463766",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463766|1||2"
+},
+{
+"t": "Tue 19:00",
+"game": "Wadi Degla SC vs Ceramica Cleopatra",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 3.33,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 44%), draw price 3.33; Flashscore home/away form 35%",
+"ts": 1797357600.0,
+"eid": "sr:match:73463768",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463768|1||2"
+},
+{
+"t": "Tue 20:45",
+"game": "Colchester United vs Port Vale",
+"lg": "England - League Two",
+"pick": "Draw",
+"odds": 3.33,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 47%), draw price 3.33; Flashscore home/away form 20%",
+"ts": 1797363900.0,
+"eid": "sr:match:75465106",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "75465106|1||2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 33%), draw price 2.8",
+"ts": 1797444000.0,
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463772|1||2"
+},
+{
+"t": "Thu 21:00",
+"game": "CS Universitatea Craiova vs Copenhagen",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Draw",
+"odds": 3.44,
+"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 47%), draw price 3.44",
+"ts": 1797537600.0,
+"eid": "sr:match:74173418",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74173418|1||2"
+}
+],
+"chance": 0.0001
+}
+]
+},
+{
 "when": "Mon 14 Dec 08:32",
 "at": 1797233537,
 "req": {
