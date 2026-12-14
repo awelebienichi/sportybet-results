@@ -1,6 +1,83 @@
 [
 {
 "when": "Mon 14 Dec 15:12",
+"at": 1797257571,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "fav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxncqxx6uucg"
+},
+"ok": true,
+"kind": "strong favourites to win",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 34%."
+],
+"tickets": [
+{
+"code": "V7A6CS",
+"odds": 2.6,
+"legs": [
+{
+"t": "Mon 19:00",
+"game": "AL Ahly SC (EGY) vs Asyut Petroleum",
+"lg": "Egypt - Premier League",
+"pick": "AL Ahly SC (EGY) to win",
+"odds": 1.21,
+"why": "won 80% lost 10% of last 10, rival lost 60%; Flashscore home/away form 60%, FotMob: 2nd vs 19th of 20, Vitibet 65%, Zulubet 63%, season: won 70%, rival lost 60%",
+"ts": 1797271200.0,
+"eid": "sr:match:73463764",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "73463764|1||1"
+},
+{
+"t": "Mon 19:00",
+"game": "Pyramids FC vs National Bank of Egypt SC",
+"lg": "Egypt - Premier League",
+"pick": "Pyramids FC to win",
+"odds": 1.5,
+"why": "won 100% lost 0% of last 10, rival lost 20%, won 75% of 8 meetings; Flashscore home/away form 75%, FotMob: 1st vs 7th of 20",
+"ts": 1797271200.0,
+"eid": "sr:match:73463758",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "73463758|1||1"
+},
+{
+"t": "Mon 20:45",
+"game": "Juventus vs Monza",
+"lg": "Italy - Serie A",
+"pick": "Juventus to win",
+"odds": 1.41,
+"why": "won 70% lost 20% of last 10, rival lost 60%, won 75% of 8 meetings; Flashscore home/away form 65%, FotMob: 7th vs 14th of 20, Vitibet 63%, Zulubet 79%",
+"ts": 1797277500.0,
+"eid": "sr:match:71945476",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "71945476|1||1"
+}
+],
+"chance": 0.3375
+}
+]
+},
+{
+"when": "Mon 14 Dec 15:12",
 "at": 1797257527,
 "req": {
 "u": "owner-j7k2",
@@ -3154,82 +3231,6 @@
 }
 ],
 "chance": 0.7462
-}
-]
-},
-{
-"when": "Sun 13 Dec 14:55",
-"at": 1797170136,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h2o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwnbyri095"
-},
-"ok": true,
-"kind": "2nd half Over 0.5",
-"note": [
-"13 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 61%."
-],
-"tickets": [
-{
-"code": "LZN9KH",
-"odds": 1.41,
-"legs": [
-{
-"t": "Sun 15:20",
-"game": "Al-Sulaibikhat SC vs AL Tadhamon",
-"lg": "Kuwait - Premier League",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 2nd half in 100% of Al-Sulaibikhat SC's last 9 and 100% of AL Tadhamon's last 8",
-"ts": 1797171600.0,
-"eid": "sr:match:75953984",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "75953984|90|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "SK Brann vs Aalesunds FK",
-"lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.08,
-"why": "goal in the 2nd half in 100% of SK Brann's last 10 and 100% of Aalesunds FK's last 10",
-"ts": 1797177600.0,
-"eid": "sr:match:67015516",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015516|90|total=0.5|12"
-},
-{
-"t": "Sun 17:00",
-"game": "Rosenborg BK vs KFUM Oslo",
-"lg": "Norway - Eliteserien",
-"pick": "2nd half Over 0.5",
-"odds": 1.1,
-"why": "goal in the 2nd half in 100% of Rosenborg BK's last 10 and 100% of KFUM Oslo's last 10",
-"ts": 1797177600.0,
-"eid": "sr:match:67015522",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "67015522|90|total=0.5|12"
-}
-],
-"chance": 0.611
 }
 ]
 }
