@@ -2,6 +2,88 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "K7WURR",
+"at": 1797285184,
+"when": "Mon 14 Dec 22:53",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 614.97,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "SC Moknine vs CS Korba",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797339600.0,
+"k": "77649534|1||2",
+"eid": "sr:match:77649534",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Tue 14:30",
+"game": "Magesi FC vs Casric Stars FC",
+"pick": "Draw",
+"odds": 2.85,
+"ts": 1797341400.0,
+"k": "74058208|1||2",
+"eid": "sr:match:74058208",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Tue 16:00",
+"game": "El Gouna FC vs Abo Qair Semads",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797346800.0,
+"k": "73463762|1||2",
+"eid": "sr:match:73463762",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Tue 17:00",
+"game": "AS Kayes vs Centre Sportif de Bamako",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797350400.0,
+"k": "77759160|1||2",
+"eid": "sr:match:77759160",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Tue 17:00",
+"game": "Express FC vs URA FC",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797350400.0,
+"k": "73961824|1||2",
+"eid": "sr:match:73961824",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Tue 19:00",
+"game": "El Qanah FC vs Al Ittihad Alexandria Club",
+"pick": "Draw",
+"odds": 2.85,
+"ts": 1797357600.0,
+"k": "73463766|1||2",
+"eid": "sr:match:73463766",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "TAF1AJ",
 "at": 1797258288,
 "when": "Mon 14 Dec 15:24",
