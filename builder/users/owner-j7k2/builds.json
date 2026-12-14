@@ -1,5 +1,84 @@
 [
 {
+"when": "Mon 14 Dec 15:18",
+"at": 1797257912,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"gb25"
+],
+"rid": "mxncv4clja3h"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"23 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 65%."
+],
+"tickets": [
+{
+"code": "WXETUK",
+"odds": 1.33,
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Gaziantep FK vs Besiktas Istanbul",
+"lg": "Turkiye - Super Lig",
+"pick": "Goal bounds 2-5+",
+"odds": 1.15,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 99%, FotMob: 3.0 goals a game, FotMob xG 2.8 a game, Vitibet tip 1-2",
+"ts": 1797267600.0,
+"eid": "sr:match:72723376",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72723376|450001||25"
+},
+{
+"t": "Mon 20:00",
+"game": "Leeds United U21 vs Brentford U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Goal bounds 2-5+",
+"odds": 1.08,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 90%, Vitibet tip 2-1",
+"ts": 1797274800.0,
+"eid": "sr:match:73603262",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73603262|450001||25"
+},
+{
+"t": "Mon 20:00",
+"game": "FC Volendam vs FC Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Goal bounds 2-5+",
+"odds": 1.07,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 99%, FotMob: 3.6 goals a game, Vitibet tip 2-1",
+"ts": 1797274800.0,
+"eid": "sr:match:77507964",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "77507964|450001||25"
+}
+],
+"chance": 0.65
+}
+]
+},
+{
 "when": "Mon 14 Dec 15:14",
 "at": 1797257665,
 "req": {
@@ -3101,82 +3180,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Sun 13) out of 217 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 13 Dec 15:03",
-"at": 1797170615,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "smallfav",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlwz3xeg2gn"
-},
-"ok": true,
-"kind": "smallest-odds favourites to win",
-"note": [
-"14 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"21 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 47%."
-],
-"tickets": [
-{
-"code": "WUCEZ4",
-"odds": 1.82,
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "AD Union Adarve vs Real Madrid",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Real Madrid to win",
-"odds": 1.13,
-"why": "won 70% lost 0% of last 10, rival lost 30%",
-"ts": 1797174000.0,
-"eid": "sr:match:72884930",
-"mid": "1",
-"spec": "",
-"oid": "3",
-"k": "72884930|1||3"
-},
-{
-"t": "Sun 17:00",
-"game": "Club Haro Deportivo vs CD Pradejon",
-"lg": "Spain Amateur - Tercera Federacion, Group 16",
-"pick": "Club Haro Deportivo to win",
-"odds": 1.23,
-"why": "won 70% lost 20% of last 10, rival lost 80%, won 100% of 6 meetings; Flashscore home/away form 65%, season: won 71%, rival lost 64%",
-"ts": 1797177600.0,
-"eid": "sr:match:73563096",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "73563096|1||1"
-},
-{
-"t": "Sun 17:30",
-"game": "Ravenna FC 1913 vs US Grosseto",
-"lg": "Italy - Serie C, Group B",
-"pick": "Ravenna FC 1913 to win",
-"odds": 1.31,
-"why": "won 80% lost 20% of last 10, rival lost 50%; Flashscore home/away form 50%, Vitibet 67%",
-"ts": 1797179400.0,
-"eid": "sr:match:73294170",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "73294170|1||1"
-}
-],
-"chance": 0.4744
-}
-]
 }
 ]
