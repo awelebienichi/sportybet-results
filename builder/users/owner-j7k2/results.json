@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "KHGRC4",
+"at": 1797258102,
+"when": "Mon 14 Dec 15:21",
+"kind": "your chosen markets",
+"odds": 1.22,
+"status": "open",
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Van Spor FK vs Esenler Erokspor",
+"pick": "1st half Under 2.5",
+"odds": 1.1,
+"ts": 1797267600.0,
+"k": "72735982|68|total=2.5|13",
+"eid": "sr:match:72735982",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+},
+{
+"t": "Mon 21:00",
+"game": "Hull City vs Tottenham",
+"pick": "1st half Under 2.5",
+"odds": 1.11,
+"ts": 1797278400.0,
+"k": "75807060|68|total=2.5|13",
+"eid": "sr:match:75807060",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "WXETUK",
 "at": 1797257912,
 "when": "Mon 14 Dec 15:18",
