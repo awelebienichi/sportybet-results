@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "KQUD38",
+"at": 1797257446,
+"when": "Mon 14 Dec 15:10",
+"kind": "2nd half Over 0.5",
+"odds": 1.68,
+"status": "open",
+"legs": [
+{
+"t": "Mon 18:00",
+"game": "Maccabi Achi Nazareth FC vs Hapoel Ra`anana FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.17,
+"ts": 1797267600.0,
+"k": "76408600|90|total=0.5|12",
+"eid": "sr:match:76408600",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Mon 19:00",
+"game": "Hapoel Haifa FC vs Hapoel Be`er Sheva FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1797271200.0,
+"k": "72225482|90|total=0.5|12",
+"eid": "sr:match:72225482",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Mon 21:45",
+"game": "GD Chaves vs FC Porto B",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"ts": 1797281100.0,
+"k": "72531722|90|total=0.5|12",
+"eid": "sr:match:72531722",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "GHAPRS",
 "at": 1797256960,
 "when": "Mon 14 Dec 15:02",
