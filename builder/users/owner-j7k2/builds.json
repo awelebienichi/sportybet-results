@@ -1,5 +1,123 @@
 [
 {
+"when": "Mon 14 Dec 22:53",
+"at": 1797285184,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-14",
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxnt37fkw226"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Chance all 6 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "K7WURR",
+"odds": 614.97,
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "SC Moknine vs CS Korba",
+"lg": "Tunisia - Ligue 2",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 38%), draw price 2.9; Flashscore home/away form 35%",
+"ts": 1797339600.0,
+"eid": "sr:match:77649534",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77649534|1||2"
+},
+{
+"t": "Tue 14:30",
+"game": "Magesi FC vs Casric Stars FC",
+"lg": "South Africa - Championship",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 20%",
+"ts": 1797341400.0,
+"eid": "sr:match:74058208",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74058208|1||2"
+},
+{
+"t": "Tue 16:00",
+"game": "El Gouna FC vs Abo Qair Semads",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 37%), draw price 3.0; Flashscore home/away form 30%",
+"ts": 1797346800.0,
+"eid": "sr:match:73463762",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463762|1||2"
+},
+{
+"t": "Tue 17:00",
+"game": "AS Kayes vs Centre Sportif de Bamako",
+"lg": "Mali - Ligue 1",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 37%), draw price 2.95",
+"ts": 1797350400.0,
+"eid": "sr:match:77759160",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77759160|1||2"
+},
+{
+"t": "Tue 17:00",
+"game": "Express FC vs URA FC",
+"lg": "Uganda - Premier League",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 41%), draw price 2.95; Flashscore home/away form 35%",
+"ts": 1797350400.0,
+"eid": "sr:match:73961824",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73961824|1||2"
+},
+{
+"t": "Tue 19:00",
+"game": "El Qanah FC vs Al Ittihad Alexandria Club",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 36%), draw price 2.85; Flashscore home/away form 35%",
+"ts": 1797357600.0,
+"eid": "sr:match:73463766",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463766|1||2"
+}
+],
+"chance": 0.0012
+}
+]
+},
+{
 "when": "Mon 14 Dec 15:24",
 "at": 1797258288,
 "req": {
@@ -3297,85 +3415,6 @@
 }
 ],
 "chance": 0.5859
-}
-]
-},
-{
-"when": "Sun 13 Dec 15:10",
-"at": 1797171030,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1ggn"
-],
-"rid": "mxlx7wmput2h"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"33 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 59%."
-],
-"tickets": [
-{
-"code": "U2Y82A",
-"odds": 1.45,
-"legs": [
-{
-"t": "Sun 16:00",
-"game": "GD Vitoria Sernache vs UD Oliveirense",
-"lg": "Portugal - Liga Portugal 3",
-"pick": "1st half GG \u2013 No",
-"odds": 1.12,
-"why": "stats rate 95% from both teams' last 10",
-"ts": 1797174000.0,
-"eid": "sr:match:72939264",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "72939264|75||76"
-},
-{
-"t": "Sun 19:00",
-"game": "Wydad AC vs Maghreb AS de Fes",
-"lg": "Morocco - Botola Pro D1",
-"pick": "1st half GG \u2013 No",
-"odds": 1.1,
-"why": "stats rate 94% from both teams' last 10 and 8 meetings",
-"ts": 1797184800.0,
-"eid": "sr:match:77114622",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "77114622|75||76"
-},
-{
-"t": "Sun 19:30",
-"game": "Rapid Bucuresti 1923 vs FC Uta Arad",
-"lg": "Romania - Superliga",
-"pick": "1st half GG \u2013 No",
-"odds": 1.18,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1797186600.0,
-"eid": "sr:match:72388150",
-"mid": "75",
-"spec": "",
-"oid": "76",
-"k": "72388150|75||76"
-}
-],
-"chance": 0.5942
 }
 ]
 }
