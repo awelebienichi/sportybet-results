@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "P0THU4",
+"at": 1797256857,
+"when": "Mon 14 Dec 15:00",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 1.86,
+"status": "open",
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
+"pick": "Over 2.5",
+"odds": 1.36,
+"ts": 1797274800.0,
+"k": "76969946|18|total=2.5|12",
+"eid": "sr:match:76969946",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Mon 20:00",
+"game": "Crystal Palace U21 vs Burnley Reserves",
+"pick": "Over 2.5",
+"odds": 1.37,
+"ts": 1797274800.0,
+"k": "73603258|18|total=2.5|12",
+"eid": "sr:match:73603258",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "XXPWE0",
 "at": 1797256764,
 "when": "Mon 14 Dec 14:59",
@@ -783,14 +817,17 @@
 "when": "Mon 14 Dec 03:14",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 896.3,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:00",
 "game": "Equity vs Mfalme FC",
 "pick": "Draw",
 "odds": 3.1,
-"ts": 1797249600.0
+"ts": 1797249600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Mon 13:30",
@@ -835,7 +872,7 @@
 "when": "Sun 13 Dec 21:27",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 956.89,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 00:30",
@@ -852,7 +889,10 @@
 "game": "Equity vs Mfalme FC",
 "pick": "Draw",
 "odds": 3.2,
-"ts": 1797249600.0
+"ts": 1797249600.0,
+"r": "L",
+"sc": "1-0",
+"ht": "1-0"
 },
 {
 "t": "Mon 14:00",
