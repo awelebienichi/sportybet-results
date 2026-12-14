@@ -1,5 +1,109 @@
 [
 {
+"when": "Mon 14 Dec 08:28",
+"at": 1797233285,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxmy58rjp9y2"
+},
+"ok": true,
+"kind": "Over 1.5",
+"note": [
+"1 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Only 5 games passed the checks (Mon 14, 18:00\u201323:59, 45 games on SportyBet), so this ticket has 5 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 5 legs win: about 55%."
+],
+"tickets": [
+{
+"code": "GCE6M3",
+"odds": 1.42,
+"legs": [
+{
+"t": "Mon 20:00",
+"game": "Chelsea U21 vs Wolverhampton Wanderers U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "TOP TIER: Over 1.5 in 100% / 100% of the teams' last 10, 100% of 8 meetings, league avg 4.4 goals; Flashscore home/away form 85%, Vitibet tip 3-1, season: 3.9 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:77440772",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "77440772|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Blackburn Rovers U21 vs Norwich City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.07,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 100% of 8 meetings, league avg 4.4 goals; Flashscore home/away form 90%, Vitibet tip 2-1, season: 4.4 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603254",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73603254|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Bournemouth U21 vs Sunderland U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 100% / 90% of the teams' last 10, league avg 4.4 goals; Flashscore home/away form 90%, Vitibet tip 1-2, season: 4.6 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603256",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73603256|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "Derby County U21 vs Fulham U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.06,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 80% of 5 meetings, league avg 4.4 goals; Flashscore home/away form 90%, Vitibet tip 1-2, season: 4.9 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:73603260",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "73603260|18|total=1.5|12"
+},
+{
+"t": "Mon 20:00",
+"game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 1.5",
+"odds": 1.1,
+"why": "TOP TIER: Over 1.5 in 90% / 100% of the teams' last 10, 75% of 8 meetings, league avg 4.4 goals; Flashscore home/away form 95%, Vitibet tip 1-2, season: 5.3 goals a game",
+"ts": 1797274800.0,
+"eid": "sr:match:76969946",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12",
+"k": "76969946|18|total=1.5|12"
+}
+],
+"chance": 0.5537
+}
+]
+},
+{
 "when": "Mon 14 Dec 06:00",
 "at": 1797224418,
 "req": {
