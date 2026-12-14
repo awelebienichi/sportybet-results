@@ -1,5 +1,227 @@
 [
 {
+"when": "Mon 14 Dec 18:50",
+"at": 1797270612,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "markets",
+"legs": 45,
+"tickets": 1,
+"days": [
+"2026-12-14",
+"2026-12-15",
+"2026-12-16",
+"2026-12-17",
+"2026-12-18"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"markets": [
+"u55"
+],
+"rid": "mxnkidbji6sg"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 13 games passed the checks (Mon 14, Tue 15, Wed 16, Thu 17, Fri 18, 18:00\u201323:59, 179 games on SportyBet), so this ticket has 13 legs instead of 45. Tick more days or use 'Relaxed' for more.",
+"Chance all 13 legs win: about 19% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "SV4ZAA",
+"odds": 2.76,
+"legs": [
+{
+"t": "Mon 21:15",
+"game": "Benfica vs Braga",
+"lg": "Portugal - Liga Portugal",
+"pick": "Under 5.5",
+"odds": 1.13,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.0 goals a game, FotMob xG 2.7 a game, Vitibet tip 2-1, season: 3.0 goals a game",
+"ts": 1797279300.0,
+"eid": "sr:match:72531068",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "72531068|18|total=5.5|13"
+},
+{
+"t": "Tue 19:00",
+"game": "Zamora CF vs Betis",
+"lg": "Spain - Copa del Rey",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 95%",
+"ts": 1797357600.0,
+"eid": "sr:match:77140698",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "77140698|18|total=5.5|13"
+},
+{
+"t": "Tue 20:45",
+"game": "Torquay United vs Dover Athletic FC",
+"lg": "England Amateur - National League South",
+"pick": "Under 5.5",
+"odds": 1.08,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 2-1, season: 2.9 goals a game",
+"ts": 1797363900.0,
+"eid": "sr:match:76635000",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "76635000|18|total=5.5|13"
+},
+{
+"t": "Wed 19:00",
+"game": "CD Castellon vs Albacete Balompie",
+"lg": "Spain - Copa del Rey",
+"pick": "Under 5.5",
+"odds": 1.06,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings",
+"ts": 1797444000.0,
+"eid": "sr:match:77140708",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "77140708|18|total=5.5|13"
+},
+{
+"t": "Wed 21:00",
+"game": "Napoli vs Fiorentina",
+"lg": "Italy - Coppa Italia",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings",
+"ts": 1797451200.0,
+"eid": "sr:match:74748306",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74748306|18|total=5.5|13"
+},
+{
+"t": "Wed 21:00",
+"game": "Liverpool vs Bournemouth",
+"lg": "England - EFL Cup",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings",
+"ts": 1797451200.0,
+"eid": "sr:match:76166266",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "76166266|18|total=5.5|13"
+},
+{
+"t": "Wed 21:00",
+"game": "Inter Milano vs Arsenal WFC",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "Under 5.5",
+"odds": 1.09,
+"why": "stats rate 95% from both teams' last 10; FotMob: 3.0 goals a game, Vitibet tip 1-2, season: 3.0 goals a game",
+"ts": 1797451200.0,
+"eid": "sr:match:74371888",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74371888|18|total=5.5|13"
+},
+{
+"t": "Thu 21:00",
+"game": "FK Jablonec vs FC Iberia 1999",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 100% from both teams' last 10; FotMob: 2.0 goals a game, Vitibet tip 3-1, season: 2.0 goals a game",
+"ts": 1797537600.0,
+"eid": "sr:match:74173402",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74173402|18|total=5.5|13"
+},
+{
+"t": "Thu 21:00",
+"game": "FC Midtjylland vs HNK Hajduk Split",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Under 5.5",
+"odds": 1.07,
+"why": "stats rate 95% from both teams' last 10; FotMob: 2.7 goals a game, Vitibet tip 3-1, season: 2.7 goals a game",
+"ts": 1797537600.0,
+"eid": "sr:match:74173392",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74173392|18|total=5.5|13"
+},
+{
+"t": "Thu 21:00",
+"game": "Inter Club de Escaldes vs AGF Aarhus",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Under 5.5",
+"odds": 1.09,
+"why": "stats rate 95% from both teams' last 10; FotMob: 2.5 goals a game, Vitibet tip 1-2, season: 2.5 goals a game",
+"ts": 1797537600.0,
+"eid": "sr:match:74173406",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74173406|18|total=5.5|13"
+},
+{
+"t": "Thu 21:00",
+"game": "Gent vs SK Brann",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Under 5.5",
+"odds": 1.1,
+"why": "stats rate 95% from both teams' last 10; FotMob: 2.6 goals a game, Vitibet tip 2-1, season: 2.6 goals a game",
+"ts": 1797537600.0,
+"eid": "sr:match:74173408",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "74173408|18|total=5.5|13"
+},
+{
+"t": "Fri 18:00",
+"game": "Kasimpasa Istanbul vs Fenerbahce Istanbul",
+"lg": "Turkiye - Super Lig",
+"pick": "Under 5.5",
+"odds": 1.1,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; FotMob: 3.1 goals a game, FotMob xG 3.0 a game, Vitibet tip 1-2, season: 3.1 goals a game",
+"ts": 1797613200.0,
+"eid": "sr:match:72723396",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "72723396|18|total=5.5|13"
+},
+{
+"t": "Fri 20:45",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"lg": "Belgium - Pro League",
+"pick": "Under 5.5",
+"odds": 1.06,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; FotMob: 3.1 goals a game, FotMob xG 3.5 a game, Vitibet tip 1-1, season: 3.1 goals a game",
+"ts": 1797623100.0,
+"eid": "sr:match:72366514",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "72366514|18|total=5.5|13"
+}
+],
+"chance": 0.1918
+}
+]
+},
+{
 "when": "Mon 14 Dec 18:49",
 "at": 1797270544,
 "req": {
