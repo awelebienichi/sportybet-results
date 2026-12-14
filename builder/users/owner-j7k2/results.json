@@ -728,7 +728,7 @@
 "when": "Mon 14 Dec 14:58",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 3.81,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 17:00",
@@ -740,7 +740,10 @@
 "eid": "sr:match:76938344",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Mon 20:00",
@@ -1067,7 +1070,7 @@
 "when": "Mon 14 Dec 11:44",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 48.2,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:15",
@@ -1121,7 +1124,10 @@
 "eid": "sr:match:76938344",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Mon 20:00",
@@ -1403,7 +1409,7 @@
 "when": "Mon 14 Dec 09:40",
 "kind": "daily rollover \u2013 day 1",
 "odds": 6.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 13:15",
@@ -1430,7 +1436,10 @@
 "eid": "sr:match:76938344",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": ""
 },
 {
 "t": "Mon 20:00",
