@@ -409,7 +409,7 @@
 "when": "Mon 14 Dec 15:13",
 "kind": "smallest-odds favourites to win",
 "odds": 5.35,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 16:15",
@@ -436,7 +436,10 @@
 "eid": "sr:match:73326606",
 "mid": "1",
 "spec": "",
-"oid": "1"
+"oid": "1",
+"r": "L",
+"sc": "1-2",
+"ht": ""
 },
 {
 "t": "Mon 20:45",
