@@ -1,5 +1,29 @@
 [
 {
+"when": "Mon 14 Dec 15:19",
+"at": 1797257985,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-14"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"h1dc"
+],
+"rid": "mxnczt7lgien"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Mon 14) out of 33 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Mon 14 Dec 15:18",
 "at": 1797257912,
 "req": {
@@ -3159,26 +3183,5 @@
 "chance": 0.7185
 }
 ]
-},
-{
-"when": "Sun 13 Dec 15:04",
-"at": 1797170675,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxlx0i21awum"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Sun 13) out of 217 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
