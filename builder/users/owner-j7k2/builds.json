@@ -1,5 +1,84 @@
 [
 {
+"when": "Tue 15 Dec 06:51",
+"at": 1797313905,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"h1ggn"
+],
+"rid": "mxoaabz9ztaw"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"28 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 59%."
+],
+"tickets": [
+{
+"code": "XA9X1T",
+"odds": 1.45,
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Kitara FC vs NEC FC",
+"lg": "Uganda - Premier League",
+"pick": "1st half GG \u2013 No",
+"odds": 1.1,
+"why": "stats rate 89% from both teams' last 10 and 6 meetings",
+"ts": 1797339600.0,
+"eid": "sr:match:73961812",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "73961812|75||76"
+},
+{
+"t": "Tue 16:00",
+"game": "Flamurtari Vlore vs Besa Kavaje",
+"lg": "Albania - Kategoria e Pare",
+"pick": "1st half GG \u2013 No",
+"odds": 1.17,
+"why": "stats rate 90% from both teams' last 10 and 8 meetings",
+"ts": 1797346800.0,
+"eid": "sr:match:77502354",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "77502354|75||76"
+},
+{
+"t": "Tue 17:00",
+"game": "PFC Levski Sofia vs Ludogorets",
+"lg": "Bulgaria - Bulgarian Cup",
+"pick": "1st half GG \u2013 No",
+"odds": 1.13,
+"why": "stats rate 95% from both teams' last 10 and 8 meetings",
+"ts": 1797350400.0,
+"eid": "sr:match:76192306",
+"mid": "75",
+"spec": "",
+"oid": "76",
+"k": "76192306|75||76"
+}
+],
+"chance": 0.594
+}
+]
+},
+{
 "when": "Tue 15 Dec 06:50",
 "at": 1797313847,
 "req": {
@@ -3275,71 +3354,6 @@
 }
 ],
 "chance": 0.0008
-}
-]
-},
-{
-"when": "Mon 14 Dec 10:01",
-"at": 1797238878,
-"req": {
-"type": "rollover",
-"legs": 3,
-"rid": "mxn1lscoa4r2"
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 1",
-"note": [
-"Stake \u20a61,000 \u2192 returns \u20a62,420 if it wins"
-],
-"tickets": [
-{
-"code": "QM91MU",
-"odds": 2.42,
-"legs": [
-{
-"t": "Mon 16:00",
-"game": "Smouha SC vs Zamalek SC",
-"lg": "Egypt - Premier League",
-"pick": "1st half Under 1.5",
-"odds": 1.26,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 88% / 57% of the teams' last games; market expects few goals (Over 2.5 35%); chances worth 2.1 goals a game; few-goals check: Flashscore home/away form 100%, FotMob: 1.6 goals a game, FotMob xG 1.9 a game, Vitibet tip 0-0, season: 1.6 goals a game (1st half Under 1.5 rollover, relaxed)",
-"ts": 1797260400.0,
-"eid": "sr:match:73463756",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "73463756|68|total=1.5|13"
-},
-{
-"t": "Mon 20:45",
-"game": "Sochaux-Montbeliard vs Montpellier",
-"lg": "France - Ligue 2",
-"pick": "1st half Under 1.5",
-"odds": 1.39,
-"why": "1st halves: 1.0 goals a game, Under 1.5 in 70% / 70% of the teams' last games; market expects few goals (Over 2.5 47%); chances worth 2.8 goals a game; few-goals check: Flashscore home/away form 70%, FotMob: 2.1 goals a game, FotMob xG 2.7 a game, Vitibet tip 0-1, season: 2.1 goals a game (1st half Under 1.5 rollover, relaxed)",
-"ts": 1797277500.0,
-"eid": "sr:match:72037504",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72037504|68|total=1.5|13"
-},
-{
-"t": "Mon 21:00",
-"game": "Espanyol vs Celta",
-"lg": "Spain - LaLiga",
-"pick": "1st half Under 1.5",
-"odds": 1.38,
-"why": "1st halves: 1.0 goals a game, Under 1.5 in 70% / 70% of the teams' last games; market expects few goals (Over 2.5 45%); chances worth 2.8 goals a game; few-goals check: Flashscore home/away form 85%, FotMob: 2.1 goals a game, FotMob xG 2.5 a game, Vitibet tip 1-1, season: 2.1 goals a game (1st half Under 1.5 rollover, relaxed)",
-"ts": 1797278400.0,
-"eid": "sr:match:72478774",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "72478774|68|total=1.5|13"
-}
-],
-"chance": 0.3574
 }
 ]
 }
