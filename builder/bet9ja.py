@@ -268,10 +268,84 @@ def combine(req_):
     return dict(ok=bool(res), kind="combined " + " + ".join(codes) + " (Bet9ja)", req=req_, tickets=res, note=note,
                 first=min((l["ts"] for r_ in res for l in r_["legs"]), default=None))
 
+# ---------- convert a code between SportyBet and Bet9ja (16 Dec, user: "code converter ... using same code of the original booking") ----------
+def convert(req_):
+    """the same games and picks, booked on the other site at its own current prices. Games are matched by their Sportradar
+    match number (both sites carry it), markets by the same table the Bet9ja builder uses; a pick the other site doesn't
+    offer, a game it doesn't list or a game that has started is left out and named in the note."""
+    code = re.sub(r"[^A-Za-z0-9]", "", str(req_.get("code", ""))).upper()
+    to = "sportybet" if req_.get("to") == "sportybet" else "bet9ja"
+    if len(code) < 5: return dict(ok=False, msg="Enter the booking code.")
+    now = time.time(); note, miss, started = [], [], 0
+    if to == "bet9ja":                                                            # SportyBet -> Bet9ja
+        outs = P.load(code)
+        if not outs: return dict(ok=False, msg=f"Could not load {code} from SportyBet (check it is a SportyBet code).")
+        games(0, 9e9); EV = _GL["ev"]
+        cand = []
+        for e in outs:
+            m = e["markets"][0]; o = m["outcomes"][0]; ts = e["estimateStartTime"] / 1000
+            game = f"{e['homeTeamName']} vs {e['awayTeamName']}"
+            if ts <= now + 60: started += 1; continue
+            leg = dict(mid=m["id"], spec=m.get("specifier") or "", oid=o["id"], pick=f"{m.get('desc') or m.get('name') or ''} – {o['desc']}".strip(" –"))
+            k = key(leg); ev = EV.get(e["eventId"])
+            if not ev: miss.append(f"{game} (not on Bet9ja)"); continue
+            if not k: miss.append(f"{game}: {leg['pick']} (no such market on Bet9ja)"); continue
+            cand.append(dict(e=ev, key=k, ts=ts, game=game, lg=e["sport"]["category"]["name"] + " - " + e["sport"]["category"]["tournament"]["name"], pick=leg["pick"], src=code))
+        ids = list(dict.fromkeys(c["e"]["ID"] for c in cand))
+        with ThreadPoolExecutor(6) as ex: FULL = dict(zip(ids, ex.map(event_full, ids)))
+        bl, keep = [], []
+        for c in sorted(cand, key=lambda c: c["ts"]):
+            od = FULL[c["e"]["ID"]][0].get(c["key"])
+            if not od or od <= 1.01: miss.append(f"{c['game']}: {c['pick']} (Bet9ja isn't offering it now)"); continue
+            bl.append((c["e"], c["key"], od)); keep.append(dict(c, odds=od))
+        if not bl: return dict(ok=False, msg=f"None of the games on {code} could be put on Bet9ja." + (" Left out: " + "; ".join(miss[:12]) if miss else ""))
+        new = book(bl); got = load(new) if new else {}
+        if not new or len(got) != len(bl): return dict(ok=False, msg="Bet9ja refused the booking – try again in a minute.")
+        T = [dict(code=new, book="Bet9ja", odds=round(math.prod(got.values()), 2), legs=[_leg(p, FULL[p["e"]["ID"]][1]) for p in keep])]
+    else:                                                                         # Bet9ja -> SportyBet
+        O = (req(f"/CouponAjax/GetBookABetCoupon?couponCode={code}") or {}).get("O") or {}
+        if not O: return dict(ok=False, msg=f"Could not load {code} from Bet9ja (check it is a Bet9ja code).")
+        rows = []
+        for sid, v in O.items():
+            ts = calendar.timegm(time.strptime(v["STARTDATEUTC"], "%Y-%m-%dT%H:%M:%SZ")); game = v["E_NAME"].replace(" - ", " vs ")
+            if ts <= now + 60: started += 1; continue
+            rows.append((sid, v, ts, game))
+        with ThreadPoolExecutor(6) as ex: EXT = dict(zip([r[1]["E_ID"] for r in rows], ex.map(lambda r: event_full(r[1]["E_ID"])[1], rows)))
+        legs = []
+        for sid, v, ts, game in rows:
+            k = sid.split("$", 1)[1]; m = rev(k); ext = EXT.get(v["E_ID"])
+            pick = f"{v.get('M_NAME', '')} – {str(v.get('SGN', '')).strip()}" + (f" {sid.split('@', 1)[1].split('_')[0]}" if "@" in sid else "")
+            if not ext: miss.append(f"{game} (Bet9ja-only game)"); continue
+            if not m: miss.append(f"{game}: {pick} (no such market on SportyBet)"); continue
+            legs.append(dict(eid=f"sr:match:{ext}", mid=m[0], spec=m[1], oid=m[2], pick=pick, ts=ts, game=game, lg=v.get("GN") or ""))
+        sel = lambda L: [dict(eventId=p["eid"], marketId=p["mid"], specifier=p["spec"], outcomeId=p["oid"]) for p in L]
+        new = P.post(sel(legs)) if legs else None; o = P.load(new) if new else []
+        if legs and len(o) != len(legs):                                          # one pick SportyBet won't take: find which, book the rest
+            with ThreadPoolExecutor(6) as ex: ok_ = list(ex.map(lambda p: bool(P.post(sel([p]))), legs))
+            miss += [f"{p['game']}: {p['pick']} (SportyBet isn't offering it now)" for p, y in zip(legs, ok_) if not y]
+            legs = [p for p, y in zip(legs, ok_) if y]
+            new = P.post(sel(legs)) if legs else None; o = P.load(new) if new else []
+        if not legs or len(o) != len(legs): return dict(ok=False, msg=f"None of the games on {code} could be put on SportyBet." + (" Left out: " + "; ".join(miss[:12]) if miss else ""))
+        OD = {(e["eventId"], e["markets"][0]["id"], e["markets"][0].get("specifier") or "", e["markets"][0]["outcomes"][0]["id"]): float(e["markets"][0]["outcomes"][0]["odds"]) for e in o}
+        T = [dict(code=new, odds=round(math.prod(OD.values()), 2), legs=[dict(t=P.hm(p["ts"]), game=p["game"], lg=p["lg"], pick=p["pick"], why=f"from Bet9ja {code}", ts=p["ts"],
+                  odds=OD.get((p["eid"], p["mid"], p["spec"], p["oid"])), eid=p["eid"], mid=p["mid"], spec=p["spec"], oid=p["oid"],
+                  k=f"{p['eid'].split(':')[-1]}|{p['mid']}|{p['spec']}|{p['oid']}") for p in sorted(legs, key=lambda p: p["ts"])])]
+    n = len(T[0]["legs"]); total = n + len(miss) + started
+    site = "Bet9ja" if to == "bet9ja" else "SportyBet"
+    note.append(f"{n} of the {total} legs on {code} are on the new {site} code{' (every one)' if n == total else ''}, at {site}'s current prices." + (" Load it on bet9ja.com or the Bet9ja app." if to == "bet9ja" else ""))
+    if started: note.append(f"{started} leg(s) had already started and were left out.")
+    if miss: note.append("Left out: " + "; ".join(miss[:15]) + (f" and {len(miss) - 15} more." if len(miss) > 15 else "."))
+    for r_ in T:
+        ch = 1.0
+        for l in r_["legs"]: ch *= min(.97, 1 / ((l["odds"] or 2) * 1.05))
+        r_["chance"] = round(ch, 4)
+    return dict(ok=True, kind=f"{code} converted to {'Bet9ja' if to == 'bet9ja' else 'SportyBet'}", req=req_, tickets=T, note=note, first=min(l["ts"] for l in T[0]["legs"]))
+
 NOT_HERE = ("rebuild", "live", "bball", "bblive", "fbmix", "livemix", "pattern")
 def build(req_):
     """a normal build on Bet9ja's own games – the builder's list and booking step point at Bet9ja for this one request only"""
     if req_.get("type") == "combine": return combine(req_)
+    if req_.get("type") == "convert": return convert(req_)
     if req_.get("type") in NOT_HERE:
         return dict(ok=False, msg="Bet9ja works with the normal ticket types and Combine for now (not rebuild, live, basketball or pattern tickets).")
     G = games(time.time(), time.time() + 7 * 86400)
