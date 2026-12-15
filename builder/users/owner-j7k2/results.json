@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "Y05ADH",
+"at": 1797313354,
+"when": "Tue 15 Dec 06:42",
+"kind": "2nd half Over 0.5",
+"odds": 1.55,
+"status": "open",
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Al Ahli Saudi FC vs Al-Ettifaq FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"ts": 1797354000.0,
+"k": "76638954|90|total=0.5|12",
+"eid": "sr:match:76638954",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 20:45",
+"game": "Cove Rangers FC vs East Kilbride FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1797363900.0,
+"k": "76674082|90|total=0.5|12",
+"eid": "sr:match:76674082",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 20:45",
+"game": "Spartans FC vs Dumbarton FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.15,
+"ts": 1797363900.0,
+"k": "77191772|90|total=0.5|12",
+"eid": "sr:match:77191772",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "H3HC15",
 "at": 1797313274,
 "when": "Tue 15 Dec 06:41",
