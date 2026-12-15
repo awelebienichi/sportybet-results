@@ -1,5 +1,82 @@
 [
 {
+"when": "Tue 15 Dec 06:46",
+"at": 1797313591,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "smallfav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxoa09fr0yt5"
+},
+"ok": true,
+"kind": "smallest-odds favourites to win",
+"note": [
+"7 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 43%."
+],
+"tickets": [
+{
+"code": "ZY88KD",
+"odds": 1.99,
+"legs": [
+{
+"t": "Tue 09:30",
+"game": "Dhaka Wanderers Club vs Bangladesh Police FC",
+"lg": "Bangladesh - Federation Cup",
+"pick": "Bangladesh Police FC to win",
+"odds": 1.07,
+"why": "won 60% lost 10% of last 10, rival lost 70%; Flashscore home/away form 60%",
+"ts": 1797323400.0,
+"eid": "sr:match:111111114467016",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "111111114467016|1||3"
+},
+{
+"t": "Tue 15:50",
+"game": "Al-Hazm vs Al Qadsiah",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Al Qadsiah to win",
+"odds": 1.38,
+"why": "won 70% lost 20% of last 10, rival lost 60%, won 43% of 7 meetings; Flashscore home/away form 60%, FotMob: 3rd vs 14th of 18, Vitibet 77%, season: won 73%, rival lost 53%",
+"ts": 1797346200.0,
+"eid": "sr:match:76638960",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "76638960|1||3"
+},
+{
+"t": "Tue 20:00",
+"game": "Aston Villa U21 vs Borussia Dortmund II",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Borussia Dortmund II to win",
+"odds": 1.35,
+"why": "won 80% lost 10% of last 10, rival lost 60%; Flashscore home/away form 60%",
+"ts": 1797361200.0,
+"eid": "sr:match:73735020",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "73735020|1||3"
+}
+],
+"chance": 0.4333
+}
+]
+},
+{
 "when": "Tue 15 Dec 06:42",
 "at": 1797313354,
 "req": {
@@ -3351,26 +3428,5 @@
 "chance": 0.0008
 }
 ]
-},
-{
-"when": "Sun 13 Dec 21:18",
-"at": 1797193137,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"book": "bet9ja",
-"rid": "mxm4w5s3lrws"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Sun 13) out of 7 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
