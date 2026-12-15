@@ -1447,6 +1447,7 @@ def pattern(req):
 def main(req):
     ST["L"] = {"strict": 0.0, "normal": 0.1, "relaxed": 0.2}.get(req.get("strict", "normal"), 0.1)
     if req.get("type") == "rebuild": return rebuild(req)
+    if req.get("type") == "convert": return __import__("convert").convert(req)  # 16 Dec: SportyBet, football.com, MSport and BetPawa answer the cloud
     if req.get("type") == "combine": return combine(req)
     if req.get("type") == "live":
         import live; return live.build(req)

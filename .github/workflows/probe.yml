@@ -1,8 +1,0 @@
-name: probe converter (one-off)
-on: workflow_dispatch
-jobs:
-  probe:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - run: for i in 1 2; do curl -s -m 60 "https://sb-geo-probe.awelebienichi.workers.dev/?t=$RANDOM$i"; echo; done
