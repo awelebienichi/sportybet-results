@@ -1,5 +1,90 @@
 [
 {
+"when": "Tue 15 Dec 22:40",
+"at": 1797370873,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "convert",
+"code": "R50WHZ",
+"from": "sportybet",
+"to": "betpawa",
+"rid": "mxp862xp5x6y"
+},
+"ok": true,
+"kind": "R50WHZ converted from SportyBet to BetPawa",
+"note": [
+"4 of the 6 legs on R50WHZ are on the new BetPawa code, at BetPawa's current prices.",
+"Left out: Cascada SC vs Al Qanater Al Khayreyah Club (not on BetPawa); Midlands Wanderers FC vs Highbury FC (not on BetPawa)."
+],
+"tickets": [
+{
+"code": "2ZZWVP8",
+"odds": 61.46,
+"legs": [
+{
+"t": "Wed 12:00",
+"game": "Posta Rangers FC vs Migori Youth FC",
+"lg": "Kenya - Premier League",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.81,
+"why": "from SportyBet R50WHZ",
+"ts": 1797418800.0,
+"eid": "sr:match:74057026",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057026|1||2"
+},
+{
+"t": "Wed 13:00",
+"game": "Muranga Seal vs Kakamega Homeboyz",
+"lg": "Kenya - Premier League",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.8,
+"why": "from SportyBet R50WHZ",
+"ts": 1797422400.0,
+"eid": "sr:match:74057024",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057024|1||2"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"lg": "Egypt - Premier League",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.79,
+"why": "from SportyBet R50WHZ",
+"ts": 1797433200.0,
+"eid": "sr:match:73463770",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463770|1||2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"lg": "Egypt - Premier League",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.8,
+"why": "from SportyBet R50WHZ",
+"ts": 1797444000.0,
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463772|1||2"
+}
+],
+"book": "BetPawa",
+"chance": 0.0134
+}
+]
+},
+{
 "when": "Tue 15 Dec 22:38",
 "at": 1797370748,
 "req": {
@@ -4251,81 +4336,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Mon 14) out of 40 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 14 Dec 15:02",
-"at": 1797256960,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-14"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxncdowpz50h"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"8 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 58%."
-],
-"tickets": [
-{
-"code": "GHAPRS",
-"odds": 1.49,
-"legs": [
-{
-"t": "Mon 18:00",
-"game": "AE Kifisia FC vs OFI Crete",
-"lg": "Greece - Super League",
-"pick": "1st half AE Kifisia FC corners Under 4.5",
-"odds": 1.1,
-"why": "AE Kifisia FC 80% and OFI Crete 100% of their last games under 4.5 (averages 2.7 / 2.1)",
-"ts": 1797267600.0,
-"eid": "sr:match:72936182",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72936182|900302|total=4.5|31"
-},
-{
-"t": "Mon 18:30",
-"game": "ASC Otelul Galati vs FC Petrolul Ploiesti",
-"lg": "Romania - Superliga",
-"pick": "1st half ASC Otelul Galati corners Under 4.5",
-"odds": 1.1,
-"why": "ASC Otelul Galati 89% and FC Petrolul Ploiesti 100% of their last games under 4.5 (averages 2.2 / 1.8)",
-"ts": 1797269400.0,
-"eid": "sr:match:72388154",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72388154|900302|total=4.5|31"
-},
-{
-"t": "Mon 21:00",
-"game": "Espanyol vs Celta",
-"lg": "Spain - LaLiga",
-"pick": "Celta corners Over 2.5",
-"odds": 1.23,
-"why": "Espanyol 100% and Celta 100% of their last games over 2.5 (averages 7.2 / 5.1)",
-"ts": 1797278400.0,
-"eid": "sr:match:72478774",
-"mid": "900301",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72478774|900301|total=2.5|30"
-}
-],
-"chance": 0.5804
-}
-]
 }
 ]
