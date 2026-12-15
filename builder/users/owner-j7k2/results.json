@@ -1333,7 +1333,10 @@
 "eid": "sr:match:77459416",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "W",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 20:45",
@@ -1445,7 +1448,7 @@
 "when": "Tue 15 Dec 06:53",
 "kind": "your chosen markets",
 "odds": 1.36,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Tue 14:00",
@@ -1487,7 +1490,10 @@
 "eid": "sr:match:77459416",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "W",
+"sc": "2-0",
+"ht": "0-0"
 }
 ]
 },
