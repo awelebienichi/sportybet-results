@@ -6,12 +6,14 @@ and Bet9ja all carry) plus SportyBet's market numbers (mid, specifier, outcome) 
 current prices. A game the other site doesn't list, a pick it doesn't offer or a game that has started is left out and named.
 Runs on the owner's Mac (b9mac.py) because Bet9ja only answers from Nigeria.
   SportyBet, football.com (same system as SportyBet), MSport (same market numbers; header operId: 2), Bet9ja (bet9ja.key/rev),
-  BetKing (guests can book: coupon from its selection numbers, then Book/<guid>; games carry the Sportradar number)."""
+  BetKing (guests can book: coupon from its selection numbers, then Book/<guid>; games carry the Sportradar number),
+  BetPawa (booking-number with its price numbers; games carry the Sportradar number as a widget).
+  Betway answers every automated request with error 520 (bot blocking) – not added."""
 import calendar, json, math, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import phonebuild as P
 
-NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing"}
+NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing", "betpawa": "BetPawa"}
 
 def _curl(url, body=None, headers=()):
     cmd = ["curl", "-s", "--compressed", "-m", "40", "-A", P.UA, "-H", "Accept: application/json", *[x for h in headers for x in ("-H", h)]]
@@ -232,14 +234,105 @@ def _bk_book(legs, miss):
     if len(got) != len(sel): return None, []
     return code, [dict(p, odds=got.get(s_) or p["odds"]) for p, s_ in zip(keep, sel)]
 
+# ---------- BetPawa ----------
+BP = "https://www.betpawa.ng/api/sportsbook"; BPH = ("x-pawa-brand: betpawa-nigeria", "x-pawa-language: en", "Origin: https://www.betpawa.ng")
+_BP = [("1", "", "1", "3743", "1"), ("1", "", "2", "3743", "X"), ("1", "", "3", "3743", "2"),
+       ("10", "", "9", "4693", "1X"), ("10", "", "10", "4693", "12"), ("10", "", "11", "4693", "X2"),
+       ("11", "", "4", "4703", "1"), ("11", "", "5", "4703", "2"), ("29", "", "74", "3795", "Yes"), ("29", "", "76", "3795", "No"),
+       ("60", "", "1", "3668", "1"), ("60", "", "2", "3668", "X"), ("60", "", "3", "3668", "2"),
+       ("63", "", "9", "4673", "1X"), ("63", "", "10", "4673", "12"), ("63", "", "11", "4673", "X2"),
+       ("75", "", "74", "3789", "Yes"), ("75", "", "76", "3789", "No")]
+_BPT = {"18": "5000", "68": "4958", "90": "4976", "19": "5006", "20": "5003"}
+
+def _bp_key(mid, spec, oid):
+    if mid in _BPT and spec.startswith("total=") and oid in ("12", "13"): return _BPT[mid], "%g" % float(spec[6:]), "Over" if oid == "12" else "Under"
+    for m, sp, o, t, n in _BP:
+        if (m, sp, o) == (mid, spec, oid): return t, "", n
+    return None
+
+def _bp_rev(t, hc, name):
+    for mid, tt in _BPT.items():
+        if t == tt and name in ("Over", "Under") and hc: return mid, f"total={hc}", "12" if name == "Over" else "13"
+    for m, sp, o, tt, n in _BP:
+        if (tt, n) == (t, name): return m, sp, o
+    return None
+
+def _bp_hc(x):
+    try: return "%g" % float(x) if x not in (None, "") else ""
+    except Exception: return ""
+
+def _bp_event(eid):
+    return _curl(f"{BP}/v4/events/{eid}", headers=BPH) or {}
+
+def _bp_sr(e):
+    return next((f"sr:match:{w['id']}" for w in e.get("widgets") or [] if w.get("type") == "SPORTRADAR"), None)
+
+def _bp_load(code):
+    r = _curl(f"{BP}/v3/booking-number/{code}", headers=BPH) or {}
+    items = [it for it in r.get("items") or [] if (it.get("eventInfo", {}).get("category") or {}).get("id") == "2"]
+    with ThreadPoolExecutor(6) as ex: SR = dict(zip([it["eventInfo"]["id"] for it in items], ex.map(lambda it: _bp_sr(_bp_event(it["eventInfo"]["id"])), items)))
+    out = []
+    for it in items:
+        ev = it["eventInfo"]; sel = it["selections"][0]; mk, si = sel["market"], sel["selectionInfo"]
+        P_ = {p["position"]: p["name"] for p in ev.get("participants") or []}
+        ts = calendar.timegm(time.strptime(ev["startTime"][:19], "%Y-%m-%dT%H:%M:%S"))
+        m = _bp_rev(mk["typeId"], _bp_hc(si.get("handicap")), si["name"])
+        d = dict(ts=ts, game=f"{P_.get(1, '')} vs {P_.get(2, '')}", lg=f"{(ev.get('region') or {}).get('name', '')} - {(ev.get('competition') or {}).get('name', '')}",
+                 pick=f"{mk.get('displayName') or mk.get('name', '')} – {si.get('displayName') or si['name']}" + (f" {si['handicap']}" if si.get("handicap") else ""), odds=(it.get("odds") or {}).get("price"))
+        sr = SR.get(ev["id"])
+        if not sr: d["why_not"] = "BetPawa-only game"
+        elif not m: d["why_not"] = "a market the converter can't match yet"
+        else: d.update(eid=sr, mid=m[0], spec=m[1], oid=m[2])
+        out.append(d)
+    return out
+
+_BPL = {"at": 0, "map": {}}
+def _bp_ids(until):
+    """{sr:match:N: BetPawa event id} for upcoming football up to `until` (kept 30 minutes)"""
+    import urllib.parse
+    if time.time() - _BPL["at"] < 1800 and _BPL.get("until", 0) >= until: return _BPL["map"]
+    M, skip = {}, 0
+    while skip < 6000:
+        q = urllib.parse.quote(json.dumps({"queries": [{"query": {"eventType": "UPCOMING", "categories": ["2"], "zones": {}, "hasOdds": True}, "view": {"marketTypes": ["3743"]}, "skip": skip, "take": 100}]}))
+        r = _curl(f"{BP}/v4/events/lists/by-queries?q={q}", headers=BPH) or {}
+        R = ((r.get("responses") or [{}])[0]).get("responses") or []
+        for e in R:
+            sr = _bp_sr(e)
+            if sr: M[sr] = e["id"]
+        skip += 100
+        if len(R) < 100 or (R and R[-1]["startTime"][:19] > time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(until))): break
+    _BPL.update(at=time.time(), map=M, until=until); return M
+
+def _bp_book(legs, miss):
+    ids = _bp_ids(max(p["ts"] for p in legs) + 3600)
+    need = list(dict.fromkeys(ids[p["eid"]] for p in legs if p["eid"] in ids))
+    with ThreadPoolExecutor(6) as ex: EV = dict(zip(need, ex.map(_bp_event, need)))
+    sel, keep = [], []
+    for p in legs:
+        k = _bp_key(p["mid"], p["spec"], p["oid"])
+        if p["eid"] not in ids: miss.append(f"{p['game']} (not on BetPawa)"); continue
+        if not k: miss.append(f"{p['game']}: {p['pick']} (no such market on BetPawa)"); continue
+        x = next(((pr["id"], pr["odds"]) for m in EV[ids[p["eid"]]].get("markets") or [] if m["marketType"]["id"] == k[0]
+                  for r in m["row"] for pr in r["prices"] if pr["name"] == k[2] and _bp_hc(pr.get("handicap")) == k[1] and not pr.get("suspended")), None)
+        if not x: miss.append(f"{p['game']}: {p['pick']} (BetPawa isn't offering it now)"); continue
+        sel.append(x[0]); keep.append(dict(p, odds=x[1]))
+    if not sel: return None, []
+    r = _curl(f"{BP}/v3/booking-number", {"selections": {"selections": [{"type": "COMBO", "selections": [int(x) for x in sel]}]}}, BPH) or {}
+    code = r.get("code")
+    if not code: return None, []
+    got = {s_: (it.get("odds") or {}).get("price") for it in (_curl(f"{BP}/v3/booking-number/{code}", headers=BPH) or {}).get("items") or [] for s_ in (it.get("odds") or {}).get("selections") or []}
+    if len(got) != len(sel): return None, []
+    return code, [dict(p, odds=got.get(s_) or p["odds"]) for p, s_ in zip(keep, sel)]
+
 # ---------- the conversion ----------
 def load(site, code):
-    return _b9_load(code) if site == "bet9ja" else _bk_load(code) if site == "betking" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
+    return _b9_load(code) if site == "bet9ja" else _bk_load(code) if site == "betking" else _bp_load(code) if site == "betpawa" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
 
 def book(site, legs, miss):
     """book legs on site; a pick the site won't take is found (each tried on its own) and left out. -> (code, legs with odds)"""
     if site == "bet9ja": return _b9_book(legs, miss)
     if site == "betking": return _bk_book(legs, miss)
+    if site == "betpawa": return _bp_book(legs, miss)
     one = (lambda L: _ms_book(L)) if site == "msport" else (lambda L: _sporty_book(site, L))
     code, O = one(legs)
     if not code or len(O) != len(legs):
