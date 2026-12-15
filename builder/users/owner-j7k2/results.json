@@ -1219,7 +1219,10 @@
 "eid": "sr:match:73258916",
 "mid": "68",
 "spec": "total=1.5",
-"oid": "13"
+"oid": "13",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 18:30",
@@ -2170,7 +2173,7 @@
 "when": "Tue 15 Dec 06:03",
 "kind": "daily rollover \u2013 day 2",
 "odds": 2.2,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Tue 18:30",
@@ -2182,7 +2185,10 @@
 "eid": "sr:match:73258916",
 "mid": "68",
 "spec": "total=1.5",
-"oid": "13"
+"oid": "13",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 18:30",
