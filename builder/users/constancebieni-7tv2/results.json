@@ -2,6 +2,52 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "V6PQQ7",
+"at": 1797310978,
+"when": "Tue 15 Dec 06:02",
+"kind": "daily rollover \u2013 day 2",
+"odds": 2.2,
+"status": "open",
+"legs": [
+{
+"t": "Tue 18:30",
+"game": "Chippa United FC vs AmaZulu FC",
+"pick": "1st half Under 1.5",
+"odds": 1.27,
+"ts": 1797355800.0,
+"k": "73258916|68|total=1.5|13",
+"eid": "sr:match:73258916",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kruger United vs Siwelele FC",
+"pick": "1st half Under 1.5",
+"odds": 1.31,
+"ts": 1797355800.0,
+"k": "73258922|68|total=1.5|13",
+"eid": "sr:match:73258922",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kaizer Chiefs vs TS Galaxy FC",
+"pick": "1st half Under 1.5",
+"odds": 1.32,
+"ts": 1797355800.0,
+"k": "73258920|68|total=1.5|13",
+"eid": "sr:match:73258920",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "SV4ZAA",
 "at": 1797270612,
 "when": "Mon 14 Dec 18:50",

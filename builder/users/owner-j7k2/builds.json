@@ -1,5 +1,70 @@
 [
 {
+"when": "Tue 15 Dec 06:03",
+"at": 1797310985,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 2",
+"note": [
+"Stake \u20a62,420 \u2192 returns \u20a65,324 if it wins"
+],
+"tickets": [
+{
+"code": "V6PQQ7",
+"odds": 2.2,
+"legs": [
+{
+"t": "Tue 18:30",
+"game": "Chippa United FC vs AmaZulu FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.27,
+"why": "1st halves: 0.6 goals a game, Under 1.5 in 90% / 75% of the teams' last games; market expects few goals (Over 2.5 37%); chances worth 1.6 goals a game; few-goals check: Flashscore home/away form 90%, FotMob: 1.8 goals a game, FotMob xG 2.1 a game, Vitibet tip 1-1, season: 1.8 goals a game, shots back it (chances worth 1.6 goals a game) (1st half Under 1.5 rollover)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258916",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258916|68|total=1.5|13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kruger United vs Siwelele FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.31,
+"why": "1st halves: 0.8 goals a game, Under 1.5 in 90% / 70% of the teams' last games; market expects few goals (Over 2.5 41%); chances worth 2.0 goals a game; few-goals check: Flashscore home/away form 50%, FotMob: 2.5 goals a game, FotMob xG 2.5 a game, Vitibet tip 1-1, season: 2.5 goals a game, shots back it (chances worth 2.0 goals a game) (1st half Under 1.5 rollover)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258922",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258922|68|total=1.5|13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kaizer Chiefs vs TS Galaxy FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.32,
+"why": "1st halves: 0.8 goals a game, Under 1.5 in 50% / 90% of the teams' last games; market expects few goals (Over 2.5 41%); chances worth 1.7 goals a game; few-goals check: Flashscore home/away form 85%, FotMob: 2.3 goals a game, FotMob xG 2.3 a game, Vitibet tip 1-0, season: 2.3 goals a game, shots back it (chances worth 1.7 goals a game) (1st half Under 1.5 rollover)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258920",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258920|68|total=1.5|13"
+}
+],
+"chance": 0.3934
+}
+]
+},
+{
 "when": "Mon 14 Dec 22:53",
 "at": 1797285184,
 "req": {
@@ -3349,72 +3414,6 @@
 }
 ],
 "chance": 0.0007
-}
-]
-},
-{
-"when": "Sun 13 Dec 15:15",
-"at": 1797171317,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1dc"
-],
-"rid": "mxlxa9oyolxj"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 2 games passed the checks (Sun 13, 195 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"36 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 2 legs win: about 59%."
-],
-"tickets": [
-{
-"code": "U1HPB5",
-"odds": 1.55,
-"legs": [
-{
-"t": "Sun 21:00",
-"game": "AD Berazategui vs Club Estrella Del Sur (Alejandro Korn)",
-"lg": "Argentina - Primera C",
-"pick": "1st half double chance AD Berazategui or draw",
-"odds": 1.29,
-"why": "stats rate 85% from both teams' last 10 and 3 meetings",
-"ts": 1797192000.0,
-"eid": "sr:match:77507988",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "77507988|63||9"
-},
-{
-"t": "Sun 23:00",
-"game": "Alianza Lima vs Universitario de Deportes",
-"lg": "Peru - Liga 1",
-"pick": "1st half double chance Alianza Lima or draw",
-"odds": 1.2,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings",
-"ts": 1797199200.0,
-"eid": "sr:match:77507666",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "77507666|63||9"
-}
-],
-"chance": 0.5859
 }
 ]
 }
