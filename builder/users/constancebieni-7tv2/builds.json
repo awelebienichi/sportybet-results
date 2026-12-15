@@ -1,5 +1,80 @@
 [
 {
+"when": "Tue 15 Dec 16:06",
+"at": 1797347195,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o35all",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxotyvq2zhgq"
+},
+"ok": true,
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"note": [
+"Only 3 games passed the checks (Wed 16, 18:00\u201323:59, 57 games on SportyBet), so this ticket has 3 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 17%."
+],
+"tickets": [
+{
+"code": "T33PDK",
+"odds": 5.04,
+"legs": [
+{
+"t": "Wed 18:00",
+"game": "Arucas CF vs CD Tenerife",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.75,
+"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797440400.0,
+"eid": "sr:match:72885446",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885446|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Real Madrid vs Albacete Balompie",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.8,
+"why": "Over 3.5 lowest prices; expected goals 3.0 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797440400.0,
+"eid": "sr:match:72884946",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72884946|18|total=3.5|12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 3.5",
+"odds": 1.6,
+"why": "Over 3.5 lowest prices; expected goals 3.8 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%",
+"ts": 1797443100.0,
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76341604|18|total=3.5|12"
+}
+],
+"chance": 0.1714
+}
+]
+},
+{
 "when": "Tue 15 Dec 08:29",
 "at": 1797319780,
 "req": {
