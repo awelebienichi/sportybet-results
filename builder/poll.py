@@ -62,6 +62,9 @@ def handle(msgs, state):
         uid = users.resolve(req.get("u")); P = users.paths(uid); say = notifier(uid)
         if req.get("type") == "admin":                                          # owner tools: suspend / restore a person
             if not users.signed_ok(req): continue                               # not signed with the owner key: ignored
+            if req.get("action") in ("hide", "show"):                            # owner's Ticket types list: hide / bring back a type for everyone
+                if users.set_hidden(str(req.get("target", "")), req["action"] == "hide"): print("ticket type", req["action"], req["target"], flush=True)
+                continue
             tgt = users.resolve(req.get("target"))
             if tgt != users.OWNER and req.get("action") in ("suspend", "restore"):
                 users.set_suspended(tgt, req["action"] == "suspend"); users.write_index()
@@ -75,6 +78,12 @@ def handle(msgs, state):
             continue
         users.remember(uid, req.get("name"))
         if req.get("type") == "hello": continue                                 # first visit: just registers the name
+        gone = users.hidden_msg(req)
+        if gone:                                                                # a ticket type the owner has removed
+            say("Ticket request could not be built", gone, "default", "warning")
+            B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+            B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req={k: v for k, v in req.items() if k not in ("key", "sig", "ts")}, ok=False, msg=gone))
+            json.dump(B[:40], open(P["builds"], "w"), indent=0); continue
         if req.get("book") == "bet9ja":
             # 5 Dec: Bet9ja refuses the cloud (US servers), so Bet9ja tickets are built on the owner's Mac (builder/b9mac.py).
             # The request has passed every check above; it is only handed to the Mac's private channel – nothing is built here.

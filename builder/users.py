@@ -76,3 +76,25 @@ def set_suspended(uid, on):
     p = paths(uid)["profile"]; prof = profile(uid)
     prof["suspended"] = bool(on); prof["suspended_at"] = int(time.time()) if on else None
     json.dump(prof, open(p, "w"))
+
+# 15 Dec (user): "give me access to remove or add markets from my own page – it will affect users' pages".
+# users/hidden.json lists ticket types the owner has hidden ("type:<football type>", "bbkind:<basketball type>"); every page
+# drops them from its lists and any request for one is refused (old pages, saved forms).
+HIDDEN = os.path.join(USERS, "hidden.json")
+KEY = re.compile(r"(type|bbkind):[a-z0-9_]{1,30}")
+
+def hidden():
+    try: return list(json.load(open(HIDDEN)))
+    except Exception: return []
+
+def set_hidden(key, on):
+    if not KEY.fullmatch(key): return False
+    H = [k for k in hidden() if k != key] + ([key] if on else [])
+    json.dump(sorted(H), open(HIDDEN, "w")); return True
+
+def hidden_msg(req):
+    """why this request can't be built (a ticket type the owner has removed), else None"""
+    H = set(hidden()); t = str(req.get("type", ""))
+    ks = {"bball": ["bbkind:" + str(req.get("kind", ""))], "fbmix": ["type:" + str(req.get("fb_type", "")), "bbkind:" + str(req.get("bb_kind", ""))]}.get(t, ["type:" + t])
+    if any(k in H for k in ks): return "This ticket type has been removed from the builder – please pick another type."
+    return None
