@@ -5,12 +5,13 @@ Every site's code is read into one common shape – Sportradar match number (sr:
 and Bet9ja all carry) plus SportyBet's market numbers (mid, specifier, outcome) – and booked on the other site at its own
 current prices. A game the other site doesn't list, a pick it doesn't offer or a game that has started is left out and named.
 Runs on the owner's Mac (b9mac.py) because Bet9ja only answers from Nigeria.
-  SportyBet, football.com (same system as SportyBet), MSport (same market numbers; header operId: 2), Bet9ja (bet9ja.key/rev)."""
+  SportyBet, football.com (same system as SportyBet), MSport (same market numbers; header operId: 2), Bet9ja (bet9ja.key/rev),
+  BetKing (guests can book: coupon from its selection numbers, then Book/<guid>; games carry the Sportradar number)."""
 import calendar, json, math, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import phonebuild as P
 
-NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja"}
+NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing"}
 
 def _curl(url, body=None, headers=()):
     cmd = ["curl", "-s", "--compressed", "-m", "40", "-A", P.UA, "-H", "Accept: application/json", *[x for h in headers for x in ("-H", h)]]
@@ -109,13 +110,136 @@ def _b9_book(legs, miss):
     if not code or len(got) != len(bl): return None, []
     return code, keep
 
+# ---------- BetKing ----------
+BK = "https://www.betking.com/api/sports/v1/bet"; BKF = "https://sportsapicdn-desktop.betking.com/api/feeds/prematch"
+BKH = ("Origin: https://www.betking.com", "Referer: https://www.betking.com/sports/")
+# SportyBet (mid, spec "total=" or "", oid) <-> BetKing (market type, line, selection name)
+_BK = [("1", "", "1", 110, "1"), ("1", "", "2", 110, "X"), ("1", "", "3", 110, "2"),
+       ("10", "", "9", 146, "1X"), ("10", "", "10", 146, "12"), ("10", "", "11", 146, "X2"),
+       ("11", "", "4", 147, "1 DNB"), ("11", "", "5", 147, "2 DNB"), ("29", "", "74", 302, "GG"), ("29", "", "76", 302, "NG"),
+       ("60", "", "1", 142, "1 HT"), ("60", "", "2", 142, "X HT"), ("60", "", "3", 142, "2 HT"),
+       ("63", "", "9", 9588, "1X"), ("63", "", "10", 9588, "12"), ("63", "", "11", 9588, "X2"),
+       ("75", "", "74", 9887, "Yes"), ("75", "", "76", 9887, "No"),
+       ("105", "from=1|to=10", "2", 9892, "X"), ("900069", "minute=5", "2", 9891, "X")]
+_BKT = {"18": 160, "68": 161, "90": 9280, "19": 10283, "20": 10284}                 # Over/Under lines (spec total=N)
+
+def _bk_key(mid, spec, oid):
+    if mid in _BKT and spec.startswith("total=") and oid in ("12", "13"): return _BKT[mid], spec[6:], "Over" if oid == "12" else "Under"
+    for m, sp, o, t, n in _BK:
+        if (m, sp, o) == (mid, spec, oid): return t, "", n
+    return None
+
+def _bk_rev(t, sv, name):
+    for mid, tt in _BKT.items():
+        if t == tt and name in ("Over", "Under") and sv: return mid, f"total={sv}", "12" if name == "Over" else "13"
+    for m, sp, o, tt, n in _BK:
+        if (tt, n) == (t, name): return m, sp, o
+    return None
+
+def _bk_sv(x):
+    """a BetKing line as "2.5" (feeds give 2.5, loaded codes "line=2.5"); "" for none"""
+    m = re.search(r"-?[\d.]+", str(x or ""))
+    try: return "%g" % float(m.group(0)) if m and float(m.group(0)) else ""
+    except Exception: return ""
+
+def _bk_sr(item):
+    """the Sportradar match number of a BetKing game, from its own game page (a loaded code's ProviderEventId is another
+    provider's number for many bigger games)"""
+    r = _curl(f"{BKF}/event/en/0/{item}/0") or {}
+    def walk(x):
+        if isinstance(x, dict):
+            if str(x.get("ItemID")) == str(item) and x.get("ExtProvIDItem"): return x["ExtProvIDItem"]
+            for v in x.values():
+                y = walk(v) if isinstance(v, (dict, list)) else None
+                if y: return y
+        elif isinstance(x, list):
+            for v in x:
+                y = walk(v)
+                if y: return y
+    return walk(r)
+
+def _bk_load(code):
+    r = _curl(f"{BK}/Booked/{code}/en", headers=BKH)
+    O = [o for o in ((r or {}).get("BookedCoupon") or {}).get("Odds") or [] if o.get("IDSport") in (1, None)]
+    with ThreadPoolExecutor(6) as ex: SR = dict(zip([o["MatchId"] for o in O], ex.map(lambda o: _bk_sr(o["MatchId"]), O)))
+    out = []
+    for o in O:
+        o["ProviderEventId"] = SR.get(o["MatchId"])
+        ts = calendar.timegm(time.strptime(o["EventDate"][:19], "%Y-%m-%dT%H:%M:%S")) - int(o["EventDate"][19:22] or 0) * 3600
+        m = _bk_rev(o["MarketTypeId"], _bk_sv(o.get("SpecialValue")), re.sub(r"\s*\([^)]*\)$", "", o["SelectionName"]))   # "Over (0.50)" -> "Over"
+        d = dict(ts=ts, game=o["MatchName"].replace(" - ", " vs "), lg=f"{o.get('EventName', '')} - {o.get('TournamentName', '')}",
+                 pick=f"{o.get('MarketName', '')} – {o['SelectionName']}", odds=o.get("OddValue"))
+        if not o.get("ProviderEventId"): d["why_not"] = "BetKing-only game"
+        elif not m: d["why_not"] = "a market the converter can't match yet"
+        else: d.update(eid=f"sr:match:{o['ProviderEventId']}", mid=m[0], spec=m[1], oid=m[2])
+        out.append(d)
+    return out
+
+_BKD = {}
+def _bk_ids(days):
+    """{sr:match:N: BetKing game number} for the given dates (BetKing's daily lists, kept 30 minutes)"""
+    def day(d):
+        if d in _BKD and time.time() - _BKD[d][0] < 1800: return _BKD[d][1]
+        M, skip = {}, 0
+        while skip < 2000:
+            r = _curl(f"{BKF}/GetPagedEvents/en/{d}/531/0/1/{skip}/50") or {}
+            items = [it for am in r.get("AreaMatches") or [] for it in am.get("Items") or []]
+            M.update({f"sr:match:{it['ExtProvIDItem']}": it["ItemID"] for it in items if it.get("ExtProvIDItem")})
+            skip += 50
+            if skip >= r.get("TotalNoOfItems", 0) or not items: break
+        _BKD[d] = (time.time(), M); return M
+    with ThreadPoolExecutor(4) as ex: return {k: v for M in ex.map(day, days) for k, v in M.items()}
+
+def _bk_markets(item):
+    """{(type, line, selection name): (selection number, odds)} for one BetKing game"""
+    r = _curl(f"{BKF}/event/en/0/{item}/0") or {}
+    out = {}
+    def walk(x):
+        if isinstance(x, dict):
+            for oc in x.get("OddsCollection") or []:
+                t = oc["OddsType"]["OddsTypeID"]; sv = _bk_sv(oc.get("SpecialBetValue"))
+                for m in oc.get("MatchOdds") or []:
+                    o = m.get("Outcome") or {}
+                    if o.get("OddOutcome") and o.get("ScheduleStatus", 0) == 0: out.setdefault((t, sv, m["OddAttribute"]["OddName"]), (m["MatchOddsID"], o["OddOutcome"]))
+            for v in x.values():
+                if isinstance(v, (dict, list)): walk(v)
+        elif isinstance(x, list):
+            for v in x: walk(v)
+    walk(r); return out
+
+def _bk_book(legs, miss):
+    import datetime as dt, uuid
+    days = sorted({dt.datetime.fromtimestamp(p["ts"], dt.timezone(dt.timedelta(hours=1))).date().isoformat() for p in legs})
+    ids = _bk_ids(days)
+    need = list(dict.fromkeys(ids[p["eid"]] for p in legs if p["eid"] in ids))
+    with ThreadPoolExecutor(6) as ex: MK = dict(zip(need, ex.map(_bk_markets, need)))
+    sel, keep = [], []
+    for p in legs:
+        k = _bk_key(p["mid"], p["spec"], p["oid"])
+        if p["eid"] not in ids: miss.append(f"{p['game']} (not on BetKing)"); continue
+        if not k: miss.append(f"{p['game']}: {p['pick']} (no such market on BetKing)"); continue
+        x = MK[ids[p["eid"]]].get(k)
+        if not x: miss.append(f"{p['game']}: {p['pick']} (BetKing isn't offering it now)"); continue
+        sel.append(x[0]); keep.append(dict(p, odds=x[1]))
+    if not sel: return None, []
+    q = "&".join(f"selectionIds%5B{i}%5D={s_}" for i, s_ in enumerate(sel))
+    c = _curl(f"{BK}/AddSelections/en?{q}", {}, BKH) or {}
+    if not c.get("BetCoupon"): return None, []
+    r = _curl(f"{BK}/Book/{uuid.uuid4()}", c["BetCoupon"], BKH) or {}
+    code = r.get("BookedCouponCode")
+    if not code: return None, []
+    got = {o["SelectionId"]: o.get("OddValue") for o in ((_curl(f"{BK}/Booked/{code}/en", headers=BKH) or {}).get("BookedCoupon") or {}).get("Odds") or []}
+    if len(got) != len(sel): return None, []
+    return code, [dict(p, odds=got.get(s_) or p["odds"]) for p, s_ in zip(keep, sel)]
+
 # ---------- the conversion ----------
 def load(site, code):
-    return _b9_load(code) if site == "bet9ja" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
+    return _b9_load(code) if site == "bet9ja" else _bk_load(code) if site == "betking" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
 
 def book(site, legs, miss):
     """book legs on site; a pick the site won't take is found (each tried on its own) and left out. -> (code, legs with odds)"""
     if site == "bet9ja": return _b9_book(legs, miss)
+    if site == "betking": return _bk_book(legs, miss)
     one = (lambda L: _ms_book(L)) if site == "msport" else (lambda L: _sporty_book(site, L))
     code, O = one(legs)
     if not code or len(O) != len(legs):
