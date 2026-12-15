@@ -1,0 +1,9 @@
+name: probe converter (one-off)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd builder && python3 -u probe_convert.py
