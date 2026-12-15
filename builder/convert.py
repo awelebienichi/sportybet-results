@@ -8,12 +8,13 @@ Runs on the owner's Mac (b9mac.py) because Bet9ja only answers from Nigeria.
   SportyBet, football.com (same system as SportyBet), MSport (same market numbers; header operId: 2), Bet9ja (bet9ja.key/rev),
   BetKing (guests can book: coupon from its selection numbers, then Book/<guid>; games carry the Sportradar number),
   BetPawa (booking-number with its price numbers; games carry the Sportradar number as a widget).
+  LiveScore Bet (betslipcodes on its gateway; games carry the Sportradar number as BET_RADAR media; codes are lowercase).
   Betway answers every automated request with error 520 (bot blocking) – not added."""
 import calendar, json, math, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import phonebuild as P
 
-NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing", "betpawa": "BetPawa"}
+NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing", "betpawa": "BetPawa", "livescore": "LiveScore Bet"}
 
 def _curl(url, body=None, headers=()):
     cmd = ["curl", "-s", "--compressed", "-m", "40", "-A", P.UA, "-H", "Accept: application/json", *[x for h in headers for x in ("-H", h)]]
@@ -324,15 +325,125 @@ def _bp_book(legs, miss):
     if len(got) != len(sel): return None, []
     return code, [dict(p, odds=got.get(s_) or p["odds"]) for p, s_ in zip(keep, sel)]
 
+# ---------- LiveScore Bet ----------
+LS = "https://gateway-ng.livescorebet.com/sportsbook/gateway"
+LSH = ("client-app-version: 2.75.5266", "client-os-version: default", "client-language: en", "client-id: web", "Client-Device-Type: desktop",
+       "Origin: https://www.livescorebet.com")
+
+def _ls_get(path):
+    import uuid
+    return _curl(f"{LS}{path}{'&' if '?' in path else '?'}lang=en-ng", headers=LSH + (f"request-id: {uuid.uuid4()}",))
+
+def _ls_sel(m, x, h, a):
+    """a LiveScore Bet market + selection -> SportyBet (mid, spec, oid), or None"""
+    n, k = m.get("name", ""), x.get("outcomeType")
+    three = {"HOME": "1", "TIE": "2", "AWAY": "3"}; dc = {"1X": "9", "12": "10", "X2": "11"}; yn = {"YES": "74", "NO": "76"}
+    if n == "Full Time" and k in three: return "1", "", three[k]
+    if n == "Half Time" and k in three: return "60", "", three[k]
+    if n == "Double Chance" and k in dc: return "10", "", dc[k]
+    if n == "Double Chance - 1st Half" and k in dc: return "63", "", dc[k]
+    if n == "Draw No Bet" and k in ("HOME", "AWAY"): return "11", "", "4" if k == "HOME" else "5"
+    if n == "Both Teams To Score" and k in yn: return "29", "", yn[k]
+    if n == "Both Teams To Score - 1st Half" and k in yn: return "75", "", yn[k]
+    mm = re.fullmatch(r"(Over|Under) ([\d.]+)", x.get("name", ""))
+    if mm and k in ("OVER", "UNDER"):
+        mid = {"Total Goals": "18", "Total Goals - 1st Half": "68", "Total Goals - 2nd Half": "90", f"Total Goals by {h}": "19", f"Total Goals by {a}": "20"}.get(n)
+        if mid: return mid, "total=%g" % float(mm.group(2)), "12" if k == "OVER" else "13"
+    return None
+
+def _ls_event(eid):
+    d = _ls_get(f"/v1/view/event?eventid={eid}") or {}
+    def walk(x):
+        if isinstance(x, dict):
+            if x.get("id") == eid and "markets" in x: return x
+            for v in x.values():
+                y = walk(v) if isinstance(v, (dict, list)) else None
+                if y: return y
+        elif isinstance(x, list):
+            for v in x:
+                y = walk(v)
+                if y: return y
+    return walk(d) or {}
+
+def _ls_info(e):
+    """(sr:match:N or None, home, away, kick-off, league) of a LiveScore Bet event"""
+    sr = next((f"sr:match:{m['eventId']}" for m in e.get("media") or [] if m.get("provider") == "BET_RADAR"), None)
+    P_ = {p.get("venueRole"): p["name"] for p in e.get("participants") or []}
+    ts = calendar.timegm(time.strptime(e["startTime"], "%Y-%m-%d %H:%M:%S")) if e.get("startTime") else 0
+    lg = next((c["name"] for c in e.get("categories") or [] if c.get("type") == "Competition"), "")
+    return sr, P_.get("Home", ""), P_.get("Away", ""), ts, lg
+
+def _ls_load(code):
+    r = _ls_get(f"/v2/betslipcodes/{code}") or {}
+    S = [x for b in (r.get("data") or {}).get("betSlips") or [] for x in b.get("selections") or []]
+    ids = list(dict.fromkeys(x["eventId"] for x in S))
+    with ThreadPoolExecutor(6) as ex: EV = dict(zip(ids, ex.map(_ls_event, ids)))
+    out = []
+    for x in S:
+        e = EV.get(x["eventId"]) or {}
+        if not e: continue
+        sr, h, a, ts, lg = _ls_info(e)
+        hit = next(((m, y) for m in e.get("markets") or [] for y in m.get("selections") or [] if y["id"] == x["selectionId"]), None)
+        if not hit: continue
+        m, y = hit; k = _ls_sel(m, y, h, a)
+        d = dict(ts=ts, game=f"{h} vs {a}", lg=lg, pick=f"{m['name']} – {y['name']}", odds=y.get("odds"))
+        if not sr: d["why_not"] = "LiveScore Bet-only game"
+        elif not k: d["why_not"] = "a market the converter can't match yet"
+        else: d.update(eid=sr, mid=k[0], spec=k[1], oid=k[2])
+        out.append(d)
+    return out
+
+_LSL = {"at": 0, "map": {}}
+def _ls_ids():
+    """{sr:match:N: LiveScore Bet event id} for every football game it lists (kept 30 minutes)"""
+    if time.time() - _LSL["at"] < 1800 and _LSL["map"]: return _LSL["map"]
+    d = _ls_get("/v3/view/events/matches?interval=ALL&categoryid=SBTC1_1") or {}
+    M = {}
+    def walk(x):
+        if isinstance(x, dict):
+            if str(x.get("id", "")).startswith("SBTE") and x.get("state") == "NOTSTARTED":
+                sr = _ls_info(x)[0]
+                if sr: M[sr] = x["id"]
+            for v in x.values():
+                if isinstance(v, (dict, list)): walk(v)
+        elif isinstance(x, list):
+            for v in x: walk(v)
+    walk(d)
+    if M: _LSL.update(at=time.time(), map=M)
+    return M
+
+def _ls_book(legs, miss):
+    import uuid
+    ids = _ls_ids()
+    need = list(dict.fromkeys(ids[p["eid"]] for p in legs if p["eid"] in ids))
+    with ThreadPoolExecutor(6) as ex: EV = dict(zip(need, ex.map(_ls_event, need)))
+    sel, keep = [], []
+    for p in legs:
+        if p["eid"] not in ids: miss.append(f"{p['game']} (not on LiveScore Bet)"); continue
+        e = EV[ids[p["eid"]]]; _, h, a, _, _ = _ls_info(e)
+        x = next(((y["id"], y.get("odds")) for m in e.get("markets") or [] for y in m.get("selections") or []
+                  if not y.get("suspended") and _ls_sel(m, y, h, a) == (p["mid"], p["spec"], p["oid"])), None)
+        if not x: miss.append(f"{p['game']}: {p['pick']} (LiveScore Bet isn't offering it now)"); continue
+        sel.append((x[0], ids[p["eid"]])); keep.append(dict(p, odds=x[1]))
+    if not sel: return None, []
+    r = _curl(f"{LS}/v2/betslipcodes/generate?lang=en-ng", {"betSlips": [{"type": "MULTIPLE", "selections": [{"selectionId": s_} for s_, _ in sel]}]},
+              LSH + (f"request-id: {uuid.uuid4()}",)) or {}
+    code = (r.get("data") or {}).get("betslipCode")
+    if not code: return None, []
+    got = [x["selectionId"] for b in ((_ls_get(f"/v2/betslipcodes/{code}") or {}).get("data") or {}).get("betSlips") or [] for x in b.get("selections") or []]
+    if len(got) != len(sel): return None, []
+    return code, keep
+
 # ---------- the conversion ----------
 def load(site, code):
-    return _b9_load(code) if site == "bet9ja" else _bk_load(code) if site == "betking" else _bp_load(code) if site == "betpawa" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
+    return _b9_load(code) if site == "bet9ja" else _bk_load(code) if site == "betking" else _bp_load(code) if site == "betpawa" else _ls_load(code) if site == "livescore" else _ms_load(code) if site == "msport" else _sporty_load(site, code)
 
 def book(site, legs, miss):
     """book legs on site; a pick the site won't take is found (each tried on its own) and left out. -> (code, legs with odds)"""
     if site == "bet9ja": return _b9_book(legs, miss)
     if site == "betking": return _bk_book(legs, miss)
     if site == "betpawa": return _bp_book(legs, miss)
+    if site == "livescore": return _ls_book(legs, miss)
     one = (lambda L: _ms_book(L)) if site == "msport" else (lambda L: _sporty_book(site, L))
     code, O = one(legs)
     if not code or len(O) != len(legs):
@@ -345,8 +456,9 @@ def book(site, legs, miss):
     return code, [dict(p, odds=O.get((p["eid"], p["mid"], p["spec"], p["oid"]))) for p in legs]
 
 def convert(req):
-    code = re.sub(r"[^A-Za-z0-9]", "", str(req.get("code", ""))).upper()
     src = req.get("from") if req.get("from") in NAMES else "sportybet"
+    code = re.sub(r"[^A-Za-z0-9]", "", str(req.get("code", "")))
+    code = code.lower() if src == "livescore" else code.upper()                   # LiveScore Bet codes are lowercase
     to = req.get("to") if req.get("to") in NAMES else "bet9ja"
     if src == to: return dict(ok=False, msg="Pick two different bookmakers.")
     if len(code) < 5: return dict(ok=False, msg="Enter the booking code.")
