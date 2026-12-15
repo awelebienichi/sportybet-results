@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "J0Q9DW",
+"at": 1797313807,
+"when": "Tue 15 Dec 06:50",
+"kind": "your chosen markets",
+"odds": 1.56,
+"status": "open",
+"legs": [
+{
+"t": "Tue 13:25",
+"game": "Jubbah Club vs AL Rawdhah",
+"pick": "Under 3.5",
+"odds": 1.2,
+"ts": 1797337500.0,
+"k": "73775138|18|total=3.5|13",
+"eid": "sr:match:73775138",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Tue 14:00",
+"game": "SC Moknine vs CS Korba",
+"pick": "Under 3.5",
+"odds": 1.16,
+"ts": 1797339600.0,
+"k": "77649534|18|total=3.5|13",
+"eid": "sr:match:77649534",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Tue 18:30",
+"game": "Stellenbosch FC vs Milford FC",
+"pick": "Under 3.5",
+"odds": 1.12,
+"ts": 1797355800.0,
+"k": "73258926|18|total=3.5|13",
+"eid": "sr:match:73258926",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "GBTQ0J",
 "at": 1797313677,
 "when": "Tue 15 Dec 06:47",
