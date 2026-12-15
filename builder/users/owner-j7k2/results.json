@@ -2,6 +2,98 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "U0ALTC",
+"at": 1797313136,
+"when": "Tue 15 Dec 06:38",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.55,
+"status": "open",
+"legs": [
+{
+"t": "Tue 20:45",
+"game": "Peterborough United vs Notts County",
+"pick": "1st half Peterborough United corners Under 4.5",
+"odds": 1.12,
+"ts": 1797363900.0,
+"k": "76234264|900302|total=4.5|31",
+"eid": "sr:match:76234264",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Tue 20:45",
+"game": "Barnsley FC vs Milton Keynes Dons",
+"pick": "1st half Barnsley FC corners Under 4.5",
+"odds": 1.19,
+"ts": 1797363900.0,
+"k": "76166926|900302|total=4.5|31",
+"eid": "sr:match:76166926",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Tue 21:00",
+"game": "Man City vs Bradford City FC",
+"pick": "1st half Man City corners Under 5.5",
+"odds": 1.16,
+"ts": 1797364800.0,
+"k": "76166268|900302|total=5.5|31",
+"eid": "sr:match:76166268",
+"mid": "900302",
+"spec": "total=5.5",
+"oid": "31"
+}
+]
+},
+{
+"code": "KLJXWE",
+"at": 1797313093,
+"when": "Tue 15 Dec 06:38",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.76,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Colchester United U21 vs Coventry City U21",
+"pick": "Over 2.5",
+"odds": 1.19,
+"ts": 1797339600.0,
+"k": "73601878|18|total=2.5|12",
+"eid": "sr:match:73601878",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Tue 14:00",
+"game": "Wigan Athletic U21 vs Sheffield Wednesday U21",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1797339600.0,
+"k": "73601876|18|total=2.5|12",
+"eid": "sr:match:73601876",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Tue 14:00",
+"game": "Huddersfield Town (R) vs Bolton Wanderers",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1797339600.0,
+"k": "73601870|18|total=2.5|12",
+"eid": "sr:match:73601870",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "Y05A7Z",
 "at": 1797313010,
 "when": "Tue 15 Dec 06:36",
