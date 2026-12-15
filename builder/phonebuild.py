@@ -76,6 +76,8 @@ _GAMES = {"at": 0, "hi": 0, "list": []}
 # came back on every new ticket
 AVOID = {"eids": set(), "hit": set()}
 
+ONLY = {"eids": set()}
+
 def games_cached(lo, hi, fresh=15 * 60):
     """reuse the game list fetched in the last 15 minutes (the listener keeps a 7-day list warm); prices are re-checked when the code is reloaded"""
     if time.time() - _GAMES["at"] > fresh or _GAMES["hi"] < hi:
@@ -84,6 +86,7 @@ def games_cached(lo, hi, fresh=15 * 60):
         try: __import__("moves").record(_GAMES["list"])          # first price of every Over/Under (moves.py: price going out = drop)
         except Exception as e: print("moves:", e, flush=True)
     out = [g for g in _GAMES["list"] if lo <= g["ts"] <= hi]
+    if ONLY["eids"]: out = [g for g in out if g["eid"] in ONLY["eids"]]           # rebuild as a ticket type: only that code's games
     if AVOID["eids"]:
         AVOID["hit"] |= {g["eid"] for g in out if g["eid"] in AVOID["eids"]}
         out = [g for g in out if g["eid"] not in AVOID["eids"]]
@@ -916,8 +919,29 @@ def rebuild_rates(g, LX, hh):
             R[k] = (f(H1, cond) + f(A1, (lambda m: m["h1f"] <= m["h1a"]) if k == "h1dc_1x" else (lambda m: m["h1f"] >= m["h1a"]))) / 2
     return R
 
+def rebuild_as(req, code):
+    """16 Dec (user: "replace the rebuild a code option with the main builder markets"): the code's games, run through one of the
+    main builder's ticket types – the same pickers, checks and price rules as Build, only on those games"""
+    old = load(code) if code else []
+    if not old: return dict(ok=False, msg=f"Could not load code {code or '(empty)'} from SportyBet.")
+    now = time.time(); live = [e for e in old if e["estimateStartTime"] / 1000 > now + 20 * 60]
+    if not live: return dict(ok=False, msg=f"Every game on {code} has started or starts within 20 minutes.")
+    days = sorted({dt.datetime.fromtimestamp(e["estimateStartTime"] / 1000, LAGOS).date().isoformat() for e in live})
+    ONLY["eids"] = {e["eventId"] for e in live}
+    kind = str(req["kind"]); q = dict(type=kind, legs=min(len(live), 50), tickets=1, days=days, strict=req.get("strict", "normal"), target=req.get("target"), rid=req.get("rid"))
+    if kind.startswith("mk_"): q.update(type="markets", markets=[kind[3:]])         # a single market, as the page sends it from Build
+    try: res = main(q)
+    finally: ONLY["eids"] = set()
+    if not res.get("ok"): return dict(ok=False, msg=f"None of the {len(live)} games on {code} passed the checks of that ticket type – try another type.")
+    n = sum(len(t["legs"]) for t in res["tickets"])
+    res["kind"] = f"rebuild of {code} – {res['kind']}"
+    res["note"] = [f"{n} of the {len(old)} games on {code} passed this type's checks" + (f" ({len(old) - len(live)} had started or start within 20 minutes)." if len(old) > len(live) else ".")] + \
+                  [x for x in res.get("note", []) if not x.startswith("Only ")]           # "tick more days" doesn't apply to a code's games
+    return res
+
 def rebuild(req):
     code = re.sub(r"[^A-Za-z0-9]", "", str(req.get("code", ""))).upper()
+    if req.get("kind"): return rebuild_as(req, code)
     target = float(req.get("target") or 0)
     groups = [x for x in (req.get("markets") or list(RB_GROUPS)) if x in RB_GROUPS] or list(RB_GROUPS)
     keys = [k for gname in groups for k in RB_GROUPS[gname]]
