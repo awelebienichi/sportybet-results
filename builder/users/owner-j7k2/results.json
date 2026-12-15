@@ -607,7 +607,7 @@
 "when": "Tue 15 Dec 07:42",
 "kind": "combined Q2X683 + XA9X1T + JZRMP2 + J0Q9DW + GBTQ0J + V6PQQ7 + ZY88KD + Y05ADH + H3HC15 + STXGS2 + U0ALTC + KLJXWE",
 "odds": 157.02,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 09:30",
@@ -634,7 +634,10 @@
 "eid": "sr:match:75834524",
 "mid": "60022",
 "spec": "",
-"oid": "76"
+"oid": "76",
+"r": "L",
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Tue 13:25",
@@ -1375,7 +1378,7 @@
 "when": "Tue 15 Dec 06:40",
 "kind": "3 goals in a row \u2013 No (home / away team)",
 "odds": 1.21,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 11:30",
@@ -1387,7 +1390,10 @@
 "eid": "sr:match:75834524",
 "mid": "60022",
 "spec": "",
-"oid": "76"
+"oid": "76",
+"r": "L",
+"sc": "1-3",
+"ht": "1-2"
 },
 {
 "t": "Tue 14:00",
