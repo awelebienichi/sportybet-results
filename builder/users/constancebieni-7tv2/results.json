@@ -2,6 +2,52 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "JGM5RJ",
+"at": 1797319780,
+"when": "Tue 15 Dec 08:29",
+"kind": "1st half Over 0.5",
+"odds": 1.59,
+"status": "open",
+"legs": [
+{
+"t": "Tue 20:45",
+"game": "Salisbury FC vs Dorking Wanderers",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797363900.0,
+"k": "76077318|68|total=0.5|12",
+"eid": "sr:match:76077318",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 21:00",
+"game": "Man City vs Bradford City FC",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"ts": 1797364800.0,
+"k": "76166268|68|total=0.5|12",
+"eid": "sr:match:76166268",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 21:00",
+"game": "Real Zaragoza vs Barcelona",
+"pick": "1st half Over 0.5",
+"odds": 1.12,
+"ts": 1797364800.0,
+"k": "77140684|68|total=0.5|12",
+"eid": "sr:match:77140684",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "V6PQQ7",
 "at": 1797310978,
 "when": "Tue 15 Dec 06:02",
