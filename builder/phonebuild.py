@@ -919,30 +919,33 @@ def rebuild_rates(g, LX, hh):
             R[k] = (f(H1, cond) + f(A1, (lambda m: m["h1f"] <= m["h1a"]) if k == "h1dc_1x" else (lambda m: m["h1f"] >= m["h1a"]))) / 2
     return R
 
-def rebuild_as(req, code):
-    """16 Dec (user: "replace the rebuild a code option with the main builder markets"): the code's games, run through one of the
-    main builder's ticket types – the same pickers, checks and price rules as Build, only on those games"""
-    old = load(code) if code else []
-    if not old: return dict(ok=False, msg=f"Could not load code {code or '(empty)'} from SportyBet.")
-    now = time.time(); live = [e for e in old if e["estimateStartTime"] / 1000 > now + 20 * 60]
-    if not live: return dict(ok=False, msg=f"Every game on {code} has started or starts within 20 minutes.")
+def type_options(live, kinds, req):
+    """16 Dec (user: "only put the markets that are on the builder"): the rebuild's tick-boxes are Build's ticket types. Each ticked
+    type is run on the code's games (same pickers, checks and price rules as Build); every leg it offers becomes an option for
+    that game, and the rebuild then picks per game as before (safest first, or towards the target odds)."""
     days = sorted({dt.datetime.fromtimestamp(e["estimateStartTime"] / 1000, LAGOS).date().isoformat() for e in live})
-    ONLY["eids"] = {e["eventId"] for e in live}
-    kind = str(req["kind"]); q = dict(type=kind, legs=min(len(live), 50), tickets=1, days=days, strict=req.get("strict", "normal"), target=req.get("target"), rid=req.get("rid"))
-    if kind.startswith("mk_"): q.update(type="markets", markets=[kind[3:]])         # a single market, as the page sends it from Build
-    try: res = main(q)
+    by = {}; ONLY["eids"] = {e["eventId"] for e in live}
+    try:
+        for kind in kinds:
+            q = dict(type=kind, legs=min(len(live), 50), tickets=1, days=days, strict=req.get("strict", "normal"), _legs_only=True)
+            if kind.startswith("mk_"): q.update(type="markets", markets=[kind[3:]])
+            try: L = main(q).get("legs") or []
+            except Exception as e: print("rebuild type", kind, e, flush=True); continue
+            for l in L:
+                h, _, a = l["game"].partition(" vs ")
+                x = by.setdefault(l["eid"], dict(g=dict(eid=l["eid"], ts=l["ts"], h=h, a=a, lg=l.get("lg", "")), opts=[], i=0))
+                r = min(l.get("chance") or 1 / (l["odds"] * 1.06), .99)
+                if not any((o["mid"], o["spec"], o["oid"]) == (l["mid"], l["spec"], l["oid"]) for o in x["opts"]):
+                    x["opts"].append(dict(k=kind, od=l["odds"], r=r, rs=r, mid=l["mid"], spec=l["spec"], oid=l["oid"], lab=l["pick"], why=l.get("why")))
     finally: ONLY["eids"] = set()
-    if not res.get("ok"): return dict(ok=False, msg=f"None of the {len(live)} games on {code} passed the checks of that ticket type – try another type.")
-    n = sum(len(t["legs"]) for t in res["tickets"])
-    res["kind"] = f"rebuild of {code} – {res['kind']}"
-    res["note"] = [f"{n} of the {len(old)} games on {code} passed this type's checks" + (f" ({len(old) - len(live)} had started or start within 20 minutes)." if len(old) > len(live) else ".")] + \
-                  [x for x in res.get("note", []) if not x.startswith("Only ")]           # "tick more days" doesn't apply to a code's games
-    return res
+    for x in by.values(): x["opts"].sort(key=lambda o: (-o["r"], o["od"]))             # safest first
+    return list(by.values())
 
 def rebuild(req):
     code = re.sub(r"[^A-Za-z0-9]", "", str(req.get("code", ""))).upper()
-    if req.get("kind"): return rebuild_as(req, code)
     target = float(req.get("target") or 0)
+    import users; gone_ = set(users.hidden())
+    kinds = [] if req.get("preset") in ("mix", "best") else [str(k) for k in (req.get("kinds") or ([req["kind"]] if req.get("kind") else [])) if "type:" + str(k) not in gone_][:60]
     groups = [x for x in (req.get("markets") or list(RB_GROUPS)) if x in RB_GROUPS] or list(RB_GROUPS)
     keys = [k for gname in groups for k in RB_GROUPS[gname]]
     if req.get("preset") in ("mix", "best"):                                    # user, 24 Nov: the same markets as "safest market per game" / "tracker's best markets"
@@ -952,6 +955,16 @@ def rebuild(req):
     now = time.time()
     live = [e for e in old if e["estimateStartTime"] / 1000 > now + 120]
     gone = len(old) - len(live)
+    if kinds:                                                                    # the builder's ticket types ticked (16 Dec)
+        games = type_options(live, kinds, req); G = [None] * len(live); unloaded = 0; busy = ""
+    else:
+        games, G, unloaded, busy = market_options(live, keys)
+    if not G and live: return dict(ok=False, msg=f"SportyBet didn't send the games on {code} (it may be busy) – send the rebuild again in a minute.")
+    if not games: return dict(ok=False, msg=busy or f"None of the games on {code} offer the markets you ticked (or they have all started).")
+    return rebuild_finish(games, G, unloaded, busy, gone, len(games), target, code, req)
+
+def market_options(live, keys):
+    """the original rebuild: each game's options from the markets in keys"""
     # 4 Dec: on GitHub SportyBet stopped answering after the first 16 of 31 games and the other 15 were dropped as "weak stats" –
     # fewer at once, and the games that didn't load are asked again one by one
     EG = games_from_code(live, keys)
@@ -1002,11 +1015,11 @@ def rebuild(req):
         if not opts: continue
         opts.sort(key=lambda o: (-value(o["k"], o["r"], o["od"]) if o["r"] >= .7 else 1 - o["r"], o["od"]))   # strong options by value first
         games.append(dict(g=g, opts=opts, i=0))
-    if not G and live: return dict(ok=False, msg=f"SportyBet didn't send the games on {code} (it may be busy) – send the rebuild again in a minute.")
-    if not games: return dict(ok=False, msg=busy or f"None of the games on {code} offer the markets you ticked (or they have all started).")
+    return games, G, unloaded, busy
+
+def rebuild_finish(games, G, unloaded, busy, gone, usable, target, code, req):
     import math
-    prod = lambda: math.prod(x["opts"][x["i"]]["od"] for x in games)
-    dropped = 0; usable = len(games)
+    dropped = 0
     if target > 1:
         # land on the user's odds: one market per game chosen together so the total is as close to the target as the prices
         # allow (search over every combination in 0.1% steps), and among the combinations that close, the safest legs.
@@ -1035,11 +1048,11 @@ def rebuild(req):
     for x in sorted(games, key=lambda x: x["g"]["ts"]):
         o = x["opts"][x["i"]]; g = x["g"]
         legs.append(dict(eid=g["eid"], mid=o["mid"], spec=o["spec"], oid=o["oid"], pick=o["lab"], odds=o["od"], ts=g["ts"], game=f"{g['h']} vs {g['a']}", lg=g["lg"],
-                         why=f"stats rate {o['rs']:.0%} from both teams' last 10, {o['r']:.0%} with the bookmaker's price" + (f" (chosen to land on your odds)" if x["i"] > 0 else " (safest of your markets for this game)")))
+                         why=(o.get("why") or f"stats rate {o['rs']:.0%} from both teams' last 10, {o['r']:.0%} with the bookmaker's price") + (f" (chosen to land on your odds)" if x["i"] > 0 else " (safest of your markets for this game)")))
     note = [busy] if busy else []
     if gone: note.append(f"{gone} game(s) on {code} had already started and were left out.")
     if unloaded: note.append(f"{unloaded} game(s) couldn't be loaded from SportyBet (it may be busy) and were left out – send the rebuild again in a minute.")
-    if usable < len(G): note.append(f"{len(G) - usable} game(s) had none of your markets with strong enough stats (55%+) and were left out.")
+    if usable < len(G): note.append(f"{len(G) - usable} game(s) didn't pass the checks of any of your markets and were left out.")
     p = math.prod(l["odds"] for l in legs)
     if dropped: note.append(f"{dropped} game(s) were left out: even their safest market would have taken the total past {target:g}.")
     if target > 1:
