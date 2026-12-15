@@ -1293,7 +1293,7 @@ def livemix(req):
     return finish([fl + bl], "livemix", {"livemix": f"live football + basketball ({len(fl)} ⚽ + {len(bl)} 🏀)"}, note, req)
 
 # ---------- "Pattern: big-odds combo" (15 Nov, from the user's own results: patterns that beat the odds in BOTH periods) ----------
-BANKERS = (("860", "", "74", "{h} or GG", .97), ("60021", "", "76", "{h} to score 3+ in a row – No", .95), ("58", "total=1.5", "76", "Both halves Over 1.5 – No", .95))
+BANKERS = (("860", "", "74", "{h} or GG", .97), ("58", "total=1.5", "76", "Both halves Over 1.5 – No", .95))   # 15 Dec (user): "3 goals in a row" removed entirely
 def pattern(req):
     """half-time draws at 1.80-2.50 (47.6% won vs 44.4% the odds said, 1,357 legs) + football bankers priced 1.15 or less (home or GG
     94-97%, home 3+ in a row No 92-95%, both halves Over 1.5 No 90-100%, vs ~86% the odds said) + basketball total points at
@@ -1401,7 +1401,6 @@ def pattern(req):
         for l in bb: used.add(l["eid"]); l["why"] += " (pattern: basketball total 1.15-1.25)"
         legs += bb
         if len(bb) < n_bb: note.append(f"Basketball totals: {len(bb)} of {n_bb} found at 1.15-1.25.")
-    if dropped[0]: note.append(f"{dropped[0]} candidate(s) were left out because Flashscore, footybets, FotMob, DFP, Vitibet or the season table went against them.")
     if not legs: return dict(ok=False, msg=" ".join(note) or "No legs fit the pattern for the days chosen.")
     ch = math.prod({"60": .476, "225": .88, "63": .926, "75": .85, "68": .84, "18": .88}.get(l["mid"], .95) for l in legs)
     note.append(f"Pattern estimate from your own results: about {ch:.0%} chance this ticket wins" + (f" (about {round(ch * 10)} in 10)." if ch >= .3 else f" (about 1 in {round(1 / ch)})."))
@@ -1446,6 +1445,8 @@ def main(req):
             return f_ <= m <= t_ if f_ <= t_ else (m >= f_ or m <= t_)
         G = [g for g in G if _in(g)]; span += f", {req['from']}–{req['to']}"
     LX = fetch_teams(G)
+    if kind in ("row3any", "row3team"):                                           # 15 Dec (user): "remove the 3 goals in a row option entirely"
+        return dict(ok=False, msg="'3 goals in a row' has been removed from the builder – please pick another type.")
     P = __import__("o25bank").pick(G, LX) if kind == "o25bank" else __import__("nil").pick(G, LX) if kind == "nil" else __import__("dc").pick(G, LX) if kind == "dcall" else __import__("h1u15").pick(G, LX) if kind == "h1u15" else __import__("draws").pick_ft(G, LX) if kind == "ftdrawall" else __import__("draws").pick_ht(G, LX) if kind == "htdrawall" else __import__("corners").pick(G, LX) if kind == "corners" else __import__("rows").pick(G, LX, kind) if kind in ("row3any", "row3team") else pick_fav(G, LX, kind == "smallfav") if kind in ("fav", "smallfav") else pick_fav1h(G, LX) if kind == "fav1h" else pick_fav1h(G, LX, 2) if kind == "fav2h" else pick_h1o05(G, LX) if kind == "h1o05" else pick_h1bounce(G, LX) if kind == "h1bounce" else pick_goalmix(G, LX) if kind == "goalmix" else pick_o25all(G, LX) if kind == "o25all" else pick_o35all(G, LX) if kind == "o35all" else pick_o25quiet(G, LX) if kind == "o25quiet" else pick_o25quiet(G, LX, 2) if kind == "o25quiet2" else pick_markets(G, LX, ["m5x", "m10x"], legs * nt) if kind == "earlynogoal" else pick_h1o05(G, LX, 2) if kind == "h2o05" else pick_yw_strong(G, LX) if kind == "o25yw" else pick_markets(G, LX, req.get("markets") or [], legs * nt) if kind == "markets" else pick_multi(G, LX, kind, legs * nt) if kind in SETS else pick_htdraw(G, LX) if kind == "htdraw" else pick_draw_weak(G, LX) if kind == "drawweak" else pick_draw_weak(G, LX, True) if kind == "htdrawweak" else pick_season(G, LX, kind, legs * nt) if kind in ("goalfest", "gfbounce", "lowbounce", "beaten", "drawlow") else pick_goals(G, LX, kind)
     # strongest first (user, 15 Nov: "make the top priority the best of the best"): every leg ranked by its chance of coming true –
     # its stats rate and the bookmaker's own price together – so weaker legs are only used once all stronger ones are on the ticket
@@ -1461,7 +1462,7 @@ def main(req):
         except Exception as e: print("extra checks skipped:", e)
     names = {"o25bank": "Over 2.5 bankers – highest win rate (1.45 or less, lowest price first, shots-backed)", "dcall": "double chance – all together (favourite or draw: better form and better shots, short price)", "h1u15": "1st half Under 1.5 – all together (few goals expected, quiet 1st halves, no big favourite)", "nil": "full-time 0-0 (most likely, near-fair price – singles or doubles)", "ftdrawall": "full-time draw – all together (close match, few goals expected, 2.80–3.50)", "htdrawall": "half-time draw – all together (quiet 1st halves, few goals expected, 2.50 or less)", "row3any": "3 goals in a row – No (any team)", "row3team": "3 goals in a row – No (home / away team)", "corners": "corners – all markets (total and team corners, full time and 1st half)", "drawweak": "full-time draw – two weak teams", "htdrawweak": "half-time draw – weak teams", "goalfest": "goal-fest teams (season data)", "gfbounce": "goal-fest bounce-back (Over 2.5 after a quiet game)", "lowbounce": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)", "h1bounce": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)", "goalmix": "Over 2.5 + Over 1.5 mix (high-scoring teams)", "o25all": "Over 2.5 – all pickers together (lowest prices, goal-fest, youth & women)", "o35all": "Over 3.5 – all together (lowest prices + goal-fest)", "o25quiet": "Over 2.5 – strong teams after 3 games without Over 2.5", "o25quiet2": "Over 2.5 – strong teams after 2 games without Over 2.5", "earlynogoal": "no goal in the first minutes (1–5 / 1–10 minutes draw)", "beaten": "always-beaten teams (season data)", "drawlow": "draw & low-scoring teams (season data)", "markets": "your chosen markets", "htdraw": "half-time draw", "gg": "GG (both teams score)", "best": "your tracker's best markets", "mix": "safest market per game", "h2o05": "2nd half Over 0.5", "fav2h": "strong team to score in the 2nd half", "h1o05": "1st half Over 0.5", "fav1h": "strong team to score in the 1st half", "fav": "strong favourites to win", "smallfav": "smallest-odds favourites to win", "o15": "Over 1.5", "o25": "Over 2.5 (lowest prices first)",
              "o25yw": "Over 2.5 (strong teams in youth & women's leagues)", "u25": "Under 2.5 (low-scoring leagues)"}
-    note = [f"{dropped} leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them."] if dropped else []
+    note = []                                                                    # 15 Dec (user): no "legs dropped because the stats sites ..." message after a build
     target = float(req.get("target") or 0)
     try: per_day = max(0, min(int(req.get("per_day") or 0), 50))
     except Exception: per_day = 0

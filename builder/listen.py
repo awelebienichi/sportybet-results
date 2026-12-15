@@ -31,8 +31,6 @@ def warm():
             print("warm: basketball injuries / ratings / flashscore", bbsources.warm(), flush=True)
             import corners                                                                       # last, and gently (3 at a time): never in the way of a build
             print("warm: corner histories (next 2 days)", corners.warm([g for g in G if g["ts"] < time.time() + 2 * 86400]), flush=True)
-            import rows                                                                          # goal order for "3 goals in a row – No" (gently, last)
-            print("warm: goal-order timelines (next 2 days)", rows.warm([g for g in G if g["ts"] < time.time() + 2 * 86400]), flush=True)
             import shots                                                                         # shots for the xG check on Over/Under (gently, last)
             print("warm: shot histories (next 2 days)", shots.warm([g for g in G if g["ts"] < time.time() + 2 * 86400]), flush=True)
             print(f"warm: {len(G)} games, team form ready in {time.time()-t0:.0f}s", flush=True)
