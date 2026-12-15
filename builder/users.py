@@ -81,7 +81,7 @@ def set_suspended(uid, on):
 # users/hidden.json lists ticket types the owner has hidden ("type:<football type>", "bbkind:<basketball type>"); every page
 # drops them from its lists and any request for one is refused (old pages, saved forms).
 HIDDEN = os.path.join(USERS, "hidden.json")
-KEY = re.compile(r"(type|bbkind):[a-z0-9_]{1,30}")
+KEY = re.compile(r"(type|bbkind|blkind|feat):[a-z0-9_]{1,30}")      # feat: whole basketball features (16 Dec)
 
 def hidden():
     try: return list(json.load(open(HIDDEN)))
@@ -95,6 +95,7 @@ def set_hidden(key, on):
 def hidden_msg(req):
     """why this request can't be built (a ticket type the owner has removed), else None"""
     H = set(hidden()); t = str(req.get("type", ""))
-    ks = {"bball": ["bbkind:" + str(req.get("kind", ""))], "fbmix": ["type:" + str(req.get("fb_type", "")), "bbkind:" + str(req.get("bb_kind", ""))]}.get(t, ["type:" + t])
+    ks = {"bball": ["feat:bbticket", "bbkind:" + str(req.get("kind", ""))], "bblive": ["feat:bblive", "blkind:" + str(req.get("kind", ""))],
+          "fbmix": ["feat:fbmix", "type:" + str(req.get("fb_type", "")), "bbkind:" + str(req.get("bb_kind", ""))], "livemix": ["feat:livemix"]}.get(t, ["type:" + t])
     if any(k in H for k in ks): return "This ticket type has been removed from the builder – please pick another type."
     return None
