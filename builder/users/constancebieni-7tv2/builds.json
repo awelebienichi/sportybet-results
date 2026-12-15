@@ -1,5 +1,28 @@
 [
 {
+"when": "Tue 15 Dec 08:27",
+"at": 1797319635,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "markets",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"markets": [
+"h1u25"
+],
+"rid": "mxodm80ebngf"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Tue 15, 18:00\u201323:59) out of 51 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Tue 15 Dec 06:02",
 "at": 1797310978,
 "req": {
