@@ -1,6 +1,72 @@
 [
 {
 "when": "Tue 15 Dec 06:50",
+"at": 1797313847,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"u55"
+],
+"rid": "mxoa94b26f8x"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Tue 15, 84 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"26 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 2 legs win: about 78%."
+],
+"tickets": [
+{
+"code": "JZRMP2",
+"odds": 1.17,
+"legs": [
+{
+"t": "Tue 19:00",
+"game": "Zamora CF vs Betis",
+"lg": "Spain - Copa del Rey",
+"pick": "Under 5.5",
+"odds": 1.08,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 95%",
+"ts": 1797357600.0,
+"eid": "sr:match:77140698",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "77140698|18|total=5.5|13"
+},
+{
+"t": "Tue 20:45",
+"game": "Torquay United vs Dover Athletic FC",
+"lg": "England Amateur - National League South",
+"pick": "Under 5.5",
+"odds": 1.08,
+"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, Vitibet tip 2-1, season: 2.9 goals a game",
+"ts": 1797363900.0,
+"eid": "sr:match:76635000",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13",
+"k": "76635000|18|total=5.5|13"
+}
+],
+"chance": 0.7776
+}
+]
+},
+{
+"when": "Tue 15 Dec 06:50",
 "at": 1797313807,
 "req": {
 "u": "owner-j7k2",
@@ -3274,127 +3340,6 @@
 }
 ],
 "chance": 0.3574
-}
-]
-},
-{
-"when": "Mon 14 Dec 09:40",
-"at": 1797237617,
-"req": {
-"type": "rollover",
-"legs": 7,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 1",
-"note": [
-"Stake \u20a61,000 \u2192 returns \u20a66,590 if it wins"
-],
-"tickets": [
-{
-"code": "Z6J5MR",
-"odds": 6.59,
-"legs": [
-{
-"t": "Mon 13:15",
-"game": "AL Ansar SC vs AL Mabarrah",
-"lg": "Lebanon - Premier League",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 30%; chances worth 2.2 goals a game (shots on target); Flashscore home/away form 60% (Over 2.5 rollover)",
-"ts": 1797250500.0,
-"eid": "sr:match:75019774",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "75019774|18|total=2.5|12"
-},
-{
-"t": "Mon 17:00",
-"game": "Al Ittihad vs Etehad Alreef",
-"lg": "Bahrain - First Division",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 30% / 70% (Over 2.5 rollover)",
-"ts": 1797264000.0,
-"eid": "sr:match:76938344",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76938344|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Leeds United U21 vs Brentford U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 at 1.33; teams' last 10 Over 2.5: 90% / 90%; Flashscore home/away form 80%, season: 4.5 goals a game (Over 2.5 rollover)",
-"ts": 1797274800.0,
-"eid": "sr:match:73603262",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603262|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 at 1.36; teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 85%, season: 5.3 goals a game (Over 2.5 rollover)",
-"ts": 1797274800.0,
-"eid": "sr:match:76969946",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76969946|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Crystal Palace U21 vs Burnley Reserves",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.38,
-"why": "Over 2.5 at 1.38; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 60% (Over 2.5 rollover)",
-"ts": 1797274800.0,
-"eid": "sr:match:73603258",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603258|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Blackburn Rovers U21 vs Norwich City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 85%, season: 4.4 goals a game (Over 2.5 rollover)",
-"ts": 1797274800.0,
-"eid": "sr:match:73603254",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603254|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Chelsea U21 vs Wolverhampton Wanderers U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 70%; Flashscore home/away form 80%, Vitibet tip 3-1, season: 3.9 goals a game (Over 2.5 rollover)",
-"ts": 1797274800.0,
-"eid": "sr:match:77440772",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77440772|18|total=2.5|12"
-}
-],
-"chance": 0.1078
 }
 ]
 }
