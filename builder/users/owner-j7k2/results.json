@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "STXGS2",
+"at": 1797313217,
+"when": "Tue 15 Dec 06:40",
+"kind": "3 goals in a row \u2013 No (home / away team)",
+"odds": 1.21,
+"status": "open",
+"legs": [
+{
+"t": "Tue 11:30",
+"game": "Chanmari FC vs Gokulam Kerala FC",
+"pick": "Gokulam Kerala FC 3+ goals in a row \u2013 No",
+"odds": 1.09,
+"ts": 1797330600.0,
+"k": "75834524|60022||76",
+"eid": "sr:match:75834524",
+"mid": "60022",
+"spec": "",
+"oid": "76"
+},
+{
+"t": "Tue 14:00",
+"game": "Olympique Du Kef vs Jendouba Sport",
+"pick": "Olympique Du Kef 3+ goals in a row \u2013 No",
+"odds": 1.06,
+"ts": 1797339600.0,
+"k": "77649532|60021||76",
+"eid": "sr:match:77649532",
+"mid": "60021",
+"spec": "",
+"oid": "76"
+},
+{
+"t": "Tue 16:00",
+"game": "El Gouna FC vs Abo Qair Semads",
+"pick": "El Gouna FC 3+ goals in a row \u2013 No",
+"odds": 1.05,
+"ts": 1797346800.0,
+"k": "73463762|60021||76",
+"eid": "sr:match:73463762",
+"mid": "60021",
+"spec": "",
+"oid": "76"
+}
+]
+},
+{
 "code": "U0ALTC",
 "at": 1797313136,
 "when": "Tue 15 Dec 06:38",
