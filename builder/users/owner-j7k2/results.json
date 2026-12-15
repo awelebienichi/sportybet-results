@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "GBTQ0J",
+"at": 1797313677,
+"when": "Tue 15 Dec 06:47",
+"kind": "your chosen markets",
+"odds": 1.25,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Updf FC vs Kigezi Homeboyz FC",
+"pick": "1st half double chance Updf FC or draw",
+"odds": 1.15,
+"ts": 1797339600.0,
+"k": "73961822|63||9",
+"eid": "sr:match:73961822",
+"mid": "63",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Tue 20:00",
+"game": "USM Alger vs ASO Chlef",
+"pick": "1st half double chance USM Alger or draw",
+"odds": 1.09,
+"ts": 1797361200.0,
+"k": "75049168|63||9",
+"eid": "sr:match:75049168",
+"mid": "63",
+"spec": "",
+"oid": "9"
+}
+]
+},
+{
 "code": "ZY88KD",
 "at": 1797313591,
 "when": "Tue 15 Dec 06:46",
