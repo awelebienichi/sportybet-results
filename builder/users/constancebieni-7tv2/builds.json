@@ -1,5 +1,80 @@
 [
 {
+"when": "Tue 15 Dec 08:29",
+"at": 1797319780,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "h1o05",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"rid": "mxodrp6xwpdi"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Only 3 games passed the checks (Tue 15, 18:00\u201323:59, 51 games on SportyBet), so this ticket has 3 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Chance all 3 legs win: about 55%."
+],
+"tickets": [
+{
+"code": "JGM5RJ",
+"odds": 1.59,
+"legs": [
+{
+"t": "Tue 20:45",
+"game": "Salisbury FC vs Dorking Wanderers",
+"lg": "England Amateur - National League South",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 88% of Salisbury FC's last 8 and 89% of Dorking Wanderers's last 9",
+"ts": 1797363900.0,
+"eid": "sr:match:76077318",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76077318|68|total=0.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Man City vs Bradford City FC",
+"lg": "England - EFL Cup",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"why": "TOP TIER: goal in the 1st half in 90% of Man City's last 10 and 90% of Bradford City FC's last 10",
+"ts": 1797364800.0,
+"eid": "sr:match:76166268",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76166268|68|total=0.5|12"
+},
+{
+"t": "Tue 21:00",
+"game": "Real Zaragoza vs Barcelona",
+"lg": "Spain - Copa del Rey",
+"pick": "1st half Over 0.5",
+"odds": 1.12,
+"why": "goal in the 1st half in 80% of Real Zaragoza's last 10 and 100% of Barcelona's last 10",
+"ts": 1797364800.0,
+"eid": "sr:match:77140684",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77140684|68|total=0.5|12"
+}
+],
+"chance": 0.545
+}
+]
+},
+{
 "when": "Tue 15 Dec 08:27",
 "at": 1797319635,
 "req": {
