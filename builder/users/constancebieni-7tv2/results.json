@@ -2,6 +2,52 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "T33PDK",
+"at": 1797347195,
+"when": "Tue 15 Dec 16:06",
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"odds": 5.04,
+"status": "open",
+"legs": [
+{
+"t": "Wed 18:00",
+"game": "Arucas CF vs CD Tenerife",
+"pick": "Over 3.5",
+"odds": 1.75,
+"ts": 1797440400.0,
+"k": "72885446|18|total=3.5|12",
+"eid": "sr:match:72885446",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:00",
+"game": "Real Madrid vs Albacete Balompie",
+"pick": "Over 3.5",
+"odds": 1.8,
+"ts": 1797440400.0,
+"k": "72884946|18|total=3.5|12",
+"eid": "sr:match:72884946",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"pick": "Over 3.5",
+"odds": 1.6,
+"ts": 1797443100.0,
+"k": "76341604|18|total=3.5|12",
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "JGM5RJ",
 "at": 1797319780,
 "when": "Tue 15 Dec 08:29",
