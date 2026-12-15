@@ -1,5 +1,81 @@
 [
 {
+"when": "Tue 15 Dec 06:47",
+"at": 1797313632,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1u15",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxoa4ek1b4o8"
+},
+"ok": true,
+"kind": "1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite)",
+"note": [
+"18 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 39%."
+],
+"tickets": [
+{
+"code": "V6PQQ7",
+"odds": 2.2,
+"legs": [
+{
+"t": "Tue 18:30",
+"game": "Chippa United FC vs AmaZulu FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.27,
+"why": "1st halves: 0.6 goals a game, Under 1.5 in 90% / 75% of the teams' last games; market expects few goals (Over 2.5 37%); chances worth 1.6 goals a game; few-goals check: Flashscore home/away form 90%, FotMob: 1.8 goals a game, FotMob xG 2.1 a game, Vitibet tip 1-1, season: 1.8 goals a game, shots back it (chances worth 1.6 goals a game)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258916",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258916|68|total=1.5|13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kruger United vs Siwelele FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.31,
+"why": "1st halves: 0.8 goals a game, Under 1.5 in 90% / 70% of the teams' last games; market expects few goals (Over 2.5 41%); chances worth 2.0 goals a game; few-goals check: Flashscore home/away form 50%, FotMob: 2.5 goals a game, FotMob xG 2.5 a game, Vitibet tip 1-1, season: 2.5 goals a game, shots back it (chances worth 2.0 goals a game)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258922",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258922|68|total=1.5|13"
+},
+{
+"t": "Tue 18:30",
+"game": "Kaizer Chiefs vs TS Galaxy FC",
+"lg": "South Africa - Premiership",
+"pick": "1st half Under 1.5",
+"odds": 1.32,
+"why": "1st halves: 0.8 goals a game, Under 1.5 in 50% / 90% of the teams' last games; market expects few goals (Over 2.5 41%); chances worth 1.7 goals a game; few-goals check: Flashscore home/away form 85%, FotMob: 2.3 goals a game, FotMob xG 2.3 a game, Vitibet tip 1-0, season: 2.3 goals a game, shots back it (chances worth 1.7 goals a game)",
+"ts": 1797355800.0,
+"eid": "sr:match:73258920",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73258920|68|total=1.5|13"
+}
+],
+"chance": 0.3934
+}
+]
+},
+{
 "when": "Tue 15 Dec 06:46",
 "at": 1797313591,
 "req": {
@@ -3311,122 +3387,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Mon 14) out of 102 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Sun 13 Dec 21:27",
-"at": 1797193669,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-14"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxmalcos6wui"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 6 games passed the checks (Mon 14, 109 games on SportyBet), so this ticket has 6 legs instead of 7. Tick more days or use 'Relaxed' for more.",
-"Chance all 6 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "P6ALCR",
-"odds": 956.89,
-"legs": [
-{
-"t": "Mon 00:30",
-"game": "San Luis de Quillota vs CD Antofagasta",
-"lg": "Chile - Primera B",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 46%), draw price 3.2; Flashscore home/away form 45%",
-"ts": 1797204600.0,
-"eid": "sr:match:77616390",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77616390|1||2"
-},
-{
-"t": "Mon 13:00",
-"game": "Equity vs Mfalme FC",
-"lg": "Kenya - Super League",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 44%), draw price 3.2",
-"ts": 1797249600.0,
-"eid": "sr:match:111111114783639",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114783639|1||2"
-},
-{
-"t": "Mon 14:00",
-"game": "AS Gabes vs US Tataouine",
-"lg": "Tunisia - Ligue 2",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 38%), draw price 2.95; Flashscore home/away form 25%",
-"ts": 1797253200.0,
-"eid": "sr:match:77649524",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77649524|1||2"
-},
-{
-"t": "Mon 17:35",
-"game": "Al Sahel vs Al Jahra",
-"lg": "Kuwait - Premier League",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 42%), draw price 2.9; Flashscore home/away form 25%",
-"ts": 1797266100.0,
-"eid": "sr:match:75953988",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "75953988|1||2"
-},
-{
-"t": "Mon 19:45",
-"game": "FC Felgueiras 1932 vs SCU Torreense",
-"lg": "Portugal - Liga Portugal 2",
-"pick": "Draw",
-"odds": 3.3,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 48%), draw price 3.3; Flashscore home/away form 45%",
-"ts": 1797273900.0,
-"eid": "sr:match:72531728",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72531728|1||2"
-},
-{
-"t": "Mon 21:00",
-"game": "Espanyol vs Celta",
-"lg": "Spain - LaLiga",
-"pick": "Draw",
-"odds": 3.31,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 46%), draw price 3.31; Flashscore home/away form 35%",
-"ts": 1797278400.0,
-"eid": "sr:match:72478774",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72478774|1||2"
-}
-],
-"chance": 0.0008
-}
-]
 }
 ]
