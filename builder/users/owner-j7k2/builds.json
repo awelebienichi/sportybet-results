@@ -1,5 +1,120 @@
 [
 {
+"when": "Tue 15 Dec 06:36",
+"at": 1797313010,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 2,
+"tickets": 1,
+"days": [
+"2026-12-15",
+"2026-12-16",
+"2026-12-17",
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 2,
+"per_day_map": {
+"2026-12-15": 2,
+"2026-12-16": 2,
+"2026-12-17": 2,
+"2026-12-18": 2
+},
+"rid": "mxo9r3zzm1fu"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"Games per day as you set them across all 1 ticket(s): Tue 2/2, Wed 2/2, Thu 1/2.",
+"Your day numbers add up to 6 games (you asked for 6 legs in total), so the ticket is shorter. Raise some days or tick more days for more.",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "Y05A7Z",
+"odds": 184.56,
+"legs": [
+{
+"t": "Tue 14:30",
+"game": "Magesi FC vs Casric Stars FC",
+"lg": "South Africa - Championship",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 20%",
+"ts": 1797341400.0,
+"eid": "sr:match:74058208",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74058208|1||2"
+},
+{
+"t": "Tue 19:00",
+"game": "El Qanah FC vs Al Ittihad Alexandria Club",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 36%), draw price 2.95; Flashscore home/away form 35%",
+"ts": 1797357600.0,
+"eid": "sr:match:73463766",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463766|1||2"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 32%), draw price 2.8; Flashscore home/away form 30%",
+"ts": 1797433200.0,
+"eid": "sr:match:73463770",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463770|1||2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 33%), draw price 2.8; Flashscore home/away form 40%",
+"ts": 1797444000.0,
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463772|1||2"
+},
+{
+"t": "Thu 13:30",
+"game": "El Dakhleya Sc vs La Viena FC",
+"lg": "Egypt - 2. Division A",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.8",
+"ts": 1797510600.0,
+"eid": "sr:match:73078926",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73078926|1||2"
+}
+],
+"chance": 0.0042
+}
+]
+},
+{
 "when": "Tue 15 Dec 06:34",
 "at": 1797312848,
 "req": {
@@ -2994,25 +3109,5 @@
 },
 "ok": false,
 "msg": "Could not reach 1500 odds with 40 legs or fewer from the 1 games that pass the checks for low-scoring teams back to low (Under 2.5 after a 3+ goal game) (Sun 13, Mon 14, Tue 15, Wed 16, Thu 17, Fri 18, Sat 19). Allow more legs or a lower target."
-},
-{
-"when": "Sun 13 Dec 18:53",
-"at": 1797184384,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-13"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxm52eryl4g9"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Sun 13) out of 34 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
