@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-15",
+"day": 2,
+"code": "V6PQQ7",
+"stake": 2420,
+"odds": 2.2,
+"result": "won",
+"returned": 5324
+},
+{
 "date": "2026-12-14",
 "day": 1,
 "code": "QM91MU",
@@ -255,17 +264,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 2420,
+"stake": 5324,
 "odds": 6.0,
 "hour": 6,
-"day": 2,
+"day": 3,
 "current": {
 "date": "2026-12-15",
 "code": "V6PQQ7",
 "odds": 2.2,
 "stake": 2420,
 "n": 3,
-"result": null
+"result": "won"
 },
 "started": "2026-12-14",
 "short": "lower",
