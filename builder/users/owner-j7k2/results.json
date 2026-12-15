@@ -2,6 +2,86 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "XA9X1T",
+"at": 1797313905,
+"when": "Tue 15 Dec 06:51",
+"kind": "your chosen markets",
+"odds": 1.45,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Kitara FC vs NEC FC",
+"pick": "1st half GG \u2013 No",
+"odds": 1.1,
+"ts": 1797339600.0,
+"k": "73961812|75||76",
+"eid": "sr:match:73961812",
+"mid": "75",
+"spec": "",
+"oid": "76"
+},
+{
+"t": "Tue 16:00",
+"game": "Flamurtari Vlore vs Besa Kavaje",
+"pick": "1st half GG \u2013 No",
+"odds": 1.17,
+"ts": 1797346800.0,
+"k": "77502354|75||76",
+"eid": "sr:match:77502354",
+"mid": "75",
+"spec": "",
+"oid": "76"
+},
+{
+"t": "Tue 17:00",
+"game": "PFC Levski Sofia vs Ludogorets",
+"pick": "1st half GG \u2013 No",
+"odds": 1.13,
+"ts": 1797350400.0,
+"k": "76192306|75||76",
+"eid": "sr:match:76192306",
+"mid": "75",
+"spec": "",
+"oid": "76"
+}
+]
+},
+{
+"code": "JZRMP2",
+"at": 1797313847,
+"when": "Tue 15 Dec 06:50",
+"kind": "your chosen markets",
+"odds": 1.17,
+"status": "open",
+"legs": [
+{
+"t": "Tue 19:00",
+"game": "Zamora CF vs Betis",
+"pick": "Under 5.5",
+"odds": 1.08,
+"ts": 1797357600.0,
+"k": "77140698|18|total=5.5|13",
+"eid": "sr:match:77140698",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13"
+},
+{
+"t": "Tue 20:45",
+"game": "Torquay United vs Dover Athletic FC",
+"pick": "Under 5.5",
+"odds": 1.08,
+"ts": 1797363900.0,
+"k": "76635000|18|total=5.5|13",
+"eid": "sr:match:76635000",
+"mid": "18",
+"spec": "total=5.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "J0Q9DW",
 "at": 1797313807,
 "when": "Tue 15 Dec 06:50",
