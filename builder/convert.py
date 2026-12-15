@@ -9,7 +9,7 @@ Runs on the owner's Mac (b9mac.py) because Bet9ja only answers from Nigeria.
   BetKing (guests can book: coupon from its selection numbers, then Book/<guid>; games carry the Sportradar number),
   BetPawa (booking-number with its price numbers; games carry the Sportradar number as a widget).
   LiveScore Bet (betslipcodes on its gateway; games carry the Sportradar number as BET_RADAR media; codes are lowercase).
-  Betway answers every automated request with error 520 (bot blocking) – not added."""
+  Not added (bot blocking, not bypassed): Betway (error 520 on every automated request), 1xBet (Cloudflare "Just a moment" on its API)."""
 import calendar, json, math, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import phonebuild as P
