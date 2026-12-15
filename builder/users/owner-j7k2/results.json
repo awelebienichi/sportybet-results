@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "H3HC15",
+"at": 1797313274,
+"when": "Tue 15 Dec 06:41",
+"kind": "1st half Over 0.5",
+"odds": 1.57,
+"status": "open",
+"legs": [
+{
+"t": "Tue 14:00",
+"game": "Peterborough United U21 vs Barnsley U21",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"ts": 1797339600.0,
+"k": "73601874|68|total=0.5|12",
+"eid": "sr:match:73601874",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 20:45",
+"game": "Salisbury FC vs Dorking Wanderers",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797363900.0,
+"k": "76077318|68|total=0.5|12",
+"eid": "sr:match:76077318",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Tue 21:00",
+"game": "Real Zaragoza vs Barcelona",
+"pick": "1st half Over 0.5",
+"odds": 1.12,
+"ts": 1797364800.0,
+"k": "77140684|68|total=0.5|12",
+"eid": "sr:match:77140684",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "STXGS2",
 "at": 1797313217,
 "when": "Tue 15 Dec 06:40",
