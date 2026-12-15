@@ -1066,7 +1066,10 @@
 "eid": "sr:match:73601880",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "W",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Tue 15:50",
@@ -1352,7 +1355,10 @@
 "eid": "sr:match:73601880",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "W",
+"sc": "0-2",
+"ht": ""
 },
 {
 "t": "Tue 20:45",
@@ -1901,7 +1907,7 @@
 "when": "Tue 15 Dec 06:34",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 103.17,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 12:55",
@@ -1913,7 +1919,10 @@
 "eid": "sr:match:73775130",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "2-0",
+"ht": "0-0"
 },
 {
 "t": "Tue 13:10",
