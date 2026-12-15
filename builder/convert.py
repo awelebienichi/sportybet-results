@@ -14,6 +14,7 @@ import calendar, json, math, re, subprocess, time
 from concurrent.futures import ThreadPoolExecutor
 import phonebuild as P
 
+OFF = {"bet9ja", "betking", "livescore"}      # 16 Dec (user): "remove all three for now" – they only answer a Nigerian connection, and conversions don't run on the Mac
 NAMES = {"sportybet": "SportyBet", "football": "football.com", "msport": "MSport", "bet9ja": "Bet9ja", "betking": "BetKing", "betpawa": "BetPawa", "livescore": "LiveScore Bet"}
 
 def _curl(url, body=None, headers=()):
@@ -461,6 +462,7 @@ def convert(req):
     code = code.lower() if src == "livescore" else code.upper()                   # LiveScore Bet codes are lowercase
     to = req.get("to") if req.get("to") in NAMES else "bet9ja"
     if src == to: return dict(ok=False, msg="Pick two different bookmakers.")
+    if {src, to} & OFF: return dict(ok=False, msg="Bet9ja, BetKing and LiveScore Bet have been taken out of the converter for now – pick SportyBet, football.com, MSport or BetPawa.")
     if len(code) < 5: return dict(ok=False, msg="Enter the booking code.")
     L = load(src, code)
     if not L: return dict(ok=False, msg=f"Could not load {code} from {NAMES[src]} (check it is a {NAMES[src]} code).")
