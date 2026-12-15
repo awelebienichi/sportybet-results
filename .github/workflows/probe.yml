@@ -3,7 +3,6 @@ on: workflow_dispatch
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - run: cd builder && python3 -u probe_convert.py
+      - run: for i in 1 2; do curl -s -m 60 "https://sb-geo-probe.awelebienichi.workers.dev/?t=$RANDOM$i"; echo; done
