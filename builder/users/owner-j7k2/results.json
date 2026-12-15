@@ -2,6 +2,64 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "2ZZWVP8",
+"at": 1797370873,
+"when": "Tue 15 Dec 22:40",
+"kind": "R50WHZ converted from SportyBet to BetPawa",
+"odds": 61.46,
+"status": "open",
+"legs": [
+{
+"t": "Wed 12:00",
+"game": "Posta Rangers FC vs Migori Youth FC",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.81,
+"ts": 1797418800.0,
+"k": "74057026|1||2",
+"eid": "sr:match:74057026",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 13:00",
+"game": "Muranga Seal vs Kakamega Homeboyz",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.8,
+"ts": 1797422400.0,
+"k": "74057024|1||2",
+"eid": "sr:match:74057024",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.79,
+"ts": 1797433200.0,
+"k": "73463770|1||2",
+"eid": "sr:match:73463770",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"pick": "1X2 \u2013 Draw",
+"odds": 2.8,
+"ts": 1797444000.0,
+"k": "73463772|1||2",
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "B2LY33Z",
 "at": 1797370748,
 "when": "Tue 15 Dec 22:38",
