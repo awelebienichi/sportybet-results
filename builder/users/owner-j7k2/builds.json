@@ -1,5 +1,81 @@
 [
 {
+"when": "Wed 16 Dec 08:48",
+"at": 1797407303,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "smallfav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxptqmrm902d"
+},
+"ok": true,
+"kind": "smallest-odds favourites to win",
+"note": [
+"13 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 81%."
+],
+"tickets": [
+{
+"code": "UUFYA6",
+"odds": 1.07,
+"legs": [
+{
+"t": "Wed 17:15",
+"game": "RC Deportivo De La Coruna vs SD Solares Medio Cudeyo U19",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "RC Deportivo De La Coruna to win",
+"odds": 1.04,
+"why": "won 80% lost 10% of last 10, rival lost 50%; season: won 77%, rival lost 62%",
+"ts": 1797437700.0,
+"eid": "sr:match:72882692",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "72882692|1||1"
+},
+{
+"t": "Wed 19:00",
+"game": "Real Betis Balompie vs Atl\u00e9tico Zabal U19",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Real Betis Balompie to win",
+"odds": 1.02,
+"why": "won 80% lost 0% of last 10, rival lost 60%",
+"ts": 1797444000.0,
+"eid": "sr:match:72884398",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "72884398|1||1"
+},
+{
+"t": "Wed 21:00",
+"game": "Olympique Lyon W vs Hacken Gothenburg W",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "Olympique Lyon W to win",
+"odds": 1.01,
+"why": "won 100% lost 0% of last 10, rival lost 20%; Flashscore home/away form 50%, Vitibet 92%, season: won 80%, rival lost 60%",
+"ts": 1797451200.0,
+"eid": "sr:match:74371874",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "74371874|1||1"
+}
+],
+"chance": 0.8063
+}
+]
+},
+{
 "when": "Wed 16 Dec 08:04",
 "at": 1797404647,
 "req": {
@@ -4452,82 +4528,6 @@
 }
 ],
 "chance": 0.5497
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:40",
-"at": 1797313217,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "row3team",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxo9uf3rl6v3"
-},
-"ok": true,
-"kind": "3 goals in a row \u2013 No (home / away team)",
-"note": [
-"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 71%."
-],
-"tickets": [
-{
-"code": "STXGS2",
-"odds": 1.21,
-"legs": [
-{
-"t": "Tue 11:30",
-"game": "Chanmari FC vs Gokulam Kerala FC",
-"lg": "India - IFL",
-"pick": "Gokulam Kerala FC 3+ goals in a row \u2013 No",
-"odds": 1.09,
-"why": "Gokulam Kerala FC didn't score 3 in a row in 100% of its last games; Chanmari FC didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 75%, shots back it (chances worth 1.7 goals a game)",
-"ts": 1797330600.0,
-"eid": "sr:match:75834524",
-"mid": "60022",
-"spec": "",
-"oid": "76",
-"k": "75834524|60022||76"
-},
-{
-"t": "Tue 14:00",
-"game": "Olympique Du Kef vs Jendouba Sport",
-"lg": "Tunisia - Ligue 2",
-"pick": "Olympique Du Kef 3+ goals in a row \u2013 No",
-"odds": 1.06,
-"why": "Olympique Du Kef didn't score 3 in a row in 100% of its last games; Jendouba Sport didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 80%, season: 1.9 goals a game",
-"ts": 1797339600.0,
-"eid": "sr:match:77649532",
-"mid": "60021",
-"spec": "",
-"oid": "76",
-"k": "77649532|60021||76"
-},
-{
-"t": "Tue 16:00",
-"game": "El Gouna FC vs Abo Qair Semads",
-"lg": "Egypt - Premier League",
-"pick": "El Gouna FC 3+ goals in a row \u2013 No",
-"odds": 1.05,
-"why": "El Gouna FC didn't score 3 in a row in 90% of its last games; Abo Qair Semads didn't concede 3 in a row in 100% of theirs; few-goals check: Flashscore home/away form 90%, FotMob: 1.9 goals a game, FotMob xG 2.1 a game, Vitibet tip 0-0, season: 1.9 goals a game, shots back it (chances worth 2.3 goals a game)",
-"ts": 1797346800.0,
-"eid": "sr:match:73463762",
-"mid": "60021",
-"spec": "",
-"oid": "76",
-"k": "73463762|60021||76"
-}
-],
-"chance": 0.712
 }
 ]
 }
