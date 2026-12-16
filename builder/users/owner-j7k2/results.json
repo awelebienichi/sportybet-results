@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "X145VK",
+"at": 1797414647,
+"when": "Wed 16 Dec 10:50",
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"odds": 1.21,
+"status": "open",
+"legs": [
+{
+"t": "Wed 16:30",
+"game": "Elche CF U19 vs Penya Arrabal",
+"pick": "Double chance Elche CF U19 or draw",
+"odds": 1.06,
+"ts": 1797435000.0,
+"k": "72885954|10||9",
+"eid": "sr:match:72885954",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Wed 17:30",
+"game": "CE Sabadell FC vs CD Espanyol Barcelona",
+"pick": "Double chance CD Espanyol Barcelona or draw",
+"odds": 1.06,
+"ts": 1797438600.0,
+"k": "72883828|10||11",
+"eid": "sr:match:72883828",
+"mid": "10",
+"spec": "",
+"oid": "11"
+},
+{
+"t": "Wed 20:00",
+"game": "K Beerschot VA vs Club NXT",
+"pick": "Double chance K Beerschot VA or draw",
+"odds": 1.08,
+"ts": 1797447600.0,
+"k": "77046818|10||9",
+"eid": "sr:match:77046818",
+"mid": "10",
+"spec": "",
+"oid": "9"
+}
+]
+},
+{
 "code": "R9XELK",
 "at": 1797414600,
 "when": "Wed 16 Dec 10:49",
