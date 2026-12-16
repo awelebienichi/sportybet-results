@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "G5Q12B",
+"at": 1797404647,
+"when": "Wed 16 Dec 08:04",
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"odds": 1.22,
+"status": "open",
+"legs": [
+{
+"t": "Wed 16:30",
+"game": "Elche CF U19 vs Penya Arrabal",
+"pick": "Double chance Elche CF U19 or draw",
+"odds": 1.06,
+"ts": 1797435000.0,
+"k": "72885954|10||9",
+"eid": "sr:match:72885954",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Wed 17:00",
+"game": "Al-Fayha FC vs Al Nassr Club",
+"pick": "Double chance Al Nassr Club or draw",
+"odds": 1.08,
+"ts": 1797436800.0,
+"k": "76638958|10||11",
+"eid": "sr:match:76638958",
+"mid": "10",
+"spec": "",
+"oid": "11"
+},
+{
+"t": "Wed 17:30",
+"game": "CE Sabadell FC vs CD Espanyol Barcelona",
+"pick": "Double chance CD Espanyol Barcelona or draw",
+"odds": 1.07,
+"ts": 1797438600.0,
+"k": "72883828|10||11",
+"eid": "sr:match:72883828",
+"mid": "10",
+"spec": "",
+"oid": "11"
+}
+]
+},
+{
 "code": "Z293HA",
 "at": 1797403707,
 "when": "Wed 16 Dec 07:48",
