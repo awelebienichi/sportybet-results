@@ -1,5 +1,85 @@
 [
 {
+"when": "Wed 16 Dec 11:23",
+"at": 1797416585,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_gb25",
+"markets": [
+"gb25"
+],
+"rid": "mxpz36xsc7h9"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 66%."
+],
+"tickets": [
+{
+"code": "HDAJJV",
+"odds": 1.32,
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "Tottenham Hotspur U21 vs Milan Futuro",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Goal bounds 2-5+",
+"odds": 1.11,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 90%",
+"ts": 1797447600.0,
+"eid": "sr:match:73734960",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73734960|450001||25"
+},
+{
+"t": "Wed 20:00",
+"game": "London City Lionesses vs Bristol City WFC",
+"lg": "England Amateur - FA Womens League Cup",
+"pick": "Goal bounds 2-5+",
+"odds": 1.08,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 90%",
+"ts": 1797447600.0,
+"eid": "sr:match:73607460",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73607460|450001||25"
+},
+{
+"t": "Wed 21:00",
+"game": "Servette Geneva W vs Paris FC W",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 95%, footybets 83%, FotMob: 4.8 goals a game, Vitibet tip 1-2",
+"ts": 1797451200.0,
+"eid": "sr:match:74371906",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74371906|450001||25"
+}
+],
+"chance": 0.6551
+}
+]
+},
+{
 "when": "Wed 16 Dec 10:51",
 "at": 1797414690,
 "req": {
@@ -3305,105 +3385,6 @@
 ],
 "book": "BetPawa",
 "chance": 0.0134
-}
-]
-},
-{
-"when": "Tue 15 Dec 22:38",
-"at": 1797370748,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "convert",
-"code": "R50WHZ",
-"from": "sportybet",
-"to": "msport",
-"rid": "mxp837ws6a82"
-},
-"ok": true,
-"kind": "R50WHZ converted from SportyBet to MSport",
-"note": [
-"5 of the 6 legs on R50WHZ are on the new MSport code, at MSport's current prices.",
-"Left out: Cascada SC vs Al Qanater Al Khayreyah Club: 1X2 \u2013 Draw (MSport isn't offering it)."
-],
-"tickets": [
-{
-"code": "B2LY33Z",
-"odds": 165.14,
-"legs": [
-{
-"t": "Wed 12:00",
-"game": "Posta Rangers FC vs Migori Youth FC",
-"lg": "Kenya - Premier League",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.9,
-"why": "from SportyBet R50WHZ",
-"ts": 1797418800.0,
-"eid": "sr:match:74057026",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057026|1||2"
-},
-{
-"t": "Wed 13:00",
-"game": "Muranga Seal vs Kakamega Homeboyz",
-"lg": "Kenya - Premier League",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.9,
-"why": "from SportyBet R50WHZ",
-"ts": 1797422400.0,
-"eid": "sr:match:74057024",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057024|1||2"
-},
-{
-"t": "Wed 14:30",
-"game": "Midlands Wanderers FC vs Highbury FC",
-"lg": "South Africa - Championship",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.85,
-"why": "from SportyBet R50WHZ",
-"ts": 1797427800.0,
-"eid": "sr:match:74058212",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058212|1||2"
-},
-{
-"t": "Wed 16:00",
-"game": "Al Mokawloon Al Arab vs Modern Sport FC",
-"lg": "Egypt - Premier League",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.6,
-"why": "from SportyBet R50WHZ",
-"ts": 1797433200.0,
-"eid": "sr:match:73463770",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463770|1||2"
-},
-{
-"t": "Wed 19:00",
-"game": "Al Sharqiya Enppi vs Talaea El Gaish",
-"lg": "Egypt - Premier League",
-"pick": "1X2 \u2013 Draw",
-"odds": 2.65,
-"why": "from SportyBet R50WHZ",
-"ts": 1797444000.0,
-"eid": "sr:match:73463772",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463772|1||2"
-}
-],
-"book": "MSport",
-"chance": 0.0047
 }
 ]
 }
