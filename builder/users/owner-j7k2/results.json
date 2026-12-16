@@ -2,6 +2,144 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "R9XELK",
+"at": 1797414600,
+"when": "Wed 16 Dec 10:49",
+"kind": "2nd half Over 0.5",
+"odds": 1.58,
+"status": "open",
+"legs": [
+{
+"t": "Wed 15:30",
+"game": "Al-Fateh SC vs Al-Kholood",
+"pick": "2nd half Over 0.5",
+"odds": 1.19,
+"ts": 1797431400.0,
+"k": "76638956|90|total=0.5|12",
+"eid": "sr:match:76638956",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 19:00",
+"game": "Girona vs Alaves",
+"pick": "2nd half Over 0.5",
+"odds": 1.22,
+"ts": 1797444000.0,
+"k": "77140702|90|total=0.5|12",
+"eid": "sr:match:77140702",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "Manchester City WFC vs FK Austria Wien",
+"pick": "2nd half Over 0.5",
+"odds": 1.09,
+"ts": 1797451200.0,
+"k": "74371882|90|total=0.5|12",
+"eid": "sr:match:74371882",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
+"code": "T65XLQ",
+"at": 1797414569,
+"when": "Wed 16 Dec 10:49",
+"kind": "1st half Over 0.5",
+"odds": 1.49,
+"status": "open",
+"legs": [
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Vitesse Arnhem",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"ts": 1797451200.0,
+"k": "76341606|68|total=0.5|12",
+"eid": "sr:match:76341606",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "AS Roma W vs Real Madrid W",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"ts": 1797451200.0,
+"k": "74371880|68|total=0.5|12",
+"eid": "sr:match:74371880",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "Bayern Munich W vs FC Barcelona W",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"ts": 1797451200.0,
+"k": "74371876|68|total=0.5|12",
+"eid": "sr:match:74371876",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
+"code": "VS9U02",
+"at": 1797414543,
+"when": "Wed 16 Dec 10:49",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.4,
+"status": "open",
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "Jagiellonia Bialystok vs Pogon Szczecin",
+"pick": "1st half Pogon Szczecin corners Over 0.5",
+"odds": 1.13,
+"ts": 1797447600.0,
+"k": "77568298|900303|total=0.5|30",
+"eid": "sr:match:77568298",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30"
+},
+{
+"t": "Wed 21:00",
+"game": "Liverpool vs Bournemouth",
+"pick": "1st half Bournemouth corners Over 0.5",
+"odds": 1.13,
+"ts": 1797451200.0,
+"k": "76166266|900303|total=0.5|30",
+"eid": "sr:match:76166266",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30"
+},
+{
+"t": "Wed 21:00",
+"game": "CD Mirandes vs RC Deportivo de A Coruna",
+"pick": "1st half RC Deportivo de A Coruna corners Under 4.5",
+"odds": 1.1,
+"ts": 1797451200.0,
+"k": "77140688|900303|total=4.5|31",
+"eid": "sr:match:77140688",
+"mid": "900303",
+"spec": "total=4.5",
+"oid": "31"
+}
+]
+},
+{
 "code": "YRVE0G",
 "at": 1797414511,
 "when": "Wed 16 Dec 10:48",
