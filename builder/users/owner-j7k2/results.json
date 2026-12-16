@@ -2043,7 +2043,10 @@
 "eid": "sr:match:76341604",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-1"
 }
 ]
 },
@@ -2107,7 +2110,10 @@
 "eid": "sr:match:76341604",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-1"
 }
 ]
 },
@@ -2388,7 +2394,10 @@
 "eid": "sr:match:76341604",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-1"
 }
 ]
 },
@@ -3517,7 +3526,7 @@
 "when": "Tue 15 Dec 08:02",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 48.15,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 14:00",
@@ -3574,7 +3583,10 @@
 "eid": "sr:match:76341604",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-1"
 },
 {
 "t": "Thu 18:45",
