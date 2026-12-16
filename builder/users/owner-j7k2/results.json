@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "HQXRE6",
+"at": 1797403077,
+"when": "Wed 16 Dec 07:37",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.94,
+"status": "open",
+"legs": [
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"pick": "Over 2.5",
+"odds": 1.21,
+"ts": 1797443100.0,
+"k": "76341604|18|total=2.5|12",
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Wed 19:00",
+"game": "Santutxu FC vs Arratia CD",
+"pick": "Over 2.5",
+"odds": 1.25,
+"ts": 1797444000.0,
+"k": "72883298|18|total=2.5|12",
+"eid": "sr:match:72883298",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Wed 20:00",
+"game": "Hoek vs Alkmaar",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1797447600.0,
+"k": "76341596|18|total=2.5|12",
+"eid": "sr:match:76341596",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "DZI84TI",
 "at": 1797402519,
 "when": "Wed 16 Dec 07:27",
