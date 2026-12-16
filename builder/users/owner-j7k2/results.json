@@ -786,7 +786,10 @@
 "eid": "sr:match:77046818",
 "mid": "10",
 "spec": "",
-"oid": "9"
+"oid": "9",
+"r": "W",
+"sc": "4-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 20:00",
@@ -1081,7 +1084,7 @@
 "when": "Wed 16 Dec 10:50",
 "kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
 "odds": 1.21,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Wed 16:30",
@@ -1123,7 +1126,10 @@
 "eid": "sr:match:77046818",
 "mid": "10",
 "spec": "",
-"oid": "9"
+"oid": "9",
+"r": "W",
+"sc": "4-0",
+"ht": "1-0"
 }
 ]
 },
