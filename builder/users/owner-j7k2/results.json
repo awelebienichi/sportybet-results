@@ -735,7 +735,10 @@
 "eid": "sr:match:73463774",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "13"
+"oid": "13",
+"r": "L",
+"sc": "2-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 20:00",
@@ -916,7 +919,7 @@
 "when": "Wed 16 Dec 11:55",
 "kind": "your chosen markets",
 "odds": 1.64,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 13:30",
@@ -958,7 +961,10 @@
 "eid": "sr:match:73463774",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "13"
+"oid": "13",
+"r": "L",
+"sc": "2-2",
+"ht": "0-2"
 }
 ]
 },
