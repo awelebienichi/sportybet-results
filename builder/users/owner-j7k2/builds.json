@@ -1,5 +1,26 @@
 [
 {
+"when": "Wed 16 Dec 07:54",
+"at": 1797404053,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxprsfsdr33b"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Wed 16) out of 151 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Wed 16 Dec 07:48",
 "at": 1797403707,
 "req": {
@@ -4505,81 +4526,6 @@
 }
 ],
 "chance": 0.5587
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:38",
-"at": 1797313093,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25bank",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxo9swxk7h1e"
-},
-"ok": true,
-"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Chance all 3 legs win: about 49%."
-],
-"tickets": [
-{
-"code": "KLJXWE",
-"odds": 1.76,
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Colchester United U21 vs Coventry City U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Over 2.5",
-"odds": 1.19,
-"why": "Over 2.5 at 1.19 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 70%; Flashscore home/away form 95%, season: 4.6 goals a game",
-"ts": 1797339600.0,
-"eid": "sr:match:73601878",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73601878|18|total=2.5|12"
-},
-{
-"t": "Tue 14:00",
-"game": "Wigan Athletic U21 vs Sheffield Wednesday U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Over 2.5",
-"odds": 1.21,
-"why": "Over 2.5 at 1.21 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 80%; Flashscore home/away form 75%, season: 4.4 goals a game",
-"ts": 1797339600.0,
-"eid": "sr:match:73601876",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73601876|18|total=2.5|12"
-},
-{
-"t": "Tue 14:00",
-"game": "Huddersfield Town (R) vs Bolton Wanderers",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 80%; Flashscore home/away form 65%, season: 4.4 goals a game",
-"ts": 1797339600.0,
-"eid": "sr:match:73601870",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73601870|18|total=2.5|12"
-}
-],
-"chance": 0.4917
 }
 ]
 }
