@@ -2,6 +2,88 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "GBU1WL",
+"at": 1797413880,
+"when": "Wed 16 Dec 10:37",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 563.74,
+"status": "open",
+"legs": [
+{
+"t": "Wed 12:30",
+"game": "FC Fard Alborz vs Mes Sungun Varzaghan",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797420600.0,
+"k": "76911488|1||2",
+"eid": "sr:match:76911488",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 13:00",
+"game": "Muranga Seal vs Kakamega Homeboyz",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797422400.0,
+"k": "74057024|1||2",
+"eid": "sr:match:74057024",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 14:30",
+"game": "Midlands Wanderers FC vs Highbury FC",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797427800.0,
+"k": "74058212|1||2",
+"eid": "sr:match:74058212",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"pick": "Draw",
+"odds": 2.85,
+"ts": 1797433200.0,
+"k": "73463770|1||2",
+"eid": "sr:match:73463770",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 17:00",
+"game": "Polokwane City vs Lamontville Golden Arrows",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797436800.0,
+"k": "73258930|1||2",
+"eid": "sr:match:73258930",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797444000.0,
+"k": "73463772|1||2",
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "SEG44D",
 "at": 1797413275,
 "when": "Wed 16 Dec 10:27",
