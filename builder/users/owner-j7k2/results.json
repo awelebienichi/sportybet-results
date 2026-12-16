@@ -7,7 +7,7 @@
 "when": "Wed 16 Dec 19:36",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 1.78,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 20:00",
@@ -31,7 +31,10 @@
 "eid": "sr:match:73734960",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 }
 ]
 },
@@ -768,7 +771,10 @@
 "eid": "sr:match:73734960",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Wed 20:00",
@@ -990,7 +996,7 @@
 "when": "Wed 16 Dec 11:23",
 "kind": "your chosen markets",
 "odds": 1.32,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 20:00",
@@ -1002,7 +1008,10 @@
 "eid": "sr:match:73734960",
 "mid": "450001",
 "spec": "",
-"oid": "25"
+"oid": "25",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Wed 20:00",
