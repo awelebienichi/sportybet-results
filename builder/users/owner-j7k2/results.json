@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "UUFYA6",
+"at": 1797407303,
+"when": "Wed 16 Dec 08:48",
+"kind": "smallest-odds favourites to win",
+"odds": 1.07,
+"status": "open",
+"legs": [
+{
+"t": "Wed 17:15",
+"game": "RC Deportivo De La Coruna vs SD Solares Medio Cudeyo U19",
+"pick": "RC Deportivo De La Coruna to win",
+"odds": 1.04,
+"ts": 1797437700.0,
+"k": "72882692|1||1",
+"eid": "sr:match:72882692",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Wed 19:00",
+"game": "Real Betis Balompie vs Atl\u00e9tico Zabal U19",
+"pick": "Real Betis Balompie to win",
+"odds": 1.02,
+"ts": 1797444000.0,
+"k": "72884398|1||1",
+"eid": "sr:match:72884398",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Wed 21:00",
+"game": "Olympique Lyon W vs Hacken Gothenburg W",
+"pick": "Olympique Lyon W to win",
+"odds": 1.01,
+"ts": 1797451200.0,
+"k": "74371874|1||1",
+"eid": "sr:match:74371874",
+"mid": "1",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
 "code": "G5Q12B",
 "at": 1797404647,
 "when": "Wed 16 Dec 08:04",
