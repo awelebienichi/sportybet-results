@@ -1,7 +1,7 @@
 [
 {
-"when": "Wed 16 Dec 08:57",
-"at": 1797407824,
+"when": "Wed 16 Dec 08:59",
+"at": 1797407964,
 "req": {
 "u": "owner-j7k2",
 "name": "Owner",
@@ -24,8 +24,8 @@
 "msg": "This ticket type has been removed from the builder \u2013 please pick another type."
 },
 {
-"when": "Wed 16 Dec 08:55",
-"at": 1797407748,
+"when": "Wed 16 Dec 08:59",
+"at": 1797407964,
 "req": {
 "u": "owner-j7k2",
 "name": "Owner",
@@ -46,103 +46,6 @@
 },
 "ok": false,
 "msg": "This ticket type has been removed from the builder \u2013 please pick another type."
-},
-{
-"when": "Wed 16 Dec 08:49",
-"at": 1797407349,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxptx3fi5tju"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Wed 16) out of 144 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 16 Dec 08:48",
-"at": 1797407303,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "smallfav",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxptqmrm902d"
-},
-"ok": true,
-"kind": "smallest-odds favourites to win",
-"note": [
-"13 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 81%."
-],
-"tickets": [
-{
-"code": "UUFYA6",
-"odds": 1.07,
-"legs": [
-{
-"t": "Wed 17:15",
-"game": "RC Deportivo De La Coruna vs SD Solares Medio Cudeyo U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "RC Deportivo De La Coruna to win",
-"odds": 1.04,
-"why": "won 80% lost 10% of last 10, rival lost 50%; season: won 77%, rival lost 62%",
-"ts": 1797437700.0,
-"eid": "sr:match:72882692",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72882692|1||1"
-},
-{
-"t": "Wed 19:00",
-"game": "Real Betis Balompie vs Atl\u00e9tico Zabal U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Real Betis Balompie to win",
-"odds": 1.02,
-"why": "won 80% lost 0% of last 10, rival lost 60%",
-"ts": 1797444000.0,
-"eid": "sr:match:72884398",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72884398|1||1"
-},
-{
-"t": "Wed 21:00",
-"game": "Olympique Lyon W vs Hacken Gothenburg W",
-"lg": "International Clubs - UEFA Champions League Women",
-"pick": "Olympique Lyon W to win",
-"odds": 1.01,
-"why": "won 100% lost 0% of last 10, rival lost 20%; Flashscore home/away form 50%, Vitibet 92%, season: won 80%, rival lost 60%",
-"ts": 1797451200.0,
-"eid": "sr:match:74371874",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "74371874|1||1"
-}
-],
-"chance": 0.8063
-}
-]
 },
 {
 "when": "Wed 16 Dec 08:04",
@@ -4368,6 +4271,159 @@
 }
 ],
 "chance": 0.3934
+}
+]
+},
+{
+"when": "Tue 15 Dec 06:46",
+"at": 1797313591,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "smallfav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxoa09fr0yt5"
+},
+"ok": true,
+"kind": "smallest-odds favourites to win",
+"note": [
+"7 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
+"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 43%."
+],
+"tickets": [
+{
+"code": "ZY88KD",
+"odds": 1.99,
+"legs": [
+{
+"t": "Tue 09:30",
+"game": "Dhaka Wanderers Club vs Bangladesh Police FC",
+"lg": "Bangladesh - Federation Cup",
+"pick": "Bangladesh Police FC to win",
+"odds": 1.07,
+"why": "won 60% lost 10% of last 10, rival lost 70%; Flashscore home/away form 60%",
+"ts": 1797323400.0,
+"eid": "sr:match:111111114467016",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "111111114467016|1||3"
+},
+{
+"t": "Tue 15:50",
+"game": "Al-Hazm vs Al Qadsiah",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Al Qadsiah to win",
+"odds": 1.38,
+"why": "won 70% lost 20% of last 10, rival lost 60%, won 43% of 7 meetings; Flashscore home/away form 60%, FotMob: 3rd vs 14th of 18, Vitibet 77%, season: won 73%, rival lost 53%",
+"ts": 1797346200.0,
+"eid": "sr:match:76638960",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "76638960|1||3"
+},
+{
+"t": "Tue 20:00",
+"game": "Aston Villa U21 vs Borussia Dortmund II",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Borussia Dortmund II to win",
+"odds": 1.35,
+"why": "won 80% lost 10% of last 10, rival lost 60%; Flashscore home/away form 60%",
+"ts": 1797361200.0,
+"eid": "sr:match:73735020",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "73735020|1||3"
+}
+],
+"chance": 0.4333
+}
+]
+},
+{
+"when": "Tue 15 Dec 06:42",
+"at": 1797313354,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h2o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-15"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxo9y2l9ue63"
+},
+"ok": true,
+"kind": "2nd half Over 0.5",
+"note": [
+"12 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 56%."
+],
+"tickets": [
+{
+"code": "Y05ADH",
+"odds": 1.55,
+"legs": [
+{
+"t": "Tue 18:00",
+"game": "Al Ahli Saudi FC vs Al-Ettifaq FC",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"why": "goal in the 2nd half in 90% of Al Ahli Saudi FC's last 10 and 90% of Al-Ettifaq FC's last 10",
+"ts": 1797354000.0,
+"eid": "sr:match:76638954",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76638954|90|total=0.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Cove Rangers FC vs East Kilbride FC",
+"lg": "Scotland - League 1",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 2nd half in 100% of Cove Rangers FC's last 9 and 100% of East Kilbride FC's last 9",
+"ts": 1797363900.0,
+"eid": "sr:match:76674082",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76674082|90|total=0.5|12"
+},
+{
+"t": "Tue 20:45",
+"game": "Spartans FC vs Dumbarton FC",
+"lg": "Scotland - League 2",
+"pick": "2nd half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 2nd half in 90% of Spartans FC's last 10 and 100% of Dumbarton FC's last 10",
+"ts": 1797363900.0,
+"eid": "sr:match:77191772",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77191772|90|total=0.5|12"
+}
+],
+"chance": 0.5584
 }
 ]
 }
