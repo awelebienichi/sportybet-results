@@ -1,5 +1,29 @@
 [
 {
+"when": "Wed 16 Dec 08:55",
+"at": 1797407748,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"markets": [
+"hgg"
+],
+"rid": "mxpu5u04e9u5"
+},
+"ok": false,
+"msg": "This ticket type has been removed from the builder \u2013 please pick another type."
+},
+{
 "when": "Wed 16 Dec 08:49",
 "at": 1797407349,
 "req": {
@@ -4397,82 +4421,6 @@
 }
 ],
 "chance": 0.4333
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:42",
-"at": 1797313354,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h2o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxo9y2l9ue63"
-},
-"ok": true,
-"kind": "2nd half Over 0.5",
-"note": [
-"12 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 56%."
-],
-"tickets": [
-{
-"code": "Y05ADH",
-"odds": 1.55,
-"legs": [
-{
-"t": "Tue 18:00",
-"game": "Al Ahli Saudi FC vs Al-Ettifaq FC",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "2nd half Over 0.5",
-"odds": 1.14,
-"why": "goal in the 2nd half in 90% of Al Ahli Saudi FC's last 10 and 90% of Al-Ettifaq FC's last 10",
-"ts": 1797354000.0,
-"eid": "sr:match:76638954",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76638954|90|total=0.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Cove Rangers FC vs East Kilbride FC",
-"lg": "Scotland - League 1",
-"pick": "2nd half Over 0.5",
-"odds": 1.18,
-"why": "goal in the 2nd half in 100% of Cove Rangers FC's last 9 and 100% of East Kilbride FC's last 9",
-"ts": 1797363900.0,
-"eid": "sr:match:76674082",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76674082|90|total=0.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Spartans FC vs Dumbarton FC",
-"lg": "Scotland - League 2",
-"pick": "2nd half Over 0.5",
-"odds": 1.15,
-"why": "goal in the 2nd half in 90% of Spartans FC's last 10 and 100% of Dumbarton FC's last 10",
-"ts": 1797363900.0,
-"eid": "sr:match:77191772",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77191772|90|total=0.5|12"
-}
-],
-"chance": 0.5584
 }
 ]
 }
