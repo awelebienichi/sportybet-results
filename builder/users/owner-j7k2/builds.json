@@ -1,5 +1,90 @@
 [
 {
+"when": "Wed 16 Dec 07:25",
+"at": 1797402379,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "convert",
+"code": "R5MRS0",
+"from": "sportybet",
+"to": "msport",
+"rid": "mxpqxap02edt"
+},
+"ok": true,
+"kind": "R5MRS0 converted from SportyBet to MSport",
+"note": [
+"4 of the 6 legs on R5MRS0 are on the new MSport code, at MSport's current prices.",
+"Left out: FC Barcelona vs UD Valle de Aranguren U19: Over/Under \u2013 Over 3.5 (MSport isn't offering it); Real Madrid vs Albacete Balompie: Over/Under \u2013 Over 3.5 (MSport isn't offering it)."
+],
+"tickets": [
+{
+"code": "B2MC7Q7",
+"odds": 8.16,
+"legs": [
+{
+"t": "Wed 17:00",
+"game": "UD Las Zocas vs UD Las Palmas",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.82,
+"why": "from SportyBet R5MRS0",
+"ts": 1797436800.0,
+"eid": "sr:match:72885436",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885436|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "CD Utrera U19 vs Marbella FC",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.53,
+"why": "from SportyBet R5MRS0",
+"ts": 1797440400.0,
+"eid": "sr:match:72884388",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72884388|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Arucas CF vs CD Tenerife",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.89,
+"why": "from SportyBet R5MRS0",
+"ts": 1797440400.0,
+"eid": "sr:match:72885446",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885446|18|total=3.5|12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.55,
+"why": "from SportyBet R5MRS0",
+"ts": 1797443100.0,
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76341604|18|total=3.5|12"
+}
+],
+"book": "MSport",
+"chance": 0.1009
+}
+]
+},
+{
 "when": "Wed 16 Dec 07:23",
 "at": 1797402197,
 "req": {
@@ -4607,349 +4692,6 @@
 }
 ],
 "chance": 0.0012
-}
-]
-},
-{
-"when": "Mon 14 Dec 15:24",
-"at": 1797258288,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "combine",
-"codes": [
-"V7A6CS",
-"H6K5KT",
-"KQUD38",
-"GHAPRS",
-"P0THU4",
-"XXPWE0",
-"WXETUK",
-"H6K5KT",
-"KHGRC4"
-],
-"rid": "mxnd6cuu7yvt"
-},
-"ok": true,
-"kind": "combined V7A6CS + H6K5KT + KQUD38 + GHAPRS + P0THU4 + XXPWE0 + WXETUK + KHGRC4",
-"note": [
-"Chance all 22 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "TAF1AJ",
-"odds": 45.13,
-"legs": [
-{
-"t": "Mon 16:15",
-"game": "Neftchi Baku PFC vs Imisli FK",
-"lg": "Azerbaijan - Premier League",
-"pick": "Double Chance \u2013 Home or Draw",
-"odds": 1.09,
-"why": "from H6K5KT",
-"ts": 1797261300.0,
-"eid": "sr:match:73409378",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73409378|10||9"
-},
-{
-"t": "Mon 18:00",
-"game": "Pafos FC vs Karmiotissa FC",
-"lg": "Cyprus - 1st Division",
-"pick": "Double Chance \u2013 Home or Draw",
-"odds": 1.05,
-"why": "from H6K5KT",
-"ts": 1797267600.0,
-"eid": "sr:match:73160534",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "73160534|10||9"
-},
-{
-"t": "Mon 18:00",
-"game": "NK Lokomotiva Zagreb vs GNK Dinamo Zagreb",
-"lg": "Croatia - HNL",
-"pick": "Double Chance \u2013 Draw or Away",
-"odds": 1.06,
-"why": "from H6K5KT",
-"ts": 1797267600.0,
-"eid": "sr:match:71913166",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "71913166|10||11"
-},
-{
-"t": "Mon 18:00",
-"game": "Maccabi Achi Nazareth FC vs Hapoel Ra`anana FC",
-"lg": "Israel - National League",
-"pick": "2nd Half - Over/Under \u2013 Over 0.5",
-"odds": 1.17,
-"why": "from KQUD38",
-"ts": 1797267600.0,
-"eid": "sr:match:76408600",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76408600|90|total=0.5|12"
-},
-{
-"t": "Mon 18:00",
-"game": "AE Kifisia FC vs OFI Crete",
-"lg": "Greece - Super League",
-"pick": "1st Half Home Team Corners \u2013 Under 4.5",
-"odds": 1.1,
-"why": "from GHAPRS",
-"ts": 1797267600.0,
-"eid": "sr:match:72936182",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72936182|900302|total=4.5|31"
-},
-{
-"t": "Mon 18:00",
-"game": "Gaziantep FK vs Besiktas Istanbul",
-"lg": "Turkiye - Super Lig",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.15,
-"why": "from WXETUK",
-"ts": 1797267600.0,
-"eid": "sr:match:72723376",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72723376|450001||25"
-},
-{
-"t": "Mon 18:00",
-"game": "Van Spor FK vs Esenler Erokspor",
-"lg": "Turkiye - 1. Lig",
-"pick": "1st Half - Over/Under \u2013 Under 2.5",
-"odds": 1.1,
-"why": "from KHGRC4",
-"ts": 1797267600.0,
-"eid": "sr:match:72735982",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72735982|68|total=2.5|13"
-},
-{
-"t": "Mon 18:30",
-"game": "ASC Otelul Galati vs FC Petrolul Ploiesti",
-"lg": "Romania - Superliga",
-"pick": "1st Half Home Team Corners \u2013 Under 4.5",
-"odds": 1.1,
-"why": "from GHAPRS",
-"ts": 1797269400.0,
-"eid": "sr:match:72388154",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "72388154|900302|total=4.5|31"
-},
-{
-"t": "Mon 19:00",
-"game": "AL Ahly SC (EGY) vs Asyut Petroleum",
-"lg": "Egypt - Premier League",
-"pick": "1X2 \u2013 Home",
-"odds": 1.21,
-"why": "from V7A6CS",
-"ts": 1797271200.0,
-"eid": "sr:match:73463764",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "73463764|1||1"
-},
-{
-"t": "Mon 19:00",
-"game": "Pyramids FC vs National Bank of Egypt SC",
-"lg": "Egypt - Premier League",
-"pick": "1X2 \u2013 Home",
-"odds": 1.5,
-"why": "from V7A6CS",
-"ts": 1797271200.0,
-"eid": "sr:match:73463758",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "73463758|1||1"
-},
-{
-"t": "Mon 19:00",
-"game": "Hapoel Haifa FC vs Hapoel Be`er Sheva FC",
-"lg": "Israel - Premier League",
-"pick": "2nd Half - Over/Under \u2013 Over 0.5",
-"odds": 1.18,
-"why": "from KQUD38",
-"ts": 1797271200.0,
-"eid": "sr:match:72225482",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72225482|90|total=0.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "West Bromwich Albion FC U21 vs Brighton & Hove Albion U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.36,
-"why": "from P0THU4",
-"ts": 1797274800.0,
-"eid": "sr:match:76969946",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76969946|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Crystal Palace U21 vs Burnley Reserves",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.37,
-"why": "from P0THU4",
-"ts": 1797274800.0,
-"eid": "sr:match:73603258",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603258|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Birmingham City U21 vs Manchester City U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.23,
-"why": "from XXPWE0",
-"ts": 1797274800.0,
-"eid": "sr:match:73603252",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603252|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Bournemouth U21 vs Sunderland U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.23,
-"why": "from XXPWE0",
-"ts": 1797274800.0,
-"eid": "sr:match:73603256",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603256|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Derby County U21 vs Fulham U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Over/Under \u2013 Over 2.5",
-"odds": 1.24,
-"why": "from XXPWE0",
-"ts": 1797274800.0,
-"eid": "sr:match:73603260",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73603260|18|total=2.5|12"
-},
-{
-"t": "Mon 20:00",
-"game": "Leeds United U21 vs Brentford U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.08,
-"why": "from WXETUK",
-"ts": 1797274800.0,
-"eid": "sr:match:73603262",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73603262|450001||25"
-},
-{
-"t": "Mon 20:00",
-"game": "FC Volendam vs FC Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Goal Bounds \u2013 2-5+",
-"odds": 1.07,
-"why": "from WXETUK",
-"ts": 1797274800.0,
-"eid": "sr:match:77507964",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77507964|450001||25"
-},
-{
-"t": "Mon 20:45",
-"game": "Juventus vs Monza",
-"lg": "Italy - Serie A",
-"pick": "1X2 \u2013 Home",
-"odds": 1.43,
-"why": "from V7A6CS",
-"ts": 1797277500.0,
-"eid": "sr:match:71945476",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "71945476|1||1"
-},
-{
-"t": "Mon 21:00",
-"game": "Espanyol vs Celta",
-"lg": "Spain - LaLiga",
-"pick": "Away Team Total Corners \u2013 Over 2.5",
-"odds": 1.24,
-"why": "from GHAPRS",
-"ts": 1797278400.0,
-"eid": "sr:match:72478774",
-"mid": "900301",
-"spec": "total=2.5",
-"oid": "30",
-"k": "72478774|900301|total=2.5|30"
-},
-{
-"t": "Mon 21:00",
-"game": "Hull City vs Tottenham",
-"lg": "England - Premier League",
-"pick": "1st Half - Over/Under \u2013 Under 2.5",
-"odds": 1.11,
-"why": "from KHGRC4",
-"ts": 1797278400.0,
-"eid": "sr:match:75807060",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75807060|68|total=2.5|13"
-},
-{
-"t": "Mon 21:45",
-"game": "GD Chaves vs FC Porto B",
-"lg": "Portugal - Liga Portugal 2",
-"pick": "2nd Half - Over/Under \u2013 Over 0.5",
-"odds": 1.22,
-"why": "from KQUD38",
-"ts": 1797281100.0,
-"eid": "sr:match:72531722",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72531722|90|total=0.5|12"
-}
-],
-"chance": 0.0076
 }
 ]
 }
