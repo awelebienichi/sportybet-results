@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "J7FEDB",
+"at": 1797403558,
+"when": "Wed 16 Dec 07:45",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.43,
+"status": "open",
+"legs": [
+{
+"t": "Wed 19:00",
+"game": "CD Castellon vs Albacete Balompie",
+"pick": "1st half CD Castellon corners Under 4.5",
+"odds": 1.14,
+"ts": 1797444000.0,
+"k": "77140708|900302|total=4.5|31",
+"eid": "sr:match:77140708",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Wed 21:00",
+"game": "Napoli vs Fiorentina",
+"pick": "1st half Napoli corners Under 4.5",
+"odds": 1.1,
+"ts": 1797451200.0,
+"k": "74748306|900302|total=4.5|31",
+"eid": "sr:match:74748306",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31"
+},
+{
+"t": "Wed 21:00",
+"game": "CD Mirandes vs RC Deportivo de A Coruna",
+"pick": "1st half CD Mirandes corners Over 0.5",
+"odds": 1.14,
+"ts": 1797451200.0,
+"k": "77140688|900302|total=0.5|30",
+"eid": "sr:match:77140688",
+"mid": "900302",
+"spec": "total=0.5",
+"oid": "30"
+}
+]
+},
+{
 "code": "HQXRE6",
 "at": 1797403077,
 "when": "Wed 16 Dec 07:37",
