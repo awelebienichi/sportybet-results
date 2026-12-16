@@ -1,5 +1,70 @@
 [
 {
+"when": "Wed 16 Dec 06:04",
+"at": 1797397479,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 3",
+"note": [
+"Stake \u20a65,324 \u2192 returns \u20a611,819 if it wins"
+],
+"tickets": [
+{
+"code": "JN4P18",
+"odds": 2.22,
+"legs": [
+{
+"t": "Wed 11:00",
+"game": "Kashima Antlers vs Machida Zelvia",
+"lg": "Japan - J1 League",
+"pick": "1st half Under 1.5",
+"odds": 1.4,
+"why": "1st halves: 0.8 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 47%); chances worth 2.7 goals a game; few-goals check: Flashscore home/away form 75%, FotMob xG 2.8 a game, Vitibet tip 1-1, shots back it (chances worth 2.7 goals a game) (1st half Under 1.5 rollover, relaxed)",
+"ts": 1797415200.0,
+"eid": "sr:match:72149908",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "72149908|68|total=1.5|13"
+},
+{
+"t": "Wed 12:00",
+"game": "Song Lam Nghe An vs SHB Da Nang",
+"lg": "Vietnam - V-League 1",
+"pick": "1st half Under 1.5",
+"odds": 1.29,
+"why": "1st halves: 1.1 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 40%); chances worth 1.4 goals a game; few-goals check: Flashscore home/away form 85%, season: 2.2 goals a game, shots back it (chances worth 1.4 goals a game) (1st half Under 1.5 rollover)",
+"ts": 1797418800.0,
+"eid": "sr:match:74090564",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "74090564|68|total=1.5|13"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"lg": "Egypt - Premier League",
+"pick": "1st half Under 1.5",
+"odds": 1.23,
+"why": "1st half Under 1.5 at 1.23 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797433200.0,
+"eid": "sr:match:73463770",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "73463770|68|total=1.5|13"
+}
+],
+"chance": 0.3889
+}
+]
+},
+{
 "when": "Wed 16 Dec 02:30",
 "at": 1797384645,
 "req": {
@@ -4660,29 +4725,5 @@
 "chance": 0.7429
 }
 ]
-},
-{
-"when": "Mon 14 Dec 15:19",
-"at": 1797257985,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-14"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1dc"
-],
-"rid": "mxnczt7lgien"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for your chosen markets (Mon 14) out of 33 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]

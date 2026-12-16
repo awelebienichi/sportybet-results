@@ -2,6 +2,52 @@
 "from": 1797056716,
 "tickets": [
 {
+"code": "JN4P18",
+"at": 1797397473,
+"when": "Wed 16 Dec 06:04",
+"kind": "daily rollover \u2013 day 3",
+"odds": 2.22,
+"status": "open",
+"legs": [
+{
+"t": "Wed 11:00",
+"game": "Kashima Antlers vs Machida Zelvia",
+"pick": "1st half Under 1.5",
+"odds": 1.4,
+"ts": 1797415200.0,
+"k": "72149908|68|total=1.5|13",
+"eid": "sr:match:72149908",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Wed 12:00",
+"game": "Song Lam Nghe An vs SHB Da Nang",
+"pick": "1st half Under 1.5",
+"odds": 1.29,
+"ts": 1797418800.0,
+"k": "74090564|68|total=1.5|13",
+"eid": "sr:match:74090564",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"pick": "1st half Under 1.5",
+"odds": 1.23,
+"ts": 1797433200.0,
+"k": "73463770|68|total=1.5|13",
+"eid": "sr:match:73463770",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "T33PDK",
 "at": 1797347195,
 "when": "Tue 15 Dec 16:06",
