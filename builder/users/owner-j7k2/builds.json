@@ -1,5 +1,79 @@
 [
 {
+"when": "Wed 16 Dec 07:47",
+"at": 1797403625,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxprp8ac8971"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "GR9MCZ",
+"odds": 1.49,
+"legs": [
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "goal in the 1st half in 80% of GVVV Veenendaal's last 10 and 90% of Feyenoord's last 10",
+"ts": 1797443100.0,
+"eid": "sr:match:76341604",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341604|68|total=0.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Vitesse Arnhem",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.14,
+"why": "goal in the 1st half in 100% of PSV Eindhoven's last 10 and 80% of Vitesse Arnhem's last 10",
+"ts": 1797451200.0,
+"eid": "sr:match:76341606",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341606|68|total=0.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "AS Roma W vs Real Madrid W",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"why": "goal in the 1st half in 90% of AS Roma W's last 10 and 80% of Real Madrid W's last 10",
+"ts": 1797451200.0,
+"eid": "sr:match:74371880",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "74371880|68|total=0.5|12"
+}
+],
+"chance": 0.5781
+}
+]
+},
+{
 "when": "Wed 16 Dec 07:45",
 "at": 1797403558,
 "req": {
@@ -4547,98 +4621,6 @@
 }
 ],
 "chance": 0.0042
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:34",
-"at": 1797312848,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxo9nishua4s"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"3 leg(s) dropped because Flashscore, footybets, FotMob, DFP or Vitibet went against them.",
-"Only 4 games passed the checks (Tue 15, 103 games on SportyBet), so this ticket has 4 legs instead of 6. Tick more days or use 'Relaxed' for more.",
-"7 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 4 legs win: about 1%."
-],
-"tickets": [
-{
-"code": "KYT0U9",
-"odds": 103.17,
-"legs": [
-{
-"t": "Tue 12:55",
-"game": "Al-Jabil vs AL Washm FC",
-"lg": "Saudi Arabia - Second Division",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 48%), draw price 3.2; Flashscore home/away form 30%",
-"ts": 1797335700.0,
-"eid": "sr:match:73775130",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73775130|1||2"
-},
-{
-"t": "Tue 13:10",
-"game": "AL Kawkab vs AL Shoulla FC",
-"lg": "Saudi Arabia - Second Division",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 48%), draw price 3.25; Flashscore home/away form 40%",
-"ts": 1797336600.0,
-"eid": "sr:match:73775134",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73775134|1||2"
-},
-{
-"t": "Tue 17:00",
-"game": "Al-Shabab vs AL Hala",
-"lg": "Bahrain - First Division",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 47%), draw price 3.1",
-"ts": 1797350400.0,
-"eid": "sr:match:76938350",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76938350|1||2"
-},
-{
-"t": "Tue 19:00",
-"game": "Wadi Degla SC vs Ceramica Cleopatra",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 43%), draw price 3.2; Flashscore home/away form 35%",
-"ts": 1797357600.0,
-"eid": "sr:match:73463768",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463768|1||2"
-}
-],
-"chance": 0.008
 }
 ]
 }
