@@ -109,7 +109,16 @@ def handle(msgs, state):
             if re.fullmatch(r"[A-Za-z0-9_-]{6,40}", str(req.get("rid", ""))):    # live pages wait for their answer here
                 subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(dict(ok=False, msg=gone, note=[], tickets=[])), f"https://ntfy.sh/sportylive-{req['rid']}"], capture_output=True)
             continue
-        if req.get("book") == "bet9ja":
+        if req.get("book") == "bet9ja":                                          # 16 Dec (user): "remove Bet9ja for now" – SportyBet only
+            msg = "Bet9ja has been taken off the builder for now – please reload the page and build on SportyBet."
+            say("Ticket request could not be built", msg, "default", "warning")
+            B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+            B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req={k: v for k, v in req.items() if k not in ("key", "sig", "ts")}, ok=False, msg=msg))
+            json.dump(B[:40], open(P["builds"], "w"), indent=0)
+            if re.fullmatch(r"[A-Za-z0-9_-]{6,40}", str(req.get("rid", ""))):
+                subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(dict(ok=False, msg=msg, note=[], tickets=[])), f"https://ntfy.sh/sportylive-{req['rid']}"], capture_output=True)
+            continue
+        if False and req.get("book") == "bet9ja":                               # (Bet9ja on the owner's Mac – off for now)
             # 5 Dec: Bet9ja refuses the cloud (US servers), so Bet9ja tickets are built on the owner's Mac (builder/b9mac.py).
             # The request has passed every check above; it is only handed to the Mac's private channel – nothing is built here.
             fwd = {k: v for k, v in req.items() if k not in ("key", "sig", "ts")}
