@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "T19N3G",
+"at": 1797446188,
+"when": "Wed 16 Dec 19:36",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.78,
+"status": "open",
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "Hoek vs Alkmaar",
+"pick": "Over 2.5",
+"odds": 1.27,
+"ts": 1797447600.0,
+"k": "76341596|18|total=2.5|12",
+"eid": "sr:match:76341596",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Wed 20:00",
+"game": "Tottenham Hotspur U21 vs Milan Futuro",
+"pick": "Over 2.5",
+"odds": 1.4,
+"ts": 1797447600.0,
+"k": "73734960|18|total=2.5|12",
+"eid": "sr:match:73734960",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "HY9ESD",
 "at": 1797420271,
 "when": "Wed 16 Dec 12:24",
