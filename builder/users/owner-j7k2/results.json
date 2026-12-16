@@ -2,6 +2,86 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZQA4JE",
+"at": 1797418559,
+"when": "Wed 16 Dec 11:55",
+"kind": "your chosen markets",
+"odds": 1.64,
+"status": "open",
+"legs": [
+{
+"t": "Wed 13:30",
+"game": "Team FC Cairo vs Haras El Hodood",
+"pick": "Under 3.5",
+"odds": 1.16,
+"ts": 1797424200.0,
+"k": "73078932|18|total=3.5|13",
+"eid": "sr:match:73078932",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Wed 17:00",
+"game": "Wiliete SC vs GD Interclube",
+"pick": "Under 3.5",
+"odds": 1.18,
+"ts": 1797436800.0,
+"k": "74436880|18|total=3.5|13",
+"eid": "sr:match:74436880",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Wed 19:00",
+"game": "Al-Masry vs Ghazl El Mahallah",
+"pick": "Under 3.5",
+"odds": 1.2,
+"ts": 1797444000.0,
+"k": "73463774|18|total=3.5|13",
+"eid": "sr:match:73463774",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+}
+]
+},
+{
+"code": "HZH13U",
+"at": 1797418528,
+"when": "Wed 16 Dec 11:55",
+"kind": "your chosen markets",
+"odds": 1.19,
+"status": "open",
+"legs": [
+{
+"t": "Wed 13:10",
+"game": "AL Anwar vs Al-Jabalain",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1797423000.0,
+"k": "77550852|68|total=2.5|13",
+"eid": "sr:match:77550852",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+},
+{
+"t": "Wed 13:25",
+"game": "AL Jandal vs Al-Orobah",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1797423900.0,
+"k": "77571396|68|total=2.5|13",
+"eid": "sr:match:77571396",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "HDAJJV",
 "at": 1797416585,
 "when": "Wed 16 Dec 11:23",
