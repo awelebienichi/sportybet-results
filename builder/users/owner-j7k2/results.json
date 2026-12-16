@@ -1275,7 +1275,7 @@
 "when": "Wed 16 Dec 10:37",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 563.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:30",
@@ -1317,7 +1317,10 @@
 "eid": "sr:match:74058212",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 16:00",
@@ -1480,7 +1483,10 @@
 "eid": "sr:match:74058212",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 15:00",
@@ -2059,7 +2065,10 @@
 "eid": "sr:match:74058212",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 15:00",
@@ -2550,7 +2559,7 @@
 "when": "Wed 16 Dec 02:07",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 69.27,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 14:30",
@@ -2562,7 +2571,10 @@
 "eid": "sr:match:74058212",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "0-2"
 },
 {
 "t": "Wed 16:00",
