@@ -1,5 +1,33 @@
 [
 {
+"when": "Wed 16 Dec 12:42",
+"at": 1797421332,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 40,
+"tickets": 1,
+"days": [
+"2026-12-16",
+"2026-12-17",
+"2026-12-18",
+"2026-12-19",
+"2026-12-20"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"target": 10000,
+"stake": 100,
+"win": 1000000,
+"rid": "mxq21xla2abs"
+},
+"ok": false,
+"msg": "Could not reach 10000 odds with 40 legs or fewer from the 6 games that pass the checks for Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed) (Wed 16, Thu 17, Fri 18, Sat 19, Sun 20). Allow more legs or a lower target."
+},
+{
 "when": "Wed 16 Dec 12:24",
 "at": 1797420271,
 "req": {
@@ -3750,247 +3778,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 16) out of 134 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 16 Dec 02:13",
-"at": 1797383630,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxpfmsrnphpx"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"Chance all 15 legs win: about 1% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "YTPTEH",
-"odds": 74.57,
-"legs": [
-{
-"t": "Wed 12:00",
-"game": "RC Celta de Vigo vs Real Oviedo",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 80% / 70%",
-"ts": 1797418800.0,
-"eid": "sr:match:72882696",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72882696|18|total=2.5|12"
-},
-{
-"t": "Wed 12:30",
-"game": "Balestier Khalsa II vs Young Lions Reserve",
-"lg": "Singapore - Premier League 2",
-"pick": "Over 2.5",
-"odds": 1.32,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.32: SportyBet's own price gives 71%, 50% of 4 meetings; teams' last 10 60% / 60%; Flashscore home/away form 55%",
-"ts": 1797420600.0,
-"eid": "sr:match:73737118",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73737118|18|total=2.5|12"
-},
-{
-"t": "Wed 12:30",
-"game": "RCD Mallorca vs Kelme CF",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 40% / 30%",
-"ts": 1797420600.0,
-"eid": "sr:match:72885962",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885962|18|total=2.5|12"
-},
-{
-"t": "Wed 17:00",
-"game": "UD Las Zocas vs UD Las Palmas",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 70% / 80%; season: 3.8 goals a game",
-"ts": 1797436800.0,
-"eid": "sr:match:72885436",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885436|18|total=2.5|12"
-},
-{
-"t": "Wed 17:00",
-"game": "PSG vs Mamelodi Sundowns",
-"lg": "International Clubs - FIFA Intercontinental Cup",
-"pick": "Over 2.5",
-"odds": 1.33,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.33: SportyBet's own price gives 71%; teams' last 10 40% / 60%; Flashscore home/away form 55%, money coming in: Over 1.5 \u2192 1.33 in 68h",
-"ts": 1797436800.0,
-"eid": "sr:match:76071906",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76071906|18|total=2.5|12"
-},
-{
-"t": "Wed 17:00",
-"game": "Real Sociedad vs Cyd Leonesa Sad U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 70% / 60%",
-"ts": 1797436800.0,
-"eid": "sr:match:72883296",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72883296|18|total=2.5|12"
-},
-{
-"t": "Wed 17:30",
-"game": "CE Sabadell FC vs CD Espanyol Barcelona",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 40% / 90%",
-"ts": 1797438600.0,
-"eid": "sr:match:72883828",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72883828|18|total=2.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Arucas CF vs CD Tenerife",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.29,
-"why": "Over 2.5 lowest prices + goal-fest teams + strong youth & women's side; Over 2.5 at 1.29: SportyBet's own price gives 73%; teams' last 10 90% / 90%; season: 4.2 goals a game",
-"ts": 1797440400.0,
-"eid": "sr:match:72885446",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72885446|18|total=2.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Real Madrid vs Albacete Balompie",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.31,
-"why": "Over 2.5 lowest prices + strong youth & women's side; Over 2.5 at 1.31: SportyBet's own price gives 72%; teams' last 10 80% / 30%",
-"ts": 1797440400.0,
-"eid": "sr:match:72884946",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884946|18|total=2.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Malaga CF vs FC Alhendin Balompie",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.40: SportyBet's own price gives 67%; teams' last 10 100% / 60%",
-"ts": 1797440400.0,
-"eid": "sr:match:72884396",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72884396|18|total=2.5|12"
-},
-{
-"t": "Wed 18:45",
-"game": "GVVV Veenendaal vs Feyenoord",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 2.5",
-"odds": 1.22,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.22: SportyBet's own price gives 77%; teams' last 10 80% / 50%; Flashscore home/away form 80%, footybets 74%",
-"ts": 1797443100.0,
-"eid": "sr:match:76341604",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76341604|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Hoek vs Alkmaar",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 2.5",
-"odds": 1.28,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.28: SportyBet's own price gives 74%; teams' last 10 70% / 50%; Flashscore home/away form 55%",
-"ts": 1797447600.0,
-"eid": "sr:match:76341596",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76341596|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Nottingham Forest U21 vs Real Sociedad San Sebastian B",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 2.5",
-"odds": 1.36,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.36: SportyBet's own price gives 69%; teams' last 10 90% / 60%; Flashscore home/away form 75%",
-"ts": 1797447600.0,
-"eid": "sr:match:73735022",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73735022|18|total=2.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "HB KOEGE W vs SL Benfica Lisbon W",
-"lg": "International Clubs - UEFA Champions League Women",
-"pick": "Over 2.5",
-"odds": 1.45,
-"why": "Over 2.5 lowest prices + goal-fest teams; Over 2.5 at 1.45: SportyBet's own price gives 65%; teams' last 10 80% / 80%; Flashscore home/away form 70%, footybets 78%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
-"ts": 1797451200.0,
-"eid": "sr:match:74403634",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "74403634|18|total=2.5|12"
-},
-{
-"t": "Wed 21:45",
-"game": "Sporting vs Atletico Clube de Portugal",
-"lg": "Portugal - Taca de Portugal",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 50% / 60%; Flashscore home/away form 65%",
-"ts": 1797453900.0,
-"eid": "sr:match:77062418",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "77062418|18|total=2.5|12"
-}
-],
-"chance": 0.0065
-}
-]
 }
 ]
