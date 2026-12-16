@@ -56,7 +56,7 @@ def waiting(state):
 def handle(msgs, state):
     for m in msgs:
         state["done"] = (state["done"] + [m["id"]])[-200:]; state["since"] = m["id"]
-        try: req = json.loads(m.get("message", "{}"))
+        try: req = users.unwrap(json.loads(m.get("message", "{}")))                 # phone-signed requests (16 Dec)
         except Exception: continue
         if time.time() - m.get("time", time.time()) > 3 * 3600: continue        # stale request
         uid = users.resolve(req.get("u")); P = users.paths(uid); say = notifier(uid)
@@ -66,6 +66,10 @@ def handle(msgs, state):
                 if users.set_hidden(str(req.get("target", "")), req["action"] == "hide"): print("ticket type", req["action"], req["target"], flush=True)
                 continue
             tgt = users.resolve(req.get("target"))
+            if tgt != users.OWNER and req.get("action") == "reset_device":          # owner: this person's next phone becomes their phone
+                users.reset_device(tgt); users.write_index()
+                notifier(users.OWNER)(f"{users.profile(tgt).get('name', tgt)}: phone reset", "The next phone they open the builder on becomes their phone.", "default", "iphone")
+                continue
             if tgt != users.OWNER and req.get("action") in ("suspend", "restore"):
                 users.set_suspended(tgt, req["action"] == "suspend"); users.write_index()
                 if req["action"] == "suspend": notifier(tgt)("Access paused", "The site owner has paused your access to the ticket builder.", "default", "no_entry")
@@ -76,8 +80,26 @@ def handle(msgs, state):
         if users.suspended(uid):                                                 # suspended people can't book anything
             if req.get("type") != "hello": say("Access paused", "The site owner has paused your access to the ticket builder.", "default", "no_entry")
             continue
+        if uid != users.OWNER:                                                  # one account, one phone (users.device_gate)
+            gate = users.device_gate(uid, req)
+            if gate == "MOVED":
+                say("Account moved to your new phone", "This phone can no longer build on the account.", "default", "iphone"); users.write_index()
+                B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+                B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req=dict(type="device_move", rid=req.get("rid")), ok=False,
+                                 msg="Done – your account is now on the new phone, and this phone can no longer build on it."))
+                json.dump(B[:40], open(P["builds"], "w"), indent=0); continue
+            if gate:
+                print("refused (phone):", uid, req.get("type"), flush=True)
+                if req.get("type") in ("hello", "device_hello"): continue            # the waiting page shows its own message
+                B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+                B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req={k: v for k, v in req.items() if k not in ("pk", "_dev", "sig", "key")}, ok=False, msg=gate))
+                json.dump(B[:40], open(P["builds"], "w"), indent=0)
+                if re.fullmatch(r"[A-Za-z0-9_-]{6,40}", str(req.get("rid", ""))):
+                    subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(dict(ok=False, msg=gate, note=[], tickets=[])), f"https://ntfy.sh/sportylive-{req['rid']}"], capture_output=True)
+                continue
+        for _k in ("pk", "_dev"): req.pop(_k, None)                             # the phone's key isn't kept in the request lists
         users.remember(uid, req.get("name"))
-        if req.get("type") == "hello": continue                                 # first visit: just registers the name
+        if req.get("type") in ("hello", "device_hello", "device_move"): continue    # first visit / phone check-in: nothing to build
         gone = users.hidden_msg(req)
         if gone:                                                                # a ticket type the owner has removed
             say("Ticket request could not be built", gone, "default", "warning")

@@ -41,7 +41,9 @@ def write_index():
         except Exception: prof = {}
         try: n = len(json.load(open(P["builds"])))
         except Exception: n = 0
-        out.append(dict(u=uid, name=prof.get("name", uid), last=prof.get("last", 0), builds=n, owner=bool(prof.get("owner")), suspended=bool(prof.get("suspended"))))
+        wk = [m for m in prof.get("moves", []) if time.time() - m["at"] < 7 * 86400]
+        out.append(dict(u=uid, name=prof.get("name", uid), last=prof.get("last", 0), builds=n, owner=bool(prof.get("owner")), suspended=bool(prof.get("suspended")),
+                        phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending"))))
     json.dump(sorted(out, key=lambda x: -x["last"]), open(os.path.join(USERS, "index.json"), "w"))
 
 import hashlib
@@ -99,3 +101,58 @@ def hidden_msg(req):
           "fbmix": ["feat:fbmix", "type:" + str(req.get("fb_type", "")), "bbkind:" + str(req.get("bb_kind", ""))], "livemix": ["feat:livemix"], "pattern": ["feat:pattern"], "markets": ["feat:markets"], "convert": ["feat:convert"]}.get(t, ["type:" + t])
     if any(k in H for k in ks): return "This ticket type has been removed from the builder – please pick another type."
     return None
+
+# ---------- one account, one phone (16 Dec, user: "what I'm not okay with is different users building on the same account") ----------
+# Every request from a person's page is signed by a key that lives only in that phone's browser (devsig.py). The account
+# belongs to one phone at a time: profile.json keeps that phone's public key ("device"). A request from any other phone is
+# refused. Moving to a new phone needs the old phone's approval (it types the new phone's code), at most MOVES_PER_DAY a day;
+# a phone unused for STALE_DAYS can be replaced without approval; the site owner can reset an account's phone.
+STALE_DAYS, MOVES_PER_DAY = 7, 2
+_DSEEN = set()
+
+def unwrap(msg):
+    """a page message -> request. Signed messages are {"sp": request text, "sg": signature}; the request carries the phone's
+    public key ("pk"). Sets req["_dev"] to the phone's id when the signature checks out (fresh, not replayed)."""
+    if not (isinstance(msg, dict) and "sp" in msg and "sg" in msg): return msg
+    try: req = json.loads(msg["sp"])
+    except Exception: return {}
+    import devsig
+    try: fresh = abs(time.time() - int(req.get("ts", 0)) / 1000) < 600
+    except Exception: fresh = False
+    if fresh and msg["sg"] not in _DSEEN and devsig.verify(str(req.get("pk", "")), msg["sp"], str(msg["sg"])):
+        _DSEEN.add(msg["sg"]); req["_dev"] = devsig.device_id(req["pk"])
+    return req
+
+def _save_prof(uid, prof): json.dump(prof, open(paths(uid)["profile"], "w"))
+
+def device_gate(uid, req):
+    """None when this phone may act for the account; otherwise why not (shown to the person)"""
+    dev = req.get("_dev")
+    if not dev: return "The builder was updated – please reload this page and try again."
+    prof = profile(uid); d = prof.get("device"); now = int(time.time())
+    if not d or (now - d.get("seen", 0)) > STALE_DAYS * 86400:                  # first phone, or the old one unused for a week
+        if d: prof.setdefault("moves", []).append(dict(at=now, how="unused phone replaced"))
+        prof["device"] = dict(id=dev, pk=req["pk"], at=now, seen=now); prof.pop("pending", None)
+        _save_prof(uid, prof); return None
+    if d["id"] == dev:
+        d["seen"] = now
+        if req.get("type") == "device_move": return _move(uid, prof, str(req.get("code", "")))
+        _save_prof(uid, prof); return None
+    prof["pending"] = dict(id=dev, pk=req["pk"], at=now); _save_prof(uid, prof)    # the new phone waits for the old one's approval
+    return "This account is being used on another phone. To move it here, open the builder on that phone and use 'Move to a new phone' with the code shown on this page."
+
+def _move(uid, prof, code):
+    code = re.sub(r"[^0-9a-f]", "", code.lower()); p = prof.get("pending"); now = int(time.time())
+    if len(code) < 8 or not p or not p["id"].startswith(code) or now - p["at"] > 1800:
+        _save_prof(uid, prof); return "That code doesn't match a phone waiting for this account – open the builder on the new phone first and type the code it shows."
+    recent = [m for m in prof.get("moves", []) if now - m["at"] < 86400 and m.get("how") == "moved"]
+    if len(recent) >= MOVES_PER_DAY:
+        _save_prof(uid, prof); return f"This account has already moved phones {MOVES_PER_DAY} times today – try again tomorrow or ask the site owner."
+    prof["device"] = dict(id=p["id"], pk=p["pk"], at=now, seen=now); prof.pop("pending", None)
+    prof.setdefault("moves", []).append(dict(at=now, how="moved")); prof["moves"] = prof["moves"][-30:]
+    _save_prof(uid, prof); return "MOVED"
+
+def reset_device(uid):
+    """site owner: the next phone to open the account becomes its phone"""
+    prof = profile(uid); prof.pop("device", None); prof.pop("pending", None)
+    prof.setdefault("moves", []).append(dict(at=int(time.time()), how="reset by owner")); _save_prof(uid, prof)
