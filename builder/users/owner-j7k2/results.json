@@ -7,7 +7,7 @@
 "when": "Wed 16 Dec 12:24",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 12708.68,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 17:00",
@@ -31,7 +31,10 @@
 "eid": "sr:match:76071906",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 18:00",
@@ -542,7 +545,10 @@
 "eid": "sr:match:76638958",
 "mid": "10",
 "spec": "",
-"oid": "11"
+"oid": "11",
+"r": "W",
+"sc": "2-4",
+"ht": "1-2"
 },
 {
 "t": "Wed 17:00",
@@ -554,7 +560,10 @@
 "eid": "sr:match:76071906",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 17:00",
@@ -1171,7 +1180,7 @@
 "when": "Wed 16 Dec 10:48",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 2.03,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 17:00",
@@ -1183,7 +1192,10 @@
 "eid": "sr:match:76071906",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 18:45",
@@ -1659,7 +1671,10 @@
 "eid": "sr:match:76638958",
 "mid": "10",
 "spec": "",
-"oid": "11"
+"oid": "11",
+"r": "W",
+"sc": "2-4",
+"ht": "1-2"
 },
 {
 "t": "Wed 17:30",
@@ -2525,7 +2540,7 @@
 "when": "Wed 16 Dec 02:08",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 6.77,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:00",
@@ -2564,7 +2579,10 @@
 "eid": "sr:match:76071906",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 18:00",
@@ -3514,7 +3532,7 @@
 "when": "Tue 15 Dec 07:54",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 938.1,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Tue 09:30",
@@ -3601,7 +3619,10 @@
 "eid": "sr:match:76071906",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Wed 18:45",
