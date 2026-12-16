@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "GR9MCZ",
+"at": 1797403625,
+"when": "Wed 16 Dec 07:47",
+"kind": "1st half Over 0.5",
+"odds": 1.49,
+"status": "open",
+"legs": [
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"ts": 1797443100.0,
+"k": "76341604|68|total=0.5|12",
+"eid": "sr:match:76341604",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Vitesse Arnhem",
+"pick": "1st half Over 0.5",
+"odds": 1.14,
+"ts": 1797451200.0,
+"k": "76341606|68|total=0.5|12",
+"eid": "sr:match:76341606",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "AS Roma W vs Real Madrid W",
+"pick": "1st half Over 0.5",
+"odds": 1.16,
+"ts": 1797451200.0,
+"k": "74371880|68|total=0.5|12",
+"eid": "sr:match:74371880",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "J7FEDB",
 "at": 1797403558,
 "when": "Wed 16 Dec 07:45",
