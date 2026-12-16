@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "Z293HA",
+"at": 1797403707,
+"when": "Wed 16 Dec 07:48",
+"kind": "2nd half Over 0.5",
+"odds": 1.41,
+"status": "open",
+"legs": [
+{
+"t": "Wed 15:30",
+"game": "Al-Fateh SC vs Al-Kholood",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"ts": 1797431400.0,
+"k": "76638956|90|total=0.5|12",
+"eid": "sr:match:76638956",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "AS Roma W vs Real Madrid W",
+"pick": "2nd half Over 0.5",
+"odds": 1.1,
+"ts": 1797451200.0,
+"k": "74371880|90|total=0.5|12",
+"eid": "sr:match:74371880",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Wed 21:00",
+"game": "Bayern Munich W vs FC Barcelona W",
+"pick": "2nd half Over 0.5",
+"odds": 1.09,
+"ts": 1797451200.0,
+"k": "74371876|90|total=0.5|12",
+"eid": "sr:match:74371876",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "GR9MCZ",
 "at": 1797403625,
 "when": "Wed 16 Dec 07:47",
