@@ -1,5 +1,122 @@
 [
 {
+"when": "Wed 16 Dec 07:14",
+"at": 1797401697,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o35all",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxpqey94pjbm"
+},
+"ok": true,
+"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
+"note": [
+"Only 6 games passed the checks (Wed 16, 158 games on SportyBet), so this ticket has 6 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Chance all 6 legs win: about 4%."
+],
+"tickets": [
+{
+"code": "R5MRS0",
+"odds": 19.04,
+"legs": [
+{
+"t": "Wed 12:00",
+"game": "FC Barcelona vs UD Valle de Aranguren U19",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.47,
+"why": "Over 3.5 lowest prices; expected goals 4.4 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797418800.0,
+"eid": "sr:match:72883830",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72883830|18|total=3.5|12"
+},
+{
+"t": "Wed 17:00",
+"game": "UD Las Zocas vs UD Las Palmas",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.77,
+"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797436800.0,
+"eid": "sr:match:72885436",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885436|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "CD Utrera U19 vs Marbella FC",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.49,
+"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797440400.0,
+"eid": "sr:match:72884388",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72884388|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Arucas CF vs CD Tenerife",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.78,
+"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797440400.0,
+"eid": "sr:match:72885446",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72885446|18|total=3.5|12"
+},
+{
+"t": "Wed 18:00",
+"game": "Real Madrid vs Albacete Balompie",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 3.5",
+"odds": 1.78,
+"why": "Over 3.5 lowest prices; expected goals 3.0 (each team's scoring v the other's conceding, last 10)",
+"ts": 1797440400.0,
+"eid": "sr:match:72884946",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "72884946|18|total=3.5|12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 3.5",
+"odds": 1.55,
+"why": "Over 3.5 lowest prices; expected goals 3.8 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, money coming in: Over 1.77 \u2192 1.55 in 36h",
+"ts": 1797443100.0,
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12",
+"k": "76341604|18|total=3.5|12"
+}
+],
+"chance": 0.0392
+}
+]
+},
+{
 "when": "Wed 16 Dec 06:04",
 "at": 1797397479,
 "req": {
@@ -4659,71 +4776,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for your chosen markets (Mon 14) out of 31 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 14 Dec 15:21",
-"at": 1797258102,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-14"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"h1u25"
-],
-"rid": "mxnd2b9d27k8"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 2 games passed the checks (Mon 14, 33 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"26 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 2 legs win: about 74%."
-],
-"tickets": [
-{
-"code": "KHGRC4",
-"odds": 1.22,
-"legs": [
-{
-"t": "Mon 18:00",
-"game": "Van Spor FK vs Esenler Erokspor",
-"lg": "Turkiye - 1. Lig",
-"pick": "1st half Under 2.5",
-"odds": 1.1,
-"why": "stats rate 95% from both teams' last 10 and 8 meetings",
-"ts": 1797267600.0,
-"eid": "sr:match:72735982",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "72735982|68|total=2.5|13"
-},
-{
-"t": "Mon 21:00",
-"game": "Hull City vs Tottenham",
-"lg": "England - Premier League",
-"pick": "1st half Under 2.5",
-"odds": 1.11,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings",
-"ts": 1797278400.0,
-"eid": "sr:match:75807060",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "75807060|68|total=2.5|13"
-}
-],
-"chance": 0.7429
-}
-]
 }
 ]
