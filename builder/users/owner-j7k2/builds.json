@@ -1,5 +1,26 @@
 [
 {
+"when": "Wed 16 Dec 08:49",
+"at": 1797407349,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1u15",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxptx3fi5tju"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Wed 16) out of 144 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Wed 16 Dec 08:48",
 "at": 1797407303,
 "req": {
@@ -4452,82 +4473,6 @@
 }
 ],
 "chance": 0.5584
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:41",
-"at": 1797313274,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxo9w77uimyq"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"9 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 55%."
-],
-"tickets": [
-{
-"code": "H3HC15",
-"odds": 1.57,
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "Peterborough United U21 vs Barnsley U21",
-"lg": "England Amateur - U21 Professional Development League",
-"pick": "1st half Over 0.5",
-"odds": 1.15,
-"why": "TOP TIER: goal in the 1st half in 90% of Peterborough United U21's last 10 and 100% of Barnsley U21's last 10",
-"ts": 1797339600.0,
-"eid": "sr:match:73601874",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "73601874|68|total=0.5|12"
-},
-{
-"t": "Tue 20:45",
-"game": "Salisbury FC vs Dorking Wanderers",
-"lg": "England Amateur - National League South",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 1st half in 88% of Salisbury FC's last 8 and 89% of Dorking Wanderers's last 9",
-"ts": 1797363900.0,
-"eid": "sr:match:76077318",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76077318|68|total=0.5|12"
-},
-{
-"t": "Tue 21:00",
-"game": "Real Zaragoza vs Barcelona",
-"lg": "Spain - Copa del Rey",
-"pick": "1st half Over 0.5",
-"odds": 1.12,
-"why": "goal in the 1st half in 80% of Real Zaragoza's last 10 and 100% of Barcelona's last 10",
-"ts": 1797364800.0,
-"eid": "sr:match:77140684",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77140684|68|total=0.5|12"
-}
-],
-"chance": 0.5497
 }
 ]
 }
