@@ -1,5 +1,81 @@
 [
 {
+"when": "Wed 16 Dec 08:04",
+"at": 1797404647,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "dcall",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxpsb3inx5lk"
+},
+"ok": true,
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"note": [
+"10 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 71%."
+],
+"tickets": [
+{
+"code": "G5Q12B",
+"odds": 1.22,
+"legs": [
+{
+"t": "Wed 16:30",
+"game": "Elche CF U19 vs Penya Arrabal",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Double chance Elche CF U19 or draw",
+"odds": 1.06,
+"why": "Elche CF U19 the favourite (90% by the prices); last 10: 1.5 vs 1.4 points a game, chances +0.2 vs -0.8 a game (shots on target)",
+"ts": 1797435000.0,
+"eid": "sr:match:72885954",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72885954|10||9"
+},
+{
+"t": "Wed 17:00",
+"game": "Al-Fayha FC vs Al Nassr Club",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Double chance Al Nassr Club or draw",
+"odds": 1.08,
+"why": "Al Nassr Club the favourite (89% by the prices); last 10: 2.7 vs 1.0 points a game, chances +0.3 vs -0.4 a game (shots on target); Flashscore home/away form 65%, Zulubet 92%",
+"ts": 1797436800.0,
+"eid": "sr:match:76638958",
+"mid": "10",
+"spec": "",
+"oid": "11",
+"k": "76638958|10||11"
+},
+{
+"t": "Wed 17:30",
+"game": "CE Sabadell FC vs CD Espanyol Barcelona",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Double chance CD Espanyol Barcelona or draw",
+"odds": 1.07,
+"why": "CD Espanyol Barcelona the favourite (89% by the prices); last 10: 2.8 vs 1.1 points a game, chances +1.4 vs -0.8 a game (shots on target)",
+"ts": 1797438600.0,
+"eid": "sr:match:72883828",
+"mid": "10",
+"spec": "",
+"oid": "11",
+"k": "72883828|10||11"
+}
+],
+"chance": 0.7052
+}
+]
+},
+{
 "when": "Wed 16 Dec 07:54",
 "at": 1797404053,
 "req": {
@@ -4452,80 +4528,6 @@
 }
 ],
 "chance": 0.712
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:38",
-"at": 1797313136,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxo9tq5bt3xk"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Chance all 3 legs win: about 56%."
-],
-"tickets": [
-{
-"code": "U0ALTC",
-"odds": 1.55,
-"legs": [
-{
-"t": "Tue 20:45",
-"game": "Peterborough United vs Notts County",
-"lg": "England - League One",
-"pick": "1st half Peterborough United corners Under 4.5",
-"odds": 1.12,
-"why": "Peterborough United 100% and Notts County 90% of their last games under 4.5 (averages 1.6 / 1.9)",
-"ts": 1797363900.0,
-"eid": "sr:match:76234264",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "76234264|900302|total=4.5|31"
-},
-{
-"t": "Tue 20:45",
-"game": "Barnsley FC vs Milton Keynes Dons",
-"lg": "England - League One",
-"pick": "1st half Barnsley FC corners Under 4.5",
-"odds": 1.19,
-"why": "Barnsley FC 100% and Milton Keynes Dons 100% of their last games under 4.5 (averages 2.5 / 2.0)",
-"ts": 1797363900.0,
-"eid": "sr:match:76166926",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "76166926|900302|total=4.5|31"
-},
-{
-"t": "Tue 21:00",
-"game": "Man City vs Bradford City FC",
-"lg": "England - EFL Cup",
-"pick": "1st half Man City corners Under 5.5",
-"odds": 1.16,
-"why": "Man City 100% and Bradford City FC 100% of their last games under 5.5 (averages 3.0 / 1.7)",
-"ts": 1797364800.0,
-"eid": "sr:match:76166268",
-"mid": "900302",
-"spec": "total=5.5",
-"oid": "31",
-"k": "76166268|900302|total=5.5|31"
-}
-],
-"chance": 0.5587
 }
 ]
 }
