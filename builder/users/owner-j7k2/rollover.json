@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-16",
+"day": 3,
+"code": "JN4P18",
+"stake": 5324,
+"odds": 2.22,
+"result": "won",
+"returned": 11819
+},
+{
 "date": "2026-12-15",
 "day": 2,
 "code": "V6PQQ7",
@@ -264,17 +273,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 5324,
+"stake": 11819,
 "odds": 6.0,
 "hour": 6,
-"day": 3,
+"day": 4,
 "current": {
 "date": "2026-12-16",
 "code": "JN4P18",
 "odds": 2.22,
 "stake": 5324,
 "n": 3,
-"result": null
+"result": "won"
 },
 "started": "2026-12-14",
 "short": "lower",
