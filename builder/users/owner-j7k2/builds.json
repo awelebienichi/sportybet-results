@@ -1,5 +1,121 @@
 [
 {
+"when": "Wed 16 Dec 10:38",
+"at": 1797413902,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxpxtjn8hv52"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Chance all 6 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "GBU1WL",
+"odds": 563.74,
+"legs": [
+{
+"t": "Wed 12:30",
+"game": "FC Fard Alborz vs Mes Sungun Varzaghan",
+"lg": "Iran - Azadegan League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 46%), draw price 2.8; Flashscore home/away form 30%",
+"ts": 1797420600.0,
+"eid": "sr:match:76911488",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76911488|1||2"
+},
+{
+"t": "Wed 13:00",
+"game": "Muranga Seal vs Kakamega Homeboyz",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 43%), draw price 3.0; Flashscore home/away form 35%",
+"ts": 1797422400.0,
+"eid": "sr:match:74057024",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057024|1||2"
+},
+{
+"t": "Wed 14:30",
+"game": "Midlands Wanderers FC vs Highbury FC",
+"lg": "South Africa - Championship",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.8; Flashscore home/away form 25%",
+"ts": 1797427800.0,
+"eid": "sr:match:74058212",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74058212|1||2"
+},
+{
+"t": "Wed 16:00",
+"game": "Al Mokawloon Al Arab vs Modern Sport FC",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.85,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 32%), draw price 2.85; Flashscore home/away form 30%",
+"ts": 1797433200.0,
+"eid": "sr:match:73463770",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463770|1||2"
+},
+{
+"t": "Wed 17:00",
+"game": "Polokwane City vs Lamontville Golden Arrows",
+"lg": "South Africa - Premiership",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 35%), draw price 2.9; Flashscore home/away form 50%",
+"ts": 1797436800.0,
+"eid": "sr:match:73258930",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73258930|1||2"
+},
+{
+"t": "Wed 19:00",
+"game": "Al Sharqiya Enppi vs Talaea El Gaish",
+"lg": "Egypt - Premier League",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 34%), draw price 2.9; Flashscore home/away form 40%",
+"ts": 1797444000.0,
+"eid": "sr:match:73463772",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73463772|1||2"
+}
+],
+"chance": 0.0013
+}
+]
+},
+{
 "when": "Wed 16 Dec 10:37",
 "at": 1797413880,
 "req": {
@@ -4413,85 +4529,6 @@
 }
 ],
 "chance": 0.7776
-}
-]
-},
-{
-"when": "Tue 15 Dec 06:50",
-"at": 1797313807,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"u35"
-],
-"rid": "mxoa836lesse"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"23 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 55%."
-],
-"tickets": [
-{
-"code": "J0Q9DW",
-"odds": 1.56,
-"legs": [
-{
-"t": "Tue 13:25",
-"game": "Jubbah Club vs AL Rawdhah",
-"lg": "Saudi Arabia - Second Division",
-"pick": "Under 3.5",
-"odds": 1.2,
-"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 70%, season: 2.2 goals a game",
-"ts": 1797337500.0,
-"eid": "sr:match:73775138",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73775138|18|total=3.5|13"
-},
-{
-"t": "Tue 14:00",
-"game": "SC Moknine vs CS Korba",
-"lg": "Tunisia - Ligue 2",
-"pick": "Under 3.5",
-"odds": 1.16,
-"why": "stats rate 90% from both teams' last 10 and 4 meetings; Flashscore home/away form 85%, season: 2.1 goals a game",
-"ts": 1797339600.0,
-"eid": "sr:match:77649534",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77649534|18|total=3.5|13"
-},
-{
-"t": "Tue 18:30",
-"game": "Stellenbosch FC vs Milford FC",
-"lg": "South Africa - Premiership",
-"pick": "Under 3.5",
-"odds": 1.12,
-"why": "stats rate 94% from both teams' last 10; Flashscore home/away form 90%, FotMob: 1.9 goals a game, FotMob xG 2.2 a game, Vitibet tip 0-0, season: 1.9 goals a game, shots back it (chances worth 1.6 goals a game)",
-"ts": 1797355800.0,
-"eid": "sr:match:73258926",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73258926|18|total=3.5|13"
-}
-],
-"chance": 0.5541
 }
 ]
 }
