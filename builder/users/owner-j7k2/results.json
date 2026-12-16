@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "YRVE0G",
+"at": 1797414511,
+"when": "Wed 16 Dec 10:48",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 2.03,
+"status": "open",
+"legs": [
+{
+"t": "Wed 17:00",
+"game": "PSG vs Mamelodi Sundowns",
+"pick": "Over 2.5",
+"odds": 1.32,
+"ts": 1797436800.0,
+"k": "76071906|18|total=2.5|12",
+"eid": "sr:match:76071906",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"pick": "Over 2.5",
+"odds": 1.2,
+"ts": 1797443100.0,
+"k": "76341604|18|total=2.5|12",
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Wed 20:00",
+"game": "Hoek vs Alkmaar",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1797447600.0,
+"k": "76341596|18|total=2.5|12",
+"eid": "sr:match:76341596",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "WJLET7",
 "at": 1797413936,
 "when": "Wed 16 Dec 10:38",
