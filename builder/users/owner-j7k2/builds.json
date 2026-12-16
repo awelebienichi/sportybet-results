@@ -1,5 +1,26 @@
 [
 {
+"when": "Wed 16 Dec 02:30",
+"at": 1797384645,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxpg67l75jbb"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 16) out of 134 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Wed 16 Dec 02:13",
 "at": 1797383630,
 "req": {
@@ -4663,84 +4684,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for your chosen markets (Mon 14) out of 33 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Mon 14 Dec 15:18",
-"at": 1797257912,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-14"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"gb25"
-],
-"rid": "mxncv4clja3h"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"23 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 65%."
-],
-"tickets": [
-{
-"code": "WXETUK",
-"odds": 1.33,
-"legs": [
-{
-"t": "Mon 18:00",
-"game": "Gaziantep FK vs Besiktas Istanbul",
-"lg": "Turkiye - Super Lig",
-"pick": "Goal bounds 2-5+",
-"odds": 1.15,
-"why": "stats rate 96% from both teams' last 10 and 8 meetings; Flashscore home/away form 85%, footybets 99%, FotMob: 3.0 goals a game, FotMob xG 2.8 a game, Vitibet tip 1-2",
-"ts": 1797267600.0,
-"eid": "sr:match:72723376",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72723376|450001||25"
-},
-{
-"t": "Mon 20:00",
-"game": "Leeds United U21 vs Brentford U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 90%, Vitibet tip 2-1",
-"ts": 1797274800.0,
-"eid": "sr:match:73603262",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73603262|450001||25"
-},
-{
-"t": "Mon 20:00",
-"game": "FC Volendam vs FC Eindhoven",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Goal bounds 2-5+",
-"odds": 1.07,
-"why": "stats rate 90% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 99%, FotMob: 3.6 goals a game, Vitibet tip 2-1",
-"ts": 1797274800.0,
-"eid": "sr:match:77507964",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "77507964|450001||25"
-}
-],
-"chance": 0.65
-}
-]
 }
 ]
