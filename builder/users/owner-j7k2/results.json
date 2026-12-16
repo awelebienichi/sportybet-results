@@ -1932,7 +1932,7 @@
 "when": "Wed 16 Dec 07:27",
 "kind": "R5MRS0 converted from SportyBet to BetPawa",
 "odds": 10.42,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:00",
@@ -1974,7 +1974,10 @@
 "eid": "sr:match:72884388",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Wed 18:00",
@@ -2008,7 +2011,7 @@
 "when": "Wed 16 Dec 07:25",
 "kind": "R5MRS0 converted from SportyBet to MSport",
 "odds": 8.16,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 17:00",
@@ -2035,7 +2038,10 @@
 "eid": "sr:match:72884388",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Wed 18:00",
@@ -2256,7 +2262,7 @@
 "when": "Wed 16 Dec 07:14",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 19.04,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 12:00",
@@ -2298,7 +2304,10 @@
 "eid": "sr:match:72884388",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-3",
+"ht": "0-0"
 },
 {
 "t": "Wed 18:00",
