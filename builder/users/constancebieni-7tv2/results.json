@@ -224,7 +224,7 @@
 "when": "Mon 14 Dec 18:50",
 "kind": "your chosen markets",
 "odds": 2.76,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Mon 21:15",
@@ -320,7 +320,10 @@
 "eid": "sr:match:74371888",
 "mid": "18",
 "spec": "total=5.5",
-"oid": "13"
+"oid": "13",
+"r": "L",
+"sc": "1-5",
+"ht": "0-3"
 },
 {
 "t": "Thu 21:00",
@@ -1115,7 +1118,7 @@
 "odds": 1.12,
 "ts": 1797451200.0,
 "r": "W",
-"sc": "2-2",
+"sc": "3-2",
 "ht": "0-2"
 },
 {
