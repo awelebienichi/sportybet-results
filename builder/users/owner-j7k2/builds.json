@@ -1,6 +1,82 @@
 [
 {
 "when": "Wed 16 Dec 10:49",
+"at": 1797414569,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxpy7u857qha"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "T65XLQ",
+"odds": 1.49,
+"legs": [
+{
+"t": "Wed 21:00",
+"game": "PSV Eindhoven vs Vitesse Arnhem",
+"lg": "Netherlands - KNVB beker",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "goal in the 1st half in 100% of PSV Eindhoven's last 10 and 80% of Vitesse Arnhem's last 10",
+"ts": 1797451200.0,
+"eid": "sr:match:76341606",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "76341606|68|total=0.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "AS Roma W vs Real Madrid W",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 1st half in 90% of AS Roma W's last 10 and 80% of Real Madrid W's last 10",
+"ts": 1797451200.0,
+"eid": "sr:match:74371880",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "74371880|68|total=0.5|12"
+},
+{
+"t": "Wed 21:00",
+"game": "Bayern Munich W vs FC Barcelona W",
+"lg": "International Clubs - UEFA Champions League Women",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 1st half in 90% of Bayern Munich W's last 10 and 80% of FC Barcelona W's last 10",
+"ts": 1797451200.0,
+"eid": "sr:match:74371876",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "74371876|68|total=0.5|12"
+}
+],
+"chance": 0.578
+}
+]
+},
+{
+"when": "Wed 16 Dec 10:49",
 "at": 1797414543,
 "req": {
 "u": "owner-j7k2",
@@ -3459,162 +3535,6 @@
 }
 ],
 "chance": 0.0011
-}
-]
-},
-{
-"when": "Tue 15 Dec 13:22",
-"at": 1797337340,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-15",
-"2026-12-16",
-"2026-12-17",
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"per_day": 3,
-"per_day_map": {
-"2026-12-15": 3,
-"2026-12-16": 3,
-"2026-12-17": 3,
-"2026-12-18": 3
-},
-"rid": "mxoo8j9how08"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Games per day as you set them across all 1 ticket(s): Tue 3/3, Wed 3/3, Thu 2/3.",
-"Your day numbers add up to 9 games (you asked for 9 legs in total), so the ticket is shorter. Raise some days or tick more days for more.",
-"Chance all 8 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "MTTWS6",
-"odds": 4497.3,
-"legs": [
-{
-"t": "Tue 14:00",
-"game": "SC Moknine vs CS Korba",
-"lg": "Tunisia - Ligue 2",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 35%",
-"ts": 1797339600.0,
-"eid": "sr:match:77649534",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77649534|1||2"
-},
-{
-"t": "Tue 14:30",
-"game": "Magesi FC vs Casric Stars FC",
-"lg": "South Africa - Championship",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 20%",
-"ts": 1797341400.0,
-"eid": "sr:match:74058208",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058208|1||2"
-},
-{
-"t": "Tue 19:00",
-"game": "El Qanah FC vs Al Ittihad Alexandria Club",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 36%), draw price 2.95; Flashscore home/away form 35%",
-"ts": 1797357600.0,
-"eid": "sr:match:73463766",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463766|1||2"
-},
-{
-"t": "Wed 14:30",
-"game": "The Bees FC vs Orbit College FC",
-"lg": "South Africa - Championship",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 38%), draw price 2.85; Flashscore home/away form 25%",
-"ts": 1797427800.0,
-"eid": "sr:match:74058216",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058216|1||2"
-},
-{
-"t": "Wed 16:00",
-"game": "Al Mokawloon Al Arab vs Modern Sport FC",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 32%), draw price 2.8; Flashscore home/away form 30%",
-"ts": 1797433200.0,
-"eid": "sr:match:73463770",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463770|1||2"
-},
-{
-"t": "Wed 19:00",
-"game": "Al Sharqiya Enppi vs Talaea El Gaish",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 33%), draw price 2.85; Flashscore home/away form 40%",
-"ts": 1797444000.0,
-"eid": "sr:match:73463772",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463772|1||2"
-},
-{
-"t": "Thu 03:00",
-"game": "Liga Deportiva Alajuelense vs CS Cartagines",
-"lg": "Costa Rica - Primera Division",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 41%), draw price 3.0",
-"ts": 1797472800.0,
-"eid": "sr:match:77795644",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77795644|1||2"
-},
-{
-"t": "Thu 13:30",
-"game": "El Dakhleya Sc vs La Viena FC",
-"lg": "Egypt - 2. Division A",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 2.8",
-"ts": 1797510600.0,
-"eid": "sr:match:73078926",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73078926|1||2"
-}
-],
-"chance": 0.0002
 }
 ]
 }
