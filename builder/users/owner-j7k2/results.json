@@ -2,6 +2,76 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "DZI84TI",
+"at": 1797402519,
+"when": "Wed 16 Dec 07:27",
+"kind": "R5MRS0 converted from SportyBet to BetPawa",
+"odds": 10.42,
+"status": "open",
+"legs": [
+{
+"t": "Wed 12:00",
+"game": "FC Barcelona vs UD Valle de Aranguren U19",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.46,
+"ts": 1797418800.0,
+"k": "72883830|18|total=3.5|12",
+"eid": "sr:match:72883830",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 17:00",
+"game": "UD Las Zocas vs UD Las Palmas",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.77,
+"ts": 1797436800.0,
+"k": "72885436|18|total=3.5|12",
+"eid": "sr:match:72885436",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:00",
+"game": "CD Utrera U19 vs Marbella FC",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.49,
+"ts": 1797440400.0,
+"k": "72884388|18|total=3.5|12",
+"eid": "sr:match:72884388",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:00",
+"game": "Real Madrid vs Albacete Balompie",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.78,
+"ts": 1797440400.0,
+"k": "72884946|18|total=3.5|12",
+"eid": "sr:match:72884946",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+},
+{
+"t": "Wed 18:45",
+"game": "GVVV Veenendaal vs Feyenoord",
+"pick": "Over/Under \u2013 Over 3.5",
+"odds": 1.52,
+"ts": 1797443100.0,
+"k": "76341604|18|total=3.5|12",
+"eid": "sr:match:76341604",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "B2MC7Q7",
 "at": 1797402379,
 "when": "Wed 16 Dec 07:25",
