@@ -19,7 +19,10 @@
 "eid": "sr:match:76341596",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 },
 {
 "t": "Wed 20:00",
@@ -146,7 +149,10 @@
 "eid": "sr:match:76341596",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 },
 {
 "t": "Thu 12:00",
@@ -753,7 +759,10 @@
 "eid": "sr:match:76341596",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 },
 {
 "t": "Wed 20:00",
@@ -840,7 +849,10 @@
 "eid": "sr:match:76341606",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 21:00",
@@ -1173,7 +1185,7 @@
 "when": "Wed 16 Dec 10:49",
 "kind": "1st half Over 0.5",
 "odds": 1.49,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 21:00",
@@ -1185,7 +1197,10 @@
 "eid": "sr:match:76341606",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 21:00",
@@ -1313,7 +1328,10 @@
 "eid": "sr:match:76341596",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 }
 ]
 },
@@ -1854,7 +1872,7 @@
 "when": "Wed 16 Dec 07:47",
 "kind": "1st half Over 0.5",
 "odds": 1.49,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Wed 18:45",
@@ -1881,7 +1899,10 @@
 "eid": "sr:match:76341606",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Wed 21:00",
@@ -1952,7 +1973,7 @@
 "when": "Wed 16 Dec 07:37",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 1.94,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Wed 18:45",
@@ -1994,7 +2015,10 @@
 "eid": "sr:match:76341596",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "1-2",
+"ht": "0-0"
 }
 ]
 },
