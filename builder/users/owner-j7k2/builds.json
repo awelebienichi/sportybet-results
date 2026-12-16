@@ -1,5 +1,66 @@
 [
 {
+"when": "Wed 16 Dec 19:36",
+"at": 1797446188,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-16"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxqgur2bv8pr"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Only 2 games passed the checks (Wed 16, 45 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 2 legs win: about 51%."
+],
+"tickets": [
+{
+"code": "T19N3G",
+"odds": 1.78,
+"legs": [
+{
+"t": "Wed 20:00",
+"game": "Hoek vs Alkmaar",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 2.5",
+"odds": 1.27,
+"why": "Over 2.5 at 1.27 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 50%; Flashscore home/away form 55%",
+"ts": 1797447600.0,
+"eid": "sr:match:76341596",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76341596|18|total=2.5|12"
+},
+{
+"t": "Wed 20:00",
+"game": "Tottenham Hotspur U21 vs Milan Futuro",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 at 1.40; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 75%",
+"ts": 1797447600.0,
+"eid": "sr:match:73734960",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73734960|18|total=2.5|12"
+}
+],
+"chance": 0.5101
+}
+]
+},
+{
 "when": "Wed 16 Dec 12:42",
 "at": 1797421332,
 "req": {
@@ -3757,26 +3818,5 @@
 "chance": 0.3889
 }
 ]
-},
-{
-"when": "Wed 16 Dec 02:30",
-"at": 1797384645,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpg67l75jbb"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women) (Wed 16) out of 134 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
