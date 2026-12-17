@@ -1,5 +1,21 @@
 [
 {
+"when": "Thu 17 Dec 18:28",
+"at": 1797528509,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "live",
+"strategy": "dead",
+"legs": 10,
+"strict": "normal",
+"rid": "mxru212gbbds",
+"target": 10
+},
+"ok": false,
+"msg": "17 games are in play, but none fits that strategy right now (6 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
+},
+{
 "when": "Thu 17 Dec 18:27",
 "at": 1797528470,
 "req": {
@@ -4196,81 +4212,5 @@
 },
 "ok": false,
 "msg": "This ticket type has been removed from the builder \u2013 please pick another type."
-},
-{
-"when": "Wed 16 Dec 08:04",
-"at": 1797404647,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "dcall",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpsb3inx5lk"
-},
-"ok": true,
-"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
-"note": [
-"10 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 71%."
-],
-"tickets": [
-{
-"code": "G5Q12B",
-"odds": 1.22,
-"legs": [
-{
-"t": "Wed 16:30",
-"game": "Elche CF U19 vs Penya Arrabal",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Double chance Elche CF U19 or draw",
-"odds": 1.06,
-"why": "Elche CF U19 the favourite (90% by the prices); last 10: 1.5 vs 1.4 points a game, chances +0.2 vs -0.8 a game (shots on target)",
-"ts": 1797435000.0,
-"eid": "sr:match:72885954",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "72885954|10||9"
-},
-{
-"t": "Wed 17:00",
-"game": "Al-Fayha FC vs Al Nassr Club",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "Double chance Al Nassr Club or draw",
-"odds": 1.08,
-"why": "Al Nassr Club the favourite (89% by the prices); last 10: 2.7 vs 1.0 points a game, chances +0.3 vs -0.4 a game (shots on target); Flashscore home/away form 65%, Zulubet 92%",
-"ts": 1797436800.0,
-"eid": "sr:match:76638958",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "76638958|10||11"
-},
-{
-"t": "Wed 17:30",
-"game": "CE Sabadell FC vs CD Espanyol Barcelona",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Double chance CD Espanyol Barcelona or draw",
-"odds": 1.07,
-"why": "CD Espanyol Barcelona the favourite (89% by the prices); last 10: 2.8 vs 1.1 points a game, chances +1.4 vs -0.8 a game (shots on target)",
-"ts": 1797438600.0,
-"eid": "sr:match:72883828",
-"mid": "10",
-"spec": "",
-"oid": "11",
-"k": "72883828|10||11"
-}
-],
-"chance": 0.7052
-}
-]
 }
 ]
