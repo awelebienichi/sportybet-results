@@ -2,6 +2,64 @@
 "from": 1794378137,
 "tickets": [
 {
+"code": "Q4SDFX",
+"at": 1797529560,
+"when": "Thu 17 Dec 18:46",
+"kind": "top rated markets",
+"odds": 1.86,
+"status": "open",
+"legs": [
+{
+"t": "Thu 21:00",
+"game": "Lugano vs St. Truidense VV",
+"pick": "Goal bounds 2-5+",
+"odds": 1.15,
+"ts": 1797537600.0,
+"k": "74173390|450001||25",
+"eid": "sr:match:74173390",
+"mid": "450001",
+"spec": "",
+"oid": "25"
+},
+{
+"t": "Thu 21:00",
+"game": "PFC CSKA Sofia vs FC Thun",
+"pick": "PFC CSKA Sofia or GG",
+"odds": 1.08,
+"ts": 1797537600.0,
+"k": "74173414|860||74",
+"eid": "sr:match:74173414",
+"mid": "860",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Thu 21:00",
+"game": "Crewe Alexandra vs Salford City",
+"pick": "Goal bounds 2-5+",
+"odds": 1.21,
+"ts": 1797537600.0,
+"k": "72342482|450001||25",
+"eid": "sr:match:72342482",
+"mid": "450001",
+"spec": "",
+"oid": "25"
+},
+{
+"t": "Thu 21:00",
+"game": "Ajax vs Getafe",
+"pick": "Ajax to win (1UP)",
+"odds": 1.24,
+"ts": 1797537600.0,
+"k": "74173384|60200||1",
+"eid": "sr:match:74173384",
+"mid": "60200",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
 "code": "Q682SV",
 "at": 1794631960,
 "when": "Sat 14 Nov 05:52",
