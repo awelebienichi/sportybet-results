@@ -1,5 +1,21 @@
 [
 {
+"when": "Thu 17 Dec 18:27",
+"at": 1797528470,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "live",
+"strategy": "mix",
+"legs": 10,
+"strict": "relaxed",
+"rid": "mxru16hyvylt",
+"target": 10
+},
+"ok": false,
+"msg": "17 games are in play, but none fits that strategy right now (6 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
+},
+{
 "when": "Thu 17 Dec 17:42",
 "at": 1797525731,
 "req": {
@@ -4256,26 +4272,5 @@
 "chance": 0.7052
 }
 ]
-},
-{
-"when": "Wed 16 Dec 07:54",
-"at": 1797404053,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxprsfsdr33b"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for 1st half Over 0.5 (Wed 16) out of 151 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
