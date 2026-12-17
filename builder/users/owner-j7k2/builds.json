@@ -1,5 +1,26 @@
 [
 {
+"when": "Thu 17 Dec 06:25",
+"at": 1797485104,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 6,
+"tickets": 1,
+"days": [
+"2026-12-17"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxr47op2c9ik"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Thu 17) out of 74 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Thu 17 Dec 06:24",
 "at": 1797485050,
 "req": {
@@ -3634,91 +3655,6 @@
 ],
 "book": "BetPawa",
 "chance": 0.0752
-}
-]
-},
-{
-"when": "Wed 16 Dec 07:25",
-"at": 1797402379,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "convert",
-"code": "R5MRS0",
-"from": "sportybet",
-"to": "msport",
-"rid": "mxpqxap02edt"
-},
-"ok": true,
-"kind": "R5MRS0 converted from SportyBet to MSport",
-"note": [
-"4 of the 6 legs on R5MRS0 are on the new MSport code, at MSport's current prices.",
-"Left out: FC Barcelona vs UD Valle de Aranguren U19: Over/Under \u2013 Over 3.5 (MSport isn't offering it); Real Madrid vs Albacete Balompie: Over/Under \u2013 Over 3.5 (MSport isn't offering it)."
-],
-"tickets": [
-{
-"code": "B2MC7Q7",
-"odds": 8.16,
-"legs": [
-{
-"t": "Wed 17:00",
-"game": "UD Las Zocas vs UD Las Palmas",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.82,
-"why": "from SportyBet R5MRS0",
-"ts": 1797436800.0,
-"eid": "sr:match:72885436",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885436|18|total=3.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "CD Utrera U19 vs Marbella FC",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.53,
-"why": "from SportyBet R5MRS0",
-"ts": 1797440400.0,
-"eid": "sr:match:72884388",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72884388|18|total=3.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Arucas CF vs CD Tenerife",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.89,
-"why": "from SportyBet R5MRS0",
-"ts": 1797440400.0,
-"eid": "sr:match:72885446",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885446|18|total=3.5|12"
-},
-{
-"t": "Wed 18:45",
-"game": "GVVV Veenendaal vs Feyenoord",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over/Under \u2013 Over 3.5",
-"odds": 1.55,
-"why": "from SportyBet R5MRS0",
-"ts": 1797443100.0,
-"eid": "sr:match:76341604",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "76341604|18|total=3.5|12"
-}
-],
-"book": "MSport",
-"chance": 0.1009
 }
 ]
 }
