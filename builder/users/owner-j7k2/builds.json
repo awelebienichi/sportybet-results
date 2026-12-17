@@ -1,5 +1,26 @@
 [
 {
+"when": "Thu 17 Dec 19:09",
+"at": 1797530998,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ggbank",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-17",
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxrvbfatg9r7"
+},
+"ok": false,
+"msg": "Builder error: 'ggbank'"
+},
+{
 "when": "Thu 17 Dec 18:28",
 "at": 1797528509,
 "req": {
@@ -4185,30 +4206,6 @@
 "gb25"
 ],
 "rid": "mxpu7e7iu6kh"
-},
-"ok": false,
-"msg": "This ticket type has been removed from the builder \u2013 please pick another type."
-},
-{
-"when": "Wed 16 Dec 08:59",
-"at": 1797407964,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"markets": [
-"hgg"
-],
-"rid": "mxpu5u04e9u5"
 },
 "ok": false,
 "msg": "This ticket type has been removed from the builder \u2013 please pick another type."
