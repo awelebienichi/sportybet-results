@@ -1,5 +1,70 @@
 [
 {
+"when": "Thu 17 Dec 06:04",
+"at": 1797483899,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 4",
+"note": [
+"Stake \u20a611,233 \u2192 returns \u20a628,419 if it wins"
+],
+"tickets": [
+{
+"code": "S4PHWG",
+"odds": 2.53,
+"legs": [
+{
+"t": "Thu 12:00",
+"game": "Hong Linh Ha Tinh FC vs Ninh Binh FC",
+"lg": "Vietnam - V-League 1",
+"pick": "1st half Under 1.5",
+"odds": 1.37,
+"why": "1st half Under 1.5 at 1.37 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797505200.0,
+"eid": "sr:match:74090568",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "74090568|68|total=1.5|13"
+},
+{
+"t": "Thu 19:00",
+"game": "FC Andorra vs Tenerife CD",
+"lg": "Spain - Copa del Rey",
+"pick": "1st half Under 1.5",
+"odds": 1.38,
+"why": "1st half Under 1.5 at 1.38 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797530400.0,
+"eid": "sr:match:77140706",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "77140706|68|total=1.5|13"
+},
+{
+"t": "Thu 22:00",
+"game": "CSD Xelaju MC vs CSD Municipal",
+"lg": "Guatemala - Liga Nacional",
+"pick": "1st half Under 1.5",
+"odds": 1.34,
+"why": "1st halves: 0.9 goals a game, Under 1.5 in 80% / 80% of the teams' last games; market expects few goals (Over 2.5 45%); chances worth 1.7 goals a game; few-goals check: Flashscore home/away form 75%, FotMob: 2.4 goals a game, Vitibet tip 1-0, season: 2.4 goals a game, shots back it (chances worth 1.7 goals a game) (1st half Under 1.5 rollover)",
+"ts": 1797541200.0,
+"eid": "sr:match:77822622",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "77822622|68|total=1.5|13"
+}
+],
+"chance": 0.341
+}
+]
+},
+{
 "when": "Wed 16 Dec 06:04",
 "at": 1797397473,
 "req": {
