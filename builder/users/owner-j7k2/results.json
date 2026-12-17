@@ -2,6 +2,76 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "NB5TC0",
+"at": 1797485050,
+"when": "Thu 17 Dec 06:24",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 238.14,
+"status": "open",
+"legs": [
+{
+"t": "Thu 13:00",
+"game": "Bandari FC vs Mara Sugar FC",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797508800.0,
+"k": "74057016|1||2",
+"eid": "sr:match:74057016",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Thu 13:00",
+"game": "Aps Bomet FC vs Tusker Football Club",
+"pick": "Draw",
+"odds": 2.95,
+"ts": 1797508800.0,
+"k": "74057032|1||2",
+"eid": "sr:match:74057032",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Thu 13:00",
+"game": "Spitfire FC vs Kisumu All Stars FC",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797508800.0,
+"k": "111111114792217|1||2",
+"eid": "sr:match:111111114792217",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Thu 14:00",
+"game": "3K FC vs Shabana FC",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797512400.0,
+"k": "74057028|1||2",
+"eid": "sr:match:74057028",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Thu 17:00",
+"game": "Unisport Du Haut Nkam vs Colombe Sportive Du Dja Et Lobo",
+"pick": "Draw",
+"odds": 3.1,
+"ts": 1797523200.0,
+"k": "77818458|1||2",
+"eid": "sr:match:77818458",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "RT283R",
 "at": 1797484955,
 "when": "Thu 17 Dec 06:22",
