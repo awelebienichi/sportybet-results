@@ -647,7 +647,10 @@
 "eid": "sr:match:74173384",
 "mid": "1",
 "spec": "",
-"oid": "1"
+"oid": "1",
+"r": "L",
+"sc": "1-2",
+"ht": "1-0"
 },
 {
 "t": "Thu 21:00",
@@ -1121,7 +1124,7 @@
 "when": "Thu 17 Dec 06:05",
 "kind": "daily rollover \u2013 day 4",
 "odds": 2.53,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Thu 12:00",
@@ -1163,7 +1166,10 @@
 "eid": "sr:match:77822622",
 "mid": "68",
 "spec": "total=1.5",
-"oid": "13"
+"oid": "13",
+"r": "W",
+"sc": "0-1",
+"ht": "0-1"
 }
 ]
 },
