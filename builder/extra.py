@@ -66,7 +66,7 @@ def fb_verdict(leg, fb):
         if over and ln >= 2.5: bad = fb.get("under-2-5-goals", 0) >= 70
         if not over: bad = fb.get("over-2-5-goals", 0) >= 70 or (ln <= 1.5 and fb.get("over-1-5-goals", 0) >= 70)
     if mid == "450001" and oid == "25": sup = fb.get("over-1-5-goals")
-    if mid in ("29", "860") and oid == "74": sup = fb.get("btts")
+    if mid in ("29", "860", "862") and oid == "74": sup = fb.get("btts")
     if mid == "60" and oid == "2": bad = fb.get("over-3-5-goals", 0) >= 70     # a goal-fest tip is no half-time draw
     return sup, bad
 
@@ -110,6 +110,7 @@ def fs_rate(leg, F):
     if mid == "10": return {"9": both(lambda g, a: g >= a, lambda g, a: g <= a), "11": both(lambda g, a: g <= a, lambda g, a: g >= a)}.get(oid)
     if mid == "29": return both(lambda g, a: g > 0 and a > 0, lambda g, a: g > 0 and a > 0) if oid == "74" else None
     if mid == "860" and oid == "74": return both(lambda g, a: g > a or (g > 0 and a > 0), lambda g, a: g < a or (g > 0 and a > 0))
+    if mid == "862" and oid == "74": return both(lambda g, a: g < a or (g > 0 and a > 0), lambda g, a: g > a or (g > 0 and a > 0))   # away team or GG
     if mid == "450001" and oid == "25": return both(lambda g, a: g + a >= 2, lambda g, a: g + a >= 2)
     if mid == "18" and ln is not None:
         ov = oid == "12"; return both(lambda g, a: (g + a > ln) == ov, lambda g, a: (g + a > ln) == ov)

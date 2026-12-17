@@ -185,10 +185,10 @@ def verdict(leg, s):
         gg = h > 0 and a > 0
         if gg: return "W" if oid == "74" else "L"
         return ("L" if oid == "74" else "W") if fin else ""
-    if mid == "860":                        # home team or GG
+    if mid in ("860", "862"):               # home (860) / away (862) team or GG
         if h > 0 and a > 0: return "W" if oid == "74" else "L"
         if not fin: return ""
-        return "W" if (h > a) == (oid == "74") else "L"
+        return "W" if ((h > a) if mid == "860" else (a > h)) == (oid == "74") else "L"
     if mid == "450001" and oid == "25":     # goal bounds 2-5+ = two goals or more
         if h + a >= 2: return "W"
         return "L" if fin else ""
