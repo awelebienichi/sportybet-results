@@ -43,7 +43,8 @@ def write_index():
         except Exception: n = 0
         wk = [m for m in prof.get("moves", []) if time.time() - m["at"] < 7 * 86400]
         out.append(dict(u=uid, name=prof.get("name", uid), last=prof.get("last", 0), builds=n, owner=bool(prof.get("owner")), suspended=bool(prof.get("suspended")),
-                        phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending"))))
+                        phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending")),
+                        sub=sub_status(uid, prof)[0], sub_until=int(sub_status(uid, prof)[1])))
     json.dump(sorted(out, key=lambda x: -x["last"]), open(os.path.join(USERS, "index.json"), "w"))
 
 import hashlib
@@ -156,3 +157,38 @@ def reset_device(uid):
     """site owner: the next phone to open the account becomes its phone"""
     prof = profile(uid); prof.pop("device", None); prof.pop("pending", None)
     prof.setdefault("moves", []).append(dict(at=int(time.time()), how="reset by owner")); _save_prof(uid, prof)
+
+# ---------- subscriptions (17 Dec, user: "3 days free, then 2 weeks ₦5,000, one month ₦10,000") ----------
+# Free trial: 3 days from sign-up (profile "created"). After that a person needs "paid_until" in the future. Until Paystack is
+# set up, the site owner adds time by hand from the Users tab after being paid (admin action add_sub). The owner never pays.
+TRIAL_DAYS = 3
+PLANS = {"2w": (14, 5000, "2 weeks"), "1m": (30, 10000, "1 month")}
+PAYINFO = os.path.join(USERS, "payinfo.json")
+
+def sub_status(uid, prof=None):
+    """("owner" | "paid" | "trial" | "ended", until timestamp)"""
+    prof = prof if prof is not None else profile(uid)
+    if uid == OWNER or prof.get("owner"): return "owner", 0
+    now = time.time(); paid = prof.get("paid_until", 0); trial = prof.get("created", 0) + TRIAL_DAYS * 86400
+    if paid > now: return "paid", paid
+    if trial > now: return "trial", trial
+    return "ended", max(paid, trial)
+
+def add_sub(uid, plan):
+    """owner: add a plan's days (on top of any time still left)"""
+    if plan not in PLANS: return False
+    prof = profile(uid); now = int(time.time()); days, naira, name = PLANS[plan]
+    prof["paid_until"] = max(now, prof.get("paid_until", 0)) + days * 86400
+    prof.setdefault("payments", []).append(dict(at=now, plan=plan, naira=naira, how="added by owner"))
+    _save_prof(uid, prof); return True
+
+def set_payinfo(text):
+    json.dump(dict(text=str(text)[:600], at=int(time.time())), open(PAYINFO, "w"))
+
+SUB_FREE = ("hello", "device_hello", "device_move", "skip_reset", "reset_results", "clear_builds", "rollover_stop")   # always allowed
+def sub_gate(uid, req):
+    """None when this person may build; otherwise why not"""
+    if req.get("type") in SUB_FREE: return None
+    st, _ = sub_status(uid)
+    if st != "ended": return None
+    return "Your free trial has ended. Subscribe to keep building: 2 weeks ₦5,000 or 1 month ₦10,000 – see 'Your plan' at the top of your page."

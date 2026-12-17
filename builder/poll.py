@@ -65,6 +65,14 @@ def handle(msgs, state):
             if req.get("action") in ("hide", "show"):                            # owner's Ticket types list: hide / bring back a type for everyone
                 if users.set_hidden(str(req.get("target", "")), req["action"] == "hide"): print("ticket type", req["action"], req["target"], flush=True)
                 continue
+            if req.get("action") == "add_sub":                                    # owner: "+2 weeks" / "+1 month" after being paid (target "uid|plan")
+                who, _, plan = str(req.get("target", "")).partition("|"); who = users.resolve(who)
+                if who != users.OWNER and users.add_sub(who, plan):
+                    users.write_index(); d, n, name = users.PLANS[plan]
+                    notifier(users.OWNER)(f"{users.profile(who).get('name', who)}: +{name}", f"Paid ₦{n:,} – active until {dt.datetime.fromtimestamp(users.profile(who)['paid_until'], LAGOS):%a %d %b %H:%M}.", "default", "moneybag")
+                continue
+            if req.get("action") == "set_payinfo":                                # owner: how people pay (shown in everyone's plan box)
+                users.set_payinfo(req.get("target", "")); continue
             tgt = users.resolve(req.get("target"))
             if tgt != users.OWNER and req.get("action") == "reset_device":          # owner: this person's next phone becomes their phone
                 users.reset_device(tgt); users.write_index()
@@ -97,6 +105,16 @@ def handle(msgs, state):
                 if re.fullmatch(r"[A-Za-z0-9_-]{6,40}", str(req.get("rid", ""))):
                     subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(dict(ok=False, msg=gate, note=[], tickets=[])), f"https://ntfy.sh/sportylive-{req['rid']}"], capture_output=True)
                 continue
+        if uid != users.OWNER:                                                  # 17 Dec: 3-day trial, then a paid plan
+            gate = users.sub_gate(uid, req)
+            if gate:
+                print("refused (plan ended):", uid, req.get("type"), flush=True)
+                B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+                B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req={k: v for k, v in req.items() if k not in ("pk", "_dev", "sig", "key")}, ok=False, msg=gate))
+                json.dump(B[:40], open(P["builds"], "w"), indent=0)
+                if re.fullmatch(r"[A-Za-z0-9_-]{6,40}", str(req.get("rid", ""))):
+                    subprocess.run(["curl", "-s", "-m", "20", "-d", json.dumps(dict(ok=False, msg=gate, note=[], tickets=[])), f"https://ntfy.sh/sportylive-{req['rid']}"], capture_output=True)
+                users.remember(uid, req.get("name")); continue
         for _k in ("pk", "_dev"): req.pop(_k, None)                             # the phone's key isn't kept in the request lists
         users.remember(uid, req.get("name"))
         if req.get("type") in ("hello", "device_hello", "device_move"): continue    # first visit / phone check-in: nothing to build
