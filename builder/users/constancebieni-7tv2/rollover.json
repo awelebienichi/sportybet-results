@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-17",
+"day": 4,
+"code": "S4PHWG",
+"stake": 11233,
+"odds": 2.53,
+"result": "won",
+"returned": 28419
+},
+{
 "date": "2026-12-16",
 "day": 3,
 "code": "JN4P18",
@@ -201,17 +210,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 11233,
+"stake": 28419,
 "odds": 6.0,
 "hour": 6,
-"day": 4,
+"day": 5,
 "current": {
 "date": "2026-12-17",
 "code": "S4PHWG",
 "odds": 2.53,
 "stake": 11233,
 "n": 3,
-"result": null
+"result": "won"
 },
 "started": "2026-12-14",
 "short": "lower",
