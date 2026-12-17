@@ -1,5 +1,79 @@
 [
 {
+"when": "Thu 17 Dec 11:14",
+"at": 1797502497,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-17"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxreeknv6krx"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Chance all 3 legs win: about 57%."
+],
+"tickets": [
+{
+"code": "PEWQU2",
+"odds": 1.51,
+"legs": [
+{
+"t": "Thu 18:45",
+"game": "Excelsior \u00b431 vs NEC Nijmegen",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 at 1.14 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 70%; Flashscore home/away form 80%, money coming in: Over 1.31 \u2192 1.14 in 64h",
+"ts": 1797529500.0,
+"eid": "sr:match:76341602",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76341602|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Avila CF vs Real Madrid",
+"lg": "Spain - Copa del Rey",
+"pick": "Over 2.5",
+"odds": 1.12,
+"why": "Over 2.5 at 1.12 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 90%; chances worth 3.0 goals a game (shots on target); Flashscore home/away form 65%",
+"ts": 1797537600.0,
+"eid": "sr:match:77140682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77140682|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Monaco vs Lincoln Red Imps",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Over 2.5",
+"odds": 1.18,
+"why": "Over 2.5 at 1.18 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 60%; chances worth 3.2 goals a game (shots on target); Flashscore home/away form 55%, Vitibet tip 4-1, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797537600.0,
+"eid": "sr:match:74173386",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173386|18|total=2.5|12"
+}
+],
+"chance": 0.5734
+}
+]
+},
+{
 "when": "Thu 17 Dec 10:23",
 "at": 1797499403,
 "req": {
@@ -3627,80 +3701,6 @@
 }
 ],
 "chance": 0.5781
-}
-]
-},
-{
-"when": "Wed 16 Dec 07:45",
-"at": 1797403558,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxprlyw01wnn"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"Chance all 3 legs win: about 60%."
-],
-"tickets": [
-{
-"code": "J7FEDB",
-"odds": 1.43,
-"legs": [
-{
-"t": "Wed 19:00",
-"game": "CD Castellon vs Albacete Balompie",
-"lg": "Spain - Copa del Rey",
-"pick": "1st half CD Castellon corners Under 4.5",
-"odds": 1.14,
-"why": "CD Castellon 100% and Albacete Balompie 90% of their last games under 4.5 (averages 2.2 / 2.0)",
-"ts": 1797444000.0,
-"eid": "sr:match:77140708",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "77140708|900302|total=4.5|31"
-},
-{
-"t": "Wed 21:00",
-"game": "Napoli vs Fiorentina",
-"lg": "Italy - Coppa Italia",
-"pick": "1st half Napoli corners Under 4.5",
-"odds": 1.1,
-"why": "Napoli 100% and Fiorentina 90% of their last games under 4.5 (averages 2.2 / 2.3)",
-"ts": 1797451200.0,
-"eid": "sr:match:74748306",
-"mid": "900302",
-"spec": "total=4.5",
-"oid": "31",
-"k": "74748306|900302|total=4.5|31"
-},
-{
-"t": "Wed 21:00",
-"game": "CD Mirandes vs RC Deportivo de A Coruna",
-"lg": "Spain - Copa del Rey",
-"pick": "1st half CD Mirandes corners Over 0.5",
-"odds": 1.14,
-"why": "CD Mirandes 89% and RC Deportivo de A Coruna 100% of their last games over 0.5 (averages 2.8 / 2.6)",
-"ts": 1797451200.0,
-"eid": "sr:match:77140688",
-"mid": "900302",
-"spec": "total=0.5",
-"oid": "30",
-"k": "77140688|900302|total=0.5|30"
-}
-],
-"chance": 0.6043
 }
 ]
 }
