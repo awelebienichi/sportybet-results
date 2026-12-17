@@ -1059,8 +1059,8 @@ def rebuild_finish(games, G, unloaded, busy, gone, usable, target, code, req):
         if abs(p / target - 1) <= .01: note.append(f"Total odds {p:,.2f} – on your target of {target:g}.")
         elif p < target: note.append(f"Highest odds possible with your markets on these games: {p:,.2f} (you asked for {target:g}).")
         else: note.append(f"Closest the prices allow: {p:,.2f} (you asked for {target:g}).")
-    how = {"mix": " – safest market per game", "best": " – tracker's best markets"}.get(req.get("preset"), "")
-    return finish([legs], "rebuild", {"rebuild": f"rebuild of {code}{how}"}, note, req)
+    how = {"mix": " – best market per fixture", "best": " – top rated markets"}.get(req.get("preset"), "")
+    return finish([legs], "rebuild", {"rebuild": f"rebuilt ticket from {code}{how}"}, note, req)
 
 # ---------- combine several booking codes into one ----------
 def combine(req):
@@ -1119,7 +1119,7 @@ def combine(req):
             T = [list({p["eid"]: p for p in t}.values()) for t in T]
             note.append(f"{N_} tickets × {L_} legs needs {N_ * L_} legs but the codes have {n}, so some games are on more than one ticket.")
         T = [t for t in T if t]
-    return finish(T, "combine", {"combine": "combined " + " + ".join(codes)}, note, req)
+    return finish(T, "combine", {"combine": "merged tickets " + " + ".join(codes)}, note, req)
 
 def pick_markets(G, LX, groups, want):
     """'Choose markets': every game, the best of the ticked markets (both teams' last 10 + meetings), never the weaker side"""
@@ -1262,7 +1262,7 @@ def finish(T, kind, names, note, req):
     """book every ticket, reload and check it, report"""
     if req.get("_legs_only"):                                                    # combined football + basketball ticket: hand the legs back, book later
         return dict(ok=bool(T and T[0]), legs=(T[0] if T else []), note=note, kind=names.get(kind, kind))
-    if AVOID["hit"]: note.append(f"{len(AVOID['hit'])} game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).")
+    if AVOID["hit"]: note.append(f"{len(AVOID['hit'])} game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).")
     res = []
     for t in T:
         t.sort(key=lambda p: p["ts"])
@@ -1498,7 +1498,7 @@ def main(req):
             import extra
             P, dropped = extra.confirm(P, legs * nt)
         except Exception as e: print("extra checks skipped:", e)
-    names = {"o25bank": "Over 2.5 bankers – highest win rate (1.45 or less, lowest price first, shots-backed)", "dcall": "double chance – all together (favourite or draw: better form and better shots, short price)", "h1u15": "1st half Under 1.5 – all together (few goals expected, quiet 1st halves, no big favourite)", "nil": "full-time 0-0 (most likely, near-fair price – singles or doubles)", "ftdrawall": "full-time draw – all together (close match, few goals expected, 2.80–3.50)", "htdrawall": "half-time draw – all together (quiet 1st halves, few goals expected, 2.50 or less)", "row3any": "3 goals in a row – No (any team)", "row3team": "3 goals in a row – No (home / away team)", "corners": "corners – all markets (total and team corners, full time and 1st half)", "drawweak": "full-time draw – two weak teams", "htdrawweak": "half-time draw – weak teams", "goalfest": "goal-fest teams (season data)", "gfbounce": "goal-fest bounce-back (Over 2.5 after a quiet game)", "lowbounce": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)", "h1bounce": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)", "goalmix": "Over 2.5 + Over 1.5 mix (high-scoring teams)", "o25all": "Over 2.5 – all pickers together (lowest prices, goal-fest, youth & women)", "o35all": "Over 3.5 – all together (lowest prices + goal-fest)", "o25quiet": "Over 2.5 – strong teams after 3 games without Over 2.5", "o25quiet2": "Over 2.5 – strong teams after 2 games without Over 2.5", "earlynogoal": "no goal in the first minutes (1–5 / 1–10 minutes draw)", "beaten": "always-beaten teams (season data)", "drawlow": "draw & low-scoring teams (season data)", "markets": "your chosen markets", "htdraw": "half-time draw", "gg": "GG (both teams score)", "best": "your tracker's best markets", "mix": "safest market per game", "h2o05": "2nd half Over 0.5", "fav2h": "strong team to score in the 2nd half", "h1o05": "1st half Over 0.5", "fav1h": "strong team to score in the 1st half", "fav": "strong favourites to win", "smallfav": "smallest-odds favourites to win", "o15": "Over 1.5", "o25": "Over 2.5 (lowest prices first)",
+    names = {"o25bank": "Over 2.5 bankers – highest win rate (1.45 or less, lowest price first, shots-backed)", "dcall": "double chance – all together (favourite or draw: better form and better shots, short price)", "h1u15": "1st half Under 1.5 – all together (few goals expected, quiet 1st halves, no big favourite)", "nil": "full-time 0-0 (most likely, near-fair price – singles or doubles)", "ftdrawall": "full-time draw – all together (close match, few goals expected, 2.80–3.50)", "htdrawall": "half-time draw – all together (quiet 1st halves, few goals expected, 2.50 or less)", "row3any": "3 goals in a row – No (any team)", "row3team": "3 goals in a row – No (home / away team)", "corners": "corners – all markets (total and team corners, full time and 1st half)", "drawweak": "full-time draw – two weak teams", "htdrawweak": "half-time draw – weak teams", "goalfest": "goal-fest teams (season data)", "gfbounce": "goal-fest bounce-back (Over 2.5 after a quiet game)", "lowbounce": "low-scoring teams back to low (Under 2.5 after a 3+ goal game)", "h1bounce": "1st half Over 0.5 bounce-back (after 3 half-time 0-0s)", "goalmix": "Over 2.5 + Over 1.5 mix (high-scoring teams)", "o25all": "Over 2.5 – all pickers together (lowest prices, goal-fest, youth & women)", "o35all": "Over 3.5 – all together (lowest prices + goal-fest)", "o25quiet": "Over 2.5 – strong teams after 3 games without Over 2.5", "o25quiet2": "Over 2.5 – strong teams after 2 games without Over 2.5", "earlynogoal": "no goal in the first minutes (1–5 / 1–10 minutes draw)", "beaten": "always-beaten teams (season data)", "drawlow": "draw & low-scoring teams (season data)", "markets": "your chosen markets", "htdraw": "half-time draw", "gg": "GG (both teams score)", "best": "top rated markets", "mix": "best market per fixture", "h2o05": "2nd half Over 0.5", "fav2h": "strong team to score in the 2nd half", "h1o05": "1st half Over 0.5", "fav1h": "strong team to score in the 1st half", "fav": "strong favourites to win", "smallfav": "smallest-odds favourites to win", "o15": "Over 1.5", "o25": "Over 2.5 (lowest prices first)",
              "o25yw": "Over 2.5 (strong teams in youth & women's leagues)", "u25": "Under 2.5 (low-scoring leagues)"}
     note = []                                                                    # 15 Dec (user): no "legs dropped because the stats sites ..." message after a build
     target = float(req.get("target") or 0)
