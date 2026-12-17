@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "PEWQU2",
+"at": 1797502497,
+"when": "Thu 17 Dec 11:14",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.51,
+"status": "open",
+"legs": [
+{
+"t": "Thu 18:45",
+"game": "Excelsior \u00b431 vs NEC Nijmegen",
+"pick": "Over 2.5",
+"odds": 1.14,
+"ts": 1797529500.0,
+"k": "76341602|18|total=2.5|12",
+"eid": "sr:match:76341602",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Avila CF vs Real Madrid",
+"pick": "Over 2.5",
+"odds": 1.12,
+"ts": 1797537600.0,
+"k": "77140682|18|total=2.5|12",
+"eid": "sr:match:77140682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 21:00",
+"game": "Monaco vs Lincoln Red Imps",
+"pick": "Over 2.5",
+"odds": 1.18,
+"ts": 1797537600.0,
+"k": "74173386|18|total=2.5|12",
+"eid": "sr:match:74173386",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "K27HMG",
 "at": 1797498874,
 "when": "Thu 17 Dec 10:14",
