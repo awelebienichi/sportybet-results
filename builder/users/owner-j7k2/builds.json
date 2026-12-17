@@ -1,5 +1,108 @@
 [
 {
+"when": "Thu 17 Dec 06:24",
+"at": 1797485050,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 12,
+"tickets": 1,
+"days": [
+"2026-12-17"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxr46kkjpsbe"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 5 games passed the checks (Thu 17, 85 games on SportyBet), so this ticket has 5 legs instead of 12. Tick more days or use 'Relaxed' for more.",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "NB5TC0",
+"odds": 238.14,
+"legs": [
+{
+"t": "Thu 13:00",
+"game": "Bandari FC vs Mara Sugar FC",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 35%), draw price 2.8; Flashscore home/away form 30%",
+"ts": 1797508800.0,
+"eid": "sr:match:74057016",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057016|1||2"
+},
+{
+"t": "Thu 13:00",
+"game": "Aps Bomet FC vs Tusker Football Club",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 35%), draw price 2.95; Flashscore home/away form 40%",
+"ts": 1797508800.0,
+"eid": "sr:match:74057032",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057032|1||2"
+},
+{
+"t": "Thu 13:00",
+"game": "Spitfire FC vs Kisumu All Stars FC",
+"lg": "Kenya - Super League",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 42%), draw price 3.1",
+"ts": 1797508800.0,
+"eid": "sr:match:111111114792217",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114792217|1||2"
+},
+{
+"t": "Thu 14:00",
+"game": "3K FC vs Shabana FC",
+"lg": "Kenya - Premier League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 39%), draw price 3.0; Flashscore home/away form 40%",
+"ts": 1797512400.0,
+"eid": "sr:match:74057028",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74057028|1||2"
+},
+{
+"t": "Thu 17:00",
+"game": "Unisport Du Haut Nkam vs Colombe Sportive Du Dja Et Lobo",
+"lg": "Cameroon - Elite One",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 42%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1797523200.0,
+"eid": "sr:match:77818458",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77818458|1||2"
+}
+],
+"chance": 0.0033
+}
+]
+},
+{
 "when": "Thu 17 Dec 06:22",
 "at": 1797484955,
 "req": {
@@ -3616,206 +3719,6 @@
 ],
 "book": "MSport",
 "chance": 0.1009
-}
-]
-},
-{
-"when": "Wed 16 Dec 07:23",
-"at": 1797402197,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 12,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxpquq55angh"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 12 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
-],
-"tickets": [
-{
-"code": "WRB8QA",
-"odds": 465387.75,
-"legs": [
-{
-"t": "Wed 12:30",
-"game": "Ario Eslamshahr vs Shahin Bandar Ameri",
-"lg": "Iran - Azadegan League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 36%), draw price 3.1; Flashscore home/away form 20%",
-"ts": 1797420600.0,
-"eid": "sr:match:76911498",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76911498|1||2"
-},
-{
-"t": "Wed 13:00",
-"game": "Muranga Seal vs Kakamega Homeboyz",
-"lg": "Kenya - Premier League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 43%), draw price 3.0; Flashscore home/away form 35%",
-"ts": 1797422400.0,
-"eid": "sr:match:74057024",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057024|1||2"
-},
-{
-"t": "Wed 13:25",
-"game": "AL Jandal vs Al-Orobah",
-"lg": "Saudi Arabia - Division 1",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 45%",
-"ts": 1797423900.0,
-"eid": "sr:match:77571396",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77571396|1||2"
-},
-{
-"t": "Wed 13:30",
-"game": "Cascada SC vs Al Qanater Al Khayreyah Club",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 35%), draw price 2.8",
-"ts": 1797424200.0,
-"eid": "sr:match:111111114735058",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735058|1||2"
-},
-{
-"t": "Wed 13:30",
-"game": "El-Obour SC vs Gomhoryet Shebin",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 2.95,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 37%), draw price 2.95",
-"ts": 1797424200.0,
-"eid": "sr:match:111111114735064",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735064|1||2"
-},
-{
-"t": "Wed 13:30",
-"game": "Raa SC vs Levels FC",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.2",
-"ts": 1797424200.0,
-"eid": "sr:match:111111114735060",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735060|1||2"
-},
-{
-"t": "Wed 14:30",
-"game": "Hungry Lion vs Lerumo Lions FC",
-"lg": "South Africa - Championship",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 38%), draw price 2.8; Flashscore home/away form 30%",
-"ts": 1797427800.0,
-"eid": "sr:match:74058214",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058214|1||2"
-},
-{
-"t": "Wed 14:30",
-"game": "Midlands Wanderers FC vs Highbury FC",
-"lg": "South Africa - Championship",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 37%), draw price 2.8; Flashscore home/away form 25%",
-"ts": 1797427800.0,
-"eid": "sr:match:74058212",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74058212|1||2"
-},
-{
-"t": "Wed 15:00",
-"game": "SC Vianense vs CD Mafra",
-"lg": "Portugal - Taca de Portugal",
-"pick": "Draw",
-"odds": 3.25,
-"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 47%), draw price 3.25; Flashscore home/away form 30%",
-"ts": 1797429600.0,
-"eid": "sr:match:77062420",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77062420|1||2"
-},
-{
-"t": "Wed 16:00",
-"game": "Al Mokawloon Al Arab vs Modern Sport FC",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 32%), draw price 2.85; Flashscore home/away form 30%",
-"ts": 1797433200.0,
-"eid": "sr:match:73463770",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463770|1||2"
-},
-{
-"t": "Wed 17:00",
-"game": "Polokwane City vs Lamontville Golden Arrows",
-"lg": "South Africa - Premiership",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 35%), draw price 2.9; Flashscore home/away form 50%",
-"ts": 1797436800.0,
-"eid": "sr:match:73258930",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73258930|1||2"
-},
-{
-"t": "Wed 19:00",
-"game": "Al Sharqiya Enppi vs Talaea El Gaish",
-"lg": "Egypt - Premier League",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 34%), draw price 2.9; Flashscore home/away form 40%",
-"ts": 1797444000.0,
-"eid": "sr:match:73463772",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73463772|1||2"
-}
-],
-"chance": 0.0
 }
 ]
 }
