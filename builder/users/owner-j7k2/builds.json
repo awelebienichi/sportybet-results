@@ -1,5 +1,122 @@
 [
 {
+"when": "Thu 17 Dec 06:22",
+"at": 1797484955,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-17"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxr44hrtgzqh"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Only 6 games passed the checks (Thu 17, 85 games on SportyBet), so this ticket has 6 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Chance all 6 legs win: about 21%."
+],
+"tickets": [
+{
+"code": "RT283R",
+"odds": 3.47,
+"legs": [
+{
+"t": "Thu 12:00",
+"game": "AS Roma vs UC Albinoleffe",
+"lg": "Italy - Primavera 1",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 40% / 80%; Flashscore home/away form 70%",
+"ts": 1797505200.0,
+"eid": "sr:match:72440080",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72440080|18|total=2.5|12"
+},
+{
+"t": "Thu 17:00",
+"game": "Al Hilal SFC vs Abha Club",
+"lg": "Saudi Arabia - Saudi Pro League",
+"pick": "Over 2.5",
+"odds": 1.28,
+"why": "Over 2.5 at 1.28 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 30%; chances worth 2.2 goals a game (shots on target); Flashscore home/away form 55%, FotMob xG 3.3 a game",
+"ts": 1797523200.0,
+"eid": "sr:match:76638962",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76638962|18|total=2.5|12"
+},
+{
+"t": "Thu 18:45",
+"game": "Excelsior \u00b431 vs NEC Nijmegen",
+"lg": "Netherlands - KNVB beker",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 at 1.15 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 70%; Flashscore home/away form 80%, money coming in: Over 1.31 \u2192 1.15 in 60h",
+"ts": 1797529500.0,
+"eid": "sr:match:76341602",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76341602|18|total=2.5|12"
+},
+{
+"t": "Thu 20:00",
+"game": "Brighton & Hove Albion U21 vs FC Porto B",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.38,
+"why": "Over 2.5 at 1.38; teams' last 10 Over 2.5: 80% / 70%",
+"ts": 1797534000.0,
+"eid": "sr:match:73735056",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73735056|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Avila CF vs Real Madrid",
+"lg": "Spain - Copa del Rey",
+"pick": "Over 2.5",
+"odds": 1.15,
+"why": "Over 2.5 at 1.15 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 90%; chances worth 3.0 goals a game (shots on target); Flashscore home/away form 65%",
+"ts": 1797537600.0,
+"eid": "sr:match:77140682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77140682|18|total=2.5|12"
+},
+{
+"t": "Thu 21:00",
+"game": "Monaco vs Lincoln Red Imps",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Over 2.5",
+"odds": 1.18,
+"why": "Over 2.5 at 1.18 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 60%; chances worth 3.2 goals a game (shots on target); Flashscore home/away form 55%, Vitibet tip 4-1, shots back it (chances worth 3.2 goals a game)",
+"ts": 1797537600.0,
+"eid": "sr:match:74173386",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74173386|18|total=2.5|12"
+}
+],
+"chance": 0.2148
+}
+]
+},
+{
 "when": "Thu 17 Dec 06:05",
 "at": 1797483905,
 "req": {
@@ -3699,123 +3816,6 @@
 }
 ],
 "chance": 0.0
-}
-]
-},
-{
-"when": "Wed 16 Dec 07:14",
-"at": 1797401697,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o35all",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxpqey94pjbm"
-},
-"ok": true,
-"kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
-"note": [
-"Only 6 games passed the checks (Wed 16, 158 games on SportyBet), so this ticket has 6 legs instead of 15. Tick more days or use 'Relaxed' for more.",
-"Chance all 6 legs win: about 4%."
-],
-"tickets": [
-{
-"code": "R5MRS0",
-"odds": 19.04,
-"legs": [
-{
-"t": "Wed 12:00",
-"game": "FC Barcelona vs UD Valle de Aranguren U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.47,
-"why": "Over 3.5 lowest prices; expected goals 4.4 (each team's scoring v the other's conceding, last 10)",
-"ts": 1797418800.0,
-"eid": "sr:match:72883830",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72883830|18|total=3.5|12"
-},
-{
-"t": "Wed 17:00",
-"game": "UD Las Zocas vs UD Las Palmas",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.77,
-"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10)",
-"ts": 1797436800.0,
-"eid": "sr:match:72885436",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885436|18|total=3.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "CD Utrera U19 vs Marbella FC",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.49,
-"why": "Over 3.5 lowest prices; expected goals 3.9 (each team's scoring v the other's conceding, last 10)",
-"ts": 1797440400.0,
-"eid": "sr:match:72884388",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72884388|18|total=3.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Arucas CF vs CD Tenerife",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.78,
-"why": "Over 3.5 lowest prices; expected goals 4.3 (each team's scoring v the other's conceding, last 10)",
-"ts": 1797440400.0,
-"eid": "sr:match:72885446",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72885446|18|total=3.5|12"
-},
-{
-"t": "Wed 18:00",
-"game": "Real Madrid vs Albacete Balompie",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Over 3.5",
-"odds": 1.78,
-"why": "Over 3.5 lowest prices; expected goals 3.0 (each team's scoring v the other's conceding, last 10)",
-"ts": 1797440400.0,
-"eid": "sr:match:72884946",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "72884946|18|total=3.5|12"
-},
-{
-"t": "Wed 18:45",
-"game": "GVVV Veenendaal vs Feyenoord",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 3.5",
-"odds": 1.55,
-"why": "Over 3.5 lowest prices; expected goals 3.8 (each team's scoring v the other's conceding, last 10); Flashscore home/away form 60%, money coming in: Over 1.77 \u2192 1.55 in 36h",
-"ts": 1797443100.0,
-"eid": "sr:match:76341604",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "12",
-"k": "76341604|18|total=3.5|12"
-}
-],
-"chance": 0.0392
 }
 ]
 }
