@@ -2,6 +2,88 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "RT283R",
+"at": 1797484955,
+"when": "Thu 17 Dec 06:22",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 3.47,
+"status": "open",
+"legs": [
+{
+"t": "Thu 12:00",
+"game": "AS Roma vs UC Albinoleffe",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1797505200.0,
+"k": "72440080|18|total=2.5|12",
+"eid": "sr:match:72440080",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 17:00",
+"game": "Al Hilal SFC vs Abha Club",
+"pick": "Over 2.5",
+"odds": 1.28,
+"ts": 1797523200.0,
+"k": "76638962|18|total=2.5|12",
+"eid": "sr:match:76638962",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 18:45",
+"game": "Excelsior \u00b431 vs NEC Nijmegen",
+"pick": "Over 2.5",
+"odds": 1.15,
+"ts": 1797529500.0,
+"k": "76341602|18|total=2.5|12",
+"eid": "sr:match:76341602",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 20:00",
+"game": "Brighton & Hove Albion U21 vs FC Porto B",
+"pick": "Over 2.5",
+"odds": 1.38,
+"ts": 1797534000.0,
+"k": "73735056|18|total=2.5|12",
+"eid": "sr:match:73735056",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 21:00",
+"game": "Real Avila CF vs Real Madrid",
+"pick": "Over 2.5",
+"odds": 1.15,
+"ts": 1797537600.0,
+"k": "77140682|18|total=2.5|12",
+"eid": "sr:match:77140682",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Thu 21:00",
+"game": "Monaco vs Lincoln Red Imps",
+"pick": "Over 2.5",
+"odds": 1.18,
+"ts": 1797537600.0,
+"k": "74173386|18|total=2.5|12",
+"eid": "sr:match:74173386",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "S4PHWG",
 "at": 1797483905,
 "when": "Thu 17 Dec 06:05",
