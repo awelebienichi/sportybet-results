@@ -1,5 +1,94 @@
 [
 {
+"when": "Thu 17 Dec 18:46",
+"at": 1797529560,
+"req": {
+"u": "obicubana-j22i",
+"name": "Obi Cubana",
+"type": "best",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-17"
+],
+"strict": "strict",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxruh7739ss9"
+},
+"ok": true,
+"kind": "top rated markets",
+"note": [
+"Only 4 games passed the checks (Thu 17, 26 games on SportyBet), so this ticket has 4 legs instead of 10. Tick more days or use 'Relaxed' for more.",
+"Chance all 4 legs win: about 44%."
+],
+"tickets": [
+{
+"code": "Q4SDFX",
+"odds": 1.86,
+"legs": [
+{
+"t": "Thu 21:00",
+"game": "Lugano vs St. Truidense VV",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.15,
+"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 90%, footybets 87%, FotMob: 2.8 goals a game",
+"ts": 1797537600.0,
+"eid": "sr:match:74173390",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "74173390|450001||25"
+},
+{
+"t": "Thu 21:00",
+"game": "PFC CSKA Sofia vs FC Thun",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "PFC CSKA Sofia or GG",
+"odds": 1.08,
+"why": "stats rate 90% from both teams' last 10; Flashscore home/away form 90%, footybets 77%",
+"ts": 1797537600.0,
+"eid": "sr:match:74173414",
+"mid": "860",
+"spec": "",
+"oid": "74",
+"k": "74173414|860||74"
+},
+{
+"t": "Thu 21:00",
+"game": "Crewe Alexandra vs Salford City",
+"lg": "England - League Two",
+"pick": "Goal bounds 2-5+",
+"odds": 1.21,
+"why": "stats rate 89% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 99%, FotMob: 2.8 goals a game, FotMob xG 2.6 a game",
+"ts": 1797537600.0,
+"eid": "sr:match:72342482",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72342482|450001||25"
+},
+{
+"t": "Thu 21:00",
+"game": "Ajax vs Getafe",
+"lg": "International Clubs - UEFA Conference League",
+"pick": "Ajax to win (1UP)",
+"odds": 1.24,
+"why": "stats rate 80% from both teams' last 10; Flashscore home/away form 75%, FotMob: 10th vs 25th of 36, Vitibet 64%, Zulubet 71%, season: won 60%, rival lost 60%",
+"ts": 1797537600.0,
+"eid": "sr:match:74173384",
+"mid": "60200",
+"spec": "",
+"oid": "1",
+"k": "74173384|60200||1"
+}
+],
+"chance": 0.4415
+}
+]
+},
+{
 "when": "Thu 17 Dec 18:33",
 "at": 1797528817,
 "req": {
