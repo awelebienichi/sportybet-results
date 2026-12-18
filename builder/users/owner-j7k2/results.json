@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "XF7CFY",
+"at": 1797599496,
+"when": "Fri 18 Dec 14:11",
+"kind": "your chosen markets",
+"odds": 1.42,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:15",
+"game": "Olympique Akbou vs ES Setif",
+"pick": "1st half double chance Olympique Akbou or draw",
+"odds": 1.16,
+"ts": 1797603300.0,
+"k": "75049162|63||9",
+"eid": "sr:match:75049162",
+"mid": "63",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Fri 20:45",
+"game": "Cambridge United vs Stevenage FC",
+"pick": "1st half double chance Cambridge United or draw",
+"odds": 1.22,
+"ts": 1797623100.0,
+"k": "72341486|63||9",
+"eid": "sr:match:72341486",
+"mid": "63",
+"spec": "",
+"oid": "9"
+}
+]
+},
+{
 "code": "RDLY0G",
 "at": 1797599039,
 "when": "Fri 18 Dec 14:03",
