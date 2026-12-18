@@ -65,11 +65,17 @@ def handle(msgs, state):
             if req.get("action") in ("hide", "show"):                            # owner's Ticket types list: hide / bring back a type for everyone
                 if users.set_hidden(str(req.get("target", "")), req["action"] == "hide"): print("ticket type", req["action"], req["target"], flush=True)
                 continue
-            if req.get("action") == "add_sub":                                    # owner: "+2 weeks" / "+1 month" after being paid (target "uid|plan")
+            if req.get("action") in ("add_sub", "gift"):                          # owner: free time (target "uid|plan"); not counted as money
                 who, _, plan = str(req.get("target", "")).partition("|"); who = users.resolve(who)
-                if who != users.OWNER and users.add_sub(who, plan):
-                    users.write_index(); d, n, name = users.PLANS[plan]
-                    notifier(users.OWNER)(f"{users.profile(who).get('name', who)}: +{name}", f"Paid ₦{n:,} – active until {dt.datetime.fromtimestamp(users.profile(who)['paid_until'], LAGOS):%a %d %b %H:%M}.", "default", "moneybag")
+                if who != users.OWNER and users.gift(who, plan): users.write_index()
+                continue
+            if req.get("action") in ("invoice_paid", "invoice_cancel"):          # owner: Confirm paid / Cancel (target "uid|INV-...")
+                who, _, inv = str(req.get("target", "")).partition("|"); who = users.resolve(who)
+                v = users.settle_invoice(who, inv, req["action"] == "invoice_paid") if who != users.OWNER else None
+                if v:
+                    users.write_index()
+                    if v["status"] == "paid":
+                        notifier(users.OWNER)(f"{v['name']}: {v['id']} paid", f"₦{v['naira']:,} – {v['item']}, active until {dt.datetime.fromtimestamp(v['until'], LAGOS):%a %d %b %H:%M}.", "default", "moneybag")
                 continue
             if req.get("action") == "set_payinfo":                                # owner: how people pay (shown in everyone's plan box)
                 users.set_payinfo(req.get("target", "")); continue
@@ -117,6 +123,14 @@ def handle(msgs, state):
                 users.remember(uid, req.get("name")); continue
         for _k in ("pk", "_dev"): req.pop(_k, None)                             # the phone's key isn't kept in the request lists
         users.remember(uid, req.get("name"))
+        if req.get("type") == "invoice_new":                                    # 18 Dec: a person asks for an invoice for a plan
+            v = users.new_invoice(uid, str(req.get("plan", "")))
+            if v: users.write_index(); notifier(users.OWNER)(f"New invoice {v['id']}", f"{v['name']} – {v['item']}, ₦{v['naira']:,}. Waiting for payment.", "low", "receipt")
+            continue
+        if req.get("type") == "invoice_claim":                                  # the person says they have paid it
+            v = users.claim_invoice(uid, str(req.get("inv", "")))
+            if v: users.write_index(); notifier(users.OWNER)(f"{v['name']} says they paid {v['id']}", f"₦{v['naira']:,} – check your bank alert for narration {v['id']}, then tap Confirm paid on your Users tab.", "high", "moneybag")
+            continue
         if req.get("type") in ("hello", "device_hello", "device_move"): continue    # first visit / phone check-in: nothing to build
         gone = users.hidden_msg(req)
         if gone:                                                                # a ticket type the owner has removed

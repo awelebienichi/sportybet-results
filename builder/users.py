@@ -44,7 +44,9 @@ def write_index():
         wk = [m for m in prof.get("moves", []) if time.time() - m["at"] < 7 * 86400]
         out.append(dict(u=uid, name=prof.get("name", uid), last=prof.get("last", 0), builds=n, owner=bool(prof.get("owner")), suspended=bool(prof.get("suspended")),
                         phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending")),
-                        sub=sub_status(uid, prof)[0], sub_until=int(sub_status(uid, prof)[1])))
+                        sub=sub_status(uid, prof)[0], sub_until=int(sub_status(uid, prof)[1]),
+                        inv=[{k: v[k] for k in ("id", "plan", "naira", "status", "at", "expires")} for v in invoices(uid) if v["status"] in ("pending", "claimed")],
+                        paid=[dict(at=x["at"], naira=x["naira"]) for x in prof.get("payments", []) if x.get("naira")]))
     json.dump(sorted(out, key=lambda x: -x["last"]), open(os.path.join(USERS, "index.json"), "w"))
 
 import hashlib
@@ -185,10 +187,70 @@ def add_sub(uid, plan):
 def set_payinfo(text):
     json.dump(dict(text=str(text)[:600], at=int(time.time())), open(PAYINFO, "w"))
 
-SUB_FREE = ("hello", "device_hello", "device_move", "skip_reset", "reset_results", "clear_builds", "rollover_stop")   # always allowed
+SUB_FREE = ("hello", "device_hello", "device_move", "skip_reset", "reset_results", "clear_builds", "rollover_stop", "invoice_new", "invoice_claim")   # always allowed
 def sub_gate(uid, req):
     """None when this person may build; otherwise why not"""
     if req.get("type") in SUB_FREE: return None
     st, _ = sub_status(uid)
     if st != "ended": return None
     return "Your free trial has ended. Subscribe to keep building: 2 weeks ₦5,000 or 1 month ₦10,000 – see 'Your plan' at the top of your page."
+
+# ---------- invoices (18 Dec, user: "use the invoice method, no payment gateway"; open for 24 hours) ----------
+# A person taps a plan -> an invoice (INV-YYMM-NNNN) with the owner's payment details; they pay by transfer with the invoice
+# number as narration and tap "I've paid"; the owner checks the bank alert and taps Confirm paid -> the plan's days are added.
+# users/<id>/invoices.json (newest first). A pending invoice expires after INV_HOURS; one the person says is paid waits for the owner.
+INV_HOURS = 24
+SEQ = os.path.join(USERS, "inv_seq.json")
+
+def _inv_path(uid): return os.path.join(folder(uid), "invoices.json")
+def invoices(uid):
+    try: L = json.load(open(_inv_path(uid)))
+    except Exception: return []
+    now = time.time()
+    for v in L:
+        if v["status"] == "pending" and now > v["expires"]: v["status"] = "expired"
+    return L
+def _save_inv(uid, L): json.dump(L[:50], open(_inv_path(uid), "w"), indent=0)
+
+def new_invoice(uid, plan):
+    """the person's open invoice for this plan, or a new one"""
+    if plan not in PLANS: return None
+    L = invoices(uid)
+    for v in L:
+        if v["plan"] == plan and v["status"] in ("pending", "claimed"): return v
+    try: seq = json.load(open(SEQ)).get("n", 0) + 1
+    except Exception: seq = 1
+    json.dump(dict(n=seq), open(SEQ, "w"))
+    now = int(time.time()); days, naira, name = PLANS[plan]
+    v = dict(id=f"INV-{time.strftime('%y%m', time.gmtime(now))}-{seq:04d}", plan=plan, item=f"Ticket Builder – {name}", naira=naira, days=days,
+             name=profile(uid).get("name", uid), at=now, expires=now + INV_HOURS * 3600, status="pending")
+    _save_inv(uid, [v] + L); return v
+
+def claim_invoice(uid, inv):
+    """the person says they have paid: it now waits for the owner (no longer expires)"""
+    L = invoices(uid)
+    for v in L:
+        if v["id"] == inv and v["status"] == "pending":
+            v["status"] = "claimed"; v["claimed_at"] = int(time.time()); _save_inv(uid, L); return v
+    return None
+
+def settle_invoice(uid, inv, paid):
+    """owner: Confirm paid (adds the plan's days) or Cancel"""
+    L = invoices(uid)
+    for v in L:
+        if v["id"] == inv and v["status"] in ("pending", "claimed", "expired"):
+            if paid:
+                prof = profile(uid); now = int(time.time())
+                prof["paid_until"] = max(now, prof.get("paid_until", 0)) + v["days"] * 86400
+                prof.setdefault("payments", []).append(dict(at=now, plan=v["plan"], naira=v["naira"], how="invoice " + v["id"])); _save_prof(uid, prof)
+                v["status"] = "paid"; v["paid_at"] = now; v["until"] = prof["paid_until"]
+            else: v["status"] = "cancelled"
+            _save_inv(uid, L); return v
+    return None
+
+def gift(uid, plan):
+    """owner: free time (family, friends) – not counted as money"""
+    if plan not in PLANS: return False
+    prof = profile(uid); now = int(time.time())
+    prof["paid_until"] = max(now, prof.get("paid_until", 0)) + PLANS[plan][0] * 86400
+    prof.setdefault("payments", []).append(dict(at=now, plan=plan, naira=0, how="gift")); _save_prof(uid, prof); return True
