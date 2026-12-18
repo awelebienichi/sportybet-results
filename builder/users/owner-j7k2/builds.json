@@ -1,5 +1,81 @@
 [
 {
+"when": "Fri 18 Dec 13:20",
+"at": 1797596442,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25all",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxsy9o7py6gb"
+},
+"ok": true,
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"note": [
+"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 3 legs win: about 38%."
+],
+"tickets": [
+{
+"code": "LRRE0T",
+"odds": 2.3,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "De Graafschap vs Heracles Almelo",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 70%; Flashscore home/away form 70%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
+"ts": 1797620400.0,
+"eid": "sr:match:72044912",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72044912|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Borussia Dortmund II",
+"lg": "International Youth - U21 Premier League International Cup",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 60% / 40%; Flashscore home/away form 60%",
+"ts": 1797620400.0,
+"eid": "sr:match:73735024",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73735024|18|total=2.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Werder Bremen",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 88% of 8 meetings; teams' last 10 60% / 80%; Flashscore home/away form 70%, FotMob: 3.6 goals a game, FotMob xG 3.7 a game, Vitibet tip 3-1",
+"ts": 1797622200.0,
+"eid": "sr:match:72513382",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513382|18|total=2.5|12"
+}
+],
+"chance": 0.3762
+}
+]
+},
+{
 "when": "Fri 18 Dec 12:53",
 "at": 1797594839,
 "req": {
@@ -4658,81 +4734,5 @@
 },
 "ok": false,
 "msg": "Only 1 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Wed 16) out of 135 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 16 Dec 10:51",
-"at": 1797414672,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "smallfav",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpy9yq7af95"
-},
-"ok": true,
-"kind": "smallest-odds favourites to win",
-"note": [
-"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 81%."
-],
-"tickets": [
-{
-"code": "UUFYA6",
-"odds": 1.08,
-"legs": [
-{
-"t": "Wed 17:15",
-"game": "RC Deportivo De La Coruna vs SD Solares Medio Cudeyo U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "RC Deportivo De La Coruna to win",
-"odds": 1.03,
-"why": "won 80% lost 10% of last 10, rival lost 50%; season: won 77%, rival lost 62%",
-"ts": 1797437700.0,
-"eid": "sr:match:72882692",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72882692|1||1"
-},
-{
-"t": "Wed 19:00",
-"game": "Real Betis Balompie vs Atl\u00e9tico Zabal U19",
-"lg": "Spain - U19 Division de Honor Juvenil",
-"pick": "Real Betis Balompie to win",
-"odds": 1.02,
-"why": "won 80% lost 0% of last 10, rival lost 60%",
-"ts": 1797444000.0,
-"eid": "sr:match:72884398",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "72884398|1||1"
-},
-{
-"t": "Wed 21:00",
-"game": "Olympique Lyon W vs Hacken Gothenburg W",
-"lg": "International Clubs - UEFA Champions League Women",
-"pick": "Olympique Lyon W to win",
-"odds": 1.02,
-"why": "won 100% lost 0% of last 10, rival lost 20%; Flashscore home/away form 50%, Vitibet 92%, season: won 80%, rival lost 60%",
-"ts": 1797451200.0,
-"eid": "sr:match:74371874",
-"mid": "1",
-"spec": "",
-"oid": "1",
-"k": "74371874|1||1"
-}
-],
-"chance": 0.8061
-}
-]
 }
 ]
