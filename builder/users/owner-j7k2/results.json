@@ -2209,7 +2209,10 @@
 "eid": "sr:match:72347092",
 "mid": "10",
 "spec": "",
-"oid": "9"
+"oid": "9",
+"r": "L",
+"sc": "1-2",
+"ht": "0-1"
 },
 {
 "t": "Fri 20:45",
@@ -2221,7 +2224,10 @@
 "eid": "sr:match:72347084",
 "mid": "1",
 "spec": "",
-"oid": "1"
+"oid": "1",
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:45",
@@ -2466,7 +2472,7 @@
 "when": "Fri 18 Dec 13:58",
 "kind": "smallest-odds favourites to win",
 "odds": 2.15,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Fri 18:30",
@@ -2508,7 +2514,10 @@
 "eid": "sr:match:72347084",
 "mid": "1",
 "spec": "",
-"oid": "1"
+"oid": "1",
+"r": "W",
+"sc": "2-0",
+"ht": "1-0"
 }
 ]
 },
@@ -2518,7 +2527,7 @@
 "when": "Fri 18 Dec 13:57",
 "kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
 "odds": 1.17,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:25",
@@ -2560,7 +2569,10 @@
 "eid": "sr:match:72347092",
 "mid": "10",
 "spec": "",
-"oid": "9"
+"oid": "9",
+"r": "L",
+"sc": "1-2",
+"ht": "0-1"
 }
 ]
 },
