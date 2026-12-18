@@ -1,5 +1,81 @@
 [
 {
+"when": "Fri 18 Dec 13:37",
+"at": 1797597443,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxsytkvlc2ts"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"9 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 3 legs win: about 60%."
+],
+"tickets": [
+{
+"code": "NKJMGX",
+"odds": 1.43,
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Frosinone vs Lazio",
+"lg": "Italy - Serie A",
+"pick": "1st half Frosinone corners Under 5.5",
+"odds": 1.13,
+"why": "Frosinone 100% and Lazio 100% of their last games under 5.5 (averages 3.1 / 1.8)",
+"ts": 1797615000.0,
+"eid": "sr:match:71945492",
+"mid": "900302",
+"spec": "total=5.5",
+"oid": "31",
+"k": "71945492|900302|total=5.5|31"
+},
+{
+"t": "Fri 20:30",
+"game": "Hellas Verona vs US Cremonese",
+"lg": "Italy - Serie B",
+"pick": "1st half US Cremonese corners Over 0.5",
+"odds": 1.15,
+"why": "Hellas Verona 100% and US Cremonese 100% of their last games over 0.5 (averages 2.5 / 2.3)",
+"ts": 1797622200.0,
+"eid": "sr:match:73093250",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "73093250|900303|total=0.5|30"
+},
+{
+"t": "Fri 20:45",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"lg": "Belgium - Pro League",
+"pick": "1st half Oud-Heverlee Leuven corners Over 0.5",
+"odds": 1.1,
+"why": "Royal Antwerp FC 100% and Oud-Heverlee Leuven 100% of their last games over 0.5 (averages 2.5 / 3.1)",
+"ts": 1797623100.0,
+"eid": "sr:match:72366514",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30",
+"k": "72366514|900303|total=0.5|30"
+}
+],
+"chance": 0.6043
+}
+]
+},
+{
 "when": "Fri 18 Dec 13:20",
 "at": 1797596442,
 "req": {
@@ -4713,26 +4789,5 @@
 "chance": 0.6551
 }
 ]
-},
-{
-"when": "Wed 16 Dec 10:51",
-"at": 1797414690,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpyam0rklm7"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Wed 16) out of 135 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
