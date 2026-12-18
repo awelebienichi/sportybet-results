@@ -2,6 +2,184 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "KTAUSF",
+"at": 1797602759,
+"when": "Fri 18 Dec 15:05",
+"kind": "Over 1.5",
+"odds": 4.29,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Southampton U21 vs Manchester United U21",
+"pick": "Over 1.5",
+"odds": 1.09,
+"ts": 1797620400.0,
+"k": "73603268|18|total=1.5|12",
+"eid": "sr:match:73603268",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:00",
+"game": "De Graafschap vs Heracles Almelo",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1797620400.0,
+"k": "72044912|18|total=1.5|12",
+"eid": "sr:match:72044912",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:00",
+"game": "Stoke City U21 vs Blackburn Rovers U21",
+"pick": "Over 1.5",
+"odds": 1.11,
+"ts": 1797620400.0,
+"k": "73603270|18|total=1.5|12",
+"eid": "sr:match:73603270",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Pontypridd Town vs Ynyshir Albions",
+"pick": "Over 1.5",
+"odds": 1.11,
+"ts": 1797622200.0,
+"k": "72546226|18|total=1.5|12",
+"eid": "sr:match:72546226",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Buckley Town vs Caersws",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1797623100.0,
+"k": "72546758|18|total=1.5|12",
+"eid": "sr:match:72546758",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Lecce vs Inter",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1797623100.0,
+"k": "71945496|18|total=1.5|12",
+"eid": "sr:match:71945496",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sat 14:00",
+"game": "Sevilla vs Racing Santander",
+"pick": "Over 1.5",
+"odds": 1.14,
+"ts": 1797685200.0,
+"k": "72478802|18|total=1.5|12",
+"eid": "sr:match:72478802",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sat 15:00",
+"game": "Denbigh Town vs Guilsfield FC",
+"pick": "Over 1.5",
+"odds": 1.12,
+"ts": 1797688800.0,
+"k": "72546766|18|total=1.5|12",
+"eid": "sr:match:72546766",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sat 15:30",
+"game": "ES Thaon Football vs Quevilly-Rouen Metropole",
+"pick": "Over 1.5",
+"odds": 1.15,
+"ts": 1797690600.0,
+"k": "76735568|18|total=1.5|12",
+"eid": "sr:match:76735568",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"pick": "Over 1.5",
+"odds": 1.03,
+"ts": 1797699600.0,
+"k": "76735538|18|total=1.5|12",
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sun 14:45",
+"game": "Sable FC vs Rennes",
+"pick": "Over 1.5",
+"odds": 1.1,
+"ts": 1797774300.0,
+"k": "76735556|18|total=1.5|12",
+"eid": "sr:match:76735556",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sun 16:00",
+"game": "Olympiacos vs Panaitolikos Agrinio",
+"pick": "Over 1.5",
+"odds": 1.13,
+"ts": 1797778800.0,
+"k": "72936200|18|total=1.5|12",
+"eid": "sr:match:72936200",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sun 16:45",
+"game": "Go Ahead Eagles vs Ajax",
+"pick": "Over 1.5",
+"odds": 1.11,
+"ts": 1797781500.0,
+"k": "72041328|18|total=1.5|12",
+"eid": "sr:match:72041328",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+},
+{
+"t": "Sun 17:00",
+"game": "Besiktas Istanbul vs Caykur Rizespor",
+"pick": "Over 1.5",
+"odds": 1.11,
+"ts": 1797782400.0,
+"k": "72723408|18|total=1.5|12",
+"eid": "sr:match:72723408",
+"mid": "18",
+"spec": "total=1.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "TBPVLF",
 "at": 1797602739,
 "when": "Fri 18 Dec 15:05",
@@ -2341,7 +2519,10 @@
 "eid": "sr:match:77357296",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "1-1",
+"ht": ""
 },
 {
 "t": "Fri 14:00",
@@ -2587,7 +2768,10 @@
 "eid": "sr:match:77357296",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "1-1",
+"ht": ""
 },
 {
 "t": "Fri 14:00",
