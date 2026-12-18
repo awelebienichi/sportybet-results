@@ -1235,7 +1235,7 @@
 "when": "Fri 18 Dec 14:53",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 3794.07,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 20:00",
@@ -1361,7 +1361,10 @@
 "eid": "sr:match:73025270",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 },
 {
 "t": "Sat 13:00",
@@ -3203,7 +3206,10 @@
 "eid": "sr:match:73025270",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 }
 ]
 },
@@ -4103,7 +4109,10 @@
 "eid": "sr:match:73025270",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": ""
 }
 ]
 },
