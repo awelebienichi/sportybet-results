@@ -111,8 +111,8 @@
 "spec": "total=0.5",
 "oid": "12",
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Fri 20:30",
@@ -404,8 +404,8 @@
 "spec": "total=0.5",
 "oid": "12",
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Fri 20:30",
@@ -2031,8 +2031,8 @@
 "spec": "total=0.5",
 "oid": "12",
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Fri 20:30",
@@ -3005,8 +3005,8 @@
 "spec": "",
 "oid": "74",
 "r": "W",
-"sc": "1-1",
-"ht": ""
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Fri 20:45",
@@ -3055,7 +3055,7 @@
 "when": "Fri 18 Dec 12:20",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 2.09,
-"status": "open",
+"status": "won",
 "legs": [
 {
 "t": "Fri 20:30",
@@ -3067,7 +3067,10 @@
 "eid": "sr:match:72546224",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "2-1",
+"ht": "1-1"
 },
 {
 "t": "Fri 20:45",
