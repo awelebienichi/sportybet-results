@@ -1,5 +1,85 @@
 [
 {
+"when": "Fri 18 Dec 14:13",
+"at": 1797599613,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_u35",
+"markets": [
+"u35"
+],
+"rid": "mxt0e0g6ez29"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"31 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 3 legs win: about 53%."
+],
+"tickets": [
+{
+"code": "HBGU4P",
+"odds": 1.64,
+"legs": [
+{
+"t": "Fri 15:00",
+"game": "JS Azazga vs USM Annaba",
+"lg": "Algeria - Ligue 2",
+"pick": "Under 3.5",
+"odds": 1.17,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 78%, season: 2.0 goals a game",
+"ts": 1797602400.0,
+"eid": "sr:match:77734964",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77734964|18|total=3.5|13"
+},
+{
+"t": "Fri 15:00",
+"game": "NR Beni Oulbene vs Paradou AC",
+"lg": "Algeria - Ligue 2",
+"pick": "Under 3.5",
+"odds": 1.19,
+"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 90%, season: 1.8 goals a game",
+"ts": 1797602400.0,
+"eid": "sr:match:77734966",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "77734966|18|total=3.5|13"
+},
+{
+"t": "Fri 20:00",
+"game": "Moralo CP vs CD Azuaga",
+"lg": "Spain Amateur - Tercera Federacion, Group 14",
+"pick": "Under 3.5",
+"odds": 1.18,
+"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, season: 2.3 goals a game",
+"ts": 1797620400.0,
+"eid": "sr:match:73564490",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13",
+"k": "73564490|18|total=3.5|13"
+}
+],
+"chance": 0.5258
+}
+]
+},
+{
 "when": "Fri 18 Dec 14:11",
 "at": 1797599512,
 "req": {
@@ -3955,67 +4035,6 @@
 }
 ],
 "chance": 0.341
-}
-]
-},
-{
-"when": "Wed 16 Dec 19:36",
-"at": 1797446188,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25bank",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxqgur2bv8pr"
-},
-"ok": true,
-"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
-"note": [
-"Only 2 games passed the checks (Wed 16, 45 games on SportyBet), so this ticket has 2 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Chance all 2 legs win: about 51%."
-],
-"tickets": [
-{
-"code": "T19N3G",
-"odds": 1.78,
-"legs": [
-{
-"t": "Wed 20:00",
-"game": "Hoek vs Alkmaar",
-"lg": "Netherlands - KNVB beker",
-"pick": "Over 2.5",
-"odds": 1.27,
-"why": "Over 2.5 at 1.27 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 50%; Flashscore home/away form 55%",
-"ts": 1797447600.0,
-"eid": "sr:match:76341596",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "76341596|18|total=2.5|12"
-},
-{
-"t": "Wed 20:00",
-"game": "Tottenham Hotspur U21 vs Milan Futuro",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 2.5",
-"odds": 1.4,
-"why": "Over 2.5 at 1.40; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 75%",
-"ts": 1797447600.0,
-"eid": "sr:match:73734960",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73734960|18|total=2.5|12"
-}
-],
-"chance": 0.5101
 }
 ]
 }
