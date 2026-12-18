@@ -1,5 +1,209 @@
 [
 {
+"when": "Fri 18 Dec 16:40",
+"at": 1797608430,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxt5n0nwwz18"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Only 12 games passed the checks (Fri 18, 102 games on SportyBet), so this ticket has 12 legs instead of 15. Tick more days or use 'Relaxed' for more.",
+"Stake \u20a6100 to win \u20a62,000,000: N0KRH0 pays \u20a6895 (8.95 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 12 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "N0KRH0",
+"odds": 8.95,
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Frosinone vs Lazio",
+"lg": "Italy - Serie A",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "goal in the 1st half in 80% of Frosinone's last 10 and 90% of Lazio's last 10",
+"ts": 1797615000.0,
+"eid": "sr:match:71945492",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71945492|68|total=0.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "RKC Waalwijk vs Jong Ajax Amsterdam",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "TOP TIER: goal in the 1st half in 90% of RKC Waalwijk's last 10 and 90% of Jong Ajax Amsterdam's last 10",
+"ts": 1797620400.0,
+"eid": "sr:match:72044924",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044924|68|total=0.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Helmond Sport vs Jong AZ Alkmaar",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 100% of Helmond Sport's last 10 and 80% of Jong AZ Alkmaar's last 10",
+"ts": 1797620400.0,
+"eid": "sr:match:72044918",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044918|68|total=0.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Volendam vs FC Emmen",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 1st half in 90% of FC Volendam's last 10 and 80% of FC Emmen's last 10",
+"ts": 1797620400.0,
+"eid": "sr:match:72044916",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044916|68|total=0.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Jong PSV Eindhoven vs FC Eindhoven",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 80% of Jong PSV Eindhoven's last 10 and 80% of FC Eindhoven's last 10",
+"ts": 1797620400.0,
+"eid": "sr:match:72044928",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044928|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Llanelli Town vs Llantwit Major",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 100% of Llanelli Town's last 10 and 90% of Llantwit Major's last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546222",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546222|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "TOP TIER: goal in the 1st half in 100% of Newport City FC's last 10 and 90% of Caerphilly Athletic FC's last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546224",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546224|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Afan Lido vs Carmarthen Town",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 80% of Afan Lido's last 10 and 80% of Carmarthen Town's last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546218",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546218|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Pen-y-Bont FC vs Holywell Town",
+"lg": "Wales - Cymru Premier",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "TOP TIER: goal in the 1st half in 100% of Pen-y-Bont FC's last 10 and 90% of Holywell Town's last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:72522232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72522232|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "AFC Fylde vs Southend United",
+"lg": "England - National League",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "TOP TIER: goal in the 1st half in 89% of AFC Fylde's last 9 and 89% of Southend United's last 9",
+"ts": 1797623100.0,
+"eid": "sr:match:72740934",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72740934|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Lecce vs Inter",
+"lg": "Italy - Serie A",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "TOP TIER: goal in the 1st half in 90% of Lecce's last 10 and 90% of Inter's last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:71945496",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71945496|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Trethomas Bluebirds vs Treowen Stars",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 1st half in 90% of Trethomas Bluebirds's last 10 and 80% of Treowen Stars's last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:72546230",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546230|68|total=0.5|12"
+}
+],
+"chance": 0.0622
+}
+]
+},
+{
 "when": "Fri 18 Dec 16:20",
 "at": 1797607225,
 "req": {
@@ -5113,27 +5317,6 @@
 "from": "00:00",
 "to": "23:59",
 "rid": "mxs4gnu1xha1"
-},
-"ok": false,
-"msg": "Builder error: 'ggbank'"
-},
-{
-"when": "Thu 17 Dec 19:09",
-"at": 1797530998,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ggbank",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-17",
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxrvbfatg9r7"
 },
 "ok": false,
 "msg": "Builder error: 'ggbank'"
