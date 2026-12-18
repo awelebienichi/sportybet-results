@@ -1,5 +1,136 @@
 [
 {
+"when": "Fri 18 Dec 14:56",
+"at": 1797602177,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-18",
+"2026-12-19",
+"2026-12-20"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"per_day": 10,
+"per_day_map": {
+"2026-12-18": 10,
+"2026-12-19": 10,
+"2026-12-20": 10
+},
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxt1wjy4n3bh"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Games per day as you set them across all 1 ticket(s): Fri 1/10, Sat 3/10, Sun 2/10.",
+"Your day numbers add up to 30 games (you asked for 30 legs in total), so the ticket is shorter. Raise some days or tick more days for more.",
+"30 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: ZFRJ74 pays \u20a6885 (8.85 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 6 legs win: about 8%."
+],
+"tickets": [
+{
+"code": "ZFRJ74",
+"odds": 8.85,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Burnley Reserves vs Middlesbrough U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 70% / 70%; Flashscore home/away form 70%",
+"ts": 1797620400.0,
+"eid": "sr:match:73603266",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603266|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Debreceni VSC vs Paksi FC",
+"lg": "Hungary - NB I",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 at 1.42; teams' last 10 Over 2.5: 70% / 80%; chances worth 3.2 goals a game (shots on target); Flashscore home/away form 55%, FotMob: 3.5 goals a game",
+"ts": 1797692400.0,
+"eid": "sr:match:72302734",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72302734|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Carshalton Athletic FC vs Whitehawk FC",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 65%",
+"ts": 1797692400.0,
+"eid": "sr:match:73026210",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026210|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Halesowen Town FC vs Leiston FC",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 80%",
+"ts": 1797692400.0,
+"eid": "sr:match:73022234",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73022234|18|total=2.5|12"
+},
+{
+"t": "Sun 13:00",
+"game": "Aberdeen vs Celtic",
+"lg": "Scotland - Premiership",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 at 1.45; teams' last 10 Over 2.5: 60% / 80%; chances worth 3.2 goals a game (shots on target); FotMob xG 3.4 a game",
+"ts": 1797768000.0,
+"eid": "sr:match:72201778",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72201778|18|total=2.5|12"
+},
+{
+"t": "Sun 17:30",
+"game": "Arsenal vs Man Utd",
+"lg": "England - Premier League",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 at 1.45; teams' last 10 Over 2.5: 50% / 80%; chances worth 3.2 goals a game (shots on target); footybets 87%, FotMob xG 3.3 a game",
+"ts": 1797784200.0,
+"eid": "sr:match:72221496",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72221496|18|total=2.5|12"
+}
+],
+"chance": 0.0843
+}
+]
+},
+{
 "when": "Fri 18 Dec 14:53",
 "at": 1797602023,
 "req": {
@@ -4612,122 +4743,6 @@
 }
 ],
 "chance": 0.5734
-}
-]
-},
-{
-"when": "Thu 17 Dec 10:23",
-"at": 1797499403,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-17"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxrcercm4rr0"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Chance all 6 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "K27HMG",
-"odds": 678.89,
-"legs": [
-{
-"t": "Thu 13:00",
-"game": "Aps Bomet FC vs Tusker Football Club",
-"lg": "Kenya - Premier League",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 31%), draw price 2.8; Flashscore home/away form 40%",
-"ts": 1797508800.0,
-"eid": "sr:match:74057032",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057032|1||2"
-},
-{
-"t": "Thu 13:00",
-"game": "Spitfire FC vs Kisumu All Stars FC",
-"lg": "Kenya - Super League",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 41%), draw price 3.1",
-"ts": 1797508800.0,
-"eid": "sr:match:111111114792217",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114792217|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "3K FC vs Shabana FC",
-"lg": "Kenya - Premier League",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 35%), draw price 2.9; Flashscore home/away form 40%",
-"ts": 1797512400.0,
-"eid": "sr:match:74057028",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "74057028|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "Mutondo Stars vs Green Buffaloes",
-"lg": "Zambia - Super League",
-"pick": "Draw",
-"odds": 2.9,
-"why": "close match (win chances 15% apart), market expects few goals (Over 2.5 41%), draw price 2.9; Flashscore home/away form 35%",
-"ts": 1797512400.0,
-"eid": "sr:match:77839078",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77839078|1||2"
-},
-{
-"t": "Thu 14:00",
-"game": "Ntugasaze FC vs Lugazi Municipal FC",
-"lg": "Uganda - Premier League",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 46%), draw price 3.0; Flashscore home/away form 25%",
-"ts": 1797512400.0,
-"eid": "sr:match:73961828",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73961828|1||2"
-},
-{
-"t": "Thu 17:00",
-"game": "Unisport Du Haut Nkam vs Colombe Sportive Du Dja Et Lobo",
-"lg": "Cameroon - Elite One",
-"pick": "Draw",
-"odds": 3.1,
-"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 40%), draw price 3.1; Flashscore home/away form 25%",
-"ts": 1797523200.0,
-"eid": "sr:match:77818458",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77818458|1||2"
-}
-],
-"chance": 0.0011
 }
 ]
 }
