@@ -9,6 +9,13 @@ import phonebuild
 import users
 LAGOS = dt.timezone(dt.timedelta(hours=1))
 CUR = {"uid": users.OWNER}                 # whose rollover is being worked on (handle/tick set it)
+# 18 Dec (user: "asides mine and Constance's rollover add other markets to the rollover feature but don't touch mine and Constance's
+# account, leave it the way it is"): everyone else can also pick GG bankers, double chance, Over 1.5 or a mix of markets
+KEEP = {users.OWNER, "constancebieni-7tv2"}
+OLD_LEVELS = ("o25", "h1u15"); NEW_LEVELS = ("gg", "dc", "o15", "mix")
+LEVEL_NAME = {"o25": "Over 2.5 only", "h1u15": "1st half Under 1.5 (3 legs)", "gg": "GG bankers", "dc": "double chance (home or draw, away or draw, home or away)",
+              "o15": "Over 1.5 bankers", "mix": "mixed markets (best leg of each)", "h1": "1st-half markets", "strong": "strong checks", "strictest": "strictest checks"}
+def levels_for(uid): return OLD_LEVELS if uid in KEEP else OLD_LEVELS + NEW_LEVELS
 def today(): return dt.datetime.now(LAGOS).date().isoformat()
 def load():
     try: return json.load(open(users.paths(CUR["uid"])["roll"]))
@@ -25,7 +32,7 @@ def handle(req, notify, uid=None):
         stake = max(100.0, float(req.get("stake") or 1000)); odds = min(20.0, max(1.5, float(req.get("odds") or 6)))
         hour = int(req.get("hour") if req.get("hour") is not None else 6) % 24
         s.update(active=True, start_stake=stake, stake=stake, odds=odds, hour=hour, day=1, current=None, started=today(), short="skip" if req.get("short") == "skip" else "lower",
-                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level=req.get("level") if req.get("level") in ("o25", "h1u15") else "o25")   # user, 3 Dec: the rollover is Over 2.5 only (all Over 2.5 pickers together)
+                 min_odds=min(odds, max(1.3, float(req.get("min_odds") or 1.8))), level=req.get("level") if req.get("level") in levels_for(CUR["uid"]) else "o25")   # user, 3 Dec: the rollover is Over 2.5 only (all Over 2.5 pickers together)
         if req.get("keep_today") and (keep or {}).get("date") == today():          # settings change only: today's ticket stays, new settings from tomorrow
             s["current"] = keep; save(s)
             notify("Daily rollover updated", f"Stake {naira(stake)}, about {odds:g} odds a day, ticket every day at {hour:02d}:00.\nToday's ticket {keep.get('code')} stays; the new settings start with tomorrow's ticket."); return
@@ -36,7 +43,7 @@ def handle(req, notify, uid=None):
         ch = []
         if req.get("hour") is not None: s["hour"] = int(req["hour"]) % 24; ch.append(f"ticket at {s['hour']:02d}:00")
         if req.get("odds"): s["odds"] = min(20.0, max(1.3, float(req["odds"]))); ch.append(f"about {s['odds']:g} odds")
-        if req.get("level") in ("strictest", "strong", "h1", "o25", "h1u15"): s["level"] = req["level"]; ch.append({"o25": "Over 2.5 only", "h1u15": "1st half Under 1.5 (3 legs)", "h1": "1st-half markets", "strong": "strong checks", "strictest": "strictest checks"}[s["level"]])
+        if req.get("level") in ("strictest", "strong", "h1") + levels_for(CUR["uid"]): s["level"] = req["level"]; ch.append(LEVEL_NAME[s["level"]])
         save(s); notify("Rollover settings changed", ", ".join(ch) + f". Stake {naira(s.get('stake', 0))}, day {s.get('day', 1)} – unchanged.")
     elif t == "rollover_stop":
         s["active"] = False; save(s); notify("Daily rollover stopped", f"Stopped on day {s.get('day', 1)} with stake {naira(s.get('stake', 0))}.")
@@ -372,6 +379,56 @@ def pick_h1u15(target, n=3):
     legs = sorted(pool[:n], key=lambda p: p["ts"])
     return legs, math.prod(p["odds"] for p in legs) if legs else 0
 
+def pick_markets_roll(level, target):
+    """18 Dec: the other rollover markets (not used by the owner's or Constance's rollover). Today's games through the builder's own
+    pickers – GG bankers, double chance (balanced), Over 1.5 (1.15 or less, strong attacks) or all of them together (one leg a game,
+    the markets taking turns) – every source check on top. Among the ways to reach the target with 2..max legs, the one with the best
+    chance (each leg's stats rate and its price together) is taken, so it uses as few legs as it can."""
+    import ggbank, dc, o25bank, h1u15
+    now = time.time(); end = dt.datetime.combine(dt.datetime.now(LAGOS).date(), dt.time(23, 59), LAGOS).timestamp()
+    phonebuild.ST["L"] = 0.1
+    G = phonebuild.games_cached(now + 45 * 60, end); LX = phonebuild.fetch_teams(G)
+    o15 = lambda: [p for p in phonebuild.pick_goals(G, LX, "o15") if p["odds"] <= phonebuild.O15_MAX]
+    chance = lambda p: (min(p.get("rate") or 1 / (p["odds"] * 1.06), .97) + 1 / (p["odds"] * 1.06)) / 2
+    if level == "gg": P, max_legs = ggbank.pick(G, LX), 5
+    elif level == "dc": P, max_legs = dc.pick(G, LX), 7
+    elif level == "o15": P, max_legs = o15(), 8
+    else:                                                                        # mix: the markets take turns, best of each first
+        Q = []
+        for f in (o25bank.pick, ggbank.pick, dc.pick, h1u15.pick, lambda G, LX: o15()):
+            try: Q.append(sorted(f(G, LX), key=lambda p: -chance(p)))
+            except Exception as e: print("rollover mix picker skipped:", e); Q.append([])
+        P = []
+        while any(Q):
+            for q in Q:
+                if q: P.append(q.pop(0))
+        max_legs = 6
+    try:
+        import extra
+        P, _ = extra.confirm(P, len(P))
+    except Exception as e: print("rollover checks skipped:", e)
+    seen, pool = set(), []
+    for p in P:
+        if p["eid"] in seen or p["odds"] > 1.60: continue                       # rollover legs stay short-priced
+        seen.add(p["eid"]); p["why"] = p.get("why", "") + f" ({LEVEL_NAME[level]} rollover)"; pool.append(p)
+    if level not in ("mix", "dc"): pool.sort(key=lambda p: -chance(p))           # mix and double chance keep their turns (balance)
+    best = None
+    for k in range(2, max_legs + 1):
+        cand = sorted(pool[:max(k, 3 * k)], key=lambda p: -p["odds"] * chance(p))   # the strongest few, best value first
+        legs_k = sorted(pool[:k], key=lambda p: p["odds"])
+        for nxt in cand:                                                          # swap the shortest for a pricier strong leg until the target
+            if math.prod(p["odds"] for p in legs_k) >= target: break
+            if nxt in legs_k or nxt["odds"] <= legs_k[0]["odds"]: continue
+            legs_k[0] = nxt; legs_k.sort(key=lambda p: p["odds"])
+        prod = math.prod(p["odds"] for p in legs_k)
+        if len(legs_k) < k or prod < target * .97: continue
+        ch = math.prod(chance(p) for p in legs_k)
+        if best is None or ch > best[0]: best = (ch, list(legs_k))
+    # target out of reach today (short-priced markets): the most odds the strongest legs give – the page's "lower odds" rule decides
+    legs = best[1] if best else sorted(pool[:3 * max_legs], key=lambda p: -p["odds"] * chance(p))[:max_legs]
+    legs = sorted(legs, key=lambda p: p["ts"])
+    return legs, math.prod(p["odds"] for p in legs) if legs else 0
+
 def page_note(msg):
     """put a message where the person's page can show it next to the rollover button (matched by the request id)"""
     if not CUR.get("rid"): return
@@ -392,7 +449,8 @@ def build_today(s, notify, force=False):
     if s.get("current") and s["current"].get("result") is None and s["current"].get("date") == today():
         notify("Rollover ticket already out", f"Today's code is {s['current']['code']}.", "default"); page_note(f"Today's rollover code is already out: {s['current']['code']}"); return
     level = s.get("level", "strong")
-    legs, prod = pick_h1u15(s["odds"]) if level == "h1u15" else pick_h1(s["odds"]) if level == "h1" else pick_o25(s["odds"]) if level == "o25" else pick_safe(s["odds"], level=level)
+    if level in NEW_LEVELS and CUR.get("uid") in KEEP: level = "o25"                   # never on the owner's / Constance's rollover
+    legs, prod = pick_markets_roll(level, s["odds"]) if level in NEW_LEVELS else pick_h1u15(s["odds"]) if level == "h1u15" else pick_h1(s["odds"]) if level == "h1" else pick_o25(s["odds"]) if level == "o25" else pick_safe(s["odds"], level=level)
     level_note = ""
     if level == "strictest" and (not legs or prod < max(s.get("min_odds", 1.8), s["odds"] * .85)):
         legs2, prod2 = pick_safe(s["odds"], level="strong")     # strictest can't reach it today: use Strong for today only
