@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "H7U06C",
+"at": 1797597808,
+"when": "Fri 18 Dec 13:43",
+"kind": "2nd half Over 0.5",
+"odds": 1.45,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Jong PSV Eindhoven vs FC Eindhoven",
+"pick": "2nd half Over 0.5",
+"odds": 1.13,
+"ts": 1797620400.0,
+"k": "72044928|90|total=0.5|12",
+"eid": "sr:match:72044928",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Baglan Dragons vs Cardiff Draconians",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"ts": 1797622200.0,
+"k": "72546220|90|total=0.5|12",
+"eid": "sr:match:72546220",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Pontypridd Town vs Ynyshir Albions",
+"pick": "2nd half Over 0.5",
+"odds": 1.11,
+"ts": 1797622200.0,
+"k": "72546226|90|total=0.5|12",
+"eid": "sr:match:72546226",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "YT3QUD",
 "at": 1797597499,
 "when": "Fri 18 Dec 13:38",
