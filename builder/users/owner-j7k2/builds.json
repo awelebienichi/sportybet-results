@@ -1,5 +1,79 @@
 [
 {
+"when": "Fri 18 Dec 12:42",
+"at": 1797594174,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxsx5iwhp4od"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Chance all 3 legs win: about 46%."
+],
+"tickets": [
+{
+"code": "LL85SS",
+"odds": 1.86,
+"legs": [
+{
+"t": "Fri 15:00",
+"game": "Bristol City U21 vs Cardiff City U21",
+"lg": "England Amateur - U21 Professional Development League",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 90%; Flashscore home/away form 80%, season: 4.2 goals a game",
+"ts": 1797602400.0,
+"eid": "sr:match:76914560",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76914560|18|total=2.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "Arsenal U21 vs Manchester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.19,
+"why": "Over 2.5 at 1.19 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 100%; Flashscore home/away form 65%, season: 4.5 goals a game",
+"ts": 1797620400.0,
+"eid": "sr:match:73603278",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603278|18|total=2.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Trethomas Bluebirds vs Treowen Stars",
+"lg": "Wales - Cymru Championship South",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 80%; Flashscore home/away form 85%, season: 3.8 goals a game",
+"ts": 1797623100.0,
+"eid": "sr:match:72546230",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72546230|18|total=2.5|12"
+}
+],
+"chance": 0.4646
+}
+]
+},
+{
 "when": "Fri 18 Dec 12:38",
 "at": 1797593910,
 "req": {
@@ -4658,82 +4732,6 @@
 }
 ],
 "chance": 0.7119
-}
-]
-},
-{
-"when": "Wed 16 Dec 10:49",
-"at": 1797414600,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h2o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpy8byqj4i3"
-},
-"ok": true,
-"kind": "2nd half Over 0.5",
-"note": [
-"9 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 55%."
-],
-"tickets": [
-{
-"code": "R9XELK",
-"odds": 1.58,
-"legs": [
-{
-"t": "Wed 15:30",
-"game": "Al-Fateh SC vs Al-Kholood",
-"lg": "Saudi Arabia - Saudi Pro League",
-"pick": "2nd half Over 0.5",
-"odds": 1.19,
-"why": "goal in the 2nd half in 90% of Al-Fateh SC's last 10 and 100% of Al-Kholood's last 10",
-"ts": 1797431400.0,
-"eid": "sr:match:76638956",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "76638956|90|total=0.5|12"
-},
-{
-"t": "Wed 19:00",
-"game": "Girona vs Alaves",
-"lg": "Spain - Copa del Rey",
-"pick": "2nd half Over 0.5",
-"odds": 1.22,
-"why": "goal in the 2nd half in 90% of Girona's last 10 and 90% of Alaves's last 10",
-"ts": 1797444000.0,
-"eid": "sr:match:77140702",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "77140702|90|total=0.5|12"
-},
-{
-"t": "Wed 21:00",
-"game": "Manchester City WFC vs FK Austria Wien",
-"lg": "International Clubs - UEFA Champions League Women",
-"pick": "2nd half Over 0.5",
-"odds": 1.09,
-"why": "goal in the 2nd half in 80% of Manchester City WFC's last 10 and 90% of FK Austria Wien's last 10",
-"ts": 1797451200.0,
-"eid": "sr:match:74371882",
-"mid": "90",
-"spec": "total=0.5",
-"oid": "12",
-"k": "74371882|90|total=0.5|12"
-}
-],
-"chance": 0.5459
 }
 ]
 }
