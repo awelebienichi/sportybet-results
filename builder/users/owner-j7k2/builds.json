@@ -1,5 +1,237 @@
 [
 {
+"when": "Fri 18 Dec 15:55",
+"at": 1797605754,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "mix",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxt3uh2esror"
+},
+"ok": true,
+"kind": "best market per fixture",
+"note": [
+"Only 14 games passed the checks (Fri 18, 112 games on SportyBet), so this ticket has 14 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"Stake \u20a6100 to win \u20a62,000,000: TYH8DN pays \u20a61,674 (16.74 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 14 legs win: about 3% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "TYH8DN",
+"odds": 16.74,
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Frosinone vs Lazio",
+"lg": "Italy - Serie A",
+"pick": "2nd half Over 0.5",
+"odds": 1.13,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1797615000.0,
+"eid": "sr:match:71945492",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "71945492|90|total=0.5|12"
+},
+{
+"t": "Fri 19:00",
+"game": "FC Viktoria Cologne vs SV Waldhof Mannheim 07",
+"lg": "Germany - 3. Liga",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1797616800.0,
+"eid": "sr:match:72680378",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72680378|90|total=0.5|12"
+},
+{
+"t": "Fri 19:00",
+"game": "Estoril Praia vs SL Benfica",
+"lg": "Portugal - U23 Liga Next Gen",
+"pick": "GG (both teams score)",
+"odds": 1.41,
+"why": "stats rate 78% from both teams' last 10 and 8 meetings; Flashscore home/away form 80%",
+"ts": 1797616800.0,
+"eid": "sr:match:77363622",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "77363622|29||74"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Volendam vs FC Emmen",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"why": "stats rate 85% from both teams' last 10",
+"ts": 1797620400.0,
+"eid": "sr:match:72044916",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044916|68|total=0.5|12"
+},
+{
+"t": "Fri 20:00",
+"game": "West Ham U21 vs Leeds United U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "GG (both teams score)",
+"odds": 1.33,
+"why": "stats rate 91% from both teams' last 10 and 6 meetings; Flashscore home/away form 75%",
+"ts": 1797620400.0,
+"eid": "sr:match:73603272",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73603272|29||74"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"lg": "Italy - Serie C, Group C",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:73294922",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73294922|68|total=2.5|13"
+},
+{
+"t": "Fri 20:30",
+"game": "Baglan Dragons vs Cardiff Draconians",
+"lg": "Wales - Cymru Championship South",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546220",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546220|90|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Llanelli Town vs Llantwit Major",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546222",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546222|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546224",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546224|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Pontypridd Town vs Ynyshir Albions",
+"lg": "Wales - Cymru Championship South",
+"pick": "GG (both teams score)",
+"odds": 1.41,
+"why": "stats rate 90% from both teams' last 10 and 3 meetings; Flashscore home/away form 65%",
+"ts": 1797622200.0,
+"eid": "sr:match:72546226",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "72546226|29||74"
+},
+{
+"t": "Fri 20:45",
+"game": "Pen-y-Bont FC vs Holywell Town",
+"lg": "Wales - Cymru Premier",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:72522232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72522232|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"lg": "Belgium - Pro League",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:72366514",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72366514|90|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Avro FC vs Warrington Rylands 1906 FC",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "GG (both teams score)",
+"odds": 1.33,
+"why": "stats rate 85% from both teams' last 10; Flashscore home/away form 70%",
+"ts": 1797623100.0,
+"eid": "sr:match:73018808",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "73018808|29||74"
+},
+{
+"t": "Fri 20:45",
+"game": "Trethomas Bluebirds vs Treowen Stars",
+"lg": "Wales - Cymru Championship South",
+"pick": "GG (both teams score)",
+"odds": 1.25,
+"why": "stats rate 80% from both teams' last 10 and 3 meetings; Flashscore home/away form 80%",
+"ts": 1797623100.0,
+"eid": "sr:match:72546230",
+"mid": "29",
+"spec": "",
+"oid": "74",
+"k": "72546230|29||74"
+}
+],
+"chance": 0.0302
+}
+]
+},
+{
 "when": "Fri 18 Dec 15:36",
 "at": 1797604578,
 "req": {
@@ -4811,22 +5043,6 @@
 "legs": 10,
 "strict": "normal",
 "rid": "mxru212gbbds",
-"target": 10
-},
-"ok": false,
-"msg": "17 games are in play, but none fits that strategy right now (6 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
-},
-{
-"when": "Thu 17 Dec 18:27",
-"at": 1797528470,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "live",
-"strategy": "mix",
-"legs": 10,
-"strict": "relaxed",
-"rid": "mxru16hyvylt",
 "target": 10
 },
 "ok": false,
