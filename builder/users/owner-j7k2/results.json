@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "YT3QUD",
+"at": 1797597499,
+"when": "Fri 18 Dec 13:38",
+"kind": "1st half Over 0.5",
+"odds": 1.67,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Llanelli Town vs Llantwit Major",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"ts": 1797622200.0,
+"k": "72546222|68|total=0.5|12",
+"eid": "sr:match:72546222",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797622200.0,
+"k": "72546224|68|total=0.5|12",
+"eid": "sr:match:72546224",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Pen-y-Bont FC vs Holywell Town",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"ts": 1797623100.0,
+"k": "72522232|68|total=0.5|12",
+"eid": "sr:match:72522232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "NKJMGX",
 "at": 1797597443,
 "when": "Fri 18 Dec 13:37",
