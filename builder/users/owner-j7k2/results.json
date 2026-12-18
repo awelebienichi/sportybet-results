@@ -2,6 +2,184 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "TYH8DN",
+"at": 1797605754,
+"when": "Fri 18 Dec 15:55",
+"kind": "best market per fixture",
+"odds": 16.74,
+"status": "open",
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Frosinone vs Lazio",
+"pick": "2nd half Over 0.5",
+"odds": 1.13,
+"ts": 1797615000.0,
+"k": "71945492|90|total=0.5|12",
+"eid": "sr:match:71945492",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 19:00",
+"game": "FC Viktoria Cologne vs SV Waldhof Mannheim 07",
+"pick": "2nd half Over 0.5",
+"odds": 1.14,
+"ts": 1797616800.0,
+"k": "72680378|90|total=0.5|12",
+"eid": "sr:match:72680378",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 19:00",
+"game": "Estoril Praia vs SL Benfica",
+"pick": "GG (both teams score)",
+"odds": 1.41,
+"ts": 1797616800.0,
+"k": "77363622|29||74",
+"eid": "sr:match:77363622",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:00",
+"game": "FC Volendam vs FC Emmen",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"ts": 1797620400.0,
+"k": "72044916|68|total=0.5|12",
+"eid": "sr:match:72044916",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:00",
+"game": "West Ham U21 vs Leeds United U21",
+"pick": "GG (both teams score)",
+"odds": 1.33,
+"ts": 1797620400.0,
+"k": "73603272|29||74",
+"eid": "sr:match:73603272",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"ts": 1797622200.0,
+"k": "73294922|68|total=2.5|13",
+"eid": "sr:match:73294922",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+},
+{
+"t": "Fri 20:30",
+"game": "Baglan Dragons vs Cardiff Draconians",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"ts": 1797622200.0,
+"k": "72546220|90|total=0.5|12",
+"eid": "sr:match:72546220",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Llanelli Town vs Llantwit Major",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"ts": 1797622200.0,
+"k": "72546222|68|total=0.5|12",
+"eid": "sr:match:72546222",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"ts": 1797622200.0,
+"k": "72546224|68|total=0.5|12",
+"eid": "sr:match:72546224",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Pontypridd Town vs Ynyshir Albions",
+"pick": "GG (both teams score)",
+"odds": 1.41,
+"ts": 1797622200.0,
+"k": "72546226|29||74",
+"eid": "sr:match:72546226",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:45",
+"game": "Pen-y-Bont FC vs Holywell Town",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"ts": 1797623100.0,
+"k": "72522232|68|total=0.5|12",
+"eid": "sr:match:72522232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"pick": "2nd half Over 0.5",
+"odds": 1.2,
+"ts": 1797623100.0,
+"k": "72366514|90|total=0.5|12",
+"eid": "sr:match:72366514",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Avro FC vs Warrington Rylands 1906 FC",
+"pick": "GG (both teams score)",
+"odds": 1.33,
+"ts": 1797623100.0,
+"k": "73018808|29||74",
+"eid": "sr:match:73018808",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:45",
+"game": "Trethomas Bluebirds vs Treowen Stars",
+"pick": "GG (both teams score)",
+"odds": 1.25,
+"ts": 1797623100.0,
+"k": "72546230|29||74",
+"eid": "sr:match:72546230",
+"mid": "29",
+"spec": "",
+"oid": "74"
+}
+]
+},
+{
 "code": "Q5DFA3",
 "at": 1797604578,
 "when": "Fri 18 Dec 15:36",
@@ -2646,7 +2824,7 @@
 "when": "Fri 18 Dec 11:48",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 1216.57,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
@@ -2673,7 +2851,10 @@
 "eid": "sr:match:72284250",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "2-6",
+"ht": "2-2"
 },
 {
 "t": "Fri 18:00",
@@ -2895,7 +3076,7 @@
 "when": "Fri 18 Dec 11:26",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 9738.37,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
@@ -2922,7 +3103,10 @@
 "eid": "sr:match:72284250",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "2-6",
+"ht": "2-2"
 },
 {
 "t": "Fri 17:00",
@@ -3004,7 +3188,7 @@
 "when": "Fri 18 Dec 11:14",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 61973.37,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 14:00",
@@ -3028,7 +3212,10 @@
 "eid": "sr:match:72284250",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "2-6",
+"ht": "2-2"
 },
 {
 "t": "Fri 17:00",
@@ -3205,7 +3392,7 @@
 "when": "Thu 17 Dec 23:23",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 722.03,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 14:00",
@@ -3217,7 +3404,10 @@
 "eid": "sr:match:72284250",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "2-6",
+"ht": "2-2"
 },
 {
 "t": "Fri 15:00",
