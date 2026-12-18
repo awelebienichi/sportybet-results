@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QJ87SN",
+"at": 1797570393,
+"when": "Fri 18 Dec 06:06",
+"kind": "daily rollover \u2013 day 5",
+"odds": 1.93,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:15",
+"game": "Olympique Akbou vs ES Setif",
+"pick": "1st half Under 1.5",
+"odds": 1.17,
+"ts": 1797603300.0,
+"k": "75049162|68|total=1.5|13",
+"eid": "sr:match:75049162",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Fri 17:00",
+"game": "CS Constantine vs MC Oran",
+"pick": "1st half Under 1.5",
+"odds": 1.23,
+"ts": 1797609600.0,
+"k": "75049156|68|total=1.5|13",
+"eid": "sr:match:75049156",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"pick": "1st half Under 1.5",
+"odds": 1.34,
+"ts": 1797622200.0,
+"k": "73294922|68|total=1.5|13",
+"eid": "sr:match:73294922",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "YJJBQG",
 "at": 1797546184,
 "when": "Thu 17 Dec 23:23",
