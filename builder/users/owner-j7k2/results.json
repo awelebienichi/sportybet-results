@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "QQCBUN",
+"at": 1797594839,
+"when": "Fri 18 Dec 12:53",
+"kind": "GG bankers \u2013 both teams to score, strongest checks",
+"odds": 2.35,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Southampton U21 vs Manchester United U21",
+"pick": "GG \u2013 Yes",
+"odds": 1.31,
+"ts": 1797620400.0,
+"k": "73603268|29||74",
+"eid": "sr:match:73603268",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:00",
+"game": "West Ham U21 vs Leeds United U21",
+"pick": "GG \u2013 Yes",
+"odds": 1.33,
+"ts": 1797620400.0,
+"k": "73603272|29||74",
+"eid": "sr:match:73603272",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:00",
+"game": "Stoke City U21 vs Blackburn Rovers U21",
+"pick": "GG \u2013 Yes",
+"odds": 1.35,
+"ts": 1797620400.0,
+"k": "73603270|29||74",
+"eid": "sr:match:73603270",
+"mid": "29",
+"spec": "",
+"oid": "74"
+}
+]
+},
+{
 "code": "LL85SS",
 "at": 1797594174,
 "when": "Fri 18 Dec 12:42",
