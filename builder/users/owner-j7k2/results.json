@@ -1585,7 +1585,7 @@
 "when": "Fri 18 Dec 14:17",
 "kind": "merged tickets LL85SS + QQCBUN + LRRE0T + NKJMGX + YT3QUD + H7U06C + VEP72P + K6HHD1 + RDLY0G + XF7CFY + NEN6ZU + HBGU4P",
 "odds": 307.3,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:00",
@@ -1597,7 +1597,10 @@
 "eid": "sr:match:76914560",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 15:00",
@@ -2491,7 +2494,7 @@
 "when": "Fri 18 Dec 12:42",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 1.86,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:00",
@@ -2503,7 +2506,10 @@
 "eid": "sr:match:76914560",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
@@ -2801,7 +2807,7 @@
 "when": "Fri 18 Dec 12:02",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 440.67,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:00",
@@ -2813,7 +2819,10 @@
 "eid": "sr:match:76914560",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 19:00",
@@ -3710,7 +3719,7 @@
 "when": "Thu 17 Dec 23:21",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 70.2,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 13:00",
@@ -3764,7 +3773,10 @@
 "eid": "sr:match:76914560",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "1-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
