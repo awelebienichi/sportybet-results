@@ -2,6 +2,76 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZMFTM1",
+"at": 1797607225,
+"when": "Fri 18 Dec 16:20",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 242.27,
+"status": "open",
+"legs": [
+{
+"t": "Fri 17:00",
+"game": "AS Kayes vs Centre Sportif de Bamako",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797609600.0,
+"k": "77876752|1||2",
+"eid": "sr:match:77876752",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 18:00",
+"game": "Police Xi vs Prisons Xi Gaborone",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797613200.0,
+"k": "73959884|1||2",
+"eid": "sr:match:73959884",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 18:00",
+"game": "Nimes vs AS Cannes",
+"pick": "Draw",
+"odds": 3.33,
+"ts": 1797613200.0,
+"k": "76735544|1||2",
+"eid": "sr:match:76735544",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 20:00",
+"game": "Moralo CP vs CD Azuaga",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797620400.0,
+"k": "73564490|1||2",
+"eid": "sr:match:73564490",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797622200.0,
+"k": "73294922|1||2",
+"eid": "sr:match:73294922",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "TYH8DN",
 "at": 1797605754,
 "when": "Fri 18 Dec 15:55",
