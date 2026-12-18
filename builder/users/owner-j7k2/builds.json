@@ -1,5 +1,81 @@
 [
 {
+"when": "Fri 18 Dec 13:57",
+"at": 1797598668,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "dcall",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxszkqpx6bli"
+},
+"ok": true,
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"note": [
+"18 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 3 legs win: about 74%."
+],
+"tickets": [
+{
+"code": "VEP72P",
+"odds": 1.17,
+"legs": [
+{
+"t": "Fri 15:25",
+"game": "Qadsia SC vs Al Sahel",
+"lg": "Kuwait - Premier League",
+"pick": "Double chance Qadsia SC or draw",
+"odds": 1.05,
+"why": "Qadsia SC the favourite (91% by the prices); last 10: 2.2 vs 0.6 points a game, chances +0.8 vs -1.1 a game (shots on target); Flashscore home/away form 65%",
+"ts": 1797603900.0,
+"eid": "sr:match:75953722",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "75953722|10||9"
+},
+{
+"t": "Fri 17:00",
+"game": "Pyramids FC vs AL Hilal (SDN)",
+"lg": "International Clubs - CAF Champions League",
+"pick": "Double chance Pyramids FC or draw",
+"odds": 1.06,
+"why": "Pyramids FC the favourite (91% by the prices); last 10: 3.0 vs 1.9 points a game, chances +1.2 vs +0.4 a game (shots on target); Flashscore home/away form 60%",
+"ts": 1797609600.0,
+"eid": "sr:match:76163386",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "76163386|10||9"
+},
+{
+"t": "Fri 20:45",
+"game": "Newington FC vs Strabane Athletic FC",
+"lg": "Northern Ireland - Championship",
+"pick": "Double chance Newington FC or draw",
+"odds": 1.05,
+"why": "Newington FC the favourite (90% by the prices); last 10: 1.9 vs 0.6 points a game, chances +0.6 vs -1.5 a game (shots on target); Flashscore home/away form 70%",
+"ts": 1797623100.0,
+"eid": "sr:match:72347092",
+"mid": "10",
+"spec": "",
+"oid": "9",
+"k": "72347092|10||9"
+}
+],
+"chance": 0.7392
+}
+]
+},
+{
 "when": "Fri 18 Dec 13:43",
 "at": 1797597808,
 "req": {
@@ -4811,30 +4887,5 @@
 "chance": 0.7634
 }
 ]
-},
-{
-"when": "Wed 16 Dec 11:55",
-"at": 1797418511,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_h1dc",
-"markets": [
-"h1dc"
-],
-"rid": "mxq0dhypl346"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for your chosen markets (Wed 16) out of 117 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
