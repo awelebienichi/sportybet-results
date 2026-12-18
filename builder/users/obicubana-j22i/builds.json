@@ -1,5 +1,26 @@
 [
 {
+"when": "Fri 18 Dec 15:09",
+"at": 1797602967,
+"req": {
+"u": "obicubana-j22i",
+"name": "Obi Cubana",
+"type": "ggbank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxt2e21c2k7t",
+"ts": 1797602961363
+},
+"ok": false,
+"msg": "Your free trial has ended. Subscribe to keep building: 2 weeks \u20a65,000 or 1 month \u20a610,000 \u2013 see 'Your plan' at the top of your page."
+},
+{
 "when": "Thu 17 Dec 18:46",
 "at": 1797529560,
 "req": {
