@@ -1,5 +1,53 @@
 [
 {
+"when": "Fri 18 Dec 10:23",
+"at": 1797585830,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 1,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 12,
+"rid": "mxsrzhwvsomx"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Stake \u20a612: ZAV0S2 pays \u20a634 (2.8 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 1 legs win: about 34%."
+],
+"tickets": [
+{
+"code": "ZAV0S2",
+"odds": 2.8,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Moralo CP vs CD Azuaga",
+"lg": "Spain Amateur - Tercera Federacion, Group 14",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 40%",
+"ts": 1797620400.0,
+"eid": "sr:match:73564490",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73564490|1||2"
+}
+],
+"chance": 0.3401
+}
+]
+},
+{
 "when": "Fri 18 Dec 06:06",
 "at": 1797570393,
 "req": {
@@ -4358,26 +4406,5 @@
 "chance": 0.0013
 }
 ]
-},
-{
-"when": "Wed 16 Dec 10:36",
-"at": 1797413812,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 12,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxpxhxb6b1s3"
-},
-"ok": false,
-"msg": "Only 1 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Wed 16) out of 134 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
