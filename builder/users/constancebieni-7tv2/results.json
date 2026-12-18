@@ -7,7 +7,7 @@
 "when": "Fri 18 Dec 16:39",
 "kind": "1st half Over 0.5",
 "odds": 8.95,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:30",
@@ -124,7 +124,10 @@
 "eid": "sr:match:72546218",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:45",

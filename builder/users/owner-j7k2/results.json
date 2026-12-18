@@ -7,7 +7,7 @@
 "when": "Fri 18 Dec 16:40",
 "kind": "1st half Over 0.5",
 "odds": 8.95,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:30",
@@ -124,7 +124,10 @@
 "eid": "sr:match:72546218",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:45",
@@ -493,7 +496,7 @@
 "when": "Fri 18 Dec 15:36",
 "kind": "Over 3.5 \u2013 all together (lowest prices + goal-fest)",
 "odds": 80.08,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 20:00",
@@ -520,7 +523,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=3.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:45",
@@ -822,7 +828,7 @@
 "when": "Fri 18 Dec 15:05",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 2482.72,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 19:00",
@@ -924,7 +930,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:45",
@@ -1370,7 +1379,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:30",
@@ -2020,7 +2032,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:30",
@@ -2693,7 +2708,7 @@
 "when": "Fri 18 Dec 13:20",
 "kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
 "odds": 2.3,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 20:00",
@@ -2735,7 +2750,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 }
 ]
 },
@@ -3332,7 +3350,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:30",
@@ -3371,7 +3392,10 @@
 "eid": "sr:match:72546218",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:30",
@@ -4307,7 +4331,10 @@
 "eid": "sr:match:72513382",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "2-0",
+"ht": "1-0"
 },
 {
 "t": "Fri 20:30",
