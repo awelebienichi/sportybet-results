@@ -61,7 +61,21 @@ def handoff():
         if r.returncode == 0: return
         time.sleep(60)
 
+def feed_loop():
+    """Home feed: today's strongest picks (feed.py), every FEED_EVERY minutes once the first warm-up has filled the caches"""
+    import feed
+    time.sleep(8 * 60)
+    while time.time() < END - 600:
+        try:
+            t0 = time.time()
+            n = feed.make(LOCK)
+            with LOCK: poll.save()
+            print(f"feed: {n} picks in {time.time()-t0:.0f}s", flush=True)
+        except Exception: traceback.print_exc()
+        time.sleep(feed.FEED_EVERY * 60)
+
 threading.Thread(target=warm, daemon=True).start()
+threading.Thread(target=feed_loop, daemon=True).start()
 threading.Thread(target=live_scores, daemon=True).start()
 threading.Thread(target=handoff, daemon=True).start()
 state = poll.load_state()
