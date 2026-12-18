@@ -81,6 +81,10 @@ def handle(msgs, state):
                     if v["status"] == "paid":
                         notifier(users.OWNER)(f"{v['name']}: {v['id']} paid", f"₦{v['naira']:,} – {v['item']}, active until {dt.datetime.fromtimestamp(v['until'], LAGOS):%a %d %b %H:%M}.", "default", "moneybag")
                 continue
+            if req.get("action") == "set_plans":                                  # owner: subscription prices (target = the plans as JSON)
+                ok = users.set_plans(str(req.get("target", "")))
+                notifier(users.OWNER)("Prices saved" if ok else "Prices not saved", users.plans_text() if ok else "Something in the new prices didn't look right – nothing changed.", "default", "moneybag")
+                continue
             if req.get("action") == "set_payinfo":                                # owner: how people pay (shown in everyone's plan box)
                 users.set_payinfo(req.get("target", "")); continue
             tgt = users.resolve(req.get("target"))

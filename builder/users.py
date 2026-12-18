@@ -171,8 +171,38 @@ def reset_device(uid):
 # ---------- subscriptions (17 Dec, user: "3 days free, then 2 weeks ₦5,000, one month ₦10,000") ----------
 # Free trial: 3 days from sign-up (profile "created"). After that a person needs "paid_until" in the future. Until Paystack is
 # set up, the site owner adds time by hand from the Users tab after being paid (admin action add_sub). The owner never pays.
-TRIAL_DAYS = 3
-PLANS = {"2w": (14, 5000, "2 weeks"), "1m": (30, 10000, "1 month")}
+# 18 Dec (user: "a feature to modify my subscription fees"): prices, lengths and the trial come from users/plans.json, which the
+# owner edits on the dashboard (admin action set_plans); these are only the defaults
+PLANS_FILE = os.path.join(USERS, "plans.json")
+DEFAULT_PLANS = dict(trial_days=3, plans=[dict(id="2w", name="2 weeks", days=14, naira=5000), dict(id="1m", name="1 month", days=30, naira=10000)])
+
+def plan_cfg():
+    try:
+        c = json.load(open(PLANS_FILE))
+        if c.get("plans"): return c
+    except Exception: pass
+    return DEFAULT_PLANS
+
+def plans():
+    """{plan id: (days, naira, name)}"""
+    return {p["id"]: (int(p["days"]), int(p["naira"]), p["name"]) for p in plan_cfg()["plans"]}
+
+def plans_text():
+    """e.g. '2 weeks ₦5,000 or 1 month ₦10,000'"""
+    L = [f"{n} ₦{naira:,}" for d, naira, n in plans().values()]
+    return " or ".join([", ".join(L[:-1]), L[-1]]) if len(L) > 1 else L[0]
+
+def set_plans(text):
+    """owner: new prices – trial 0-30 days, 1-4 plans of 1-365 days at ₦100-₦10,000,000; anything odd is refused"""
+    try:
+        c = json.loads(text); trial = int(c["trial_days"]); out, seen = [], set()
+        if not 0 <= trial <= 30 or not 1 <= len(c["plans"]) <= 4: return False
+        for p in c["plans"]:
+            pid = re.sub(r"[^a-z0-9]", "", str(p["id"]).lower())[:6]; name = str(p["name"]).strip()[:24]; days = int(p["days"]); naira = int(p["naira"])
+            if not pid or pid in seen or not name or not 1 <= days <= 365 or not 100 <= naira <= 10_000_000: return False
+            seen.add(pid); out.append(dict(id=pid, name=name, days=days, naira=naira))
+    except Exception: return False
+    json.dump(dict(trial_days=trial, plans=out, at=int(time.time())), open(PLANS_FILE, "w")); return True
 PAYINFO = os.path.join(USERS, "payinfo.json")
 
 def sub_status(uid, prof=None):
@@ -180,15 +210,15 @@ def sub_status(uid, prof=None):
     prof = prof if prof is not None else profile(uid)
     if uid == OWNER or prof.get("owner"): return "owner", 0
     if prof.get("lifetime"): return "lifetime", 0                                   # 18 Dec: family and friends, set by the owner
-    now = time.time(); paid = prof.get("paid_until", 0); trial = prof.get("created", 0) + TRIAL_DAYS * 86400
+    now = time.time(); paid = prof.get("paid_until", 0); trial = prof.get("created", 0) + int(plan_cfg().get("trial_days", 3)) * 86400
     if paid > now: return "paid", paid
     if trial > now: return "trial", trial
     return "ended", max(paid, trial)
 
 def add_sub(uid, plan):
     """owner: add a plan's days (on top of any time still left)"""
-    if plan not in PLANS: return False
-    prof = profile(uid); now = int(time.time()); days, naira, name = PLANS[plan]
+    if plan not in plans(): return False
+    prof = profile(uid); now = int(time.time()); days, naira, name = plans()[plan]
     prof["paid_until"] = max(now, prof.get("paid_until", 0)) + days * 86400
     prof.setdefault("payments", []).append(dict(at=now, plan=plan, naira=naira, how="added by owner"))
     _save_prof(uid, prof); return True
@@ -202,7 +232,7 @@ def sub_gate(uid, req):
     if req.get("type") in SUB_FREE: return None
     st, _ = sub_status(uid)
     if st != "ended": return None
-    return "Your free trial has ended. Subscribe to keep building: 2 weeks ₦5,000 or 1 month ₦10,000 – see 'Your plan' at the top of your page."
+    return f"Your free trial has ended. Subscribe to keep building: {plans_text()} – see 'Your plan' at the top of your page."
 
 # ---------- invoices (18 Dec, user: "use the invoice method, no payment gateway"; open for 24 hours) ----------
 # A person taps a plan -> an invoice (INV-YYMM-NNNN) with the owner's payment details; they pay by transfer with the invoice
@@ -223,14 +253,14 @@ def _save_inv(uid, L): json.dump(L[:50], open(_inv_path(uid), "w"), indent=0)
 
 def new_invoice(uid, plan):
     """the person's open invoice for this plan, or a new one"""
-    if plan not in PLANS: return None
+    if plan not in plans(): return None
     L = invoices(uid)
     for v in L:
         if v["plan"] == plan and v["status"] in ("pending", "claimed"): return v
     try: seq = json.load(open(SEQ)).get("n", 0) + 1
     except Exception: seq = 1
     json.dump(dict(n=seq), open(SEQ, "w"))
-    now = int(time.time()); days, naira, name = PLANS[plan]
+    now = int(time.time()); days, naira, name = plans()[plan]
     v = dict(id=f"INV-{time.strftime('%y%m', time.gmtime(now))}-{seq:04d}", plan=plan, item=f"Ticket Builder – {name}", naira=naira, days=days,
              name=profile(uid).get("name", uid), at=now, expires=now + INV_HOURS * 3600, status="pending")
     _save_inv(uid, [v] + L); return v
@@ -258,10 +288,12 @@ def settle_invoice(uid, inv, paid):
     return None
 
 def gift(uid, plan):
-    """owner: free time (family, friends) – not counted as money"""
-    if plan not in PLANS: return False
+    """owner: free time (family, friends) – not counted as money. plan: a plan id, or "14d" / "30d" (days, whatever the prices are)"""
+    m = re.fullmatch(r"(\d{1,3})d", str(plan))
+    days = int(m.group(1)) if m else plans()[plan][0] if plan in plans() else 0
+    if not 1 <= days <= 365: return False
     prof = profile(uid); now = int(time.time())
-    prof["paid_until"] = max(now, prof.get("paid_until", 0)) + PLANS[plan][0] * 86400
+    prof["paid_until"] = max(now, prof.get("paid_until", 0)) + days * 86400
     prof.setdefault("payments", []).append(dict(at=now, plan=plan, naira=0, how="gift")); _save_prof(uid, prof); return True
 
 def set_lifetime(uid, on):

@@ -384,7 +384,7 @@ def build_today(s, notify, force=False):
     if not s.get("active"): return
     if users.sub_status(CUR.get("uid") or users.OWNER)[0] == "ended":            # 17 Dec: no new rollover ticket once the trial / plan has ended
         if not s.get("ended_note"):
-            notify("Rollover paused", "Your free trial has ended – subscribe (2 weeks ₦5,000 or 1 month ₦10,000) and your rollover carries on.", "default", "pause_button")
+            notify("Rollover paused", f"Your free trial has ended – subscribe ({users.plans_text()}) and your rollover carries on.", "default", "pause_button")
             s["ended_note"] = 1; save(s)
         return
     s.pop("ended_note", None)
