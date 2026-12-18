@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-18",
+"day": 5,
+"code": "KQ8SG1",
+"stake": 28419,
+"odds": 2.28,
+"result": "lost",
+"returned": 0
+},
+{
 "date": "2026-12-17",
 "day": 4,
 "code": "S4PHWG",
@@ -210,17 +219,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 28419,
+"stake": 1000.0,
 "odds": 6.0,
 "hour": 6,
-"day": 5,
+"day": 1,
 "current": {
 "date": "2026-12-18",
 "code": "KQ8SG1",
 "odds": 2.28,
 "stake": 28419,
 "n": 3,
-"result": null
+"result": "lost"
 },
 "started": "2026-12-14",
 "short": "lower",
