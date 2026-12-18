@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "VEP72P",
+"at": 1797598668,
+"when": "Fri 18 Dec 13:57",
+"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
+"odds": 1.17,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:25",
+"game": "Qadsia SC vs Al Sahel",
+"pick": "Double chance Qadsia SC or draw",
+"odds": 1.05,
+"ts": 1797603900.0,
+"k": "75953722|10||9",
+"eid": "sr:match:75953722",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Fri 17:00",
+"game": "Pyramids FC vs AL Hilal (SDN)",
+"pick": "Double chance Pyramids FC or draw",
+"odds": 1.06,
+"ts": 1797609600.0,
+"k": "76163386|10||9",
+"eid": "sr:match:76163386",
+"mid": "10",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Fri 20:45",
+"game": "Newington FC vs Strabane Athletic FC",
+"pick": "Double chance Newington FC or draw",
+"odds": 1.05,
+"ts": 1797623100.0,
+"k": "72347092|10||9",
+"eid": "sr:match:72347092",
+"mid": "10",
+"spec": "",
+"oid": "9"
+}
+]
+},
+{
 "code": "H7U06C",
 "at": 1797597808,
 "when": "Fri 18 Dec 13:43",
