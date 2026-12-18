@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "LL85SS",
+"at": 1797594174,
+"when": "Fri 18 Dec 12:42",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.86,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:00",
+"game": "Bristol City U21 vs Cardiff City U21",
+"pick": "Over 2.5",
+"odds": 1.24,
+"ts": 1797602400.0,
+"k": "76914560|18|total=2.5|12",
+"eid": "sr:match:76914560",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:00",
+"game": "Arsenal U21 vs Manchester City U21",
+"pick": "Over 2.5",
+"odds": 1.19,
+"ts": 1797620400.0,
+"k": "73603278|18|total=2.5|12",
+"eid": "sr:match:73603278",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Trethomas Bluebirds vs Treowen Stars",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1797623100.0,
+"k": "72546230|18|total=2.5|12",
+"eid": "sr:match:72546230",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "MZJXWQ",
 "at": 1797593910,
 "when": "Fri 18 Dec 12:38",
