@@ -1,5 +1,70 @@
 [
 {
+"when": "Fri 18 Dec 11:41",
+"at": 1797590509,
+"req": {
+"type": "rollover",
+"legs": 3,
+"rid": null
+},
+"ok": true,
+"kind": "daily rollover \u2013 day 5",
+"note": [
+"Stake \u20a628,419 \u2192 returns \u20a664,795 if it wins"
+],
+"tickets": [
+{
+"code": "KQ8SG1",
+"odds": 2.28,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Esperance Sportive de Tunis vs Atletico Petroleos de Luanda",
+"lg": "International Clubs - CAF Champions League",
+"pick": "1st half Under 1.5",
+"odds": 1.29,
+"why": "1st half Under 1.5 at 1.29 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797620400.0,
+"eid": "sr:match:76163246",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "76163246|68|total=1.5|13"
+},
+{
+"t": "Fri 20:45",
+"game": "Cambridge United vs Stevenage FC",
+"lg": "England - League One",
+"pick": "1st half Under 1.5",
+"odds": 1.35,
+"why": "1st half Under 1.5 at 1.35 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797623100.0,
+"eid": "sr:match:72341486",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "72341486|68|total=1.5|13"
+},
+{
+"t": "Fri 21:00",
+"game": "FUS Rabat vs Difaa Hassani d'el-Jadida",
+"lg": "Morocco - Botola Pro D1",
+"pick": "1st half Under 1.5",
+"odds": 1.31,
+"why": "1st half Under 1.5 at 1.31 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
+"ts": 1797624000.0,
+"eid": "sr:match:77867108",
+"mid": "68",
+"spec": "total=1.5",
+"oid": "13",
+"k": "77867108|68|total=1.5|13"
+}
+],
+"chance": 0.3786
+}
+]
+},
+{
 "when": "Thu 17 Dec 06:04",
 "at": 1797483899,
 "req": {
