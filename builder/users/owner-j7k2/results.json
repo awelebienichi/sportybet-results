@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "NKJMGX",
+"at": 1797597443,
+"when": "Fri 18 Dec 13:37",
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"odds": 1.43,
+"status": "open",
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Frosinone vs Lazio",
+"pick": "1st half Frosinone corners Under 5.5",
+"odds": 1.13,
+"ts": 1797615000.0,
+"k": "71945492|900302|total=5.5|31",
+"eid": "sr:match:71945492",
+"mid": "900302",
+"spec": "total=5.5",
+"oid": "31"
+},
+{
+"t": "Fri 20:30",
+"game": "Hellas Verona vs US Cremonese",
+"pick": "1st half US Cremonese corners Over 0.5",
+"odds": 1.15,
+"ts": 1797622200.0,
+"k": "73093250|900303|total=0.5|30",
+"eid": "sr:match:73093250",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30"
+},
+{
+"t": "Fri 20:45",
+"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
+"pick": "1st half Oud-Heverlee Leuven corners Over 0.5",
+"odds": 1.1,
+"ts": 1797623100.0,
+"k": "72366514|900303|total=0.5|30",
+"eid": "sr:match:72366514",
+"mid": "900303",
+"spec": "total=0.5",
+"oid": "30"
+}
+]
+},
+{
 "code": "LRRE0T",
 "at": 1797596442,
 "when": "Fri 18 Dec 13:20",
