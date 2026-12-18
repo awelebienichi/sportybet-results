@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "NLS8TN",
+"at": 1797601761,
+"when": "Fri 18 Dec 14:49",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.61,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Arsenal U21 vs Manchester City U21",
+"pick": "Over 2.5",
+"odds": 1.19,
+"ts": 1797620400.0,
+"k": "73603278|18|total=2.5|12",
+"eid": "sr:match:73603278",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"pick": "Over 2.5",
+"odds": 1.13,
+"ts": 1797699600.0,
+"k": "76735538|18|total=2.5|12",
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sun 20:00",
+"game": "PSV Eindhoven vs PEC Zwolle",
+"pick": "Over 2.5",
+"odds": 1.2,
+"ts": 1797793200.0,
+"k": "72041332|18|total=2.5|12",
+"eid": "sr:match:72041332",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "YZUL7A",
 "at": 1797599832,
 "when": "Fri 18 Dec 14:17",
