@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "NEN6ZU",
+"at": 1797599512,
+"when": "Fri 18 Dec 14:11",
+"kind": "your chosen markets",
+"odds": 1.17,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"ts": 1797622200.0,
+"k": "73294922|68|total=2.5|13",
+"eid": "sr:match:73294922",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+},
+{
+"t": "Fri 20:30",
+"game": "US Sambenedettese vs AS Ostiamare",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"ts": 1797622200.0,
+"k": "73294192|68|total=2.5|13",
+"eid": "sr:match:73294192",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "XF7CFY",
 "at": 1797599496,
 "when": "Fri 18 Dec 14:11",
