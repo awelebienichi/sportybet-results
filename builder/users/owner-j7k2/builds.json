@@ -1,5 +1,84 @@
 [
 {
+"when": "Fri 18 Dec 14:49",
+"at": 1797601761,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18",
+"2026-12-19",
+"2026-12-20"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxt1nz07jxvz"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Stake \u20a6100 to win \u20a62,000,000: NLS8TN pays \u20a6161 (1.61 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 54%."
+],
+"tickets": [
+{
+"code": "NLS8TN",
+"odds": 1.61,
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Arsenal U21 vs Manchester City U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.19,
+"why": "Over 2.5 at 1.19 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 100%; Flashscore home/away form 65%, season: 4.5 goals a game",
+"ts": 1797620400.0,
+"eid": "sr:match:73603278",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603278|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"lg": "France - Coupe de France",
+"pick": "Over 2.5",
+"odds": 1.13,
+"why": "Over 2.5 at 1.13 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 75% / 40%",
+"ts": 1797699600.0,
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76735538|18|total=2.5|12"
+},
+{
+"t": "Sun 20:00",
+"game": "PSV Eindhoven vs PEC Zwolle",
+"lg": "Netherlands - Eredivisie",
+"pick": "Over 2.5",
+"odds": 1.2,
+"why": "Over 2.5 at 1.20 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 90% / 30%; chances worth 3.1 goals a game (shots on target); FotMob: 3.7 goals a game, FotMob xG 3.4 a game, Vitibet tip 4-1",
+"ts": 1797793200.0,
+"eid": "sr:match:72041332",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72041332|18|total=2.5|12"
+}
+],
+"chance": 0.5353
+}
+]
+},
+{
 "when": "Fri 18 Dec 14:43",
 "at": 1797601394,
 "req": {
@@ -4290,26 +4369,5 @@
 "chance": 0.003
 }
 ]
-},
-{
-"when": "Thu 17 Dec 06:25",
-"at": 1797485104,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 6,
-"tickets": 1,
-"days": [
-"2026-12-17"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxr47op2c9ik"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Thu 17) out of 74 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
