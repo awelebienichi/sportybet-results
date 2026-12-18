@@ -261,7 +261,7 @@
 "when": "Fri 18 Dec 15:55",
 "kind": "best market per fixture",
 "odds": 16.74,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 18:30",
@@ -303,7 +303,10 @@
 "eid": "sr:match:77363622",
 "mid": "29",
 "spec": "",
-"oid": "74"
+"oid": "74",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
@@ -2706,7 +2709,7 @@
 "when": "Fri 18 Dec 12:22",
 "kind": "GG bankers \u2013 both teams to score, strongest checks",
 "odds": 88.23,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 15:00",
@@ -2748,7 +2751,10 @@
 "eid": "sr:match:77363622",
 "mid": "29",
 "spec": "",
-"oid": "74"
+"oid": "74",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Fri 20:00",
