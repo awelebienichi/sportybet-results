@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "HBGU4P",
+"at": 1797599613,
+"when": "Fri 18 Dec 14:13",
+"kind": "your chosen markets",
+"odds": 1.64,
+"status": "open",
+"legs": [
+{
+"t": "Fri 15:00",
+"game": "JS Azazga vs USM Annaba",
+"pick": "Under 3.5",
+"odds": 1.17,
+"ts": 1797602400.0,
+"k": "77734964|18|total=3.5|13",
+"eid": "sr:match:77734964",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Fri 15:00",
+"game": "NR Beni Oulbene vs Paradou AC",
+"pick": "Under 3.5",
+"odds": 1.19,
+"ts": 1797602400.0,
+"k": "77734966|18|total=3.5|13",
+"eid": "sr:match:77734966",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+},
+{
+"t": "Fri 20:00",
+"game": "Moralo CP vs CD Azuaga",
+"pick": "Under 3.5",
+"odds": 1.18,
+"ts": 1797620400.0,
+"k": "73564490|18|total=3.5|13",
+"eid": "sr:match:73564490",
+"mid": "18",
+"spec": "total=3.5",
+"oid": "13"
+}
+]
+},
+{
 "code": "NEN6ZU",
 "at": 1797599512,
 "when": "Fri 18 Dec 14:11",
@@ -1641,7 +1687,10 @@
 "eid": "sr:match:73576788",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Fri 14:00",
