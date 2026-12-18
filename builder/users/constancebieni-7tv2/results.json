@@ -246,7 +246,7 @@
 "when": "Fri 18 Dec 11:41",
 "kind": "daily rollover \u2013 day 5",
 "odds": 2.28,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 20:00",
@@ -258,7 +258,10 @@
 "eid": "sr:match:76163246",
 "mid": "68",
 "spec": "total=1.5",
-"oid": "13"
+"oid": "13",
+"r": "L",
+"sc": "3-1",
+"ht": "3-1"
 },
 {
 "t": "Fri 20:45",
