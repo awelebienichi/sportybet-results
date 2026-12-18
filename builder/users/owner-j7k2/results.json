@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZYW1E4",
+"at": 1797592837,
+"when": "Fri 18 Dec 12:20",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 2.09,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1797622200.0,
+"k": "72546224|18|total=2.5|12",
+"eid": "sr:match:72546224",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:45",
+"game": "Lecce vs Inter",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1797623100.0,
+"k": "71945496|18|total=2.5|12",
+"eid": "sr:match:71945496",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "R4EULK",
 "at": 1797591771,
 "when": "Fri 18 Dec 12:02",
