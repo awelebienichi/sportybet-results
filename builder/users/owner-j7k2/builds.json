@@ -1,6 +1,73 @@
 [
 {
 "when": "Fri 18 Dec 14:11",
+"at": 1797599512,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_h1u25",
+"markets": [
+"h1u25"
+],
+"rid": "mxt06pb133qg"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Fri 18, 97 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"29 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 2 legs win: about 78%."
+],
+"tickets": [
+{
+"code": "NEN6ZU",
+"odds": 1.17,
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"lg": "Italy - Serie C, Group C",
+"pick": "1st half Under 2.5",
+"odds": 1.07,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:73294922",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73294922|68|total=2.5|13"
+},
+{
+"t": "Fri 20:30",
+"game": "US Sambenedettese vs AS Ostiamare",
+"lg": "Italy - Serie C, Group B",
+"pick": "1st half Under 2.5",
+"odds": 1.09,
+"why": "stats rate 95% from both teams' last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:73294192",
+"mid": "68",
+"spec": "total=2.5",
+"oid": "13",
+"k": "73294192|68|total=2.5|13"
+}
+],
+"chance": 0.7777
+}
+]
+},
+{
+"when": "Fri 18 Dec 14:11",
 "at": 1797599496,
 "req": {
 "u": "owner-j7k2",
@@ -3951,33 +4018,5 @@
 "chance": 0.5101
 }
 ]
-},
-{
-"when": "Wed 16 Dec 12:42",
-"at": 1797421332,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25bank",
-"legs": 40,
-"tickets": 1,
-"days": [
-"2026-12-16",
-"2026-12-17",
-"2026-12-18",
-"2026-12-19",
-"2026-12-20"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"target": 10000,
-"stake": 100,
-"win": 1000000,
-"rid": "mxq21xla2abs"
-},
-"ok": false,
-"msg": "Could not reach 10000 odds with 40 legs or fewer from the 6 games that pass the checks for Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed) (Wed 16, Thu 17, Fri 18, Sat 19, Sun 20). Allow more legs or a lower target."
 }
 ]
