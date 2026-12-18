@@ -1,5 +1,111 @@
 [
 {
+"when": "Fri 18 Dec 16:20",
+"at": 1797607225,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 7,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxt4qwnxitty"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"Only 5 games passed the checks (Fri 18, 112 games on SportyBet), so this ticket has 5 legs instead of 7. Tick more days or use 'Relaxed' for more.",
+"Stake \u20a6100 to win \u20a62,000,000: ZMFTM1 pays \u20a624,227 (242.27 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 5 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "ZMFTM1",
+"odds": 242.27,
+"legs": [
+{
+"t": "Fri 17:00",
+"game": "AS Kayes vs Centre Sportif de Bamako",
+"lg": "Mali - Ligue 1",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 37%), draw price 2.8",
+"ts": 1797609600.0,
+"eid": "sr:match:77876752",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77876752|1||2"
+},
+{
+"t": "Fri 18:00",
+"game": "Police Xi vs Prisons Xi Gaborone",
+"lg": "Botswana - Premier League",
+"pick": "Draw",
+"odds": 2.9,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 41%), draw price 2.9; Flashscore home/away form 20%",
+"ts": 1797613200.0,
+"eid": "sr:match:73959884",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73959884|1||2"
+},
+{
+"t": "Fri 18:00",
+"game": "Nimes vs AS Cannes",
+"lg": "France - Coupe de France",
+"pick": "Draw",
+"odds": 3.33,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.33; Flashscore home/away form 30%",
+"ts": 1797613200.0,
+"eid": "sr:match:76735544",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "76735544|1||2"
+},
+{
+"t": "Fri 20:00",
+"game": "Moralo CP vs CD Azuaga",
+"lg": "Spain Amateur - Tercera Federacion, Group 14",
+"pick": "Draw",
+"odds": 2.8,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 40%",
+"ts": 1797620400.0,
+"eid": "sr:match:73564490",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73564490|1||2"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"lg": "Italy - Serie C, Group C",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 46%), draw price 3.2; Flashscore home/away form 40%",
+"ts": 1797622200.0,
+"eid": "sr:match:73294922",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73294922|1||2"
+}
+],
+"chance": 0.0032
+}
+]
+},
+{
 "when": "Fri 18 Dec 15:55",
 "at": 1797605754,
 "req": {
@@ -5031,21 +5137,5 @@
 },
 "ok": false,
 "msg": "Builder error: 'ggbank'"
-},
-{
-"when": "Thu 17 Dec 18:28",
-"at": 1797528509,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "live",
-"strategy": "dead",
-"legs": 10,
-"strict": "normal",
-"rid": "mxru212gbbds",
-"target": 10
-},
-"ok": false,
-"msg": "17 games are in play, but none fits that strategy right now (6 have no stats to judge them on). Try 'Best of all' or check back in a few minutes \u2013 the picture changes every few minutes."
 }
 ]
