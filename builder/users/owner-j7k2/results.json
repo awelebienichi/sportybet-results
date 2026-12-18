@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "LRRE0T",
+"at": 1797596442,
+"when": "Fri 18 Dec 13:20",
+"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
+"odds": 2.3,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "De Graafschap vs Heracles Almelo",
+"pick": "Over 2.5",
+"odds": 1.35,
+"ts": 1797620400.0,
+"k": "72044912|18|total=2.5|12",
+"eid": "sr:match:72044912",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:00",
+"game": "Leicester City U21 vs Borussia Dortmund II",
+"pick": "Over 2.5",
+"odds": 1.35,
+"ts": 1797620400.0,
+"k": "73735024|18|total=2.5|12",
+"eid": "sr:match:73735024",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Fri 20:30",
+"game": "Bayern Munich vs Werder Bremen",
+"pick": "Over 2.5",
+"odds": 1.26,
+"ts": 1797622200.0,
+"k": "72513382|18|total=2.5|12",
+"eid": "sr:match:72513382",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "QQCBUN",
 "at": 1797594839,
 "when": "Fri 18 Dec 12:53",
