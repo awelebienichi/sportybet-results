@@ -1,5 +1,81 @@
 [
 {
+"when": "Fri 18 Dec 13:38",
+"at": 1797597499,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxsz1l4u8acg"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"12 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Chance all 3 legs win: about 52%."
+],
+"tickets": [
+{
+"code": "YT3QUD",
+"odds": 1.67,
+"legs": [
+{
+"t": "Fri 20:30",
+"game": "Llanelli Town vs Llantwit Major",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 100% of Llanelli Town's last 10 and 90% of Llantwit Major's last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546222",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546222|68|total=0.5|12"
+},
+{
+"t": "Fri 20:30",
+"game": "Newport City FC vs Caerphilly Athletic FC",
+"lg": "Wales - Cymru Championship South",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "TOP TIER: goal in the 1st half in 100% of Newport City FC's last 10 and 90% of Caerphilly Athletic FC's last 10",
+"ts": 1797622200.0,
+"eid": "sr:match:72546224",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72546224|68|total=0.5|12"
+},
+{
+"t": "Fri 20:45",
+"game": "Pen-y-Bont FC vs Holywell Town",
+"lg": "Wales - Cymru Premier",
+"pick": "1st half Over 0.5",
+"odds": 1.13,
+"why": "TOP TIER: goal in the 1st half in 100% of Pen-y-Bont FC's last 10 and 90% of Holywell Town's last 10",
+"ts": 1797623100.0,
+"eid": "sr:match:72522232",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72522232|68|total=0.5|12"
+}
+],
+"chance": 0.5179
+}
+]
+},
+{
 "when": "Fri 18 Dec 13:37",
 "at": 1797597443,
 "req": {
@@ -4709,85 +4785,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for your chosen markets (Wed 16) out of 131 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Wed 16 Dec 11:23",
-"at": 1797416585,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_gb25",
-"markets": [
-"gb25"
-],
-"rid": "mxpz36xsc7h9"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Skip games' to use them again).",
-"Chance all 3 legs win: about 66%."
-],
-"tickets": [
-{
-"code": "HDAJJV",
-"odds": 1.32,
-"legs": [
-{
-"t": "Wed 20:00",
-"game": "Tottenham Hotspur U21 vs Milan Futuro",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 90%",
-"ts": 1797447600.0,
-"eid": "sr:match:73734960",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73734960|450001||25"
-},
-{
-"t": "Wed 20:00",
-"game": "London City Lionesses vs Bristol City WFC",
-"lg": "England Amateur - FA Womens League Cup",
-"pick": "Goal bounds 2-5+",
-"odds": 1.08,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 90%",
-"ts": 1797447600.0,
-"eid": "sr:match:73607460",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73607460|450001||25"
-},
-{
-"t": "Wed 21:00",
-"game": "Servette Geneva W vs Paris FC W",
-"lg": "International Clubs - UEFA Champions League Women",
-"pick": "Goal bounds 2-5+",
-"odds": 1.1,
-"why": "stats rate 100% from both teams' last 10; Flashscore home/away form 95%, footybets 83%, FotMob: 4.8 goals a game, Vitibet tip 1-2",
-"ts": 1797451200.0,
-"eid": "sr:match:74371906",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "74371906|450001||25"
-}
-],
-"chance": 0.6551
-}
-]
 }
 ]
