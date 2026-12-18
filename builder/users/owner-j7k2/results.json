@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "MZJXWQ",
+"at": 1797593910,
+"when": "Fri 18 Dec 12:38",
+"kind": "GG bankers \u2013 both teams to score, strongest checks",
+"odds": 2.07,
+"status": "open",
+"legs": [
+{
+"t": "Fri 14:00",
+"game": "Star City FC vs Brunei DPMM FC",
+"pick": "GG \u2013 Yes",
+"odds": 1.44,
+"ts": 1797598800.0,
+"k": "73062474|29||74",
+"eid": "sr:match:73062474",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Fri 20:00",
+"game": "RKC Waalwijk vs Jong Ajax Amsterdam",
+"pick": "GG \u2013 Yes",
+"odds": 1.44,
+"ts": 1797620400.0,
+"k": "72044924|29||74",
+"eid": "sr:match:72044924",
+"mid": "29",
+"spec": "",
+"oid": "74"
+}
+]
+},
+{
 "code": "SBERWG",
 "at": 1797592935,
 "when": "Fri 18 Dec 12:22",
