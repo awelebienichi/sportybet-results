@@ -1,5 +1,26 @@
 [
 {
+"when": "Fri 18 Dec 08:01",
+"at": 1797577278,
+"req": {
+"u": "judebbbbbb-zm6c",
+"name": "Jude Bbbbbb",
+"type": "o25all",
+"legs": 30,
+"tickets": 5,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"rid": "mxsn3hwmevb6",
+"ts": 1797577274471
+},
+"ok": false,
+"msg": "Your free trial has ended. Subscribe to keep building: 2 weeks \u20a65,000 or 1 month \u20a610,000 \u2013 see 'Your plan' at the top of your page."
+},
+{
 "when": "Wed 09 Dec 14:44",
 "at": 1796823874,
 "req": {
@@ -36036,31 +36057,6 @@
 "to": "23:59",
 "target": 100,
 "rid": "mwirangicag6"
-},
-"ok": false,
-"msg": "Could not reach 100 odds with 50 legs or fewer from the 7 games that pass the checks for your chosen markets (Mon 16). Allow more legs or a lower target."
-},
-{
-"when": "Mon 16 Nov 08:04",
-"at": 1794812641,
-"req": {
-"u": "judebbbbbb-zm6c",
-"name": "Jude Bbbbbb",
-"type": "markets",
-"markets": [
-"o15",
-"o25"
-],
-"legs": 50,
-"tickets": 1,
-"days": [
-"2026-11-16"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"target": 100,
-"rid": "mwir9j3dqpaj"
 },
 "ok": false,
 "msg": "Could not reach 100 odds with 50 legs or fewer from the 7 games that pass the checks for your chosen markets (Mon 16). Allow more legs or a lower target."
