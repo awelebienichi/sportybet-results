@@ -2,6 +2,15 @@
 "active": true,
 "history": [
 {
+"date": "2026-12-18",
+"day": 5,
+"code": "QJ87SN",
+"stake": 29902,
+"odds": 1.93,
+"result": "won",
+"returned": 57711
+},
+{
 "date": "2026-12-17",
 "day": 4,
 "code": "S4PHWG",
@@ -282,17 +291,17 @@
 }
 ],
 "start_stake": 1000.0,
-"stake": 29902,
+"stake": 57711,
 "odds": 6.0,
 "hour": 6,
-"day": 5,
+"day": 6,
 "current": {
 "date": "2026-12-18",
 "code": "QJ87SN",
 "odds": 1.93,
 "stake": 29902,
 "n": 3,
-"result": null
+"result": "won"
 },
 "started": "2026-12-14",
 "short": "lower",
