@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "K6HHD1",
+"at": 1797598686,
+"when": "Fri 18 Dec 13:58",
+"kind": "smallest-odds favourites to win",
+"odds": 2.15,
+"status": "open",
+"legs": [
+{
+"t": "Fri 18:30",
+"game": "Eintracht Frankfurt vs SC Freiburg",
+"pick": "Eintracht Frankfurt to win",
+"odds": 1.3,
+"ts": 1797615000.0,
+"k": "72961122|1||1",
+"eid": "sr:match:72961122",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Fri 20:00",
+"game": "CR Belouizdad vs Maniema Union",
+"pick": "CR Belouizdad to win",
+"odds": 1.32,
+"ts": 1797620400.0,
+"k": "77632870|1||1",
+"eid": "sr:match:77632870",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Fri 20:45",
+"game": "Glenavon FC vs Ballinamallard United",
+"pick": "Glenavon FC to win",
+"odds": 1.26,
+"ts": 1797623100.0,
+"k": "72347084|1||1",
+"eid": "sr:match:72347084",
+"mid": "1",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
 "code": "VEP72P",
 "at": 1797598668,
 "when": "Fri 18 Dec 13:57",
