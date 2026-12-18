@@ -2,6 +2,76 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "HZHNX1",
+"at": 1797589589,
+"when": "Fri 18 Dec 11:26",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 244.97,
+"status": "open",
+"legs": [
+{
+"t": "Fri 14:00",
+"game": "NEC FC vs Entebbe UPPC FC",
+"pick": "Draw",
+"odds": 2.85,
+"ts": 1797598800.0,
+"k": "73961834|1||2",
+"eid": "sr:match:73961834",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 17:00",
+"game": "Express FC vs Uganda Police FC",
+"pick": "Draw",
+"odds": 2.85,
+"ts": 1797609600.0,
+"k": "73961836|1||2",
+"eid": "sr:match:73961836",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 18:00",
+"game": "Police Xi vs Prisons Xi Gaborone",
+"pick": "Draw",
+"odds": 2.9,
+"ts": 1797613200.0,
+"k": "73959884|1||2",
+"eid": "sr:match:73959884",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 20:30",
+"game": "Altamura Societa' Sportiva SRL vs Salernitana",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797622200.0,
+"k": "73294922|1||2",
+"eid": "sr:match:73294922",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Fri 20:30",
+"game": "US Sambenedettese vs AS Ostiamare",
+"pick": "Draw",
+"odds": 3.25,
+"ts": 1797622200.0,
+"k": "73294192|1||2",
+"eid": "sr:match:73294192",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "KQVKND",
 "at": 1797589569,
 "when": "Fri 18 Dec 11:26",
