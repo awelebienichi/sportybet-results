@@ -1490,7 +1490,8 @@ def main(req):
     # its stats rate and the bookmaker's own price together – so weaker legs are only used once all stronger ones are on the ticket
     if P and all(p.get("rate") is not None for p in P):
         for p in P: p["chance"] = (min(p["rate"], .99) + 1 / (p["odds"] * 1.06)) / 2
-        P.sort(key=lambda p: (-bool(p.get("top")), -p["chance"]))              # Over 1.5 top tier (o15_top) before the rest
+        if kind != "dcall":                                                     # 18 Dec: double chance keeps its 1X / X2 / 12 mix order
+            P.sort(key=lambda p: (-bool(p.get("top")), -p["chance"]))          # Over 1.5 top tier (o15_top) before the rest
     seen = set(); P = [p for p in P if not (p["eid"] in seen or seen.add(p["eid"]))]   # one leg per game
     dropped = 0
     if req.get("check", True) and kind not in ("corners", "row3any", "row3team", "nil", "h1u15"):   # Flashscore home/away form + footybets must not go against a leg (corners: footybets corner tips, in corners.pick)
