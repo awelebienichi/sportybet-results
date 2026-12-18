@@ -65,6 +65,10 @@ def handle(msgs, state):
             if req.get("action") in ("hide", "show"):                            # owner's Ticket types list: hide / bring back a type for everyone
                 if users.set_hidden(str(req.get("target", "")), req["action"] == "hide"): print("ticket type", req["action"], req["target"], flush=True)
                 continue
+            if req.get("action") == "lifetime":                                   # owner: lifetime access on / off (target "uid|on" / "uid|off")
+                who, _, onoff = str(req.get("target", "")).partition("|"); who = users.resolve(who)
+                if who != users.OWNER: users.set_lifetime(who, onoff == "on"); users.write_index()
+                continue
             if req.get("action") in ("add_sub", "gift"):                          # owner: free time (target "uid|plan"); not counted as money
                 who, _, plan = str(req.get("target", "")).partition("|"); who = users.resolve(who)
                 if who != users.OWNER and users.gift(who, plan): users.write_index()

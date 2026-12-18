@@ -171,6 +171,7 @@ def sub_status(uid, prof=None):
     """("owner" | "paid" | "trial" | "ended", until timestamp)"""
     prof = prof if prof is not None else profile(uid)
     if uid == OWNER or prof.get("owner"): return "owner", 0
+    if prof.get("lifetime"): return "lifetime", 0                                   # 18 Dec: family and friends, set by the owner
     now = time.time(); paid = prof.get("paid_until", 0); trial = prof.get("created", 0) + TRIAL_DAYS * 86400
     if paid > now: return "paid", paid
     if trial > now: return "trial", trial
@@ -254,3 +255,9 @@ def gift(uid, plan):
     prof = profile(uid); now = int(time.time())
     prof["paid_until"] = max(now, prof.get("paid_until", 0)) + PLANS[plan][0] * 86400
     prof.setdefault("payments", []).append(dict(at=now, plan=plan, naira=0, how="gift")); _save_prof(uid, prof); return True
+
+def set_lifetime(uid, on):
+    """owner: lifetime access on / off for one person"""
+    prof = profile(uid); prof["lifetime"] = bool(on); prof["lifetime_at"] = int(time.time())
+    prof.setdefault("payments", []).append(dict(at=int(time.time()), plan="lifetime" if on else "lifetime-off", naira=0, how="owner"))
+    _save_prof(uid, prof)
