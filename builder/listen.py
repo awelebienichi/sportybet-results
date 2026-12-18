@@ -78,12 +78,22 @@ threading.Thread(target=warm, daemon=True).start()
 threading.Thread(target=feed_loop, daemon=True).start()
 threading.Thread(target=live_scores, daemon=True).start()
 threading.Thread(target=handoff, daemon=True).start()
-state = poll.load_state()
+state = poll.load_state(); _last_usdt = 0
+import users
 while time.time() < END:
     try:
         ms = poll.waiting(state)
         if ms:
             with LOCK: poll.handle(ms, state); poll.save()
+        if time.time() - _last_usdt > 90:                                  # 18 Dec: TRC20 USDT payments confirm themselves from the chain
+            _last_usdt = time.time()
+            try:
+                with LOCK:
+                    for uid, v in users.verify_usdt():
+                        users.write_index()
+                        poll.notifier(users.OWNER)(f"{v['name']}: {v['id']} paid in USDT ✓", f"{v.get('usdt')} USDT confirmed on the Tron chain – plan on until {time.strftime('%a %d %b', time.localtime(v['until']))}.", "default", "moneybag")
+                    poll.save()
+            except Exception: traceback.print_exc()
         import rollover
         if rollover.tick(poll.notifier, LOCK):
             with LOCK: poll.save()

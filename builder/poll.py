@@ -81,6 +81,10 @@ def handle(msgs, state):
                     if v["status"] == "paid":
                         notifier(users.OWNER)(f"{v['name']}: {v['id']} paid", f"₦{v['naira']:,} – {v['item']}, active until {dt.datetime.fromtimestamp(v['until'], LAGOS):%a %d %b %H:%M}.", "default", "moneybag")
                 continue
+            if req.get("action") == "set_crypto":                                 # owner: USDT wallet, network and rate (target = JSON)
+                ok = users.set_crypto(str(req.get("target", "")))
+                notifier(users.OWNER)("USDT settings saved" if ok else "USDT settings not saved", "" if ok else "The wallet address or rate didn't look right for that network – nothing changed.", "default", "coin")
+                continue
             if req.get("action") == "set_plans":                                  # owner: subscription prices (target = the plans as JSON)
                 ok = users.set_plans(str(req.get("target", "")))
                 notifier(users.OWNER)("Prices saved" if ok else "Prices not saved", users.plans_text() if ok else "Something in the new prices didn't look right – nothing changed.", "default", "moneybag")
@@ -136,8 +140,17 @@ def handle(msgs, state):
             if v: users.write_index(); notifier(users.OWNER)(f"New invoice {v['id']}", f"{v['name']} – {v['item']}, ₦{v['naira']:,}. Waiting for payment.", "low", "receipt")
             continue
         if req.get("type") == "invoice_claim":                                  # the person says they have paid it
-            v = users.claim_invoice(uid, str(req.get("inv", "")))
-            if v: users.write_index(); notifier(users.OWNER)(f"{v['name']} says they paid {v['id']}", f"₦{v['naira']:,} – check your bank alert for narration {v['id']}, then tap Confirm paid on your Users tab.", "high", "moneybag")
+            v = users.claim_invoice(uid, str(req.get("inv", "")), req.get("txid"))
+            if v == "bad_txid":
+                B = json.load(open(P["builds"])) if os.path.exists(P["builds"]) else []
+                B.insert(0, dict(when=dt.datetime.now(LAGOS).strftime("%a %d %b %H:%M"), at=int(time.time()), req=dict(type="invoice_claim", rid=req.get("rid")), ok=False,
+                                 msg="That transaction ID doesn't look right for this network, or it has been used already – check it and try again."))
+                json.dump(B[:40], open(P["builds"], "w"), indent=0); continue
+            if v:
+                users.write_index()
+                if v.get("method") == "usdt":
+                    notifier(users.OWNER)(f"{v['name']} paid {v['id']} in USDT", f"{v.get('usdt')} USDT ({v['net']}) · TXID {v['txid'][:12]}… " + ("– checking the Tron chain, it confirms by itself." if v["net"] == "TRC20" else "– check it on the explorer, then tap Confirm paid."), "high", "moneybag")
+                else: notifier(users.OWNER)(f"{v['name']} says they paid {v['id']}", f"₦{v['naira']:,} – check your bank alert for narration {v['id']}, then tap Confirm paid on your Users tab.", "high", "moneybag")
             continue
         if req.get("type") in ("hello", "device_hello", "device_move"): continue    # first visit / phone check-in: nothing to build
         gone = users.hidden_msg(req)

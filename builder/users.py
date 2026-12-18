@@ -52,7 +52,7 @@ def write_index():
         out.append(dict(u=uid, name=prof.get("name", uid), last=prof.get("last", 0), builds=n, owner=bool(prof.get("owner")), suspended=bool(prof.get("suspended")),
                         phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending")),
                         sub=sub_status(uid, prof)[0], sub_until=int(sub_status(uid, prof)[1]),
-                        inv=[{k: v[k] for k in ("id", "plan", "naira", "status", "at", "expires")} for v in invoices(uid) if v["status"] in ("pending", "claimed")],
+                        inv=[{k: v.get(k) for k in ("id", "plan", "naira", "status", "at", "expires", "method", "txid", "usdt", "net")} for v in invoices(uid) if v["status"] in ("pending", "claimed")],
                         paid=[dict(at=x["at"], naira=x["naira"]) for x in prof.get("payments", []) if x.get("naira")],
                         created=int(prof.get("created", 0)), res30=_res30(uid)))
     json.dump(sorted(out, key=lambda x: -x["last"]), open(os.path.join(USERS, "index.json"), "w"))
@@ -263,13 +263,20 @@ def new_invoice(uid, plan):
     now = int(time.time()); days, naira, name = plans()[plan]
     v = dict(id=f"INV-{time.strftime('%y%m', time.gmtime(now))}-{seq:04d}", plan=plan, item=f"Ticket Builder – {name}", naira=naira, days=days,
              name=profile(uid).get("name", uid), at=now, expires=now + INV_HOURS * 3600, status="pending")
+    c = crypto_cfg()
+    if c.get("enabled"): v.update(usdt=usdt_for(naira), net=c["network"], addr=c["address"])                # 18 Dec: USDT option
     _save_inv(uid, [v] + L); return v
 
-def claim_invoice(uid, inv):
-    """the person says they have paid: it now waits for the owner (no longer expires)"""
+def claim_invoice(uid, inv, txid=None):
+    """the person says they have paid (by bank, or USDT with its TXID): it now waits for the owner or the chain check (no longer expires)"""
     L = invoices(uid)
     for v in L:
         if v["id"] == inv and v["status"] == "pending":
+            if txid:
+                txid = str(txid).strip()
+                if not v.get("net") or not re.fullmatch(NETS[v["net"]][1], txid) or txid.lower() in _used(): return "bad_txid"
+                v["method"], v["txid"] = "usdt", txid
+            else: v["method"] = "bank"
             v["status"] = "claimed"; v["claimed_at"] = int(time.time()); _save_inv(uid, L); return v
     return None
 
@@ -301,3 +308,57 @@ def set_lifetime(uid, on):
     prof = profile(uid); prof["lifetime"] = bool(on); prof["lifetime_at"] = int(time.time())
     prof.setdefault("payments", []).append(dict(at=int(time.time()), plan="lifetime" if on else "lifetime-off", naira=0, how="owner"))
     _save_prof(uid, prof)
+
+# ---------- USDT payments (18 Dec, user: "integrate crypto USDT as another means of payment") ----------
+# The owner sets a wallet (TRC20 / BEP20 / ERC20) and a rate (₦ per USDT) on the dashboard; each new invoice then also shows the
+# USDT amount. The person pays and gives the transaction ID (TXID) with "I've paid". On TRC20 the builder checks the Tron chain
+# itself (TronGrid, no key): USDT, to the owner's wallet, at least the invoice amount, sent after the invoice was made, TXID never
+# used before – then the plan switches on by itself. BEP20 / ERC20 wait for the owner's Confirm paid (explorer link on the dashboard).
+import math
+CRYPTO_FILE = os.path.join(USERS, "crypto.json"); USED_TX = os.path.join(USERS, "used_txids.json")
+USDT_TRC20 = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+NETS = {"TRC20": (r"T[1-9A-HJ-NP-Za-km-z]{33}", r"[0-9a-fA-F]{64}"), "BEP20": (r"0x[0-9a-fA-F]{40}", r"0x[0-9a-fA-F]{64}"), "ERC20": (r"0x[0-9a-fA-F]{40}", r"0x[0-9a-fA-F]{64}")}
+
+def crypto_cfg():
+    try: return json.load(open(CRYPTO_FILE))
+    except Exception: return dict(enabled=False)
+
+def set_crypto(text):
+    """owner: USDT on/off, network, wallet address, ₦ per USDT – anything that doesn't look right is refused"""
+    try:
+        c = json.loads(text); on = bool(c.get("enabled")); net = str(c.get("network", "TRC20")).upper(); addr = str(c.get("address", "")).strip(); rate = float(c.get("rate", 0))
+        if net not in NETS: return False
+        if on and (not re.fullmatch(NETS[net][0], addr) or not 100 <= rate <= 100000): return False
+    except Exception: return False
+    json.dump(dict(enabled=on, network=net, address=addr, rate=rate, at=int(time.time())), open(CRYPTO_FILE, "w")); return True
+
+def usdt_for(naira):
+    c = crypto_cfg()
+    return math.ceil(naira / c["rate"] * 100) / 100 if c.get("enabled") and c.get("rate") else None
+
+def _used():
+    try: return set(json.load(open(USED_TX)))
+    except Exception: return set()
+
+def verify_usdt():
+    """TRC20 invoices someone says they paid with a TXID: confirm them from the Tron chain. -> [(uid, invoice), ...] confirmed now"""
+    import subprocess
+    c = crypto_cfg(); done = []
+    if not c.get("enabled") or c.get("network") != "TRC20": return done
+    todo = [(uid, v) for uid in all_users() for v in invoices(uid) if v["status"] == "claimed" and v.get("txid") and v.get("net") == "TRC20"
+            and not v.get("checked_out") and time.time() - v.get("claimed_at", 0) < 6 * 3600]
+    if not todo: return done
+    r = subprocess.run(["curl", "-s", "-m", "30", f"https://api.trongrid.io/v1/accounts/{c['address']}/transactions/trc20?only_to=true&limit=200&contract_address={USDT_TRC20}"], capture_output=True, text=True).stdout
+    try: T = {t["transaction_id"].lower(): t for t in json.loads(r).get("data", [])}
+    except Exception: return done
+    used = _used()
+    for uid, v in todo:
+        t = T.get(v["txid"].lower())
+        if not t or v["txid"].lower() in used: continue
+        ok = (t.get("to") == c["address"] and (t.get("token_info") or {}).get("address") == USDT_TRC20 and int(t.get("value", 0)) / 1e6 + 1e-9 >= float(v.get("usdt") or 1e9)
+              and t.get("block_timestamp", 0) / 1000 >= v["at"] - 600)
+        if not ok: continue
+        used.add(v["txid"].lower()); json.dump(sorted(used), open(USED_TX, "w"))
+        s = settle_invoice(uid, v["id"], True)
+        if s: s["via"] = "TRC20 auto"; done.append((uid, s))
+    return done
