@@ -2327,7 +2327,7 @@
 "spec": "",
 "oid": "74",
 "r": "W",
-"sc": "2-1",
+"sc": "3-1",
 "ht": "2-0"
 },
 {
@@ -2912,7 +2912,7 @@
 "when": "Fri 18 Dec 11:39",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 1920.6,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 14:00",
@@ -2924,7 +2924,10 @@
 "eid": "sr:match:73961834",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "1-2",
+"ht": "0-1"
 },
 {
 "t": "Fri 17:00",
@@ -3006,7 +3009,7 @@
 "when": "Fri 18 Dec 11:26",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 244.97,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Fri 14:00",
@@ -3018,7 +3021,10 @@
 "eid": "sr:match:73961834",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "1-2",
+"ht": "0-1"
 },
 {
 "t": "Fri 17:00",
