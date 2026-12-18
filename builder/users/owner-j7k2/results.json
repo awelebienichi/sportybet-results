@@ -2,6 +2,88 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZFRJ74",
+"at": 1797602177,
+"when": "Fri 18 Dec 14:56",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 8.85,
+"status": "open",
+"legs": [
+{
+"t": "Fri 20:00",
+"game": "Burnley Reserves vs Middlesbrough U21",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1797620400.0,
+"k": "73603266|18|total=2.5|12",
+"eid": "sr:match:73603266",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Debreceni VSC vs Paksi FC",
+"pick": "Over 2.5",
+"odds": 1.42,
+"ts": 1797692400.0,
+"k": "72302734|18|total=2.5|12",
+"eid": "sr:match:72302734",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Carshalton Athletic FC vs Whitehawk FC",
+"pick": "Over 2.5",
+"odds": 1.43,
+"ts": 1797692400.0,
+"k": "73026210|18|total=2.5|12",
+"eid": "sr:match:73026210",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Halesowen Town FC vs Leiston FC",
+"pick": "Over 2.5",
+"odds": 1.44,
+"ts": 1797692400.0,
+"k": "73022234|18|total=2.5|12",
+"eid": "sr:match:73022234",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sun 13:00",
+"game": "Aberdeen vs Celtic",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1797768000.0,
+"k": "72201778|18|total=2.5|12",
+"eid": "sr:match:72201778",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sun 17:30",
+"game": "Arsenal vs Man Utd",
+"pick": "Over 2.5",
+"odds": 1.45,
+"ts": 1797784200.0,
+"k": "72221496|18|total=2.5|12",
+"eid": "sr:match:72221496",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "Z9UGLH",
 "at": 1797602023,
 "when": "Fri 18 Dec 14:53",
