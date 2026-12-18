@@ -1,5 +1,27 @@
 [
 {
+"when": "Fri 18 Dec 17:00",
+"at": 1797609659,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "dcall",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-18"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxt669o8wp7w"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for double chance \u2013 all together (favourite or draw: better form and better shots, short price) (Fri 18) out of 102 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Fri 18 Dec 16:40",
 "at": 1797608430,
 "req": {
@@ -5300,25 +5322,5 @@
 "chance": 0.0068
 }
 ]
-},
-{
-"when": "Thu 17 Dec 23:19",
-"at": 1797545990,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ggbank",
-"legs": 15,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"rid": "mxs4gnu1xha1"
-},
-"ok": false,
-"msg": "Builder error: 'ggbank'"
 }
 ]
