@@ -32,6 +32,13 @@ def remember(uid, name):
 def all_users():
     return [d for d in sorted(os.listdir(USERS)) if os.path.isdir(os.path.join(USERS, d))]
 
+def _res30(uid):
+    """this person's settled tickets in the last 30 days: [won, lost] (for the owner's dashboard)"""
+    try: T = json.load(open(os.path.join(folder(uid), "results.json")))["tickets"]
+    except Exception: return [0, 0]
+    T = [t for t in T if t.get("at", 0) > time.time() - 30 * 86400]
+    return [sum(t.get("status") == "won" for t in T), sum(t.get("status") == "lost" for t in T)]
+
 def write_index():
     """users/index.json: who uses the builder (names, last visit, ticket count) for the owner's All users view"""
     out = []
@@ -46,7 +53,8 @@ def write_index():
                         phone=bool(prof.get("device")), moves=len(wk), waiting=bool(prof.get("pending")),
                         sub=sub_status(uid, prof)[0], sub_until=int(sub_status(uid, prof)[1]),
                         inv=[{k: v[k] for k in ("id", "plan", "naira", "status", "at", "expires")} for v in invoices(uid) if v["status"] in ("pending", "claimed")],
-                        paid=[dict(at=x["at"], naira=x["naira"]) for x in prof.get("payments", []) if x.get("naira")]))
+                        paid=[dict(at=x["at"], naira=x["naira"]) for x in prof.get("payments", []) if x.get("naira")],
+                        created=int(prof.get("created", 0)), res30=_res30(uid)))
     json.dump(sorted(out, key=lambda x: -x["last"]), open(os.path.join(USERS, "index.json"), "w"))
 
 import hashlib
