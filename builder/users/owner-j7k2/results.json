@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "MBYEWZ",
+"at": 1797691674,
+"when": "Sat 19 Dec 15:47",
+"kind": "your chosen markets",
+"odds": 1.38,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Bnei Yehuda Tel Aviv vs Hapoel Rishon Letzion",
+"pick": "Goal bounds 2-5+",
+"odds": 1.14,
+"ts": 1797701400.0,
+"k": "73930460|450001||25",
+"eid": "sr:match:73930460",
+"mid": "450001",
+"spec": "",
+"oid": "25"
+},
+{
+"t": "Sat 18:30",
+"game": "Forest Green Rovers vs Scunthorpe United",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"ts": 1797701400.0,
+"k": "72740946|450001||25",
+"eid": "sr:match:72740946",
+"mid": "450001",
+"spec": "",
+"oid": "25"
+},
+{
+"t": "Sat 20:00",
+"game": "Almere City FC vs Vitesse Arnhem",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"ts": 1797706800.0,
+"k": "72044910|450001||25",
+"eid": "sr:match:72044910",
+"mid": "450001",
+"spec": "",
+"oid": "25"
+}
+]
+},
+{
 "code": "Z914ZS",
 "at": 1797691477,
 "when": "Sat 19 Dec 15:44",
