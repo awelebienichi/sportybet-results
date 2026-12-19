@@ -1,7 +1,7 @@
 [
 {
-"when": "Sat 19 Dec 11:58",
-"at": 1797677892,
+"when": "Sat 19 Dec 12:07",
+"at": 1797678453,
 "req": {
 "u": "owner-j7k2",
 "name": "Owner",
@@ -19,93 +19,8 @@
 "win": 2000000,
 "rid": "mxuas60x1ibc"
 },
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 5 games passed the checks (Sat 19, 497 games on SportyBet), so this ticket has 5 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"57 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Stake \u20a6100 to win \u20a62,000,000: S11FJM pays \u20a626,853 (268.53 odds). SportyBet's prices can move a little before you place it.",
-"Chance all 5 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "S11FJM",
-"odds": 268.53,
-"legs": [
-{
-"t": "Sat 13:30",
-"game": "G FC vs El-Obour SC",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 0% apart), market expects few goals (Over 2.5 39%), draw price 3.0",
-"ts": 1797683400.0,
-"eid": "sr:match:111111114735096",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735096|1||2"
-},
-{
-"t": "Sat 13:30",
-"game": "Gezira SC vs El Alameen",
-"lg": "Egypt - Egypt Second Division B",
-"pick": "Draw",
-"odds": 3.0,
-"why": "close match (win chances 4% apart), market expects few goals (Over 2.5 39%), draw price 3.0",
-"ts": 1797683400.0,
-"eid": "sr:match:111111114735095",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "111111114735095|1||2"
-},
-{
-"t": "Sat 13:30",
-"game": "Mahasarakham United FC vs Pattaya Dolphins United",
-"lg": "Thailand - Thai League 2",
-"pick": "Draw",
-"odds": 3.2,
-"why": "close match (win chances 15% apart), market expects few goals (Over 2.5 50%), draw price 3.2; Flashscore home/away form 45%",
-"ts": 1797683400.0,
-"eid": "sr:match:73076006",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73076006|1||2"
-},
-{
-"t": "Sat 16:00",
-"game": "Livingston FC vs Dunfermline Athletic FC",
-"lg": "Scotland - Championship",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 47%), draw price 3.33; Flashscore home/away form 25%",
-"ts": 1797692400.0,
-"eid": "sr:match:72202772",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72202772|1||2"
-},
-{
-"t": "Sat 16:30",
-"game": "Stella Club D'Adjame vs Mouna FC",
-"lg": "Ivory Coast - Ligue 1",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 12% apart), market expects few goals (Over 2.5 33%), draw price 2.8; Flashscore home/away form 25%",
-"ts": 1797694200.0,
-"eid": "sr:match:77911256",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77911256|1||2"
-}
-],
-"chance": 0.0029
-}
-]
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Sat 19) out of 426 on SportyBet. Try 'Relaxed', more days, or another type."
 },
 {
 "when": "Sat 19 Dec 11:04",
