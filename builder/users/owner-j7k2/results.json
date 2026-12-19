@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "JYKJC7",
+"at": 1797689965,
+"when": "Sat 19 Dec 15:19",
+"kind": "GG bankers \u2013 both teams to score, strongest checks",
+"odds": 2.41,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Real Bedford vs Anstey Nomads",
+"pick": "GG \u2013 Yes",
+"odds": 1.34,
+"ts": 1797692400.0,
+"k": "73022246|29||74",
+"eid": "sr:match:73022246",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Sat 18:00",
+"game": "Grasshopper Club Zurich vs FC Luzern",
+"pick": "GG \u2013 Yes",
+"odds": 1.36,
+"ts": 1797699600.0,
+"k": "72654328|29||74",
+"eid": "sr:match:72654328",
+"mid": "29",
+"spec": "",
+"oid": "74"
+},
+{
+"t": "Sat 18:30",
+"game": "RB Leipzig vs Borussia Dortmund",
+"pick": "GG \u2013 Yes",
+"odds": 1.31,
+"ts": 1797701400.0,
+"k": "72513384|29||74",
+"eid": "sr:match:72513384",
+"mid": "29",
+"spec": "",
+"oid": "74"
+}
+]
+},
+{
 "code": "ZQB8LD",
 "at": 1797689595,
 "when": "Sat 19 Dec 15:13",
@@ -917,7 +963,7 @@
 "when": "Sat 19 Dec 12:08",
 "kind": "merged tickets S11FJM + P7KXFV + UJ39YX + YALAH4 + W098QZ + TXWPUS + NVYL16",
 "odds": 2806.3,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:00",
@@ -944,7 +990,10 @@
 "eid": "sr:match:74084658",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "0-5",
+"ht": "0-1"
 },
 {
 "t": "Sat 15:00",
@@ -1565,7 +1614,7 @@
 "when": "Sat 19 Dec 09:16",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 111940.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:30",
@@ -1577,7 +1626,10 @@
 "eid": "sr:match:74084658",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "0-5",
+"ht": "0-1"
 },
 {
 "t": "Sat 13:30",
@@ -2256,7 +2308,7 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
@@ -2521,7 +2573,7 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
@@ -2771,7 +2823,7 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
@@ -3995,7 +4047,7 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
@@ -4492,7 +4544,7 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "3-0",
+"sc": "4-0",
 "ht": "2-0"
 },
 {
