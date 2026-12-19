@@ -2,6 +2,98 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "ZQB8LD",
+"at": 1797689595,
+"when": "Sat 19 Dec 15:13",
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"odds": 1.68,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Bury FC vs Whitby Town",
+"pick": "Over 2.5",
+"odds": 1.22,
+"ts": 1797692400.0,
+"k": "73018812|18|total=2.5|12",
+"eid": "sr:match:73018812",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"pick": "Over 2.5",
+"odds": 1.12,
+"ts": 1797699600.0,
+"k": "76735538|18|total=2.5|12",
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "Lannion FC vs Le Mans FC",
+"pick": "Over 2.5",
+"odds": 1.23,
+"ts": 1797699600.0,
+"k": "76735548|18|total=2.5|12",
+"eid": "sr:match:76735548",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12"
+}
+]
+},
+{
+"code": "RD0LCX",
+"at": 1797689568,
+"when": "Sat 19 Dec 15:12",
+"kind": "best market per fixture",
+"odds": 1.5,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Folkestone Invicta vs Ebbsfleet United FC",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"ts": 1797692400.0,
+"k": "72758442|90|total=0.5|12",
+"eid": "sr:match:72758442",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 17:00",
+"game": "Galatasaray Istanbul vs Alanyaspor",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"ts": 1797696000.0,
+"k": "72723406|68|total=0.5|12",
+"eid": "sr:match:72723406",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "RC Lens vs Paris FC W",
+"pick": "Paris FC W to win",
+"odds": 1.07,
+"ts": 1797699600.0,
+"k": "72700328|1||3",
+"eid": "sr:match:72700328",
+"mid": "1",
+"spec": "",
+"oid": "3"
+}
+]
+},
+{
 "code": "SMUXB5",
 "at": 1797689000,
 "when": "Sat 19 Dec 15:03",
@@ -2162,7 +2254,10 @@
 "eid": "sr:match:72837428",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:30",
@@ -2424,7 +2519,10 @@
 "eid": "sr:match:72837428",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:00",
@@ -2671,7 +2769,10 @@
 "eid": "sr:match:72837428",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:00",
@@ -3892,7 +3993,10 @@
 "eid": "sr:match:72837428",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
@@ -4386,7 +4490,10 @@
 "eid": "sr:match:72837428",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
