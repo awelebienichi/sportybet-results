@@ -1,5 +1,84 @@
 [
 {
+"when": "Sat 19 Dec 15:43",
+"at": 1797691432,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h2o05",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxuiq6ue77ny"
+},
+"ok": true,
+"kind": "2nd half Over 0.5",
+"note": [
+"15 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: N7XUMV pays \u20a6147 (1.47 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 59%."
+],
+"tickets": [
+{
+"code": "N7XUMV",
+"odds": 1.47,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Montrose FC vs East Kilbride FC",
+"lg": "Scotland - League 1",
+"pick": "2nd half Over 0.5",
+"odds": 1.15,
+"why": "goal in the 2nd half in 100% of Montrose FC's last 10 and 100% of East Kilbride FC's last 10",
+"ts": 1797692400.0,
+"eid": "sr:match:72204022",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72204022|90|total=0.5|12"
+},
+{
+"t": "Sat 20:45",
+"game": "Tamworth FC vs Hartlepool United",
+"lg": "England - National League",
+"pick": "2nd half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 2nd half in 100% of Tamworth FC's last 9 and 100% of Hartlepool United's last 9",
+"ts": 1797709500.0,
+"eid": "sr:match:72740950",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72740950|90|total=0.5|12"
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Real Sociedad",
+"lg": "Spain - LaLiga",
+"pick": "2nd half Over 0.5",
+"odds": 1.08,
+"why": "goal in the 2nd half in 90% of Barcelona's last 10 and 100% of Real Sociedad's last 10",
+"ts": 1797710400.0,
+"eid": "sr:match:72478794",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72478794|90|total=0.5|12"
+}
+],
+"chance": 0.5894
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:29",
 "at": 1797690597,
 "req": {
@@ -7062,26 +7141,5 @@
 "chance": 0.655
 }
 ]
-},
-{
-"when": "Fri 18 Dec 13:59",
-"at": 1797598749,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1u15",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxszvi0hh557"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for 1st half Under 1.5 \u2013 all together (few goals expected, quiet 1st halves, no big favourite) (Fri 18) out of 102 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
