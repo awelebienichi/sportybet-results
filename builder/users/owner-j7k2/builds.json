@@ -1,5 +1,182 @@
 [
 {
+"when": "Sat 19 Dec 10:07",
+"at": 1797671263,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxu6ol5e6fff"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"27 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: YALAH4 pays \u20a65,796,919 (57,969.19 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 10 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "YALAH4",
+"odds": 57969.19,
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Fortune Sacco vs Equity",
+"lg": "Kenya - Super League",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 40%), draw price 3.0; Flashscore home/away form 20%",
+"ts": 1797681600.0,
+"eid": "sr:match:111111114795423",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "111111114795423|1||2"
+},
+{
+"t": "Sat 13:00",
+"game": "SD Ponferradina vs Athletic Bilbao B",
+"lg": "Spain - Primera Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 13% apart), market expects few goals (Over 2.5 41%), draw price 3.1; Flashscore home/away form 25%",
+"ts": 1797681600.0,
+"eid": "sr:match:72559340",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72559340|1||2"
+},
+{
+"t": "Sat 13:20",
+"game": "AL Gottah vs Baish",
+"lg": "Saudi Arabia - Second Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 3% apart), market expects few goals (Over 2.5 48%), draw price 3.1; Flashscore home/away form 35%",
+"ts": 1797682800.0,
+"eid": "sr:match:73774672",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73774672|1||2"
+},
+{
+"t": "Sat 15:30",
+"game": "Chabab Atlas Khenifra vs JS Massira",
+"lg": "Morocco - Botola Pro D2",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 39%), draw price 2.95; Flashscore home/away form 30%",
+"ts": 1797690600.0,
+"eid": "sr:match:77731302",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77731302|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "Hercules CF B vs Crevillente Deportivo",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 43%), draw price 3.0; Flashscore home/away form 30%",
+"ts": 1797692400.0,
+"eid": "sr:match:73579070",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579070|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "CF La Solana vs CD Villacanas",
+"lg": "Spain Amateur - Tercera Federacion, Group 18",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 7% apart), market expects few goals (Over 2.5 40%), draw price 2.95; Flashscore home/away form 20%",
+"ts": 1797694200.0,
+"eid": "sr:match:73560538",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73560538|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "UD Vall de Uxo vs CF Villarreal C",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 42%), draw price 2.95; Flashscore home/away form 20%",
+"ts": 1797694200.0,
+"eid": "sr:match:73579074",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579074|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "CD Acero vs Ontinyent CF",
+"lg": "Spain Amateur - Tercera Federacion, Group 6",
+"pick": "Draw",
+"odds": 3.0,
+"why": "close match (win chances 15% apart), market expects few goals (Over 2.5 41%), draw price 3.0; Flashscore home/away form 20%",
+"ts": 1797694200.0,
+"eid": "sr:match:73579076",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73579076|1||2"
+},
+{
+"t": "Sat 17:30",
+"game": "CD Llosetense vs CF Platges de Calvia",
+"lg": "Spain Amateur - Tercera Federacion, Group 11",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 44%), draw price 2.95; Flashscore home/away form 20%",
+"ts": 1797697800.0,
+"eid": "sr:match:73584806",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73584806|1||2"
+},
+{
+"t": "Sat 21:00",
+"game": "Racing Club vs Boca Juniors",
+"lg": "Argentina - Trofeo de Campeonas, Women",
+"pick": "Draw",
+"odds": 2.95,
+"why": "close match (win chances 9% apart), market expects few goals (Over 2.5 43%), draw price 2.95; Flashscore home/away form 25%",
+"ts": 1797710400.0,
+"eid": "sr:match:77842720",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "77842720|1||2"
+}
+],
+"chance": 0.0
+}
+]
+},
+{
 "when": "Sat 19 Dec 09:16",
 "at": 1797668161,
 "req": {
@@ -6033,26 +6210,5 @@
 "chance": 0.0009
 }
 ]
-},
-{
-"when": "Fri 18 Dec 11:48",
-"at": 1797590927,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsv7uet60k7"
-},
-"ok": false,
-"msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 18) out of 150 on SportyBet. Try 'Relaxed', more days, or another type."
 }
 ]
