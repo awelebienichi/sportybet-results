@@ -1,6 +1,210 @@
 [
 {
 "when": "Sat 19 Dec 15:03",
+"at": 1797689030,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "h1o05",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxuhdzkb3ihc"
+},
+"ok": true,
+"kind": "1st half Over 0.5",
+"note": [
+"Only 12 games passed the checks (Sat 19, 359 games on SportyBet), so this ticket has 12 legs instead of 30. Tick more days or use 'Relaxed' for more.",
+"Stake \u20a6100 to win \u20a62,000,000: SMUXB5 pays \u20a6959 (9.59 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 12 legs win: about 6% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "SMUXB5",
+"odds": 9.59,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Darlington FC vs Bedford Town Football Club",
+"lg": "England Amateur - National League North",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"why": "goal in the 1st half in 88% of Darlington FC's last 8 and 89% of Bedford Town Football Club's last 9",
+"ts": 1797692400.0,
+"eid": "sr:match:72759594",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72759594|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Merthyr Town vs Spennymoor Town FC",
+"lg": "England Amateur - National League North",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "goal in the 1st half in 100% of Merthyr Town's last 8 and 78% of Spennymoor Town FC's last 9",
+"ts": 1797692400.0,
+"eid": "sr:match:72759602",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72759602|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Slough Town vs Dover Athletic FC",
+"lg": "England Amateur - National League South",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"why": "goal in the 1st half in 75% of Slough Town's last 8 and 100% of Dover Athletic FC's last 8",
+"ts": 1797692400.0,
+"eid": "sr:match:72758452",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72758452|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Maidstone United FC vs Walton and Hersham FC",
+"lg": "England Amateur - National League South",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "goal in the 1st half in 78% of Maidstone United FC's last 9 and 75% of Walton and Hersham FC's last 8",
+"ts": 1797692400.0,
+"eid": "sr:match:72758448",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72758448|68|total=0.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Chesham United vs Braintree Town FC",
+"lg": "England Amateur - National League South",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"why": "goal in the 1st half in 75% of Chesham United's last 8 and 78% of Braintree Town FC's last 9",
+"ts": 1797692400.0,
+"eid": "sr:match:72758436",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72758436|68|total=0.5|12"
+},
+{
+"t": "Sat 16:30",
+"game": "VVV Venlo vs Jong FC Utrecht",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"why": "goal in the 1st half in 100% of VVV Venlo's last 10 and 80% of Jong FC Utrecht's last 10",
+"ts": 1797694200.0,
+"eid": "sr:match:72044926",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72044926|68|total=0.5|12"
+},
+{
+"t": "Sat 16:30",
+"game": "Floriana FC vs Sirens FC",
+"lg": "Malta - FA Trophy",
+"pick": "1st half Over 0.5",
+"odds": 1.17,
+"why": "goal in the 1st half in 90% of Floriana FC's last 10 and 80% of Sirens FC's last 10",
+"ts": 1797694200.0,
+"eid": "sr:match:77474434",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77474434|68|total=0.5|12"
+},
+{
+"t": "Sat 17:00",
+"game": "Galatasaray Istanbul vs Alanyaspor",
+"lg": "Turkiye - Super Lig",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "TOP TIER: goal in the 1st half in 90% of Galatasaray Istanbul's last 10 and 90% of Alanyaspor's last 10",
+"ts": 1797696000.0,
+"eid": "sr:match:72723406",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72723406|68|total=0.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Lausanne-Sport vs FC St. Gallen 1879",
+"lg": "Switzerland - Super League",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"why": "goal in the 1st half in 80% of Lausanne-Sport's last 10 and 80% of FC St. Gallen 1879's last 10",
+"ts": 1797699600.0,
+"eid": "sr:match:74379886",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "74379886|68|total=0.5|12"
+},
+{
+"t": "Sat 18:30",
+"game": "Worthing FC vs Gateshead FC",
+"lg": "England - National League",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "goal in the 1st half in 100% of Worthing FC's last 9 and 89% of Gateshead FC's last 9",
+"ts": 1797701400.0,
+"eid": "sr:match:72740948",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72740948|68|total=0.5|12"
+},
+{
+"t": "Sat 18:30",
+"game": "Forest Green Rovers vs Scunthorpe United",
+"lg": "England - National League",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"why": "goal in the 1st half in 75% of Forest Green Rovers's last 8 and 100% of Scunthorpe United's last 9",
+"ts": 1797701400.0,
+"eid": "sr:match:72740946",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72740946|68|total=0.5|12"
+},
+{
+"t": "Sat 19:00",
+"game": "Zabbar Saint Patrick FC vs Gudja United",
+"lg": "Malta - FA Trophy",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"why": "TOP TIER: goal in the 1st half in 80% of Zabbar Saint Patrick FC's last 10 and 90% of Gudja United's last 10",
+"ts": 1797703200.0,
+"eid": "sr:match:77474444",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "77474444|68|total=0.5|12"
+}
+],
+"chance": 0.0581
+}
+]
+},
+{
+"when": "Sat 19 Dec 15:03",
 "at": 1797689000,
 "req": {
 "u": "owner-j7k2",
@@ -6919,82 +7123,6 @@
 }
 ],
 "chance": 0.3762
-}
-]
-},
-{
-"when": "Fri 18 Dec 12:53",
-"at": 1797594839,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ggbank",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsx9vhrezz0"
-},
-"ok": true,
-"kind": "GG bankers \u2013 both teams to score, strongest checks",
-"note": [
-"3 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 37%."
-],
-"tickets": [
-{
-"code": "QQCBUN",
-"odds": 2.35,
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "Southampton U21 vs Manchester United U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "GG \u2013 Yes",
-"odds": 1.31,
-"why": "GG at 1.31 (market 69%); both teams scored in 90% and conceded in 70% of their last 10, their games GG 60% \u2013 strongest GG rule (76% in the test); Flashscore home/away form 75%",
-"ts": 1797620400.0,
-"eid": "sr:match:73603268",
-"mid": "29",
-"spec": "",
-"oid": "74",
-"k": "73603268|29||74"
-},
-{
-"t": "Fri 20:00",
-"game": "West Ham U21 vs Leeds United U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "GG \u2013 Yes",
-"odds": 1.33,
-"why": "GG at 1.33 (market 68%); both teams scored in 90% and conceded in 100% of their last 10, their games GG 90% \u2013 strongest GG rule (76% in the test); Flashscore home/away form 75%",
-"ts": 1797620400.0,
-"eid": "sr:match:73603272",
-"mid": "29",
-"spec": "",
-"oid": "74",
-"k": "73603272|29||74"
-},
-{
-"t": "Fri 20:00",
-"game": "Stoke City U21 vs Blackburn Rovers U21",
-"lg": "England Amateur - U21 Premier League 2",
-"pick": "GG \u2013 Yes",
-"odds": 1.35,
-"why": "GG at 1.35 (market 67%); both teams scored in 90% and conceded in 80% of their last 10, their games GG 80% \u2013 strongest GG rule (76% in the test); Flashscore home/away form 50%",
-"ts": 1797620400.0,
-"eid": "sr:match:73603270",
-"mid": "29",
-"spec": "",
-"oid": "74",
-"k": "73603270|29||74"
-}
-],
-"chance": 0.3673
 }
 ]
 }
