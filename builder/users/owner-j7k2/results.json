@@ -772,7 +772,7 @@
 "when": "Sat 19 Dec 12:08",
 "kind": "merged tickets S11FJM + P7KXFV + UJ39YX + YALAH4 + W098QZ + TXWPUS + NVYL16",
 "odds": 2931.63,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:20",
@@ -796,7 +796,10 @@
 "eid": "sr:match:72814356",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -1090,7 +1093,10 @@
 "eid": "sr:match:74084660",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
@@ -1384,7 +1390,10 @@
 "eid": "sr:match:74084660",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:00",
@@ -1653,7 +1662,10 @@
 "eid": "sr:match:72814356",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "1-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:00",
