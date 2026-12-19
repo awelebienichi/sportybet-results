@@ -2,6 +2,40 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "MCK89D",
+"at": 1797691746,
+"when": "Sat 19 Dec 15:49",
+"kind": "your chosen markets",
+"odds": 1.38,
+"status": "open",
+"legs": [
+{
+"t": "Sat 17:00",
+"game": "AmaZulu FC vs Kruger United",
+"pick": "1st half double chance AmaZulu FC or draw",
+"odds": 1.19,
+"ts": 1797696000.0,
+"k": "73258938|63||9",
+"eid": "sr:match:73258938",
+"mid": "63",
+"spec": "",
+"oid": "9"
+},
+{
+"t": "Sat 17:00",
+"game": "Africain vs MC Alger",
+"pick": "1st half double chance Africain or draw",
+"odds": 1.16,
+"ts": 1797696000.0,
+"k": "76163330|63||9",
+"eid": "sr:match:76163330",
+"mid": "63",
+"spec": "",
+"oid": "9"
+}
+]
+},
+{
 "code": "MBYEWZ",
 "at": 1797691674,
 "when": "Sat 19 Dec 15:47",
