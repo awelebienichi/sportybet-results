@@ -1,5 +1,27 @@
 [
 {
+"when": "Sat 19 Dec 07:32",
+"at": 1797661954,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "dcall",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxu0zzmu4syt"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for double chance \u2013 all together (favourite or draw: better form and better shots, short price) (Sat 19) out of 596 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 19 Dec 07:16",
 "at": 1797660982,
 "req": {
@@ -5857,153 +5879,6 @@
 }
 ],
 "chance": 0.0032
-}
-]
-},
-{
-"when": "Fri 18 Dec 11:26",
-"at": 1797589569,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 10,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"stake": 12,
-"rid": "mxsts1dlhncd"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 8 games passed the checks (Fri 18, 164 games on SportyBet), so this ticket has 8 legs instead of 10. Tick more days or use 'Relaxed' for more.",
-"Stake \u20a612: KQVKND pays \u20a6116,860 (9,738.37 odds). SportyBet's prices can move a little before you place it.",
-"Chance all 8 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "KQVKND",
-"odds": 9738.37,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "Al-Fotuwa vs Hutteen SC",
-"lg": "Syria - Premier League",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 48%), draw price 3.33",
-"ts": 1797595200.0,
-"eid": "sr:match:77357296",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77357296|1||2"
-},
-{
-"t": "Fri 14:00",
-"game": "Hapoel Acre FC vs FC Kafr Qasim",
-"lg": "Israel - National League",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.33; Flashscore home/away form 20%",
-"ts": 1797598800.0,
-"eid": "sr:match:72284250",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72284250|1||2"
-},
-{
-"t": "Fri 17:00",
-"game": "AS Kayes vs Centre Sportif de Bamako",
-"lg": "Mali - Ligue 1",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 2% apart), market expects few goals (Over 2.5 37%), draw price 2.8",
-"ts": 1797609600.0,
-"eid": "sr:match:77876752",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77876752|1||2"
-},
-{
-"t": "Fri 18:00",
-"game": "Nimes vs AS Cannes",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.4,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.4; Flashscore home/away form 30%",
-"ts": 1797613200.0,
-"eid": "sr:match:76735544",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735544|1||2"
-},
-{
-"t": "Fri 19:30",
-"game": "FC Diarra vs Derby Academie",
-"lg": "Mali - Ligue 1",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 33%), draw price 2.85; Flashscore home/away form 30%",
-"ts": 1797618600.0,
-"eid": "sr:match:77911842",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77911842|1||2"
-},
-{
-"t": "Fri 20:00",
-"game": "Moralo CP vs CD Azuaga",
-"lg": "Spain Amateur - Tercera Federacion, Group 14",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 40%",
-"ts": 1797620400.0,
-"eid": "sr:match:73564490",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73564490|1||2"
-},
-{
-"t": "Fri 20:45",
-"game": "FC Versailles 78 vs Nantes",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.4,
-"why": "close match (win chances 12% apart), market expects few goals (Over 2.5 48%), draw price 3.4; Flashscore home/away form 25%",
-"ts": 1797623100.0,
-"eid": "sr:match:76735558",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735558|1||2"
-},
-{
-"t": "Fri 20:45",
-"game": "Clermont Foot vs Red Star FC",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.4,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 46%), draw price 3.4; Flashscore home/away form 30%",
-"ts": 1797623100.0,
-"eid": "sr:match:76735550",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735550|1||2"
-}
-],
-"chance": 0.0001
 }
 ]
 }
