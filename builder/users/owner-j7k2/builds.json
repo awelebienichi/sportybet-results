@@ -1,5 +1,84 @@
 [
 {
+"when": "Sat 19 Dec 15:26",
+"at": 1797690378,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "corners",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxuibo4d8a85"
+},
+"ok": true,
+"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
+"note": [
+"9 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: LZQBRS pays \u20a6140 (1.4 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 62%."
+],
+"tickets": [
+{
+"code": "LZQBRS",
+"odds": 1.4,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Reading FC vs Leicester",
+"lg": "England - League One",
+"pick": "1st half Reading FC corners Under 4.5",
+"odds": 1.11,
+"why": "Reading FC 100% and Leicester 100% of their last games under 4.5 (averages 2.0 / 1.0)",
+"ts": 1797692400.0,
+"eid": "sr:match:72341492",
+"mid": "900302",
+"spec": "total=4.5",
+"oid": "31",
+"k": "72341492|900302|total=4.5|31"
+},
+{
+"t": "Sat 16:00",
+"game": "Bournemouth vs Coventry City",
+"lg": "England - Premier League",
+"pick": "Coventry City corners Over 1.5",
+"odds": 1.15,
+"why": "Bournemouth 100% and Coventry City 100% of their last games over 1.5 (averages 3.7 / 3.6)",
+"ts": 1797692400.0,
+"eid": "sr:match:72221498",
+"mid": "900301",
+"spec": "total=1.5",
+"oid": "30",
+"k": "72221498|900301|total=1.5|30"
+},
+{
+"t": "Sat 16:00",
+"game": "Southampton vs Blackburn Rovers",
+"lg": "England - Championship",
+"pick": "1st half Southampton corners Under 5.5",
+"odds": 1.1,
+"why": "Southampton 100% and Blackburn Rovers 90% of their last games under 5.5 (averages 3.2 / 3.1)",
+"ts": 1797692400.0,
+"eid": "sr:match:72340190",
+"mid": "900302",
+"spec": "total=5.5",
+"oid": "31",
+"k": "72340190|900302|total=5.5|31"
+}
+],
+"chance": 0.6152
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:19",
 "at": 1797689965,
 "req": {
@@ -6999,82 +7078,6 @@
 }
 ],
 "chance": 0.3995
-}
-]
-},
-{
-"when": "Fri 18 Dec 13:57",
-"at": 1797598668,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "dcall",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxszkqpx6bli"
-},
-"ok": true,
-"kind": "double chance \u2013 all together (favourite or draw: better form and better shots, short price)",
-"note": [
-"18 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 74%."
-],
-"tickets": [
-{
-"code": "VEP72P",
-"odds": 1.17,
-"legs": [
-{
-"t": "Fri 15:25",
-"game": "Qadsia SC vs Al Sahel",
-"lg": "Kuwait - Premier League",
-"pick": "Double chance Qadsia SC or draw",
-"odds": 1.05,
-"why": "Qadsia SC the favourite (91% by the prices); last 10: 2.2 vs 0.6 points a game, chances +0.8 vs -1.1 a game (shots on target); Flashscore home/away form 65%",
-"ts": 1797603900.0,
-"eid": "sr:match:75953722",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "75953722|10||9"
-},
-{
-"t": "Fri 17:00",
-"game": "Pyramids FC vs AL Hilal (SDN)",
-"lg": "International Clubs - CAF Champions League",
-"pick": "Double chance Pyramids FC or draw",
-"odds": 1.06,
-"why": "Pyramids FC the favourite (91% by the prices); last 10: 3.0 vs 1.9 points a game, chances +1.2 vs +0.4 a game (shots on target); Flashscore home/away form 60%",
-"ts": 1797609600.0,
-"eid": "sr:match:76163386",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "76163386|10||9"
-},
-{
-"t": "Fri 20:45",
-"game": "Newington FC vs Strabane Athletic FC",
-"lg": "Northern Ireland - Championship",
-"pick": "Double chance Newington FC or draw",
-"odds": 1.05,
-"why": "Newington FC the favourite (90% by the prices); last 10: 1.9 vs 0.6 points a game, chances +0.6 vs -1.5 a game (shots on target); Flashscore home/away form 70%",
-"ts": 1797623100.0,
-"eid": "sr:match:72347092",
-"mid": "10",
-"spec": "",
-"oid": "9",
-"k": "72347092|10||9"
-}
-],
-"chance": 0.7392
 }
 ]
 }
