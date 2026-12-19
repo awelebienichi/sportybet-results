@@ -219,7 +219,10 @@
 "eid": "sr:match:77734968",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 15:30",
@@ -1606,7 +1609,10 @@
 "eid": "sr:match:77734968",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "W",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 14:00",
@@ -1700,7 +1706,7 @@
 "when": "Sat 19 Dec 07:16",
 "kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
 "odds": 121.33,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 12:30",
@@ -1712,7 +1718,10 @@
 "eid": "sr:match:72942620",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-1",
+"ht": "0-0"
 },
 {
 "t": "Sat 13:00",
