@@ -2,6 +2,160 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "SMUXB5",
+"at": 1797689000,
+"when": "Sat 19 Dec 15:03",
+"kind": "1st half Over 0.5",
+"odds": 9.59,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Darlington FC vs Bedford Town Football Club",
+"pick": "1st half Over 0.5",
+"odds": 1.24,
+"ts": 1797692400.0,
+"k": "72759594|68|total=0.5|12",
+"eid": "sr:match:72759594",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Merthyr Town vs Spennymoor Town FC",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"ts": 1797692400.0,
+"k": "72759602|68|total=0.5|12",
+"eid": "sr:match:72759602",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Slough Town vs Dover Athletic FC",
+"pick": "1st half Over 0.5",
+"odds": 1.2,
+"ts": 1797692400.0,
+"k": "72758452|68|total=0.5|12",
+"eid": "sr:match:72758452",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Maidstone United FC vs Walton and Hersham FC",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"ts": 1797692400.0,
+"k": "72758448|68|total=0.5|12",
+"eid": "sr:match:72758448",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:00",
+"game": "Chesham United vs Braintree Town FC",
+"pick": "1st half Over 0.5",
+"odds": 1.23,
+"ts": 1797692400.0,
+"k": "72758436|68|total=0.5|12",
+"eid": "sr:match:72758436",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:30",
+"game": "VVV Venlo vs Jong FC Utrecht",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"ts": 1797694200.0,
+"k": "72044926|68|total=0.5|12",
+"eid": "sr:match:72044926",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 16:30",
+"game": "Floriana FC vs Sirens FC",
+"pick": "1st half Over 0.5",
+"odds": 1.17,
+"ts": 1797694200.0,
+"k": "77474434|68|total=0.5|12",
+"eid": "sr:match:77474434",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 17:00",
+"game": "Galatasaray Istanbul vs Alanyaspor",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"ts": 1797696000.0,
+"k": "72723406|68|total=0.5|12",
+"eid": "sr:match:72723406",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:00",
+"game": "Lausanne-Sport vs FC St. Gallen 1879",
+"pick": "1st half Over 0.5",
+"odds": 1.25,
+"ts": 1797699600.0,
+"k": "74379886|68|total=0.5|12",
+"eid": "sr:match:74379886",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:30",
+"game": "Worthing FC vs Gateshead FC",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797701400.0,
+"k": "72740948|68|total=0.5|12",
+"eid": "sr:match:72740948",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:30",
+"game": "Forest Green Rovers vs Scunthorpe United",
+"pick": "1st half Over 0.5",
+"odds": 1.19,
+"ts": 1797701400.0,
+"k": "72740946|68|total=0.5|12",
+"eid": "sr:match:72740946",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 19:00",
+"game": "Zabbar Saint Patrick FC vs Gudja United",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797703200.0,
+"k": "77474444|68|total=0.5|12",
+"eid": "sr:match:77474444",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "TL9G9H",
 "at": 1797678484,
 "when": "Sat 19 Dec 12:08",
@@ -2029,7 +2183,10 @@
 "eid": "sr:match:73711590",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "2-1",
+"ht": ""
 },
 {
 "t": "Sat 15:00",
