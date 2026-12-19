@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "Z914ZS",
+"at": 1797691477,
+"when": "Sat 19 Dec 15:44",
+"kind": "smallest-odds favourites to win",
+"odds": 1.48,
+"status": "open",
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "Gaborone United vs Township Rollers",
+"pick": "Gaborone United to win",
+"odds": 1.13,
+"ts": 1797699600.0,
+"k": "73959898|1||1",
+"eid": "sr:match:73959898",
+"mid": "1",
+"spec": "",
+"oid": "1"
+},
+{
+"t": "Sat 20:00",
+"game": "Durban City FC vs Al-Ahli Tripoli",
+"pick": "Al-Ahli Tripoli to win",
+"odds": 1.27,
+"ts": 1797706800.0,
+"k": "76163440|1||3",
+"eid": "sr:match:76163440",
+"mid": "1",
+"spec": "",
+"oid": "3"
+},
+{
+"t": "Sat 21:00",
+"game": "Olympique Lyon W vs FC Fleury",
+"pick": "Olympique Lyon W to win",
+"odds": 1.03,
+"ts": 1797710400.0,
+"k": "72700330|1||1",
+"eid": "sr:match:72700330",
+"mid": "1",
+"spec": "",
+"oid": "1"
+}
+]
+},
+{
 "code": "N7XUMV",
 "at": 1797691432,
 "when": "Sat 19 Dec 15:43",
@@ -2521,8 +2567,8 @@
 "spec": "total=2.5",
 "oid": "12",
 "r": "W",
-"sc": "2-1",
-"ht": ""
+"sc": "2-2",
+"ht": "2-1"
 },
 {
 "t": "Sat 15:00",
@@ -2760,7 +2806,10 @@
 "eid": "sr:match:72478802",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:30",
@@ -3010,7 +3059,10 @@
 "eid": "sr:match:72478802",
 "mid": "18",
 "spec": "total=2.5",
-"oid": "12"
+"oid": "12",
+"r": "W",
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 14:30",
@@ -3917,8 +3969,8 @@
 "spec": "total=1.5",
 "oid": "12",
 "r": "W",
-"sc": "2-0",
-"ht": ""
+"sc": "3-0",
+"ht": "2-0"
 },
 {
 "t": "Sat 15:00",
