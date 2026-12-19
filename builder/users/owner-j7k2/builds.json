@@ -1,5 +1,84 @@
 [
 {
+"when": "Sat 19 Dec 15:44",
+"at": 1797691477,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "smallfav",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxuit8kp9tdb"
+},
+"ok": true,
+"kind": "smallest-odds favourites to win",
+"note": [
+"11 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: Z914ZS pays \u20a6148 (1.48 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "Z914ZS",
+"odds": 1.48,
+"legs": [
+{
+"t": "Sat 18:00",
+"game": "Gaborone United vs Township Rollers",
+"lg": "Botswana - Premier League",
+"pick": "Gaborone United to win",
+"odds": 1.13,
+"why": "won 80% lost 20% of last 10, rival lost 40%, won 75% of 8 meetings; Flashscore home/away form 60%, Vitibet 76%",
+"ts": 1797699600.0,
+"eid": "sr:match:73959898",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "73959898|1||1"
+},
+{
+"t": "Sat 20:00",
+"game": "Durban City FC vs Al-Ahli Tripoli",
+"lg": "International Clubs - CAF Confederations Cup",
+"pick": "Al-Ahli Tripoli to win",
+"odds": 1.27,
+"why": "won 70% lost 10% of last 10, rival lost 70%; Flashscore home/away form 65%",
+"ts": 1797706800.0,
+"eid": "sr:match:76163440",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "76163440|1||3"
+},
+{
+"t": "Sat 21:00",
+"game": "Olympique Lyon W vs FC Fleury",
+"lg": "France - Premiere Ligue, Women",
+"pick": "Olympique Lyon W to win",
+"odds": 1.03,
+"why": "won 100% lost 0% of last 10, rival lost 20%, won 88% of 8 meetings; Flashscore home/away form 55%, Vitibet 71%",
+"ts": 1797710400.0,
+"eid": "sr:match:72700330",
+"mid": "1",
+"spec": "",
+"oid": "1",
+"k": "72700330|1||1"
+}
+],
+"chance": 0.5844
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:43",
 "at": 1797691432,
 "req": {
@@ -7059,86 +7138,6 @@
 }
 ],
 "chance": 0.6409
-}
-]
-},
-{
-"when": "Fri 18 Dec 14:03",
-"at": 1797599039,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_gb25",
-"markets": [
-"gb25"
-],
-"rid": "mxt01pbtz0bv"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"24 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 66%."
-],
-"tickets": [
-{
-"code": "RDLY0G",
-"odds": 1.32,
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "RKC Waalwijk vs Jong Ajax Amsterdam",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 100% from both teams' last 10 and 8 meetings; Flashscore home/away form 90%, footybets 92%, FotMob: 3.6 goals a game, Vitibet tip 2-1",
-"ts": 1797620400.0,
-"eid": "sr:match:72044924",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72044924|450001||25"
-},
-{
-"t": "Fri 20:45",
-"game": "Avro FC vs Warrington Rylands 1906 FC",
-"lg": "England Amateur - Northern Premier League Premier",
-"pick": "Goal bounds 2-5+",
-"odds": 1.11,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 85%",
-"ts": 1797623100.0,
-"eid": "sr:match:73018808",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "73018808|450001||25"
-},
-{
-"t": "Fri 20:45",
-"game": "AFC Fylde vs Southend United",
-"lg": "England - National League",
-"pick": "Goal bounds 2-5+",
-"odds": 1.09,
-"why": "stats rate 93% from both teams' last 10 and 5 meetings; Flashscore home/away form 95%, FotMob: 3.7 goals a game, Vitibet tip 1-2",
-"ts": 1797623100.0,
-"eid": "sr:match:72740934",
-"mid": "450001",
-"spec": "",
-"oid": "25",
-"k": "72740934|450001||25"
-}
-],
-"chance": 0.655
 }
 ]
 }
