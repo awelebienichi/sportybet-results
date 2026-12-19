@@ -1,5 +1,27 @@
 [
 {
+"when": "Sat 19 Dec 11:10",
+"at": 1797675048,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "o15",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"rid": "mxu8xizn93me",
+"ts": 1797674413668
+},
+"ok": false,
+"msg": "The builder was updated \u2013 please reload this page and try again."
+},
+{
 "when": "Sat 19 Dec 10:11",
 "at": 1797671495,
 "req": {
