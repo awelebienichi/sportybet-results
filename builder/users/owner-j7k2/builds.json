@@ -1,5 +1,239 @@
 [
 {
+"when": "Sat 19 Dec 07:16",
+"at": 1797660982,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxu0lmq0alh3"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Only 14 games passed the checks (Sat 19, 572 games on SportyBet), so this ticket has 14 legs instead of 20. Tick more days or use 'Relaxed' for more.",
+"24 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: XGN79Y pays \u20a612,133 (121.33 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 14 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "XGN79Y",
+"odds": 121.33,
+"legs": [
+{
+"t": "Sat 12:30",
+"game": "Chiangrai United vs Rasisalai United",
+"lg": "Thailand - Thai League 1",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 70% / 70%; chances worth 3.1 goals a game (shots on target); Flashscore home/away form 55%",
+"ts": 1797679800.0,
+"eid": "sr:match:72942620",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72942620|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "KF Vushtrria vs KF Dukagjini",
+"lg": "Kosovo - Superliga",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 90% / 50%; Flashscore home/away form 60%",
+"ts": 1797681600.0,
+"eid": "sr:match:77973790",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "77973790|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Augsburg vs Paderborn",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 at 1.35; teams' last 10 Over 2.5: 80% / 50%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 60%, FotMob: 3.6 goals a game, FotMob xG 3.8 a game",
+"ts": 1797690600.0,
+"eid": "sr:match:72513390",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513390|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Real Bedford vs Anstey Nomads",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.35,
+"why": "Over 2.5 at 1.35; teams' last 10 Over 2.5: 60% / 90%; Flashscore home/away form 75%",
+"ts": 1797692400.0,
+"eid": "sr:match:73022246",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73022246|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Slough Town vs Dover Athletic FC",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.36,
+"why": "Over 2.5 at 1.36; teams' last 10 Over 2.5: 70% / 60%; Flashscore home/away form 60%",
+"ts": 1797692400.0,
+"eid": "sr:match:72758452",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758452|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Maidstone United FC vs Walton and Hersham FC",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.37,
+"why": "Over 2.5 at 1.37; teams' last 10 Over 2.5: 60% / 70%; Flashscore home/away form 55%, Vitibet tip 3-1",
+"ts": 1797692400.0,
+"eid": "sr:match:72758448",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758448|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Taunton Town vs Chippenham Town",
+"lg": "England Amateur - Southern League Premier South",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 at 1.40; teams' last 10 Over 2.5: 90% / 50%; Flashscore home/away form 60%, season: 3.8 goals a game",
+"ts": 1797692400.0,
+"eid": "sr:match:73025284",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73025284|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "CF Talavera vs Merida",
+"lg": "Spain - U19 Division de Honor Juvenil",
+"pick": "Over 2.5",
+"odds": 1.4,
+"why": "Over 2.5 at 1.40; teams' last 10 Over 2.5: 80% / 60%; chances worth 2.8 goals a game (shots on target)",
+"ts": 1797692400.0,
+"eid": "sr:match:72884956",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72884956|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Man City vs Hull City",
+"lg": "England - Premier League",
+"pick": "Over 2.5",
+"odds": 1.42,
+"why": "Over 2.5 at 1.42; teams' last 10 Over 2.5: 70% / 30%; chances worth 2.9 goals a game (shots on target); Flashscore home/away form 55%",
+"ts": 1797692400.0,
+"eid": "sr:match:72221510",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72221510|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Radcliffe FC vs Macclesfield FC",
+"lg": "England Amateur - National League North",
+"pick": "Over 2.5",
+"odds": 1.43,
+"why": "Over 2.5 at 1.43; teams' last 10 Over 2.5: 70% / 60%; chances worth 2.9 goals a game (shots on target); Flashscore home/away form 80%",
+"ts": 1797692400.0,
+"eid": "sr:match:72759608",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72759608|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Billericay Town vs AFC Totton",
+"lg": "England Amateur - National League South",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 60% / 60%; Flashscore home/away form 80%, Vitibet tip 3-1",
+"ts": 1797692400.0,
+"eid": "sr:match:72758434",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72758434|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Quorn FC vs AFC Emley",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.44,
+"why": "Over 2.5 at 1.44; teams' last 10 Over 2.5: 90% / 40%; Flashscore home/away form 80%",
+"ts": 1797692400.0,
+"eid": "sr:match:73018818",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73018818|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "CD Cardassar vs UD Arenal",
+"lg": "Spain Amateur - Tercera Federacion, Group 11",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 at 1.45; teams' last 10 Over 2.5: 50% / 50%; Flashscore home/away form 55%",
+"ts": 1797692400.0,
+"eid": "sr:match:73584794",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73584794|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Dulwich Hamlet vs Ramsgate FC",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.45,
+"why": "Over 2.5 at 1.45; teams' last 10 Over 2.5: 70% / 60%; Flashscore home/away form 75%",
+"ts": 1797692400.0,
+"eid": "sr:match:73026214",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026214|18|total=2.5|12"
+}
+],
+"chance": 0.0042
+}
+]
+},
+{
 "when": "Sat 19 Dec 06:24",
 "at": 1797657840,
 "req": {
@@ -5770,54 +6004,6 @@
 }
 ],
 "chance": 0.0001
-}
-]
-},
-{
-"when": "Fri 18 Dec 10:27",
-"at": 1797586066,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 1,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"stake": 12,
-"rid": "mxssbnlo4a1g"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Stake \u20a612: ZAV0S2 pays \u20a634 (2.8 odds). SportyBet's prices can move a little before you place it.",
-"Chance all 1 legs win: about 34%."
-],
-"tickets": [
-{
-"code": "ZAV0S2",
-"odds": 2.8,
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "Moralo CP vs CD Azuaga",
-"lg": "Spain Amateur - Tercera Federacion, Group 14",
-"pick": "Draw",
-"odds": 2.8,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 39%), draw price 2.8; Flashscore home/away form 40%",
-"ts": 1797620400.0,
-"eid": "sr:match:73564490",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "73564490|1||2"
-}
-],
-"chance": 0.3401
 }
 ]
 }
