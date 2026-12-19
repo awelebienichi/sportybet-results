@@ -1,5 +1,30 @@
 [
 {
+"when": "Sat 19 Dec 10:11",
+"at": 1797671495,
+"req": {
+"u": "constancebieni-7tv2",
+"name": "Constance Bienichi",
+"type": "markets",
+"legs": 15,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "18:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_h1u25",
+"markets": [
+"h1u25"
+],
+"rid": "mxu76echbosc"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for your chosen markets (Sat 19, 18:00\u201323:59) out of 85 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 19 Dec 06:23",
 "at": 1797657833,
 "req": {
