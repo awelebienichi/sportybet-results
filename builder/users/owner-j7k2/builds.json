@@ -1,5 +1,320 @@
 [
 {
+"when": "Sat 19 Dec 06:22",
+"at": 1797657780,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 20,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxtyie1jdpsn"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Stake \u20a6100 to win \u20a62,000,000: MSMGY8 pays \u20a610,721 (107.21 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 20 legs win: about 0% \u2013 in your results, tickets of 11+ legs have won 0 of 29; 1\u20133 legs won 64%."
+],
+"tickets": [
+{
+"code": "MSMGY8",
+"odds": 107.21,
+"legs": [
+{
+"t": "Sat 13:00",
+"game": "Aliaga Futbol vs Hatayspor Antakya",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 80%; Flashscore home/away form 60%",
+"ts": 1797681600.0,
+"eid": "sr:match:72837420",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837420|18|total=2.5|12"
+},
+{
+"t": "Sat 13:00",
+"game": "Liverpool U21 vs Aston Villa U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 70%; Flashscore home/away form 80%, Vitibet tip 3-1",
+"ts": 1797681600.0,
+"eid": "sr:match:73603274",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603274|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "KAA Gent vs Club Brugge KV",
+"lg": "Belgium - Super League, Women",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 60%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 55%",
+"ts": 1797683400.0,
+"eid": "sr:match:72303022",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72303022|18|total=2.5|12"
+},
+{
+"t": "Sat 13:30",
+"game": "Somaspor vs Kastamonuspor",
+"lg": "Turkiye Amateur - 2. Lig",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 60% / 100%; Flashscore home/away form 85%",
+"ts": 1797683400.0,
+"eid": "sr:match:72837428",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72837428|18|total=2.5|12"
+},
+{
+"t": "Sat 14:30",
+"game": "Stade Lavallois Mayenne vs SC Beaucouze",
+"lg": "France - U19 National",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 70%",
+"ts": 1797687000.0,
+"eid": "sr:match:74301316",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74301316|18|total=2.5|12"
+},
+{
+"t": "Sat 14:30",
+"game": "Dijon FCO vs CA Pontarlier Youth",
+"lg": "France - U19 National",
+"pick": "Over 2.5",
+"odds": 1.29,
+"why": "Over 2.5 at 1.29 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 50% / 60%; money coming in: Over 1.48 \u2192 1.29 in 10h",
+"ts": 1797687000.0,
+"eid": "sr:match:74271942",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "74271942|18|total=2.5|12"
+},
+{
+"t": "Sat 14:30",
+"game": "US Cremonese vs AC Reggiana 1919",
+"lg": "Italy - Primavera 2",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 at 1.34; teams' last 10 Over 2.5: 60% / 40%; Flashscore home/away form 55%",
+"ts": 1797687000.0,
+"eid": "sr:match:73711590",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73711590|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Bala Town FC vs Penrhyncoch",
+"lg": "Wales - Cymru Championship, North",
+"pick": "Over 2.5",
+"odds": 1.24,
+"why": "Over 2.5 at 1.24 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 70%; Flashscore home/away form 70%",
+"ts": 1797688800.0,
+"eid": "sr:match:72546764",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72546764|18|total=2.5|12"
+},
+{
+"t": "Sat 15:00",
+"game": "Brentford U21 vs Crystal Palace U21",
+"lg": "England Amateur - U21 Premier League 2",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 at 1.32; teams' last 10 Over 2.5: 90% / 80%; Flashscore home/away form 65%, season: 3.8 goals a game",
+"ts": 1797688800.0,
+"eid": "sr:match:73603280",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73603280|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Bayer Leverkusen vs Eintracht Frankfurt",
+"lg": "Germany - Bundesliga",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 80% / 70%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 80%, FotMob: 3.8 goals a game, FotMob xG 3.8 a game, season: 3.8 goals a game",
+"ts": 1797690600.0,
+"eid": "sr:match:72513386",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72513386|18|total=2.5|12"
+},
+{
+"t": "Sat 15:30",
+"game": "Porthmadog FC vs Gresford Athletic",
+"lg": "Wales - Cymru Championship, North",
+"pick": "Over 2.5",
+"odds": 1.34,
+"why": "Over 2.5 at 1.34; teams' last 10 Over 2.5: 50% / 50%; Flashscore home/away form 50%",
+"ts": 1797690600.0,
+"eid": "sr:match:72546770",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72546770|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "AFC Whyteleafe vs Three Bridges",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.26,
+"why": "Over 2.5 at 1.26 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 60%; Flashscore home/away form 80%, season: 3.9 goals a game, money coming in: Over 1.43 \u2192 1.26 in 67h",
+"ts": 1797692400.0,
+"eid": "sr:match:73026204",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026204|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Enfield Town vs Leatherhead FC",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.31,
+"why": "Over 2.5 at 1.31; teams' last 10 Over 2.5: 60% / 67%; Flashscore home/away form 65%",
+"ts": 1797692400.0,
+"eid": "sr:match:73026218",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026218|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Bromsgrove Sporting vs Stamford AFC",
+"lg": "England Amateur - Southern League Premier Central",
+"pick": "Over 2.5",
+"odds": 1.32,
+"why": "Over 2.5 at 1.32; teams' last 10 Over 2.5: 80% / 60%; Flashscore home/away form 65%",
+"ts": 1797692400.0,
+"eid": "sr:match:73022232",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73022232|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Bury FC vs Whitby Town",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 at 1.33; teams' last 10 Over 2.5: 70% / 80%; Flashscore home/away form 85%, season: 3.7 goals a game",
+"ts": 1797692400.0,
+"eid": "sr:match:73018812",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73018812|18|total=2.5|12"
+},
+{
+"t": "Sat 16:00",
+"game": "Carshalton Athletic FC vs Whitehawk FC",
+"lg": "England Amateur - Isthmian League, Pr. Div",
+"pick": "Over 2.5",
+"odds": 1.33,
+"why": "Over 2.5 at 1.33; teams' last 10 Over 2.5: 80% / 70%; Flashscore home/away form 65%",
+"ts": 1797692400.0,
+"eid": "sr:match:73026210",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73026210|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"lg": "France - Coupe de France",
+"pick": "Over 2.5",
+"odds": 1.12,
+"why": "Over 2.5 at 1.12 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 75% / 40%",
+"ts": 1797699600.0,
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76735538|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Lannion FC vs Le Mans FC",
+"lg": "France - Coupe de France",
+"pick": "Over 2.5",
+"odds": 1.14,
+"why": "Over 2.5 at 1.14 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 86% / 50%",
+"ts": 1797699600.0,
+"eid": "sr:match:76735548",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76735548|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Grasshopper Club Zurich vs FC Luzern",
+"lg": "Switzerland - Super League",
+"pick": "Over 2.5",
+"odds": 1.3,
+"why": "Over 2.5 at 1.30 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 70%; chances worth 3.3 goals a game (shots on target); Flashscore home/away form 70%, FotMob: 3.7 goals a game, FotMob xG 4.0 a game, season: 3.7 goals a game, CompactStats 71% (bookmaker 71%), shots back it (chances worth 3.3 goals a game)",
+"ts": 1797699600.0,
+"eid": "sr:match:72654328",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72654328|18|total=2.5|12"
+},
+{
+"t": "Sat 21:00",
+"game": "Barcelona vs Real Sociedad",
+"lg": "Spain - LaLiga",
+"pick": "Over 2.5",
+"odds": 1.17,
+"why": "Over 2.5 at 1.17 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 100% / 70%; chances worth 3.4 goals a game (shots on target); Flashscore home/away form 95%, FotMob: 4.4 goals a game, FotMob xG 3.8 a game, Vitibet tip 4-1, season: 4.4 goals a game",
+"ts": 1797710400.0,
+"eid": "sr:match:72478794",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "72478794|18|total=2.5|12"
+}
+],
+"chance": 0.0035
+}
+]
+},
+{
 "when": "Sat 19 Dec 03:45",
 "at": 1797648359,
 "req": {
@@ -5486,71 +5801,6 @@
 }
 ],
 "chance": 0.3401
-}
-]
-},
-{
-"when": "Fri 18 Dec 06:06",
-"at": 1797570393,
-"req": {
-"type": "rollover",
-"legs": 3,
-"rid": null
-},
-"ok": true,
-"kind": "daily rollover \u2013 day 5",
-"note": [
-"Stake \u20a629,902 \u2192 returns \u20a657,711 if it wins"
-],
-"tickets": [
-{
-"code": "QJ87SN",
-"odds": 1.93,
-"legs": [
-{
-"t": "Fri 15:15",
-"game": "Olympique Akbou vs ES Setif",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half Under 1.5",
-"odds": 1.17,
-"why": "1st half Under 1.5 at 1.17 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
-"ts": 1797603300.0,
-"eid": "sr:match:75049162",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "75049162|68|total=1.5|13"
-},
-{
-"t": "Fri 17:00",
-"game": "CS Constantine vs MC Oran",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half Under 1.5",
-"odds": 1.23,
-"why": "1st half Under 1.5 at 1.23 \u2013 among the day's shortest prices (rollover filler: not enough backed games today)",
-"ts": 1797609600.0,
-"eid": "sr:match:75049156",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "75049156|68|total=1.5|13"
-},
-{
-"t": "Fri 20:30",
-"game": "Altamura Societa' Sportiva SRL vs Salernitana",
-"lg": "Italy - Serie C, Group C",
-"pick": "1st half Under 1.5",
-"odds": 1.34,
-"why": "1st halves: 0.8 goals a game, Under 1.5 in 60% / 90% of the teams' last games; market expects few goals (Over 2.5 44%); chances worth 2.3 goals a game; few-goals check: Flashscore home/away form 85%, Vitibet tip 1-1, season: 2.4 goals a game, shots back it (chances worth 2.3 goals a game) (1st half Under 1.5 rollover)",
-"ts": 1797622200.0,
-"eid": "sr:match:73294922",
-"mid": "68",
-"spec": "total=1.5",
-"oid": "13",
-"k": "73294922|68|total=1.5|13"
-}
-],
-"chance": 0.448
 }
 ]
 }
