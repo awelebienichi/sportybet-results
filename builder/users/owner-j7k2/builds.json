@@ -1,5 +1,88 @@
 [
 {
+"when": "Sat 19 Dec 15:47",
+"at": 1797691674,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_gb25",
+"markets": [
+"gb25"
+],
+"stake": 100,
+"win": 2000000,
+"rid": "mxuj6fdjhmh2"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"14 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: MBYEWZ pays \u20a6138 (1.38 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 63%."
+],
+"tickets": [
+{
+"code": "MBYEWZ",
+"odds": 1.38,
+"legs": [
+{
+"t": "Sat 18:30",
+"game": "Bnei Yehuda Tel Aviv vs Hapoel Rishon Letzion",
+"lg": "Israel - U19 Premier League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.14,
+"why": "stats rate 100% from both teams' last 10",
+"ts": 1797701400.0,
+"eid": "sr:match:73930460",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "73930460|450001||25"
+},
+{
+"t": "Sat 18:30",
+"game": "Forest Green Rovers vs Scunthorpe United",
+"lg": "England - National League",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"why": "stats rate 92% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, FotMob: 3.5 goals a game, Vitibet tip 2-1",
+"ts": 1797701400.0,
+"eid": "sr:match:72740946",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72740946|450001||25"
+},
+{
+"t": "Sat 20:00",
+"game": "Almere City FC vs Vitesse Arnhem",
+"lg": "Netherlands - Eerste Divisie",
+"pick": "Goal bounds 2-5+",
+"odds": 1.1,
+"why": "stats rate 96% from both teams' last 10 and 5 meetings; Flashscore home/away form 75%, FotMob: 3.3 goals a game, Vitibet tip 2-1",
+"ts": 1797706800.0,
+"eid": "sr:match:72044910",
+"mid": "450001",
+"spec": "",
+"oid": "25",
+"k": "72044910|450001||25"
+}
+],
+"chance": 0.6262
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:44",
 "at": 1797691477,
 "req": {
@@ -7071,73 +7154,6 @@
 }
 ],
 "chance": 0.7777
-}
-]
-},
-{
-"when": "Fri 18 Dec 14:11",
-"at": 1797599496,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_h1dc",
-"markets": [
-"h1dc"
-],
-"rid": "mxt048xq7ag6"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 2 games passed the checks (Fri 18, 99 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"27 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 2 legs win: about 64%."
-],
-"tickets": [
-{
-"code": "XF7CFY",
-"odds": 1.42,
-"legs": [
-{
-"t": "Fri 15:15",
-"game": "Olympique Akbou vs ES Setif",
-"lg": "Algeria - Ligue 1",
-"pick": "1st half double chance Olympique Akbou or draw",
-"odds": 1.16,
-"why": "stats rate 85% from both teams' last 10 and 4 meetings",
-"ts": 1797603300.0,
-"eid": "sr:match:75049162",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "75049162|63||9"
-},
-{
-"t": "Fri 20:45",
-"game": "Cambridge United vs Stevenage FC",
-"lg": "England - League One",
-"pick": "1st half double chance Cambridge United or draw",
-"odds": 1.22,
-"why": "stats rate 85% from both teams' last 10 and 8 meetings",
-"ts": 1797623100.0,
-"eid": "sr:match:72341486",
-"mid": "63",
-"spec": "",
-"oid": "9",
-"k": "72341486|63||9"
-}
-],
-"chance": 0.6409
 }
 ]
 }
