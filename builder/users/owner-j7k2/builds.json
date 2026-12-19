@@ -1,5 +1,182 @@
 [
 {
+"when": "Sat 19 Dec 09:16",
+"at": 1797668161,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "ftdrawall",
+"legs": 10,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "relaxed",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"stake": 100,
+"win": 2000000,
+"rid": "mxu56ucco3hb"
+},
+"ok": true,
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"note": [
+"20 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: W098QZ pays \u20a611,194,059 (111,940.59 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 10 legs win: about 0%."
+],
+"tickets": [
+{
+"code": "W098QZ",
+"odds": 111940.59,
+"legs": [
+{
+"t": "Sat 13:30",
+"game": "Ermis Aradippou FC vs Doxa Katokopias",
+"lg": "Cyprus - 2nd Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 20%",
+"ts": 1797683400.0,
+"eid": "sr:match:74084658",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74084658|1||2"
+},
+{
+"t": "Sat 13:30",
+"game": "M E A P Nisou vs Asil Lysis",
+"lg": "Cyprus - 2nd Division",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 15% apart), market expects few goals (Over 2.5 45%), draw price 3.1; Flashscore home/away form 30%",
+"ts": 1797683400.0,
+"eid": "sr:match:74084652",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "74084652|1||2"
+},
+{
+"t": "Sat 13:30",
+"game": "FK Vora vs KF Laci",
+"lg": "Albania - Kategoria Superiore",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 44%), draw price 3.2; Flashscore home/away form 30%",
+"ts": 1797683400.0,
+"eid": "sr:match:72814356",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72814356|1||2"
+},
+{
+"t": "Sat 15:00",
+"game": "Amarante FC vs GD Chaves",
+"lg": "Portugal - Liga Portugal 2",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 43%), draw price 3.2; Flashscore home/away form 25%",
+"ts": 1797688800.0,
+"eid": "sr:match:72531738",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531738|1||2"
+},
+{
+"t": "Sat 16:00",
+"game": "Wrexham AFC vs Queens Park Rangers",
+"lg": "England - Championship",
+"pick": "Draw",
+"odds": 3.32,
+"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 44%), draw price 3.32; Flashscore home/away form 35%",
+"ts": 1797692400.0,
+"eid": "sr:match:72340198",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72340198|1||2"
+},
+{
+"t": "Sat 16:30",
+"game": "Atletico Astorga FC vs RS Gimnastica de Torrelavega",
+"lg": "Spain - Segunda Federacion",
+"pick": "Draw",
+"odds": 3.1,
+"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 46%), draw price 3.1; Flashscore home/away form 35%",
+"ts": 1797694200.0,
+"eid": "sr:match:73493060",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73493060|1||2"
+},
+{
+"t": "Sat 17:00",
+"game": "Maccabi Petah Tikva FC vs Bnei Sakhnin FC",
+"lg": "Israel - Premier League",
+"pick": "Draw",
+"odds": 3.2,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 42%), draw price 3.2; Flashscore home/away form 30%",
+"ts": 1797696000.0,
+"eid": "sr:match:72225488",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72225488|1||2"
+},
+{
+"t": "Sat 17:15",
+"game": "Empoli vs Sampdoria Genoa",
+"lg": "Italy - Serie B",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 13% apart), market expects few goals (Over 2.5 46%), draw price 3.25; Flashscore home/away form 25%",
+"ts": 1797696900.0,
+"eid": "sr:match:73093248",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "73093248|1||2"
+},
+{
+"t": "Sat 18:30",
+"game": "Burgos CF vs Girona",
+"lg": "Spain - LaLiga 2",
+"pick": "Draw",
+"odds": 3.25,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 45%), draw price 3.25; Flashscore home/away form 20%",
+"ts": 1797701400.0,
+"eid": "sr:match:72477698",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72477698|1||2"
+},
+{
+"t": "Sat 19:00",
+"game": "Alverca Futebol vs Gil Vicente Barcelos",
+"lg": "Portugal - Liga Portugal",
+"pick": "Draw",
+"odds": 3.3,
+"why": "close match (win chances 8% apart), market expects few goals (Over 2.5 44%), draw price 3.3; Flashscore home/away form 30%",
+"ts": 1797703200.0,
+"eid": "sr:match:72531072",
+"mid": "1",
+"spec": "",
+"oid": "2",
+"k": "72531072|1||2"
+}
+],
+"chance": 0.0
+}
+]
+},
+{
 "when": "Sat 19 Dec 09:13",
 "at": 1797668033,
 "req": {
@@ -5877,124 +6054,5 @@
 },
 "ok": false,
 "msg": "Only 0 game(s) pass the checks for full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50) (Fri 18) out of 150 on SportyBet. Try 'Relaxed', more days, or another type."
-},
-{
-"when": "Fri 18 Dec 11:48",
-"at": 1797590883,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "ftdrawall",
-"legs": 7,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "relaxed",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsv6uu0twpw"
-},
-"ok": true,
-"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
-"note": [
-"Only 6 games passed the checks (Fri 18, 156 games on SportyBet), so this ticket has 6 legs instead of 7. Tick more days or use 'Relaxed' for more.",
-"7 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 6 legs win: about 0%."
-],
-"tickets": [
-{
-"code": "T02HZZ",
-"odds": 1216.57,
-"legs": [
-{
-"t": "Fri 13:00",
-"game": "Al-Fotuwa vs Hutteen SC",
-"lg": "Syria - Premier League",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 10% apart), market expects few goals (Over 2.5 48%), draw price 3.33",
-"ts": 1797595200.0,
-"eid": "sr:match:77357296",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77357296|1||2"
-},
-{
-"t": "Fri 14:00",
-"game": "Hapoel Acre FC vs FC Kafr Qasim",
-"lg": "Israel - National League",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 5% apart), market expects few goals (Over 2.5 46%), draw price 3.33; Flashscore home/away form 20%",
-"ts": 1797598800.0,
-"eid": "sr:match:72284250",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "72284250|1||2"
-},
-{
-"t": "Fri 18:00",
-"game": "Nimes vs AS Cannes",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.33,
-"why": "close match (win chances 1% apart), market expects few goals (Over 2.5 46%), draw price 3.33; Flashscore home/away form 30%",
-"ts": 1797613200.0,
-"eid": "sr:match:76735544",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735544|1||2"
-},
-{
-"t": "Fri 19:30",
-"game": "FC Diarra vs Derby Academie",
-"lg": "Mali - Ligue 1",
-"pick": "Draw",
-"odds": 2.85,
-"why": "close match (win chances 6% apart), market expects few goals (Over 2.5 33%), draw price 2.85; Flashscore home/away form 30%",
-"ts": 1797618600.0,
-"eid": "sr:match:77911842",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "77911842|1||2"
-},
-{
-"t": "Fri 20:45",
-"game": "FC Versailles 78 vs Nantes",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.4,
-"why": "close match (win chances 12% apart), market expects few goals (Over 2.5 48%), draw price 3.4; Flashscore home/away form 25%",
-"ts": 1797623100.0,
-"eid": "sr:match:76735558",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735558|1||2"
-},
-{
-"t": "Fri 20:45",
-"game": "Clermont Foot vs Red Star FC",
-"lg": "France - Coupe de France",
-"pick": "Draw",
-"odds": 3.4,
-"why": "close match (win chances 11% apart), market expects few goals (Over 2.5 46%), draw price 3.4; Flashscore home/away form 30%",
-"ts": 1797623100.0,
-"eid": "sr:match:76735550",
-"mid": "1",
-"spec": "",
-"oid": "2",
-"k": "76735550|1||2"
-}
-],
-"chance": 0.0006
-}
-]
 }
 ]
