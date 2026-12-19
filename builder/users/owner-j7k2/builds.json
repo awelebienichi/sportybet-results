@@ -1,5 +1,75 @@
 [
 {
+"when": "Sat 19 Dec 15:49",
+"at": 1797691746,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_h1dc",
+"markets": [
+"h1dc"
+],
+"stake": 100,
+"win": 2000000,
+"rid": "mxuj8n0e6kmt"
+},
+"ok": true,
+"kind": "your chosen markets",
+"note": [
+"Only 2 games passed the checks (Sat 19, 144 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
+"17 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
+"Stake \u20a6100 to win \u20a62,000,000: MCK89D pays \u20a6138 (1.38 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 2 legs win: about 66%."
+],
+"tickets": [
+{
+"code": "MCK89D",
+"odds": 1.38,
+"legs": [
+{
+"t": "Sat 17:00",
+"game": "AmaZulu FC vs Kruger United",
+"lg": "South Africa - Premiership",
+"pick": "1st half double chance AmaZulu FC or draw",
+"odds": 1.19,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1797696000.0,
+"eid": "sr:match:73258938",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "73258938|63||9"
+},
+{
+"t": "Sat 17:00",
+"game": "Africain vs MC Alger",
+"lg": "International Clubs - CAF Champions League",
+"pick": "1st half double chance Africain or draw",
+"odds": 1.16,
+"why": "stats rate 84% from both teams' last 10",
+"ts": 1797696000.0,
+"eid": "sr:match:76163330",
+"mid": "63",
+"spec": "",
+"oid": "9",
+"k": "76163330|63||9"
+}
+],
+"chance": 0.6571
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:47",
 "at": 1797691674,
 "req": {
@@ -7087,73 +7157,6 @@
 }
 ],
 "chance": 0.5258
-}
-]
-},
-{
-"when": "Fri 18 Dec 14:11",
-"at": 1797599512,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_h1u25",
-"markets": [
-"h1u25"
-],
-"rid": "mxt06pb133qg"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"Only 2 games passed the checks (Fri 18, 97 games on SportyBet), so this ticket has 2 legs instead of 3. Tick more days or use 'Relaxed' for more.",
-"29 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 2 legs win: about 78%."
-],
-"tickets": [
-{
-"code": "NEN6ZU",
-"odds": 1.17,
-"legs": [
-{
-"t": "Fri 20:30",
-"game": "Altamura Societa' Sportiva SRL vs Salernitana",
-"lg": "Italy - Serie C, Group C",
-"pick": "1st half Under 2.5",
-"odds": 1.07,
-"why": "stats rate 100% from both teams' last 10",
-"ts": 1797622200.0,
-"eid": "sr:match:73294922",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73294922|68|total=2.5|13"
-},
-{
-"t": "Fri 20:30",
-"game": "US Sambenedettese vs AS Ostiamare",
-"lg": "Italy - Serie C, Group B",
-"pick": "1st half Under 2.5",
-"odds": 1.09,
-"why": "stats rate 95% from both teams' last 10",
-"ts": 1797622200.0,
-"eid": "sr:match:73294192",
-"mid": "68",
-"spec": "total=2.5",
-"oid": "13",
-"k": "73294192|68|total=2.5|13"
-}
-],
-"chance": 0.7777
 }
 ]
 }
