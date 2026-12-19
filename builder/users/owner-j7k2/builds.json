@@ -1,5 +1,27 @@
 [
 {
+"when": "Sat 19 Dec 15:18",
+"at": 1797689914,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxui0vmxcn2k"
+},
+"ok": false,
+"msg": "Only 0 game(s) pass the checks for Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed) (Sat 19) out of 342 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 19 Dec 15:13",
 "at": 1797689595,
 "req": {
@@ -7050,82 +7072,6 @@
 }
 ],
 "chance": 0.5937
-}
-]
-},
-{
-"when": "Fri 18 Dec 13:38",
-"at": 1797597499,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "h1o05",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsz1l4u8acg"
-},
-"ok": true,
-"kind": "1st half Over 0.5",
-"note": [
-"12 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 52%."
-],
-"tickets": [
-{
-"code": "YT3QUD",
-"odds": 1.67,
-"legs": [
-{
-"t": "Fri 20:30",
-"game": "Llanelli Town vs Llantwit Major",
-"lg": "Wales - Cymru Championship South",
-"pick": "1st half Over 0.5",
-"odds": 1.21,
-"why": "TOP TIER: goal in the 1st half in 100% of Llanelli Town's last 10 and 90% of Llantwit Major's last 10",
-"ts": 1797622200.0,
-"eid": "sr:match:72546222",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72546222|68|total=0.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Newport City FC vs Caerphilly Athletic FC",
-"lg": "Wales - Cymru Championship South",
-"pick": "1st half Over 0.5",
-"odds": 1.22,
-"why": "TOP TIER: goal in the 1st half in 100% of Newport City FC's last 10 and 90% of Caerphilly Athletic FC's last 10",
-"ts": 1797622200.0,
-"eid": "sr:match:72546224",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72546224|68|total=0.5|12"
-},
-{
-"t": "Fri 20:45",
-"game": "Pen-y-Bont FC vs Holywell Town",
-"lg": "Wales - Cymru Premier",
-"pick": "1st half Over 0.5",
-"odds": 1.13,
-"why": "TOP TIER: goal in the 1st half in 100% of Pen-y-Bont FC's last 10 and 90% of Holywell Town's last 10",
-"ts": 1797623100.0,
-"eid": "sr:match:72522232",
-"mid": "68",
-"spec": "total=0.5",
-"oid": "12",
-"k": "72522232|68|total=0.5|12"
-}
-],
-"chance": 0.5179
 }
 ]
 }
