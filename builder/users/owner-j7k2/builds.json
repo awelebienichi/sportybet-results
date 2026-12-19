@@ -1,5 +1,160 @@
 [
 {
+"when": "Sat 19 Dec 15:13",
+"at": 1797689595,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "o25bank",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxuhx4mgp3gm"
+},
+"ok": true,
+"kind": "Over 2.5 bankers \u2013 highest win rate (1.45 or less, lowest price first, shots-backed)",
+"note": [
+"Stake \u20a6100 to win \u20a62,000,000: ZQB8LD pays \u20a6168 (1.68 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 51%."
+],
+"tickets": [
+{
+"code": "ZQB8LD",
+"odds": 1.68,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Bury FC vs Whitby Town",
+"lg": "England Amateur - Northern Premier League Premier",
+"pick": "Over 2.5",
+"odds": 1.22,
+"why": "Over 2.5 at 1.22 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 70% / 80%; Flashscore home/away form 85%, season: 3.7 goals a game",
+"ts": 1797692400.0,
+"eid": "sr:match:73018812",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "73018812|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Cosne UCS Football vs AJ Auxerre",
+"lg": "France - Coupe de France",
+"pick": "Over 2.5",
+"odds": 1.12,
+"why": "Over 2.5 at 1.12 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 75% / 40%",
+"ts": 1797699600.0,
+"eid": "sr:match:76735538",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76735538|18|total=2.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "Lannion FC vs Le Mans FC",
+"lg": "France - Coupe de France",
+"pick": "Over 2.5",
+"odds": 1.23,
+"why": "Over 2.5 at 1.23 \u2013 the bankers' range (under 1.30 won 84% in your results); teams' last 10 Over 2.5: 86% / 50%",
+"ts": 1797699600.0,
+"eid": "sr:match:76735548",
+"mid": "18",
+"spec": "total=2.5",
+"oid": "12",
+"k": "76735548|18|total=2.5|12"
+}
+],
+"chance": 0.514
+}
+]
+},
+{
+"when": "Sat 19 Dec 15:12",
+"at": 1797689568,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "mix",
+"legs": 30,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"stake": 100,
+"win": 2000000,
+"rid": "mxuhrs363nvw"
+},
+"ok": true,
+"kind": "best market per fixture",
+"note": [
+"Only 3 games passed the checks (Sat 19, 342 games on SportyBet), so this ticket has 3 legs instead of 30. Tick more days or use 'Relaxed' for more.",
+"Stake \u20a6100 to win \u20a62,000,000: RD0LCX pays \u20a6150 (1.5 odds). SportyBet's prices can move a little before you place it.",
+"Chance all 3 legs win: about 58%."
+],
+"tickets": [
+{
+"code": "RD0LCX",
+"odds": 1.5,
+"legs": [
+{
+"t": "Sat 16:00",
+"game": "Folkestone Invicta vs Ebbsfleet United FC",
+"lg": "England Amateur - National League South",
+"pick": "2nd half Over 0.5",
+"odds": 1.16,
+"why": "stats rate 94% from both teams' last 10",
+"ts": 1797692400.0,
+"eid": "sr:match:72758442",
+"mid": "90",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72758442|90|total=0.5|12"
+},
+{
+"t": "Sat 17:00",
+"game": "Galatasaray Istanbul vs Alanyaspor",
+"lg": "Turkiye - Super Lig",
+"pick": "1st half Over 0.5",
+"odds": 1.21,
+"why": "stats rate 90% from both teams' last 10",
+"ts": 1797696000.0,
+"eid": "sr:match:72723406",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12",
+"k": "72723406|68|total=0.5|12"
+},
+{
+"t": "Sat 18:00",
+"game": "RC Lens vs Paris FC W",
+"lg": "France - Premiere Ligue, Women",
+"pick": "Paris FC W to win",
+"odds": 1.07,
+"why": "stats rate 73% from both teams' last 10 and 5 meetings; Flashscore home/away form 65%, Vitibet 70%, season: won 80%, rival lost 64%",
+"ts": 1797699600.0,
+"eid": "sr:match:72700328",
+"mid": "1",
+"spec": "",
+"oid": "3",
+"k": "72700328|1||3"
+}
+],
+"chance": 0.5752
+}
+]
+},
+{
 "when": "Sat 19 Dec 15:03",
 "at": 1797689030,
 "req": {
@@ -6971,158 +7126,6 @@
 }
 ],
 "chance": 0.5179
-}
-]
-},
-{
-"when": "Fri 18 Dec 13:37",
-"at": 1797597443,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "corners",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsytkvlc2ts"
-},
-"ok": true,
-"kind": "corners \u2013 all markets (total and team corners, full time and 1st half)",
-"note": [
-"9 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 60%."
-],
-"tickets": [
-{
-"code": "NKJMGX",
-"odds": 1.43,
-"legs": [
-{
-"t": "Fri 18:30",
-"game": "Frosinone vs Lazio",
-"lg": "Italy - Serie A",
-"pick": "1st half Frosinone corners Under 5.5",
-"odds": 1.13,
-"why": "Frosinone 100% and Lazio 100% of their last games under 5.5 (averages 3.1 / 1.8)",
-"ts": 1797615000.0,
-"eid": "sr:match:71945492",
-"mid": "900302",
-"spec": "total=5.5",
-"oid": "31",
-"k": "71945492|900302|total=5.5|31"
-},
-{
-"t": "Fri 20:30",
-"game": "Hellas Verona vs US Cremonese",
-"lg": "Italy - Serie B",
-"pick": "1st half US Cremonese corners Over 0.5",
-"odds": 1.15,
-"why": "Hellas Verona 100% and US Cremonese 100% of their last games over 0.5 (averages 2.5 / 2.3)",
-"ts": 1797622200.0,
-"eid": "sr:match:73093250",
-"mid": "900303",
-"spec": "total=0.5",
-"oid": "30",
-"k": "73093250|900303|total=0.5|30"
-},
-{
-"t": "Fri 20:45",
-"game": "Royal Antwerp FC vs Oud-Heverlee Leuven",
-"lg": "Belgium - Pro League",
-"pick": "1st half Oud-Heverlee Leuven corners Over 0.5",
-"odds": 1.1,
-"why": "Royal Antwerp FC 100% and Oud-Heverlee Leuven 100% of their last games over 0.5 (averages 2.5 / 3.1)",
-"ts": 1797623100.0,
-"eid": "sr:match:72366514",
-"mid": "900303",
-"spec": "total=0.5",
-"oid": "30",
-"k": "72366514|900303|total=0.5|30"
-}
-],
-"chance": 0.6043
-}
-]
-},
-{
-"when": "Fri 18 Dec 13:20",
-"at": 1797596442,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "o25all",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"rid": "mxsy9o7py6gb"
-},
-"ok": true,
-"kind": "Over 2.5 \u2013 all pickers together (lowest prices, goal-fest, youth & women)",
-"note": [
-"6 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 38%."
-],
-"tickets": [
-{
-"code": "LRRE0T",
-"odds": 2.3,
-"legs": [
-{
-"t": "Fri 20:00",
-"game": "De Graafschap vs Heracles Almelo",
-"lg": "Netherlands - Eerste Divisie",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%, 75% of 8 meetings; teams' last 10 60% / 70%; Flashscore home/away form 70%, FotMob: 3.8 goals a game, season: 3.8 goals a game",
-"ts": 1797620400.0,
-"eid": "sr:match:72044912",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72044912|18|total=2.5|12"
-},
-{
-"t": "Fri 20:00",
-"game": "Leicester City U21 vs Borussia Dortmund II",
-"lg": "International Youth - U21 Premier League International Cup",
-"pick": "Over 2.5",
-"odds": 1.35,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.35: SportyBet's own price gives 70%; teams' last 10 60% / 40%; Flashscore home/away form 60%",
-"ts": 1797620400.0,
-"eid": "sr:match:73735024",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "73735024|18|total=2.5|12"
-},
-{
-"t": "Fri 20:30",
-"game": "Bayern Munich vs Werder Bremen",
-"lg": "Germany - Bundesliga",
-"pick": "Over 2.5",
-"odds": 1.26,
-"why": "Over 2.5 lowest prices; Over 2.5 at 1.26: SportyBet's own price gives 75%, 88% of 8 meetings; teams' last 10 60% / 80%; Flashscore home/away form 70%, FotMob: 3.6 goals a game, FotMob xG 3.7 a game, Vitibet tip 3-1",
-"ts": 1797622200.0,
-"eid": "sr:match:72513382",
-"mid": "18",
-"spec": "total=2.5",
-"oid": "12",
-"k": "72513382|18|total=2.5|12"
-}
-],
-"chance": 0.3762
 }
 ]
 }
