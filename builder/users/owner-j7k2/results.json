@@ -2,6 +2,76 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "S11FJM",
+"at": 1797677892,
+"when": "Sat 19 Dec 11:58",
+"kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
+"odds": 268.53,
+"status": "open",
+"legs": [
+{
+"t": "Sat 13:30",
+"game": "G FC vs El-Obour SC",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797683400.0,
+"k": "111111114735096|1||2",
+"eid": "sr:match:111111114735096",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Sat 13:30",
+"game": "Gezira SC vs El Alameen",
+"pick": "Draw",
+"odds": 3.0,
+"ts": 1797683400.0,
+"k": "111111114735095|1||2",
+"eid": "sr:match:111111114735095",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Sat 13:30",
+"game": "Mahasarakham United FC vs Pattaya Dolphins United",
+"pick": "Draw",
+"odds": 3.2,
+"ts": 1797683400.0,
+"k": "73076006|1||2",
+"eid": "sr:match:73076006",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Sat 16:00",
+"game": "Livingston FC vs Dunfermline Athletic FC",
+"pick": "Draw",
+"odds": 3.33,
+"ts": 1797692400.0,
+"k": "72202772|1||2",
+"eid": "sr:match:72202772",
+"mid": "1",
+"spec": "",
+"oid": "2"
+},
+{
+"t": "Sat 16:30",
+"game": "Stella Club D'Adjame vs Mouna FC",
+"pick": "Draw",
+"odds": 2.8,
+"ts": 1797694200.0,
+"k": "77911256|1||2",
+"eid": "sr:match:77911256",
+"mid": "1",
+"spec": "",
+"oid": "2"
+}
+]
+},
+{
 "code": "P7KXFV",
 "at": 1797674678,
 "when": "Sat 19 Dec 11:04",
