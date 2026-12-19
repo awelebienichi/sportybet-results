@@ -653,7 +653,7 @@
 "when": "Sat 19 Dec 15:03",
 "kind": "1st half Over 0.5",
 "odds": 9.59,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 16:00",
@@ -725,7 +725,10 @@
 "eid": "sr:match:72758436",
 "mid": "68",
 "spec": "total=0.5",
-"oid": "12"
+"oid": "12",
+"r": "L",
+"sc": "0-0",
+"ht": "0-0"
 },
 {
 "t": "Sat 16:30",
