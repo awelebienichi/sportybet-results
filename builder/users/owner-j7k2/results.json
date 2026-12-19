@@ -2,6 +2,52 @@
 "from": 1796676421,
 "tickets": [
 {
+"code": "G3WUCA",
+"at": 1797690597,
+"when": "Sat 19 Dec 15:29",
+"kind": "1st half Over 0.5",
+"odds": 1.76,
+"status": "open",
+"legs": [
+{
+"t": "Sat 16:30",
+"game": "VVV Venlo vs Jong FC Utrecht",
+"pick": "1st half Over 0.5",
+"odds": 1.18,
+"ts": 1797694200.0,
+"k": "72044926|68|total=0.5|12",
+"eid": "sr:match:72044926",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 18:30",
+"game": "Worthing FC vs Gateshead FC",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797701400.0,
+"k": "72740948|68|total=0.5|12",
+"eid": "sr:match:72740948",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+},
+{
+"t": "Sat 19:00",
+"game": "Zabbar Saint Patrick FC vs Gudja United",
+"pick": "1st half Over 0.5",
+"odds": 1.22,
+"ts": 1797703200.0,
+"k": "77474444|68|total=0.5|12",
+"eid": "sr:match:77474444",
+"mid": "68",
+"spec": "total=0.5",
+"oid": "12"
+}
+]
+},
+{
 "code": "LZQBRS",
 "at": 1797690378,
 "when": "Sat 19 Dec 15:26",
@@ -836,7 +882,10 @@
 "eid": "sr:match:73774672",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "1-1"
 },
 {
 "t": "Sat 13:30",
@@ -1548,7 +1597,7 @@
 "when": "Sat 19 Dec 10:07",
 "kind": "full-time draw \u2013 all together (close match, few goals expected, 2.80\u20133.50)",
 "odds": 57969.19,
-"status": "open",
+"status": "lost",
 "legs": [
 {
 "t": "Sat 13:00",
@@ -1590,7 +1639,10 @@
 "eid": "sr:match:73774672",
 "mid": "1",
 "spec": "",
-"oid": "2"
+"oid": "2",
+"r": "L",
+"sc": "3-2",
+"ht": "1-1"
 },
 {
 "t": "Sat 15:30",
