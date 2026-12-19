@@ -1,5 +1,32 @@
 [
 {
+"when": "Sat 19 Dec 16:02",
+"at": 1797692525,
+"req": {
+"u": "owner-j7k2",
+"name": "Owner",
+"type": "markets",
+"legs": 3,
+"tickets": 1,
+"days": [
+"2026-12-19"
+],
+"strict": "normal",
+"from": "00:00",
+"to": "23:59",
+"fresh": true,
+"mk": "mk_h1u25",
+"markets": [
+"h1u25"
+],
+"stake": 100,
+"win": 2000000,
+"rid": "mxujaoor5zdq"
+},
+"ok": false,
+"msg": "Only 1 game(s) pass the checks for your chosen markets (Sat 19) out of 126 on SportyBet. Try 'Relaxed', more days, or another type."
+},
+{
 "when": "Sat 19 Dec 15:49",
 "at": 1797691746,
 "req": {
@@ -7077,86 +7104,6 @@
 }
 ],
 "chance": 0.0006
-}
-]
-},
-{
-"when": "Fri 18 Dec 14:13",
-"at": 1797599613,
-"req": {
-"u": "owner-j7k2",
-"name": "Owner",
-"type": "markets",
-"legs": 3,
-"tickets": 1,
-"days": [
-"2026-12-18"
-],
-"strict": "normal",
-"from": "00:00",
-"to": "23:59",
-"fresh": true,
-"mk": "mk_u35",
-"markets": [
-"u35"
-],
-"rid": "mxt0e0g6ez29"
-},
-"ok": true,
-"kind": "your chosen markets",
-"note": [
-"31 game(s) from your earlier builds were skipped, so these tickets have new games (press Reset by 'Find another fixture' to use them again).",
-"Chance all 3 legs win: about 53%."
-],
-"tickets": [
-{
-"code": "HBGU4P",
-"odds": 1.64,
-"legs": [
-{
-"t": "Fri 15:00",
-"game": "JS Azazga vs USM Annaba",
-"lg": "Algeria - Ligue 2",
-"pick": "Under 3.5",
-"odds": 1.17,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 78%, season: 2.0 goals a game",
-"ts": 1797602400.0,
-"eid": "sr:match:77734964",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77734964|18|total=3.5|13"
-},
-{
-"t": "Fri 15:00",
-"game": "NR Beni Oulbene vs Paradou AC",
-"lg": "Algeria - Ligue 2",
-"pick": "Under 3.5",
-"odds": 1.19,
-"why": "stats rate 95% from both teams' last 10; Flashscore home/away form 90%, season: 1.8 goals a game",
-"ts": 1797602400.0,
-"eid": "sr:match:77734966",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "77734966|18|total=3.5|13"
-},
-{
-"t": "Fri 20:00",
-"game": "Moralo CP vs CD Azuaga",
-"lg": "Spain Amateur - Tercera Federacion, Group 14",
-"pick": "Under 3.5",
-"odds": 1.18,
-"why": "stats rate 93% from both teams' last 10 and 8 meetings; Flashscore home/away form 95%, season: 2.3 goals a game",
-"ts": 1797620400.0,
-"eid": "sr:match:73564490",
-"mid": "18",
-"spec": "total=3.5",
-"oid": "13",
-"k": "73564490|18|total=3.5|13"
-}
-],
-"chance": 0.5258
 }
 ]
 }
